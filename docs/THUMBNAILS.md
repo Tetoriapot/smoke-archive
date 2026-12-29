@@ -1,0 +1,119 @@
+# サムネイルの作成記録
+
+2026年12月29日に、Codex内蔵の画像生成ツール（imagegen）で図版6枚を作成しました。各図版を8点に分け、余白を調整して720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
+
+## 出所と利用範囲
+
+全48点は文章から生成した創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
+
+生成物の権利については、[OpenAIの利用規約](https://openai.com/policies/terms-of-use/)の「Ownership of content」と[サービス契約](https://openai.com/policies/services-agreement/)の第4条を確認しました。OpenAIとの関係では、適用法が認める範囲で利用者または契約者が出力を所有します。この記録は各メーカーからの商標の使用許諾を示すものではありません。
+
+アプリでは同梱の画像を読み込みます。実行時に画像生成サービスへの通信は発生しません。資料JSONや設定帳の保存形式は変わりません。
+
+## 生成プロンプトの共通部分
+
+各図版のプロンプトは、共通部分の後に図版ごとの本文を続けたものです。資料IDは図版の左上から、各行の左、右の順に並べています。
+
+```text
+Use case: scientific-educational
+Asset type: a single 2-column × 4-row atlas of 8 object illustrations for an adult cultural history museum index.
+Create a high resolution portrait sheet, 4:5 aspect ratio. Exact rectilinear grid, TWO columns, FOUR rows, equal landscape cells. Every subject completely isolated at the center of its own cell, with generous breathing room on all sides for slicing. No overlaps. Centers at 25% and 75% of image width, 12.5%, 37.5%, 62.5%, 87.5% of height. No visible dividers or frames, no caption, no numbers, no writing outside objects, no signature. Single uninterrupted pale warm ivory watercolor paper ground all across the sheet. No horizon. Each depicted specimen occupies about 76% of its cell height or 74% of cell width, whichever fits, shown in full. Include a subtle short grey umber contact shadow immediately underneath.
+Style: exceptionally detailed vintage Japanese illustrated encyclopedia plates, precise fine sepia ink outlines, controlled cross hatching, naturalistic colored gouache and transparent watercolor washes, crisp edges, tactile paper grain, directional overhead left light, convincing volume, accurate materials, high legibility at small sizes. Objective, restrained and informational. No advertising, no people, no flame, no smoke, no scenery or decorative extras. All shapes and designs are original illustrative interpretations, no copying commercial logos.
+```
+
+## 図版1
+
+`seven-stars`、`hope-10`、`mevius`、`camel`、`winston`、`salem`、`silk-cut`、`sobranie`
+
+```text
+Draw individual small historical cigarette cartons upright viewed at slight three-quarter angle from a little above, showing front, narrow side and top flap, folded paper seams. Each box looks distinct. Vary angle left and right slightly. For each carton, place one or two unlit paper cigarettes lying diagonally on ground close to base, not obscuring design. Only the quoted words in simple legible period typesetting on the package, no invented letters, no slogans. Follow EXACT row order left then right.
+Row 1 left: Ivory carton densely patterned with charcoal tiny stars, one larger gold outlined star, dark serif “Seven Stars” on the front.
+Row 1 right: Narrow compact half-size ivory carton, striking navy blue archer bow and arrow motif, small red accent, “HOPE” in blue.
+Row 2 left: Deep cobalt blue carton with a broad silver and sky-blue arcing curve, white “MEVIUS”.
+Row 2 right: Sand ochre vintage carton with painted dark brown one-humped camel in a desert landscape and blue “CAMEL”.
+Row 3 left: Bright vermilion red upper half with tiny white flying bird, ivory lower half, white “Winston”.
+Row 3 right: Forest-green and cream carton with green landscape foliage fading upwards to white, green “Salem”.
+Row 4 left: White carton with a vivid single diagonal torn slash of deep purple silk, purple “Silk Cut” at base.
+Row 4 right: Black carton with thin ornamental gold border, small crimson oval crest and gold “SOBRANIE”, two unlit black paper cigarettes with gold filter tips.
+```
+
+## 図版2
+
+`marlboro`、`peace`、`lucky-strike`、`pall-mall`、`gauloises`、`john-player-special`、`west`、`backwoods`
+
+```text
+Draw individual small historical cigarette cartons upright viewed at slight three-quarter angle from a little above, showing front, narrow side and top flap, folded paper seams. Each box looks distinct. Vary angle left and right slightly. For each carton, place one or two unlit paper cigarettes lying diagonally on ground close to base, not obscuring design. Only the quoted words in simple legible period typesetting on the package, no invented letters, no slogans. Follow EXACT row order left then right.
+The final bottom-right cell alone is a rustic cigar pouch instead of a carton.
+Row 1 left: Ivory carton with a bold red geometric angled roof motif at the top, small gold seal and black “Marlboro”.
+Row 1 right: Dark midnight navy carton, thin gold ornament, a fine gold dove in flight carrying an olive branch above gold script “Peace”.
+Row 2 left: Bone white carton, a red circle edged in thin gold and dark green rings, black “LUCKY STRIKE” across the circle.
+Row 2 right: Deep garnet-red carton with small heraldic shield and fine ivory borders, white serif “PALL MALL”.
+Row 3 left: French blue paper soft pack with large navy winged helmet illustration, “GAULOISES”.
+Row 3 right: Black carton with a very fine double border in gold and large gold serif letters “JPS”.
+Row 4 left: Silver-grey carton with black band, small angular red corner and bold black “West”.
+Row 4 right: Weathered ochre and brown flexible foil tobacco pouch with a mountain scene and printed “Backwoods”, with two short rustic irregular rolled brown leaf cigars lying in front, ragged ends, no paper cigarettes.
+```
+
+## 図版3
+
+`cohiba-cuba`、`montecristo-cuba`、`romeo-julieta-cuba`、`partagas-cuba`、`h-upmann-cuba`、`hoyo-monterrey-cuba`、`trinidad-cuba`、`bolivar-cuba`
+
+```text
+Eight Cuban cigar specimens. Each cell is an independent object study of UNLIT intact rolled leaf cigars, no cartons or props unless specified. Rich dark tobacco wrapper leaves with delicate veins, mottled texture, diagonal seams and visible cut leaf cross-sections; illustrate the paper band around each cigar in distinct saturated colors, tiny intricate engravings of gold on paper. No need for readable text. Give the specimens different thicknesses, lengths and viewpoints. Do not mix the cells. Row order left then right.
+Row 1 left: Two dark long robust cigars in parallel angled up to right. Bands with black and white checkerboard rows, yellow lower strip, gold profile cameo head.
+Row 1 right: Three slim cinnamon-brown cigars fanned to the left with chocolate brown bands, small cream triangular sword insignia and white outlines.
+Row 2 left: A rectangular red dyed wooden presentation case with gold trim lying flat behind a single brown cigar with a broad red and cream oval gold-edged band, angled upwards to the right.
+Row 2 right: One thick oily dark reddish brown torpedo cigar with clearly tapered pointed head to the left, red and antique gold wide band with black medallion.
+Row 3 left: Two medium cigars resting at a slant across a slim pale cedar box with engraved gold medal designs. Warm brown, cream and gold bands.
+Row 3 right: Two short chunky thick light chestnut robusto cigars with white paper bands with red ovals and gold line borders, at slight angles with large round ends facing camera.
+Row 4 left: A very slender long cigar, small twisted pigtail tip and a short companion cigar, golden ocher bands with black geometric interlocking lines.
+Row 4 right: One stout dark brown cigar diagonally placed, prominent yellow and gold band with small oval cameo portrait bordered in deep red and gold.
+```
+
+## 図版4
+
+`punch-cuba`、`ramon-allones-cuba`、`por-larranaga-cuba`、`fonseca-cuba`、`borkum-riff`、`koiki`、`kikyo-kizami`、`kaloud-lotus-i-plus`
+
+```text
+Row 1 and 2 are unlit Cuban cigar specimens, mottled wrapper leaves with fine veins and diagonal seams, very detailed and distinct colored paper bands. Rows 3 and 4 are different objects. Avoid lettering unless specified, no invented text. Draw in slight three-quarter view, seen from a little above. Center each self-contained group in its own cell. Exact order:
+Row 1 left: Two chestnut cigars with red and gold bands lying diagonally in front of a partially open cedar cigar box with an engraved vintage pastoral scene on inside lid.
+Row 1 right: A green and gold ornate heraldic labeled wooden box with a prominent embossed shield, one dark broad brown cigar with a green, red and gold band resting in front.
+Row 2 left: Three medium caramel colored cigars in a loose fan with gleaming monochrome metallic gold embossed bands, bare brown tobacco wrapper.
+Row 2 right: Two full length cylindrical cigars distinctively wrapped entirely in folded translucent white tissue paper, thin red and gold oval bands worn outside the white paper; one has a little tobacco exposed at foot.
+Row 3 left: A squat rectangular honey brown soft pipe tobacco pouch, illustrated sailing ship, “BORKUM RIFF” on dark label, small loose shreds of brown pipe tobacco at its base.
+Row 3 right: A small traditional Japanese ivory and golden yellow paper box of finely shredded tobacco, vertical black calligraphy “小粋” with an indigo brushstroke and a red seal. Small pile of very fine golden thread-like cut tobacco to the right.
+Row 4 left: A vintage Japanese faded lilac tobacco paper packet with a hand-painted purple five-point bellflower, folded creased ends, no text. A pinch of hair-fine shredded dark tobacco on a fold of rice paper beside it.
+Row 4 right: Shisha heat management accessory ONLY: shallow round silvery machined aluminum cup with scalloped side vents and matching slightly lifted slotted metal lid with small black handle projecting to right, no glass or hose.
+```
+
+## 図版5
+
+`peterson-system`、`savinelli-churchwarden-921`、`macarthur-five-star`、`meerschaum-pipe`、`rau-kiseru`、`nobe-kiseru`、`al-fakher-two-apples`、`al-fakher-mint`
+
+```text
+Rows one and two depict four individual unlit historical smoking pipes seen from a little above with bowl on left, stem to upper right in each. Row three has two Japanese kiseru, each a single slender rod with a tiny cup at one end. Bottom row has two different sealed tins of shisha flavors. No lettering. Please center each entire object by itself, all tips in frame. Exact order:
+Row 1 left: Deep bent short chunky Irish briar pipe, polished walnut brown curved round bowl with beautiful flame grain, broad bright silver shank ferrule and black upturned vulcanite stem.
+Row 1 right: A long churchwarden pipe, small smooth warm reddish brown briar bowl and extraordinarily long thin gracefully arched curving glossy black stem. Full length visible.
+Row 2 left: Rustic corncob pipe with tall upright cylindrical pale yellow cob bowl, kernel texture, plain wooden shank and short black bent mouthpiece.
+Row 2 right: An ivory white meerschaum pipe, carved floral filigree relief on ornate bulbous bowl, translucent honey amber curved stem.
+Row 3 left: A long slender Japanese kiseru pipe lying diagonally. Brass mouthpiece at bottom left, straight warm bamboo tube with nodes in middle and golden curved neck with a tiny upward open metal cup on right end.
+Row 3 right: Entirely silver Japanese nobe kiseru pipe, one continuous thin metal rod decorated with engraved dark chrysanthemum scrollwork, tapered silver mouthpiece left, curved to a very small upright silver bowl on right end.
+Row 4 left: A lidded short round red and forest-green shisha tobacco tin with gold rim and a pair of red and green apples beautifully painted on the front label.
+Row 4 right: Black and emerald green cylindrical shisha tobacco jar, ridged black screw lid, a small golden crown above finely painted mint leaves on green label.
+```
+
+## 図版6
+
+`wookah-mini-smooth-oak`、`vaporesso-xros4-mini`、`uwell-caliburn-g3`、`uwell-caliburn-gk3`、`aspire-nautilus3s`、`ploom-x`、`iqos-iluma-i`、`glo-hyper`
+
+```text
+Watercolor studies of eight small modern functional objects in three-quarter views. Strictly no written text or promotional language. Distinct realistic instrument proportions, machined metal edges, smoked translucent plastic, textured wood or cut glass. Precise reflections. Each subject occupies its own equal space; no accessories unless requested. Exact order:
+Row 1 left: Complete small shisha hookah on a squat clear cut-glass vase, short turned light oak wooden column, steel tray and small clay top bowl. A single black leather hose curls around the base to one side.
+Row 1 right: One slim straight pod vape with narrow ribbed blue-grey anodized aluminum body and short flattened translucent black mouthpiece, tiny indicator near base, leaning diagonally to the right.
+Row 2 left: One straight tall thin gunmetal gray pod vaporizer leaning diagonally left with glossy flattened black mouthpiece, tiny dark OLED display and round button on front.
+Row 2 right: A small flat rectangular olive grey pocket pod device with large glossy square black LCD panel, rounded corners, tiny black mouthpiece protruding at top LEFT corner, subtle bronze trim. Body height to width ratio 1.5:1.
+Row 3 left: ONLY a small stainless steel cylindrical atomizer tank with open honeycomb perforated metal sleeve showing clear glass inside, knurled chrome base airflow adjustment ring, short black mouth tip. No battery.
+Row 3 right: One buttonless smooth compact pebble-like silver-grey heated tobacco device, rounded rectangular body with a glossy graphite curved front panel, tiny slit LED, dark oval opening on flat top, thickness visible. No protruding tip.
+Row 4 left: A two-part teal blue heated tobacco device: A closed metallic teal tall rounded rectangular charging case standing upright AND a separate very slender matching straight cylindrical teal pen-like holder with subtle touch display leaning against it.
+Row 4 right: One slim tall dark olive brushed metal oblong rectangular heat device, rounded edges, circular black button with subtle indicator ring near top front, oval top opening, black lower section. No mouthpiece.
+```

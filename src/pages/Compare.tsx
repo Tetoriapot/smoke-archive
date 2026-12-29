@@ -1,7 +1,7 @@
 import { Plus, X } from "lucide-react";
 import { items } from "../data";
 import { PageHeading, Empty, Status } from "../components/Common";
-import { Silhouette } from "../components/Artwork";
+import { ItemArtwork } from "../components/Artwork";
 import { confidenceLabels, kindLabels } from "../constants";
 export function Compare({
   compared,
@@ -28,7 +28,7 @@ export function Compare({
       {selected.length ? (
         <>
           <p className="small muted">
-            狭い画面では表を横にスクロールできます。印象と所作の提案は創作上の解釈です。
+            狭い画面では表を横にスクロールできます。イメージ図は実物と異なる場合があります。印象と所作の提案は創作上の解釈です。
           </p>
           <div
             className="comparison-scroll"
@@ -52,8 +52,10 @@ export function Compare({
                       >
                         <X size={17} />
                       </button>
-                      <Silhouette category={item.category} />
-                      <a href={`#/item/${item.id}`}>{item.name}</a>
+                      <a href={`#/item/${item.id}`} aria-label={item.name}>
+                        <ItemArtwork item={item} />
+                        {item.name}
+                      </a>
                       <small>{kindLabels[item.kind]}</small>
                       <Status item={item} />
                     </th>

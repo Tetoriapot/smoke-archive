@@ -15,7 +15,7 @@ import {
 } from "../constants";
 import { Empty, ItemCard, Status } from "../components/Common";
 import type { ItemActions } from "../components/Common";
-import { Silhouette } from "../components/Artwork";
+import { ItemArtwork } from "../components/Artwork";
 import { similarItems } from "../lib/catalog";
 import type { FactKey, Item } from "../types";
 export function Detail({
@@ -43,11 +43,15 @@ export function Detail({
         図鑑に戻る
       </a>
       <div className="detail-hero">
-        <div className="detail-art" style={{ color: item.palette[0] }}>
-          <span className="eyebrow">{category.en}</span>
-          <Silhouette category={item.category} />
-          <small>独自の形態イメージ</small>
-        </div>
+        <figure className="detail-art">
+          <ItemArtwork key={item.id} item={item} eager />
+          <figcaption>
+            <span className="eyebrow">{category.en}</span>
+            <small>
+              創作用のイメージ図です。実物とは色や形が異なる場合があります。
+            </small>
+          </figcaption>
+        </figure>
         <div className="detail-intro">
           <p className="eyebrow">
             {category.number} / {category.label} / {kindLabels[item.kind]}

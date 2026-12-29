@@ -10,7 +10,7 @@ import {
 } from "lucide-react";
 import type { Item } from "../types";
 import { categories, kindLabels, statusLabels } from "../constants";
-import { Silhouette } from "./Artwork";
+import { ItemArtwork } from "./Artwork";
 export type ItemActions = {
   favorites: string[];
   compared: string[];
@@ -36,13 +36,11 @@ export function ItemCard({
         className="card-art"
         aria-label={`${item.name}の詳細`}
       >
-        <span className="plate-id">
-          NO. {String(index + 1).padStart(3, "0")}
-        </span>
-        <span className="plate-category">{category.en}</span>
-        <Silhouette category={item.category} />
-        <span className="drawing-note">
-          形態イメージ・実物の再現ではありません
+        <ItemArtwork item={item} />
+        <span className="plate-caption">
+          <span>NO. {String(index + 1).padStart(3, "0")}</span>
+          <span className="plate-category">{category.en}</span>
+          <span className="drawing-note">イメージ図</span>
         </span>
       </a>
       <div className="card-body">

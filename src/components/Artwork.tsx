@@ -1,4 +1,43 @@
-import type { Category } from "../types";
+import { useState } from "react";
+import type { Category, Item } from "../types";
+
+const thumbnails = import.meta.glob<string>("../assets/thumbnails/*.webp", {
+  eager: true,
+  query: "?url",
+  import: "default",
+});
+
+export function ItemArtwork({
+  item,
+  eager = false,
+}: {
+  item: Item;
+  eager?: boolean;
+}) {
+  const src = thumbnails[`../assets/thumbnails/${item.id}.webp`];
+  const [failedSrc, setFailedSrc] = useState<string>();
+  return (
+    <span className="item-artwork">
+      {src && src !== failedSrc ? (
+        <img
+          src={src}
+          alt={`${item.name}のイメージ図`}
+          width={720}
+          height={405}
+          loading={eager ? "eager" : "lazy"}
+          decoding="async"
+          onError={() => setFailedSrc(src)}
+        />
+      ) : (
+        <>
+          <Silhouette category={item.category} />
+          <span>画像を読み込めません。分類図を表示しています。</span>
+        </>
+      )}
+    </span>
+  );
+}
+
 export function Silhouette({
   category,
   className = "",
