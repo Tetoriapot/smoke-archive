@@ -1,16 +1,16 @@
 # サムネイルの作成記録
 
-2026年12月29日に、Codex内蔵の画像生成ツール（imagegen）で図版9枚を作成しました。各図版を8点に分け、余白を調整して720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
+2026年12月29日に、Codex内蔵の画像生成ツール（imagegen）で図版11枚を作成しました。各図版を8点に分け、余白を調整して720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
 
 ## 出所と利用範囲
 
-全72点は文章から生成した創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
+全88点は文章から生成した創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
 
 生成物の権利については、[OpenAIの利用規約](https://openai.com/policies/terms-of-use/)の「Ownership of content」と[サービス契約](https://openai.com/policies/services-agreement/)の第4条を確認しました。OpenAIとの関係では、適用法が認める範囲で利用者または契約者が出力を所有します。この記録は各メーカーからの商標の使用許諾を示すものではありません。
 
 アプリでは同梱の画像を読み込みます。実行時に画像生成サービスへの通信は発生しません。資料JSONや設定帳の保存形式は変わりません。
 
-## 生成プロンプトの共通部分
+## 図版1〜9の生成プロンプトの共通部分
 
 各図版のプロンプトは、共通部分の後に図版ごとの本文を続けたものです。資料IDは図版の左上から、各行の左、右の順に並べています。
 
@@ -164,4 +164,46 @@ Row 3 left: Tall extra slim ivory carton with decorative narrow vertical bands i
 Row 3 right: Golden yellow 1930s soft pack with red and black circular art deco ornamental border and black lettering “Old Gold”. Two unfiltered white paper cigarettes.
 Row 4 left: Extra tall burgundy packet with a single subtle gold raised medallion and gold cursive “Davidoff”, straight long white paper cigarettes.
 Row 4 right: A red and white Spanish soft pack with red and navy geometric top band, wide red field near bottom and bold navy serif “FORTUNA” in the white center.
+```
+
+## 図版10・11の共通部分
+
+銃・護身具の16点にも、上記の「出所と利用範囲」を適用します。図版10・11には次の共通部分に各図版の本文を続けたプロンプトを使いました。
+
+```text
+Use case: scientific-educational
+Asset type: one high resolution 4:5 portrait museum plate for a Japanese illustrated encyclopedia of props for fiction. TWO columns and FOUR rows of isolated studies. Exact regular layout of eight equally sized invisible landscape cells, one complete specimen centered in each. Centers at x=25% and 75%, y=12.5%, 37.5%, 62.5%, 87.5%. No borders, no lines between cells, no lettering, no text, no captions or numbers. A single uninterrupted warm ivory watercolor paper background without horizon. Each specimen occupies about 76% of its cell width or 68% of its height, whichever fits, with blank space around all four edges. Subtle short umber contact shadows.
+Style: exquisite vintage Japanese naturalistic encyclopedia, fine sepia pen contours, precise hatching with detailed colored gouache and transparent watercolor washes, delicate paper grain, realistic proportions and materials, light from upper left. Objective, historical museum inventory, never dramatic or promotional. No people, violence, scenes, ammunition, accessories, diagrams, logos, signatures or other extras.
+```
+
+## 図版10
+
+`colt-saa`、`colt-navy-1851`、`colt-m1911`、`luger-p08`、`winchester-1873`、`garand-m1`、`japanese-matchlock`、`boutet-flintlock`
+
+```text
+Depict eight inactive historical firearms as museum artifacts, side profiles, barrel to LEFT, shown whole. Exact order:
+Row 1 left: 1873 Colt Single Action Army Peacemaker revolver, dark blued metal, rounded reddish brown walnut grip, fluted cylinder, classic long barrel.
+Row 1 right: 1851 Colt Navy percussion revolver, long octagonal barrel, ornate dark engraved steel, narrow gold inlaid flourishes and polished wooden grip.
+Row 2 left: Colt M1911 from 1911 dark blued finish with brown checkered wood grip and its two smooth diamond motifs.
+Row 2 right: German Luger P08 with slender projecting barrel, dark blued metal, steeply slanting brown wooden grip.
+Row 3 left: Winchester Model 1873 lever action rifle, rich walnut stock, dark iron, full length, slightly diagonal.
+Row 3 right: M1 Garand WW2 American rifle, oiled brown wood almost to tip, grey steel, full length, slightly diagonal.
+Row 4 left: Japanese Edo period tanegashima matchlock long gun with short curved wooden butt, long dark barrel, brass details, full length diagonal.
+Row 4 right: French Nicolas Noel Boutet double barreled flintlock sporting shotgun around 1800 with parallel barrels and carved brown wood with small golden ornaments, slightly angled overhead allowing both barrels to be seen, full length diagonal.
+```
+
+## 図版11
+
+`jitte`、`tessen`、`wrexham-buckler`、`indian-dhal`、`kusari-katabira`、`soft-body-armor`、`metropolitan-whistle`、`raymay-ebb141`
+
+```text
+Depict eight historic and modern personal protection objects. Exact row order:
+Row 1 left: Japanese Edo jitte, a single long straight iron rod with one small hooked side prong at its hilt, cord wrapped navy handle ending in a short russet tassel, full length, diagonal.
+Row 1 right: Japanese tessen folding fan, open in a beautiful arc, black iron outer sticks, tan inner ribs and plain cream paper.
+Row 2 left: Welsh Renaissance circular buckler, central raised iron dome, concentric rows of metal studs on dark brown leather, edge bound in iron, slightly tilted view.
+Row 2 right: Indian dhal circular shield, black lacquered hide, FOUR prominent round golden bosses arranged in a square, intricate gold floral vine decoration. Slightly tilted view.
+Row 3 left: Edo Japanese armor shirt laid out flat, full length sleeves, dark fine chainmail and small rectangular iron plates stitched on indigo cloth, front view.
+Row 3 right: plain modern sleeveless soft body armor vest of dark slate blue fabric with simple broad waist straps, no markings, front view.
+Row 4 left: 19th century English Metropolitan police whistle, a single short tubular silver nickel whistle with a little round attachment ring at one end, angled view.
+Row 4 right: small contemporary Japanese personal safety alarm key fob, rounded blue plastic case with little perforated speaker grille, black attachment strap on top, short pull loop on bottom. Three quarter view.
 ```

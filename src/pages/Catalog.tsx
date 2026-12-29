@@ -7,26 +7,22 @@ import {
   SlidersHorizontal,
   X,
 } from "lucide-react";
-import { categories } from "../constants";
-import { items } from "../data";
+import { categories as allCategories } from "../constants";
+import { armsCatalog, catalogs, items as allItems, smokingCatalog } from "../data";
+import type { CatalogData } from "../data";
 import { filterItems, initialFilters, randomItem } from "../lib/catalog";
 import { catalogCSV, download } from "../lib/export";
 import { ItemCard, Empty, PageHeading } from "../components/Common";
-import type { ItemActions } from "../components/Common";
 import { HeroArtwork, Silhouette } from "../components/Artwork";
 export function Catalog({
-  actions,
   home = false,
-  favoritePage = false,
+  catalog = smokingCatalog,
 }: {
-  actions: ItemActions;
   home?: boolean;
-  favoritePage?: boolean;
+  catalog?: CatalogData;
 }) {
-  const [filters, setFilters] = useState({
-    ...initialFilters,
-    favoritesOnly: favoritePage,
-  });
+  const { items, categories } = catalog;
+  const [filters, setFilters] = useState(initialFilters);
   const [sort, setSort] = useState("archive");
   const [expanded, setExpanded] = useState(false);
   const tags = useMemo(
@@ -36,9 +32,9 @@ export function Catalog({
           items.filter((i) => i.tags.includes(b)).length -
           items.filter((i) => i.tags.includes(a)).length,
       ),
-    [],
+    [items],
   );
-  const filtered = filterItems(items, filters, actions.favorites);
+  const filtered = filterItems(items, filters);
   if (sort === "name")
     filtered.sort((a, b) => a.name.localeCompare(b.name, "ja"));
   if (sort === "year")
@@ -64,25 +60,27 @@ export function Catalog({
               <span className="tiny-line" /> A REFERENCE FOR STORYTELLERS
             </p>
             <h1>
-              創作用喫煙
+              創作用
               <br />
               キャラクター図鑑<span className="gold-dot">.</span>
             </h1>
             <p>
-              銘柄、道具、文化、所作。
-              <br />
               成人キャラクターの設定と時代考証に使える資料集。
             </p>
-            <a className="primary-button" href="#/match">
-              キャラクターから逆引き <ArrowRight size={16} />
-            </a>
+            <div className="catalog-links">
+              {catalogs.map((entry) => (
+                <a key={entry.path} href={`#${entry.path}`}>
+                  {entry.label} <ArrowRight size={14} />
+                </a>
+              ))}
+            </div>
             <div className="hero-stats">
               <span>
-                <b>{items.length}</b> 収録資料
+                <b>{allItems.length}</b> 収録資料
               </span>
               <i />
               <span>
-                <b>07</b> カテゴリー
+                <b>{allCategories.length}</b> カテゴリー
               </span>
               <i />
               <span>出典・確認日を掲載</span>
@@ -92,18 +90,14 @@ export function Catalog({
         </section>
       ) : (
         <PageHeading
-          eyebrow={favoritePage ? "YOUR COLLECTION" : "THE COLLECTION"}
-          title={favoritePage ? "お気に入り" : "銘柄・喫煙具図鑑"}
-          description={
-            favoritePage
-              ? "保存した資料を検索・比較できます。お気に入りはこのブラウザーに保存されます。"
-              : "ブランド、個別製品、器具の型式を区別して収録しています。"
-          }
+          eyebrow="THE COLLECTION"
+          title={catalog.label}
+          description={catalog.description}
         />
       )}
       <section className="category-section" aria-label="カテゴリー">
         <div className="section-label">
-          <span>BROWSE BY CATEGORY</span>
+          <span>{home ? catalog.label : "BROWSE BY CATEGORY"}</span>
           <button onClick={() => setFilters({ ...filters, category: "all" })}>
             すべてのカテゴリー <ArrowRight size={13} />
           </button>
@@ -141,7 +135,7 @@ export function Catalog({
           <div>
             <span className="eyebrow">EXPLORE THE ARCHIVE</span>
             <h2 id="collection-title">
-              {favoritePage ? "保存した資料" : "資料を探す"}{" "}
+              資料を探す{" "}
               <span>
                 {filtered.length} <small>件</small>
               </span>
@@ -165,7 +159,7 @@ export function Catalog({
             id="archive-search"
             value={filters.query}
             onChange={(e) => setFilters({ ...filters, query: e.target.value })}
-            placeholder="銘柄・英語名・キーワードで検索"
+            placeholder={catalog.placeholder}
           />
           {filters.query && (
             <button
@@ -227,7 +221,10 @@ export function Catalog({
               登場年が未確認の資料も含める
             </label>
             <p className="muted small full-width">
-              登場年・終売年で絞り込みます。当時の地域別流通、パッケージ、法規制は別途確認してください。終売年が未確認の資料は除外しません。
+              {catalog === armsCatalog
+                ? "登場年・終売年で絞り込みます。軍の採用年を登場年とした資料もあります。収蔵品の製作年や当時の地域ごとの法規制は別途確認してください。"
+                : "登場年・終売年で絞り込みます。当時の地域別流通、パッケージ、法規制は別途確認してください。"}
+              終売年が未確認の資料は除外しません。
             </p>
             <label className="full-width">
               すべてのタグ
@@ -281,9 +278,7 @@ export function Catalog({
             {!!active && (
               <button
                 className="text-button"
-                onClick={() =>
-                  setFilters({ ...initialFilters, favoritesOnly: favoritePage })
-                }
+                onClick={() => setFilters(initialFilters)}
               >
                 条件をリセット
               </button>
@@ -304,27 +299,16 @@ export function Catalog({
               <ItemCard
                 key={item.id}
                 item={item}
-                actions={actions}
                 index={items.indexOf(item)}
               />
             ))}
           </div>
         ) : (
-          <Empty
-            title={
-              favoritePage && !actions.favorites.length
-                ? "お気に入りはまだありません"
-                : "条件に一致する資料がありません"
-            }
-          >
-            <p>
-              カテゴリーや検索条件を変更してください。カードのしおりボタンから保存できます。
-            </p>
+          <Empty title="条件に一致する資料がありません">
+            <p>カテゴリーや検索条件を変更してください。</p>
             <button
               className="secondary-button"
-              onClick={() =>
-                setFilters({ ...initialFilters, favoritesOnly: favoritePage })
-              }
+              onClick={() => setFilters(initialFilters)}
             >
               検索条件をリセット
             </button>
@@ -340,7 +324,7 @@ export function Catalog({
             onClick={() =>
               download(
                 JSON.stringify({ version: 1, items: filtered }, null, 2),
-                "SMOKE-ARCHIVE_資料.json",
+                `${catalog.filename}.json`,
                 "application/json;charset=utf-8",
               )
             }
@@ -354,7 +338,7 @@ export function Catalog({
             onClick={() =>
               download(
                 catalogCSV(filtered),
-                "SMOKE-ARCHIVE_資料.csv",
+                `${catalog.filename}.csv`,
                 "text/csv;charset=utf-8",
               )
             }

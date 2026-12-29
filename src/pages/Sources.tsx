@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { ExternalLink, Search } from "lucide-react";
-import { sources, items } from "../data";
+import { sources, items, armsCatalog, smokingCatalog } from "../data";
 import { normalize } from "../lib/catalog";
 import { Empty, PageHeading } from "../components/Common";
 export function Sources() {
@@ -29,14 +29,14 @@ export function Sources() {
           <span className="confidence attributed">出典側の説明</span>
           <h2>評価・宣伝の区別</h2>
           <p>
-            味や香りなど、メーカー自身による評価です。独立した検証結果や、誰にでも当てはまる感覚としては扱いません。
+            メーカーによる味や香りの評価、博物館による来歴の推定などです。独立した検証結果や、誰にでも当てはまる感覚としては扱いません。
           </p>
         </article>
         <article className="panel">
           <span className="interpretation-label">創作上の解釈</span>
           <h2>人物設定の提案</h2>
           <p>
-            性格、職業、服装、所作、配色は編集上の提案です。利用者の実像や日本社会の共通認識を示しません。
+            性格、職業、服装、小道具、配色は編集上の提案です。利用者の実像や日本社会の共通認識を示しません。
           </p>
         </article>
       </div>
@@ -49,11 +49,13 @@ export function Sources() {
           発売年、終売、製造元、文化的な関連が確認できない箇所は「未確認」としています。価格や流通状況は掲載していません。出典を閲覧できたことだけを根拠に現行品とは判断しません。
         </p>
         <p>
-          収録資料は{items.length}
-          件です。100件以上への拡充は、重複を除き、出典を検証しながら進めます。
+          銘柄・喫煙具図鑑に{smokingCatalog.items.length}件、銃・護身具図鑑に{armsCatalog.items.length}件、合計{items.length}件を収録しています。100件以上への拡充は、重複を除き、出典を検証しながら進めます。
         </p>
         <p>
-          各資料のイメージ図は画像生成ツールで作成しました。実物の形状や当時のパッケージを調べる際は、詳細画面の「外観・形状・パッケージ」と出典を参照してください。カテゴリーの分類図には独自のSVGを使っています。
+          各資料のイメージ図は画像生成ツールで作成しました。実物の外観は、詳細画面の「外観・形状・パッケージ」または「外観・形状・素材」と出典を参照してください。カテゴリーの分類図には独自のSVGを使っています。
+        </p>
+        <p>
+          銃・護身具図鑑では、資料で確認できる時代や地域を記載しています。所持や携帯の可否、防具の性能を判断するための資料ではありません。
         </p>
         <p>
           成人キャラクターの創作資料です。喫煙の推奨や購入案内は行いません。紙巻き・葉巻・パイプ・シーシャ・加熱式には健康リスクがあり、電子タバコも無害ではありません。
@@ -66,7 +68,7 @@ export function Sources() {
           </a>
         </p>
         <p>
-          設定帳とお気に入りは、このブラウザーのlocalStorageに保存されます。別の端末とは同期しません。ブラウザーのデータを削除する前に、設定帳を書き出してください。外部への自動送信、アクセス解析、AI
+          表示モードはこのブラウザーに保存します。外部への自動送信、アクセス解析、AI
           APIは使用しません。
         </p>
       </section>

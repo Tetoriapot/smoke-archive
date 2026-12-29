@@ -1,5 +1,4 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { storageKeys } from "../constants";
 import { applyTheme, loadTheme, parseTheme, saveTheme } from "./theme";
 
 afterEach(() => vi.unstubAllGlobals());
@@ -11,7 +10,7 @@ describe("display theme", () => {
     expect(setItem).not.toHaveBeenCalled();
   });
   it("preserves favorites and notebook when saving and reloading a theme", () => {
-    const data = new Map([[storageKeys.favorites, '["seven-stars"]'], [storageKeys.notebook, '{"version":1,"characters":[]}']]);
+    const data = new Map([["smoke-archive:favorites:v1", '["seven-stars"]'], ["smoke-archive:notebook:v1", '{"version":1,"characters":[]}']]);
     vi.stubGlobal("localStorage", {
       getItem: (key: string) => data.get(key) ?? null,
       setItem: (key: string, value: string) => data.set(key, value),
@@ -20,8 +19,8 @@ describe("display theme", () => {
     expect(loadTheme()).toBe("light");
     saveTheme("dark");
     expect(loadTheme()).toBe("dark");
-    expect(data.get(storageKeys.favorites)).toBe('["seven-stars"]');
-    expect(data.get(storageKeys.notebook)).toBe('{"version":1,"characters":[]}');
+    expect(data.get("smoke-archive:favorites:v1")).toBe('["seven-stars"]');
+    expect(data.get("smoke-archive:notebook:v1")).toBe('{"version":1,"characters":[]}');
   });
   it.each(['{broken', '"unknown"', 'true', '{}'])("uses dark for invalid saved data %s without overwriting it", (raw) => {
     const setItem = vi.fn();

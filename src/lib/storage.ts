@@ -22,7 +22,7 @@ export function loadStorage<T>(
     return {
       value: fallback,
       error:
-        "保存データを読み出せません。元のデータは上書きせず保持しています。バックアップを保存して内容を確認してください。",
+        "保存した表示モードを読み出せません。ブラウザーの保存設定を確認してください。",
       raw,
       blocked: true,
     };
@@ -33,12 +33,7 @@ export function saveStorage(key: string, value: unknown) {
     localStorage.setItem(key, JSON.stringify(value));
   } catch {
     throw new Error(
-      "ブラウザーに保存できません。空き容量や保存の許可を確認してください。編集中の内容はエクスポートできます。",
+      "ブラウザーに保存できません。空き容量や保存の許可を確認してください。",
     );
   }
-}
-export function parseFavorites(value: unknown): string[] {
-  if (!Array.isArray(value) || !value.every((x) => typeof x === "string"))
-    throw new Error("お気に入りの形式が不正です。");
-  return [...new Set(value)];
 }

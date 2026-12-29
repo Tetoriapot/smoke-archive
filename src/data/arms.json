@@ -1,0 +1,2096 @@
+[
+  {
+    "id": "colt-saa",
+    "name": "コルト SAA",
+    "originalName": "Colt Single Action Army / Peacemaker",
+    "category": "handgun",
+    "subcategory": "回転式拳銃（リボルバー）",
+    "kind": "type",
+    "brand": "Colt",
+    "introducedYear": 1873,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "colt-timeline"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "コルト。ピースメーカーの別名でも知られる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "colt-timeline"
+        ]
+      },
+      "origin": {
+        "text": "米国。1874年製の収蔵品はコネティカット州ハートフォードで作られた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-peacemaker"
+        ]
+      },
+      "history": {
+        "text": "1873年に登場。コルトは米政府と契約し、同年から陸軍向けに納入した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "colt-timeline"
+        ]
+      },
+      "appearance": {
+        "text": "円筒形の回転弾倉があり、銃身の長さはモデルによって異なる。メトロポリタン美術館の収蔵品の素材は鋼、鉄、木。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-peacemaker",
+          "nps-fort-smith-colt"
+        ]
+      },
+      "culture": {
+        "text": "米国国立公園局は、西部の法執行官との結び付きが特に強い拳銃として紹介している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "nps-fort-smith-colt"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "引退した保安官の机に、外した徽章と日付入りの集合写真を置く。",
+      "rationale": "地元紙の記者が保安官を取材する場面。写真の中の銃と机の上の銃で、握りの傷を同じ位置に描く。",
+      "counterpoint": "西部劇を撮る監督が、宣伝用の写真にだけ古い小道具を登場させる。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "作家",
+          "探偵"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "19世紀"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "保安官の徽章",
+        "台紙付きの集合写真",
+        "地元紙の切り抜き"
+      ]
+    },
+    "tags": [
+      "西部劇",
+      "米国",
+      "19世紀",
+      "拳銃",
+      "ピースメーカー",
+      "木製グリップ"
+    ],
+    "palette": [
+      "#433D39",
+      "#945636",
+      "#C5A76F",
+      "#E8DFC9"
+    ],
+    "relatedIds": [
+      "colt-navy-1851",
+      "winchester-1873"
+    ],
+    "sources": [
+      {
+        "id": "colt-timeline",
+        "publisher": "コルト",
+        "title": "Timeline 1873",
+        "url": "https://www.colt.com/timeline/",
+        "checkedAt": "2026-12-29",
+        "scope": "登場年、ピースメーカーの別名、米政府との契約。"
+      },
+      {
+        "id": "met-peacemaker",
+        "publisher": "メトロポリタン美術館",
+        "title": "“Peacemaker” Colt Single-Action Army Revolver, no. 4519",
+        "url": "https://www.metmuseum.org/art/collection/search/24848",
+        "checkedAt": "2026-12-29",
+        "scope": "1874年製の収蔵品の製作地と素材。"
+      },
+      {
+        "id": "nps-fort-smith-colt",
+        "publisher": "米国国立公園局",
+        "title": "1873 Colt Revolver",
+        "url": "https://www.nps.gov/fosm/learn/historyculture/1873-colt-revolver.htm",
+        "checkedAt": "2026-12-29",
+        "scope": "フォートスミスの解説にある西部の法執行官との結び付きと銃身の長さの違い。"
+      }
+    ]
+  },
+  {
+    "id": "colt-navy-1851",
+    "name": "コルト 1851 ネイビー",
+    "originalName": "Colt Model 1851 Navy Revolver",
+    "category": "handgun",
+    "subcategory": "回転式拳銃（リボルバー）",
+    "kind": "type",
+    "brand": "Colt",
+    "introducedYear": 1851,
+    "discontinuedYear": null,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "met-colt-navy"
+    ],
+    "statusSourceIds": [
+      "met-colt-navy"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "コルト。収蔵品の回転弾倉の装飾はウォーターマン・リリー・オームズの図案による。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-colt-navy"
+        ]
+      },
+      "origin": {
+        "text": "米国コネティカット州ハートフォード。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-colt-navy"
+        ]
+      },
+      "history": {
+        "text": "1851年に登場し、1873年に生産を終了した。終売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-colt-navy"
+        ]
+      },
+      "appearance": {
+        "text": "1853年頃の収蔵品には、金の象嵌で唐草や動物、自由の女神を表した装飾がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-colt-navy"
+        ]
+      },
+      "culture": {
+        "text": "メトロポリタン美術館は、当時のコルトの彫金に北ヨーロッパの図案集の影響が見られると解説している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "met-colt-navy"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "彫金師の見本帳に、注文主が選んだ動物と唐草の図案を残す。",
+      "rationale": "注文を受けた職人が、贈り先の家紋と動物の図案を何度も描き直す。完成品と下絵の違いから依頼の経緯が分かる。",
+      "counterpoint": "質素な生活を送る翻訳家が、装飾を施した一点だけを相続する。",
+      "matches": {
+        "age": [
+          "30代",
+          "40代以上"
+        ],
+        "occupation": [
+          "職人",
+          "芸術家"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "19世紀"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "裕福"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "budget": [
+          "質素"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "図案集",
+        "注文書",
+        "布張りの箱"
+      ]
+    },
+    "tags": [
+      "彫金",
+      "19世紀",
+      "米国",
+      "拳銃",
+      "金象嵌"
+    ],
+    "palette": [
+      "#202C39",
+      "#B38D43",
+      "#7A4333",
+      "#DCCBA9"
+    ],
+    "relatedIds": [
+      "colt-saa",
+      "boutet-flintlock"
+    ],
+    "sources": [
+      {
+        "id": "met-colt-navy",
+        "publisher": "メトロポリタン美術館",
+        "title": "Gold-inlaid Colt Model 1851 Navy Revolver, no. 20133",
+        "url": "https://www.metmuseum.org/art/collection/search/788195",
+        "checkedAt": "2026-12-29",
+        "scope": "登場年と生産期間、金象嵌を施した収蔵品の年代と意匠、彫金職人の背景。"
+      }
+    ]
+  },
+  {
+    "id": "colt-m1911",
+    "name": "コルト M1911",
+    "originalName": "Colt Model 1911 / M1911",
+    "category": "handgun",
+    "subcategory": "自動拳銃（オートマチック）",
+    "kind": "type",
+    "brand": "Colt",
+    "introducedYear": 1911,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "army-browning"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "コルト製の例を収録。設計者はジョン・M・ブローニング。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "army-browning",
+          "awm-m1911"
+        ]
+      },
+      "origin": {
+        "text": "米国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-m1911"
+        ]
+      },
+      "history": {
+        "text": "米陸軍が1911年3月に採用した。ここではM1911としての採用年を登場年とした。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "army-browning"
+        ]
+      },
+      "appearance": {
+        "text": "収蔵品の木製グリップには格子模様があり、左右にそれぞれ「MUBO」「YPRES」と彫られている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-m1911"
+        ]
+      },
+      "culture": {
+        "text": "オーストラリア戦争記念館は、第二次世界大戦中の1941年にこの一挺を同僚から譲り受けた軍人の記録を残している。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-m1911"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "遺品のグリップに刻まれた地名を、古い手紙の差出地と照合する。",
+      "rationale": "家族の足取りを調べる探偵が、左右の刻字を別々に手帳へ写す。片方の地名だけが手紙に何度も現れる。",
+      "counterpoint": "旅先で絵を描く画家は、銃の型番よりも刻字の筆跡を覚えている。",
+      "matches": {
+        "age": [
+          "30代",
+          "40代以上"
+        ],
+        "occupation": [
+          "探偵",
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "大正・明治",
+          "昭和"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人",
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "軍人の手帳",
+        "消印のある封筒",
+        "古地図"
+      ]
+    },
+    "tags": [
+      "米国",
+      "刻印",
+      "20世紀",
+      "拳銃",
+      "木製グリップ",
+      "第二次世界大戦"
+    ],
+    "palette": [
+      "#2E3942",
+      "#7D513B",
+      "#918D7D",
+      "#CABFA4"
+    ],
+    "relatedIds": [
+      "luger-p08",
+      "garand-m1"
+    ],
+    "sources": [
+      {
+        "id": "army-browning",
+        "publisher": "米陸軍",
+        "title": "Arming the Army, John M. Browning",
+        "url": "https://www.army.mil/article/15705/arming_the_army_john_m_browning",
+        "checkedAt": "2026-12-29",
+        "scope": "ブローニングの設計とM1911の米陸軍での採用年月。"
+      },
+      {
+        "id": "awm-m1911",
+        "publisher": "オーストラリア戦争記念館",
+        "title": "Colt Model 1911 Pistol, Sergeant B L’Estrange",
+        "url": "https://www.awm.gov.au/collection/C387986",
+        "checkedAt": "2026-12-29",
+        "scope": "米国製の収蔵品の刻印、木製の握り、所有者の来歴。"
+      }
+    ]
+  },
+  {
+    "id": "luger-p08",
+    "name": "ルガー P08",
+    "originalName": "Luger P08 / Pistole 08 Parabellum",
+    "category": "handgun",
+    "subcategory": "自動拳銃（オートマチック）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": 1908,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "royal-p08"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "DWMとエアフルトの国営工廠が製造した。ルガーの通称は設計者の姓に由来する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "royal-p08"
+        ]
+      },
+      "origin": {
+        "text": "ドイツ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "royal-p08"
+        ]
+      },
+      "history": {
+        "text": "ドイツ陸軍でP08が登場したのは1908年。同系統のスイス軍やドイツ海軍の型式とは採用年が異なる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "royal-p08"
+        ]
+      },
+      "appearance": {
+        "text": "細く突き出た銃身と後ろへ傾いた握りが特徴。オーストラリア戦争記念館の資料は青みのある光沢仕上げで、握りは木製。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "royal-p08",
+          "awm-luger"
+        ]
+      },
+      "culture": {
+        "text": "英国王立武具博物館が紹介する1911年製の一挺には、別々の部隊を示す二つの刻印が残る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "royal-p08"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "二つの部隊名が残る収蔵品を、記録の食い違いに気づくきっかけにする。",
+      "rationale": "研究者が展示目録と古い台帳を見比べる。二つの記号を同じ筆跡で書き写した人物を探す。",
+      "counterpoint": "数字を嫌う画家が、握りの角度だけを頼りに古い肖像画の道具を見分ける。",
+      "matches": {
+        "age": [
+          "30代",
+          "40代以上"
+        ],
+        "occupation": [
+          "研究者",
+          "探偵"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "大正・明治",
+          "昭和"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "収蔵台帳",
+        "拡大鏡",
+        "展示札"
+      ]
+    },
+    "tags": [
+      "ドイツ",
+      "刻印",
+      "20世紀",
+      "拳銃",
+      "パラベラム",
+      "第一次世界大戦"
+    ],
+    "palette": [
+      "#213341",
+      "#654537",
+      "#89949B",
+      "#D8CCB4"
+    ],
+    "relatedIds": [
+      "colt-m1911",
+      "colt-saa"
+    ],
+    "sources": [
+      {
+        "id": "royal-p08",
+        "publisher": "英国王立武具博物館",
+        "title": "Arms of the First World War / Pistole 08",
+        "url": "https://royalarmouries.org/objects-and-stories/stories/arms-of-the-first-world-war",
+        "checkedAt": "2026-12-29",
+        "scope": "ドイツ陸軍での採用年、名称の由来、製造元、部隊の刻印。"
+      },
+      {
+        "id": "awm-luger",
+        "publisher": "オーストラリア戦争記念館",
+        "title": "Luger P08 Pistol",
+        "url": "https://www.awm.gov.au/collection/C1006959",
+        "checkedAt": "2026-12-29",
+        "scope": "1917年の刻印がある収蔵品の表面仕上げと握りの素材。"
+      }
+    ]
+  },
+  {
+    "id": "winchester-1873",
+    "name": "ウィンチェスター M1873",
+    "originalName": "Winchester Model 1873",
+    "category": "rifle",
+    "subcategory": "レバーアクション式小銃",
+    "kind": "type",
+    "brand": "Winchester",
+    "introducedYear": 1873,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "winchester-timeline"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ウィンチェスター・リピーティング・アームズ社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-winchester"
+        ]
+      },
+      "origin": {
+        "text": "米国コネティカット州ニューヘイブン。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-winchester"
+        ]
+      },
+      "history": {
+        "text": "1873年に登場したレバーアクション式の小銃。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "winchester-timeline"
+        ]
+      },
+      "appearance": {
+        "text": "1882年の贈呈品には、クルミ材と黒檀のほか、鋼、金、ニッケルなどが使われている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-winchester"
+        ]
+      },
+      "culture": {
+        "text": "メーカーの年表には、ビリー・ザ・キッドがニューメキシコでこの型の銃を手に写真に収まったという記述がある。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "winchester-timeline"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "町の写真館に残る何枚もの肖像写真に、同じ木目の小銃を描き込む。",
+      "rationale": "巡回写真師の荷物に、背景布と撮影用の道具を加える。町が変わっても同じ道具が写る理由になる。",
+      "counterpoint": "肖像写真を嫌う牧場主の部屋に、一枚だけ額入りの記念写真がある。",
+      "matches": {
+        "age": [
+          "30代",
+          "40代以上"
+        ],
+        "occupation": [
+          "旅人",
+          "芸術家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "19世紀"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "内向的"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "暗箱",
+        "背景布",
+        "写真の台紙"
+      ]
+    },
+    "tags": [
+      "西部劇",
+      "19世紀",
+      "米国",
+      "小銃",
+      "ライフル",
+      "写真"
+    ],
+    "palette": [
+      "#633D29",
+      "#9B673F",
+      "#454449",
+      "#C0A66D"
+    ],
+    "relatedIds": [
+      "colt-saa",
+      "garand-m1"
+    ],
+    "sources": [
+      {
+        "id": "winchester-timeline",
+        "publisher": "Winchester Repeating Arms",
+        "title": "Historical Timeline 1860–1899",
+        "url": "https://www.winchesterguns.com/news/historical-timeline/1860-1899.html",
+        "checkedAt": "2026-12-29",
+        "scope": "1873年の登場、ビリー・ザ・キッドの写真に関する記載。"
+      },
+      {
+        "id": "met-winchester",
+        "publisher": "メトロポリタン美術館",
+        "title": "Winchester Model 1873 Rifle, no. 86598",
+        "url": "https://www.metmuseum.org/art/collection/search/904560",
+        "checkedAt": "2026-12-29",
+        "scope": "1882年の贈呈品の製造元、製作地、素材。"
+      }
+    ]
+  },
+  {
+    "id": "garand-m1",
+    "name": "M1ガーランド",
+    "originalName": "M1 Garand Rifle",
+    "category": "rifle",
+    "subcategory": "半自動小銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": 1936,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "nps-garand"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ジョン・ガーランドがスプリングフィールド造兵廠で開発。収蔵品には同造兵廠の刻印がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nps-garand",
+          "awm-garand"
+        ]
+      },
+      "origin": {
+        "text": "米国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-garand"
+        ]
+      },
+      "history": {
+        "text": "1936年に米陸軍がM1を正式採用した。1957年には後継のM14に交代した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nps-garand"
+        ]
+      },
+      "appearance": {
+        "text": "1944年頃の収蔵品には長い木製の銃床があり、右側に緑、黄、緑の長方形の印が残る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-garand"
+        ]
+      },
+      "culture": {
+        "text": "オーストラリア戦争記念館によると、この印は銃をオーストラリアへ移送した部隊の識別に使われた。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "awm-garand"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "輸送箱の色印と銃床の色印をそろえ、部隊の移動経路を示す。",
+      "rationale": "資料整理を任された職員が、輸送記録の余白に三色の印を描き写す。遠く離れた二つの収蔵庫の関係が分かる。",
+      "counterpoint": "記録を読めない旅人が、故郷で見た色の並びにだけ気づく。",
+      "matches": {
+        "age": [
+          "20代",
+          "30代"
+        ],
+        "occupation": [
+          "会社員",
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "大胆"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "輸送票",
+        "木箱",
+        "三色の色鉛筆"
+      ]
+    },
+    "tags": [
+      "20世紀",
+      "米国",
+      "小銃",
+      "ライフル",
+      "第二次世界大戦",
+      "刻印"
+    ],
+    "palette": [
+      "#705039",
+      "#394338",
+      "#A49052",
+      "#CCB991"
+    ],
+    "relatedIds": [
+      "colt-m1911",
+      "winchester-1873"
+    ],
+    "sources": [
+      {
+        "id": "nps-garand",
+        "publisher": "米国国立公園局",
+        "title": "John Garand",
+        "url": "https://www.nps.gov/spar/learn/historyculture/john-c-garand.htm",
+        "checkedAt": "2026-12-29",
+        "scope": "設計者、開発地、米陸軍の採用年と後継機種への交代、発明者の功績。"
+      },
+      {
+        "id": "awm-garand",
+        "publisher": "オーストラリア戦争記念館",
+        "title": "M1 Garand Rifle, North Vietnamese Military Forces",
+        "url": "https://www.awm.gov.au/collection/C236595",
+        "checkedAt": "2026-12-29",
+        "scope": "1944年頃に米国で製作された収蔵品の木部、刻印と輸送時の標識。"
+      }
+    ]
+  },
+  {
+    "id": "japanese-matchlock",
+    "name": "火縄銃（堺筒）",
+    "originalName": "Japanese Matchlock Gun / Sakai-zutsu",
+    "category": "antique",
+    "subcategory": "日本の火縄銃（ひなわじゅう）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "和歌山県立博物館の堺筒には、榎並勘左衛門の銘がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "wakayama-sakai"
+        ]
+      },
+      "origin": {
+        "text": "日本の泉州・堺。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "wakayama-sakai"
+        ]
+      },
+      "history": {
+        "text": "堺筒の初出年は未確認。日本の火縄銃には、メトロポリタン美術館が所蔵する18世紀の作例もある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-matchlock"
+        ]
+      },
+      "appearance": {
+        "text": "和歌山県立博物館の一挺には、波や獅子、兜、鬼の面をかたどった真鍮の飾り金具が付く。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "wakayama-sakai"
+        ]
+      },
+      "culture": {
+        "text": "和歌山県立博物館には、ひょうたんで作った口薬入れも火縄銃とともに伝わる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "wakayama-sakai"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "金具の波模様と、職人が残した下絵の波の形をそろえる。",
+      "rationale": "金工職人の家に伝わる帳面に、獅子や鬼の面を描いた注文控えがある。帳面と道具を別の家に伝える設定にする。",
+      "counterpoint": "装飾に関心のない商人だけが、付属品のひょうたんの形を覚えている。",
+      "matches": {
+        "age": [
+          "30代",
+          "40代以上"
+        ],
+        "occupation": [
+          "職人",
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "江戸"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "和装"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "金具の下絵",
+        "注文控え",
+        "ひょうたん"
+      ]
+    },
+    "tags": [
+      "日本",
+      "江戸",
+      "古式銃",
+      "堺",
+      "真鍮",
+      "職人"
+    ],
+    "palette": [
+      "#452E21",
+      "#967045",
+      "#B79353",
+      "#414345"
+    ],
+    "relatedIds": [
+      "boutet-flintlock",
+      "jitte"
+    ],
+    "sources": [
+      {
+        "id": "wakayama-sakai",
+        "publisher": "和歌山県立博物館",
+        "title": "火縄銃 銘「摂泉住　榎並勘左衛門作」",
+        "url": "https://wakayama.museum/hakubutu-wakayama/hakubutu-wakayama-64/",
+        "checkedAt": "2026-12-29",
+        "scope": "堺筒の銘、製作地、真鍮の飾り金具と付属品。"
+      },
+      {
+        "id": "met-matchlock",
+        "publisher": "メトロポリタン美術館",
+        "title": "Matchlock Gun, inscribed by Enamiya Sakubei",
+        "url": "https://www.metmuseum.org/art/collection/search/23370",
+        "checkedAt": "2026-12-29",
+        "scope": "18世紀の日本で作られた別の火縄銃の年代と素材。"
+      }
+    ]
+  },
+  {
+    "id": "boutet-flintlock",
+    "name": "ブテの二連式散弾銃",
+    "originalName": "Boutet Double-Barreled Flintlock Shotgun",
+    "category": "antique",
+    "subcategory": "火打ち石式散弾銃（フリントロック）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "銃工ニコラ・ノエル・ブテ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-boutet"
+        ]
+      },
+      "origin": {
+        "text": "フランスのヴェルサイユ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-boutet"
+        ]
+      },
+      "history": {
+        "text": "収蔵品には1801年の年記がある。この型式の初出年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-boutet"
+        ]
+      },
+      "appearance": {
+        "text": "二本の銃身を持つ。クルミ材の銃床に黒檀をはめ込み、金色の金具を配している。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-boutet"
+        ]
+      },
+      "culture": {
+        "text": "メトロポリタン美術館によると、黒檀と金色の金具の組み合わせはフランスの帝政様式の家具にも見られる。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "met-boutet"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "客間の飾り棚と散弾銃に、同じ黒檀と金の装飾を使う。",
+      "rationale": "屋敷の調度を任された家具職人が、注文主の銃の装飾を見て取っ手の模様を決める。",
+      "counterpoint": "家財を処分した元当主が、家具と銃の意匠を写した一枚の紙だけを持ち歩く。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "職人",
+          "経営者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "19世紀"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "裕福"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "budget": [
+          "質素"
+        ],
+        "occupation": [
+          "旅人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "家具の見本帳",
+        "真鍮の鍵",
+        "飾り棚"
+      ]
+    },
+    "tags": [
+      "フランス",
+      "19世紀",
+      "古式銃",
+      "散弾銃",
+      "彫金",
+      "黒檀"
+    ],
+    "palette": [
+      "#523B2B",
+      "#242122",
+      "#BD9948",
+      "#DFD4BD"
+    ],
+    "relatedIds": [
+      "japanese-matchlock",
+      "colt-navy-1851"
+    ],
+    "sources": [
+      {
+        "id": "met-boutet",
+        "publisher": "メトロポリタン美術館",
+        "title": "Double-Barreled Flintlock Shotgun",
+        "url": "https://www.metmuseum.org/art/collection/search/23950",
+        "checkedAt": "2026-12-29",
+        "scope": "作者、1801年の年記、ヴェルサイユの製作地、銃床の装飾と家具との共通点。"
+      }
+    ]
+  },
+  {
+    "id": "jitte",
+    "name": "十手",
+    "originalName": "Jitte",
+    "category": "japanese",
+    "subcategory": "捕具・護身具（じって）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "日本。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ueda-jitte"
+        ]
+      },
+      "history": {
+        "text": "江戸時代に同心や目明かしなどが携帯した。初出年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ueda-jitte"
+        ]
+      },
+      "appearance": {
+        "text": "手元に鉤がある。階級によって形が異なり、柄の房紐の色にも所管ごとの違いがあった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ueda-jitte"
+        ]
+      },
+      "culture": {
+        "text": "捜査の際には、十手を見せて自分の身分を示すこともあった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ueda-jitte"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "古い十手の房紐を、先代の勤め先を調べる手がかりにする。",
+      "rationale": "捕物の記録を預かる書き手が、同じ人物の十手を二度描く。異動の前後で房紐の色だけを変える。",
+      "counterpoint": "役人を演じる俳優が、稽古場で房紐の色を衣装係に確かめる。",
+      "matches": {
+        "age": [
+          "30代",
+          "40代以上"
+        ],
+        "occupation": [
+          "探偵",
+          "作家"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "江戸"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "和装"
+        ],
+        "budget": [
+          "質素"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "era": [
+          "現代"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "房紐の色見本",
+        "御用提灯",
+        "人別帳"
+      ]
+    },
+    "tags": [
+      "江戸",
+      "日本",
+      "捕物",
+      "護身具",
+      "房紐",
+      "時代劇"
+    ],
+    "palette": [
+      "#3A3936",
+      "#2B334D",
+      "#A64A2E",
+      "#CAB692"
+    ],
+    "relatedIds": [
+      "kusari-katabira",
+      "tessen"
+    ],
+    "sources": [
+      {
+        "id": "ueda-jitte",
+        "publisher": "上田市立博物館",
+        "title": "十手",
+        "url": "https://museum.umic.jp/hakubutsukan/collection/item/0130.html",
+        "checkedAt": "2026-12-29",
+        "scope": "携帯した人々、手元の鉤、役職や所管による違い、身分証明の役割。"
+      }
+    ]
+  },
+  {
+    "id": "tessen",
+    "name": "鉄扇",
+    "originalName": "Tessen / Iron Fan",
+    "category": "japanese",
+    "subcategory": "扇形の護身具（てっせん）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "日本。霊山歴史館に高杉晋作ゆかりの品がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryozen-tessen"
+        ]
+      },
+      "history": {
+        "text": "高杉晋作が使った鉄扇が現存する。鉄扇の初出年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryozen-tessen"
+        ]
+      },
+      "appearance": {
+        "text": "霊山歴史館の鉄扇には、高杉晋作自身が詠んだ漢詩が書かれている。末尾の「東行狂生」は本人の号。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryozen-tessen"
+        ]
+      },
+      "culture": {
+        "text": "霊山歴史館は、刀剣を持ち込めない場所で鉄扇が護身用に使われたと解説している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "ryozen-tessen"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "扇に残る落款と、差出人の名がない書状の印を一致させる。",
+      "rationale": "漢詩を好む人物が、親しい相手にだけ号を明かす。遺品の扇を見た友人が、その人の作と気づく。",
+      "counterpoint": "詩を読まない道具商は、扇の紙の継ぎ目で持ち主を言い当てる。",
+      "matches": {
+        "age": [
+          "30代",
+          "40代以上"
+        ],
+        "occupation": [
+          "作家",
+          "芸術家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "江戸"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "和装"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "印泥",
+        "扇袋",
+        "詩稿"
+      ]
+    },
+    "tags": [
+      "日本",
+      "幕末",
+      "和装",
+      "護身具",
+      "漢詩",
+      "時代劇"
+    ],
+    "palette": [
+      "#282935",
+      "#B79C72",
+      "#E9D8B7",
+      "#8A392D"
+    ],
+    "relatedIds": [
+      "jitte",
+      "kusari-katabira"
+    ],
+    "sources": [
+      {
+        "id": "ryozen-tessen",
+        "publisher": "霊山歴史館",
+        "title": "高杉晋作 愛用 鉄扇",
+        "url": "https://www.ryozen-museum.or.jp/about/masterpiece/mp_017/",
+        "checkedAt": "2026-12-29",
+        "scope": "高杉晋作が使った鉄扇、書き記した漢詩と号、護身具としての用途。"
+      }
+    ]
+  },
+  {
+    "id": "wrexham-buckler",
+    "name": "バックラー",
+    "originalName": "Wrexham Buckler",
+    "category": "shield",
+    "subcategory": "小型の丸盾",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "英国ウェールズのレクサム周辺。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-buckler"
+        ]
+      },
+      "history": {
+        "text": "収蔵品は1500年頃の作。バックラーの初出年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-buckler"
+        ]
+      },
+      "appearance": {
+        "text": "中央が丸く盛り上がり、周囲を同心円状の金属の輪が囲む。鋲の頭には真鍮をかぶせている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-buckler"
+        ]
+      },
+      "culture": {
+        "text": "片手で持つ護身用の盾。英国のイングランドとウェールズの境に近い地域で作られた一群に属する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-buckler"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "紋章のない盾を、並んだ鋲の数と修理跡で見分ける職人を描く。",
+      "rationale": "工房を継いだ職人が、師匠の古い盾を見つける。鋲の並びを一か所だけ乱して、以前の修理の跡を示す。",
+      "counterpoint": "金属に詳しくない画家が、盾の円い反射を肖像画の構図に取り入れる。",
+      "matches": {
+        "age": [
+          "30代",
+          "40代以上"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "aesthetic": [
+          "前衛"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "工房の印章",
+        "修理控え",
+        "革の端切れ"
+      ]
+    },
+    "tags": [
+      "英国",
+      "盾",
+      "真鍮",
+      "革",
+      "護身具",
+      "職人"
+    ],
+    "palette": [
+      "#644534",
+      "#413B38",
+      "#967443",
+      "#CDC0A9"
+    ],
+    "relatedIds": [
+      "indian-dhal",
+      "tessen"
+    ],
+    "sources": [
+      {
+        "id": "met-buckler",
+        "publisher": "メトロポリタン美術館",
+        "title": "Buckler",
+        "url": "https://www.metmuseum.org/art/collection/search/27942",
+        "checkedAt": "2026-12-29",
+        "scope": "ウェールズの製作地、収蔵品の推定年代、素材と表面の意匠。"
+      }
+    ]
+  },
+  {
+    "id": "indian-dhal",
+    "name": "ダール（インドの盾）",
+    "originalName": "Indian Shield / Dhal",
+    "category": "shield",
+    "subcategory": "革製の丸盾",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "北インド。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-dhal"
+        ]
+      },
+      "history": {
+        "text": "収蔵品は19世紀初頭の作。盾の型式としての初出年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-dhal"
+        ]
+      },
+      "appearance": {
+        "text": "皮を浅いドーム形に成形し、漆を塗った盾。金めっきの青銅や宝石で飾られ、光を通す。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-dhal"
+        ]
+      },
+      "culture": {
+        "text": "メトロポリタン美術館によると、インド亜大陸の各地で猟師がこの型の盾を持っていた。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "met-dhal"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "窓際と部屋の奥で、同じ盾の色の見え方を変える。",
+      "rationale": "旅の記録画を描く人物が、光を透かした盾と正面から見た盾の二枚を残す。裏面の日付は同じにする。",
+      "counterpoint": "装飾品に関心のない帳簿係が、二枚の絵を別の品として数えてしまう。",
+      "matches": {
+        "age": [
+          "20代",
+          "30代"
+        ],
+        "occupation": [
+          "旅人",
+          "芸術家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "19世紀"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "裕福"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "旅の画帳",
+        "顔料の小瓶",
+        "品目帳"
+      ]
+    },
+    "tags": [
+      "インド",
+      "19世紀",
+      "盾",
+      "革",
+      "護身具",
+      "漆"
+    ],
+    "palette": [
+      "#342821",
+      "#895933",
+      "#B38D46",
+      "#EBD4A2"
+    ],
+    "relatedIds": [
+      "wrexham-buckler",
+      "boutet-flintlock"
+    ],
+    "sources": [
+      {
+        "id": "met-dhal",
+        "publisher": "メトロポリタン美術館",
+        "title": "Shield (Dhàl)",
+        "url": "https://www.metmuseum.org/art/collection/search/34132",
+        "checkedAt": "2026-12-29",
+        "scope": "北インドの作例の年代、皮革と装飾の素材、光を通したときの見え方、狩猟との関係。"
+      }
+    ]
+  },
+  {
+    "id": "kusari-katabira",
+    "name": "鎖帷子",
+    "originalName": "Kusari Katabira / Mail Shirt",
+    "category": "armor",
+    "subcategory": "着込み（くさりかたびら）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "日本。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ueda-kusari"
+        ]
+      },
+      "history": {
+        "text": "上田市立博物館は、十手などと一緒に伝わったことから、江戸時代の捕物に使われたとみている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "ueda-kusari"
+        ]
+      },
+      "appearance": {
+        "text": "布の帷子に鎖を取り付けた防具。上田市立博物館には、頭巾と腰を覆う草摺状の品もある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ueda-kusari"
+        ]
+      },
+      "culture": {
+        "text": "霊山歴史館は、ボタンの形と材質が稽古着のものと一致することから、所蔵の一着を近藤勇が着たとみている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "ryozen-kusari"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "仕立屋が縫い直した襟の裏に、持ち主の屋号を小さく入れる。",
+      "rationale": "古着を預かる職人は、裏地の継ぎ方から以前に直した一着だと分かる。表からは見えない印を描く。",
+      "counterpoint": "舞台衣装を集める研究者が、芝居の小道具に紛れた家伝の一着を見つける。",
+      "matches": {
+        "age": [
+          "30代",
+          "40代以上"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "江戸"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "和装"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "era": [
+          "現代"
+        ],
+        "occupation": [
+          "研究者"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "縫い針の包み",
+        "替えボタン",
+        "藍染めの裏地"
+      ]
+    },
+    "tags": [
+      "日本",
+      "江戸",
+      "防具",
+      "捕物",
+      "和装",
+      "鎖",
+      "護身具"
+    ],
+    "palette": [
+      "#34373E",
+      "#514E48",
+      "#363F5C",
+      "#B3AD9C"
+    ],
+    "relatedIds": [
+      "jitte",
+      "soft-body-armor"
+    ],
+    "sources": [
+      {
+        "id": "ueda-kusari",
+        "publisher": "上田市立博物館",
+        "title": "鎖帷子",
+        "url": "https://museum.umic.jp/hakubutsukan/collection/item/0129.html",
+        "checkedAt": "2026-12-29",
+        "scope": "布と鎖の構成、十手との関係、捕物での使用に関する推定。"
+      },
+      {
+        "id": "ryozen-kusari",
+        "publisher": "霊山歴史館",
+        "title": "近藤勇 着用 鎖帷子",
+        "url": "https://www.ryozen-museum.or.jp/about/masterpiece/mp_004/",
+        "checkedAt": "2026-12-29",
+        "scope": "着込みという呼称と、ボタンを根拠に着用者を推定した例。"
+      }
+    ]
+  },
+  {
+    "id": "soft-body-armor",
+    "name": "防弾ベスト",
+    "originalName": "Soft Body Armor / Kevlar Vest",
+    "category": "armor",
+    "subcategory": "繊維製の防具（ボディアーマー）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "米国司法研究所と米陸軍が共同で開発を進めた。素材のケブラーはデュポン社が開発した繊維。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nij-armor"
+        ]
+      },
+      "origin": {
+        "text": "米国での開発例を収録。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nij-armor"
+        ]
+      },
+      "history": {
+        "text": "1970年代初めに開発計画が始まった。1975年夏には都市部の警察機関15か所で実地試験が始まった。防弾ベストの初出年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nij-armor"
+        ]
+      },
+      "appearance": {
+        "text": "この計画で扱ったのはケブラー繊維を織った軽量の防具。試験品の色や留め具の形は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nij-armor"
+        ]
+      },
+      "culture": {
+        "text": "米国司法研究所は、軽量防具の開発と同じ時期に、当時の米国標準局と共同で防具の性能基準を作った。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nij-armor"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "備品係の記録簿に、同じ番号のベストが何度も戻ってくる。",
+      "rationale": "警察の備品係が、退職した職員の名を貸出台帳から消し忘れている。返却されたベストの名札を見て気づく。",
+      "counterpoint": "服飾の研究者が、制服の上着の寸法が変わった年を古い型紙から突き止める。",
+      "matches": {
+        "age": [
+          "30代",
+          "40代以上"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "昭和",
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者",
+          "芸術家"
+        ],
+        "aesthetic": [
+          "前衛"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "貸出台帳",
+        "布の名札",
+        "制服の型紙"
+      ]
+    },
+    "tags": [
+      "米国",
+      "20世紀",
+      "防具",
+      "警察",
+      "繊維",
+      "護身具"
+    ],
+    "palette": [
+      "#222D39",
+      "#414F64",
+      "#8E9697",
+      "#CEBA8F"
+    ],
+    "relatedIds": [
+      "kusari-katabira",
+      "metropolitan-whistle"
+    ],
+    "sources": [
+      {
+        "id": "nij-armor",
+        "publisher": "米国司法研究所（NIJ）",
+        "title": "Body Armor Safety Initiative: To Protect and Serve… Better",
+        "url": "https://nij.ojp.gov/topics/articles/body-armor-safety-initiative-protect-and-serve-better",
+        "checkedAt": "2026-12-29",
+        "scope": "米国での軽量防具の開発、繊維の開発元、1975年の実地試験と評価基準の沿革。"
+      }
+    ]
+  },
+  {
+    "id": "metropolitan-whistle",
+    "name": "メトロポリタン警笛",
+    "originalName": "The Metropolitan Police Whistle",
+    "category": "alarm",
+    "subcategory": "警笛・ホイッスル",
+    "kind": "product",
+    "brand": "J. Hudson & Co.",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "本体にJ. Hudson & Co.の社名が刻まれている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "highlands-whistle"
+        ]
+      },
+      "origin": {
+        "text": "英国バーミンガム。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "highlands-whistle"
+        ]
+      },
+      "history": {
+        "text": "収蔵品は1900年代のもの。製品の発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "highlands-whistle"
+        ]
+      },
+      "appearance": {
+        "text": "真鍮にニッケルめっきを施し、製品名と社名、所在地を刻んでいる。制服に留める鎖は当初43cmだったとされる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "highlands-whistle"
+        ]
+      },
+      "culture": {
+        "text": "20世紀初頭に英国各地の警察官へ支給された警笛の一例。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "highlands-whistle"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "制服から外した警笛の鎖を、退職後は懐中時計に付け替える。",
+      "rationale": "英国の古い制服を調べる探偵が、胸元の鎖の先に何が付いていたかを当時の写真から読み取る。",
+      "counterpoint": "楽器を集める社交的な人物が、由来を知らずに笛の箱へ警笛をしまう。",
+      "matches": {
+        "age": [
+          "30代",
+          "40代以上"
+        ],
+        "occupation": [
+          "探偵",
+          "研究者"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "大正・明治"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "社交的"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "懐中時計",
+        "制服の上着",
+        "集合写真"
+      ]
+    },
+    "tags": [
+      "英国",
+      "20世紀",
+      "警察",
+      "真鍮",
+      "刻印",
+      "警笛",
+      "護身具"
+    ],
+    "palette": [
+      "#878A87",
+      "#D8CCAE",
+      "#313B4D",
+      "#88673F"
+    ],
+    "relatedIds": [
+      "raymay-ebb141",
+      "soft-body-armor"
+    ],
+    "sources": [
+      {
+        "id": "highlands-whistle",
+        "publisher": "Museum of the Highlands",
+        "title": "Police Whistle",
+        "url": "https://museumofthehighlands.org/project/police-whistle",
+        "checkedAt": "2026-12-29",
+        "scope": "警笛の刻印、材質、鎖の長さ、20世紀初頭の英国での支給。"
+      }
+    ]
+  },
+  {
+    "id": "raymay-ebb141",
+    "name": "LEDライト付防犯ブザー",
+    "originalName": "Raymay EBB141",
+    "category": "alarm",
+    "subcategory": "携帯用防犯ブザー",
+    "kind": "product",
+    "brand": "レイメイ藤井",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "discontinued",
+    "dateSourceIds": [],
+    "statusSourceIds": [
+      "raymay-ebb141-info"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "レイメイ藤井の製品。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "raymay-ebb141-info"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "メーカーが販売終了を明記している。発売年と終売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "raymay-ebb141-info"
+        ]
+      },
+      "appearance": {
+        "text": "ブルー、ピンク、グリーンの3色。金具のフックと固定ベルトがあり、手元を照らすライトはオレンジ色。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "raymay-ebb141-info"
+        ]
+      },
+      "culture": {
+        "text": "メーカーは、電池の交換時期を点滅で知らせる機能を紹介している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "raymay-ebb141-info"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "通勤鞄を替えるたびに、同じ青い防犯ブザーだけを付け替える人物を描く。",
+      "rationale": "転職前後の写真に同じブザーを写し、通勤先や服装が変わっても続いている習慣を示す。",
+      "counterpoint": "持ち物を黒で統一する人物が、友人にもらったブザーだけは鮮やかな色のまま使う。",
+      "matches": {
+        "age": [
+          "20代",
+          "30代"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "clothing": [
+          "スーツ"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "通勤鞄",
+        "定期入れ",
+        "退職記念の写真"
+      ]
+    },
+    "tags": [
+      "現代",
+      "防犯",
+      "護身具",
+      "ライト",
+      "ブザー",
+      "通勤"
+    ],
+    "palette": [
+      "#355B8C",
+      "#202933",
+      "#E5A051",
+      "#D6DEE4"
+    ],
+    "relatedIds": [
+      "metropolitan-whistle",
+      "soft-body-armor"
+    ],
+    "sources": [
+      {
+        "id": "raymay-ebb141-info",
+        "publisher": "レイメイ藤井",
+        "title": "LEDライト付防犯ブザー EBB141",
+        "url": "https://www.raymay.co.jp/buzzer/contents/lineup/EBB141/",
+        "checkedAt": "2026-12-29",
+        "scope": "販売終了の表示、色、固定部品とライトに関する製品説明。"
+      }
+    ]
+  }
+]

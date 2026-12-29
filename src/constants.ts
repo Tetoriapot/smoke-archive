@@ -1,11 +1,12 @@
-import type { Category, Criterion, FactKey } from "./types";
-export const categories: {
+import type { Category, CommonFactKey, Criterion, FactKey } from "./types";
+type CategoryInfo = {
   id: Category;
   label: string;
   short: string;
   en: string;
   number: string;
-}[] = [
+};
+export const smokingCategories: CategoryInfo[] = [
   {
     id: "cigarette",
     label: "紙巻きタバコ",
@@ -56,6 +57,16 @@ export const categories: {
     number: "07",
   },
 ];
+export const armsCategories: CategoryInfo[] = [
+  { id: "handgun", label: "拳銃", short: "拳銃", en: "HANDGUNS", number: "01" },
+  { id: "rifle", label: "小銃・ライフル", short: "小銃", en: "RIFLES", number: "02" },
+  { id: "antique", label: "古式銃", short: "古式銃", en: "ANTIQUE GUNS", number: "03" },
+  { id: "japanese", label: "日本の護身具・捕具", short: "十手・鉄扇", en: "JITTE & TESSEN", number: "04" },
+  { id: "shield", label: "盾", short: "盾", en: "SHIELDS", number: "05" },
+  { id: "armor", label: "着用する防具", short: "防具", en: "BODY ARMOR", number: "06" },
+  { id: "alarm", label: "警笛・防犯ブザー", short: "警笛・ブザー", en: "ALARMS", number: "07" },
+];
+export const categories = [...smokingCategories, ...armsCategories];
 export const factLabels: Record<FactKey, string> = {
   manufacturer: "製造元・ブランド運営元",
   origin: "発祥国・地域",
@@ -66,6 +77,19 @@ export const factLabels: Record<FactKey, string> = {
   advertising: "広告・歴史上のイメージ",
   japanImage: "日本での通俗的イメージ",
 };
+export const armsFactLabels: Record<CommonFactKey, string> = {
+  manufacturer: "製作者・製造元",
+  origin: "国・地域",
+  history: "登場年代・歴史",
+  appearance: "外観・形状・素材",
+  culture: "文化・時代背景",
+};
+export function factFieldsFor(category?: Category) {
+  const labels = armsCategories.some((c) => c.id === category)
+    ? armsFactLabels
+    : factLabels;
+  return Object.entries(labels) as [FactKey, string][];
+}
 export const criteria: { id: Criterion; label: string; options: string[] }[] = [
   { id: "age", label: "年齢層", options: ["20代", "30代", "40代以上"] },
   {
@@ -126,6 +150,4 @@ export const confidenceLabels = {
 };
 export const storageKeys = {
   theme: "smoke-archive:theme:v1",
-  favorites: "smoke-archive:favorites:v1",
-  notebook: "smoke-archive:notebook:v1",
 };

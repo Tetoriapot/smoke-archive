@@ -1,0 +1,90 @@
+import { renderToStaticMarkup } from "react-dom/server";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import App from "./App";
+import { armsCatalog, items, smokingCatalog } from "./data";
+import help from "./data/help.json";
+import { storageKeys } from "./constants";
+
+function renderRoute(hash: string, getItem = vi.fn(() => null)) {
+  vi.stubGlobal("window", { location: { hash } });
+  vi.stubGlobal("localStorage", { getItem });
+  return renderToStaticMarkup(<App />);
+}
+
+afterEach(() => vi.unstubAllGlobals());
+
+describe("archive navigation", () => {
+  it("lists both catalogs together in the main menu and on the home page", () => {
+    const html = renderRoute("#/");
+    const menu = html.match(/<nav\b[^>]*>(.*?)<\/nav>/s)?.[1] ?? "";
+    expect(Array.from(menu.matchAll(/href="([^"]+)"/g), (m) => m[1])).toEqual([
+      "#/", "#/catalog", "#/arms", "#/sources",
+    ]);
+    const hero = html.match(/<section class="hero">(.*?)<\/section>/s)?.[1];
+    expect(hero).toContain('href="#/arms"');
+    expect(hero).toContain('href="#/catalog"');
+  });
+
+  it("keeps catalog cards and category filters separate", () => {
+    for (const catalog of [smokingCatalog, armsCatalog]) {
+      const html = renderRoute("#" + catalog.path);
+      expect(html).toContain(`<h1>${catalog.label}</h1>`);
+      expect(html.match(/class="category-tile /g)).toHaveLength(catalog.categories.length);
+      const ids = Array.from(html.matchAll(/href="#\/item\/([^"]+)" class="card-art"/g), (m) => m[1]);
+      expect(ids).toEqual(catalog.items.map((item) => item.id));
+    }
+  });
+
+  it("keeps the active catalog, facts, sources and related links on detail routes", () => {
+    for (const catalog of [smokingCatalog, armsCatalog]) {
+      const ids = new Set(catalog.items.map((i) => i.id));
+      for (const item of catalog.items) {
+        const html = renderRoute(`#/item/${item.id}`);
+        expect(html).toContain(`href="#${catalog.path}" class="back-link"`);
+        expect(html).toContain(`href="#${catalog.path}" class="active `);
+        expect(html.includes("味・香り")).toBe(catalog === smokingCatalog);
+        expect(html.includes("外観・形状・素材")).toBe(catalog === armsCatalog);
+        expect(html).toContain(`id="source-${item.sources[0].id}"`);
+        const links = Array.from(html.matchAll(/href="#\/item\/([^"]+)"/g), (m) => m[1]);
+        expect(links.length).toBeGreaterThan(0);
+        expect(links.every((id) => ids.has(id) && id !== item.id)).toBe(true);
+      }
+    }
+  });
+
+  it("links sources to records in both catalogs", () => {
+    const html = renderRoute("#/sources");
+    for (const item of items) expect(html).toContain(`href="#/item/${item.id}"`);
+  });
+
+  it("keeps props but omits gestures and the dictionary link from details", () => {
+    const html = renderRoute(`#/item/${items[0].id}`);
+    expect(html).not.toContain("#/gestures");
+    expect(html).toContain("<h3>小道具</h3>");
+    expect(html).toContain(items[0].creative.props[0]);
+    expect(html).not.toContain(items[0].creative.gestures[0]);
+  });
+
+  it("keeps removed controls off the catalog, details and Help", () => {
+    const removed = /逆引き|設定帳|お気に入り|比較に追加|比較から外す|所作辞典|しおりボタン|#\/(match|notebook|compare|favorites|gestures)/;
+    for (const path of ["#/", "#/catalog", "#/arms", "#/item/jitte", `#/item/${items[0].id}`, "#/sources"]) {
+      expect(renderRoute(path)).not.toMatch(removed);
+    }
+    expect(JSON.stringify(help)).not.toMatch(removed);
+  });
+
+  it("only reads the theme from storage", () => {
+    const getItem = vi.fn(() => null);
+    renderRoute("#/catalog", getItem);
+    expect(getItem.mock.calls).toEqual([[storageKeys.theme]]);
+  });
+
+  it.each(["match", "notebook", "notebook?item=seven-stars", "compare", "favorites", "gestures"])(
+    "offers a return to the archive from the old %s route",
+    (path) => {
+      const html = renderRoute("#/" + path);
+      expect(html).toContain("<h1>ページが見つかりません</h1>");
+      expect(html).toContain('href="#/">図鑑トップへ戻る');
+    },
+  );
+});

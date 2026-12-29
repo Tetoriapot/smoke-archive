@@ -3,17 +3,45 @@ import extraTobacco from "./tobacco-extra.json";
 import pipes from "./pipes.json";
 import devices from "./devices.json";
 import cigarettes from "./cigarettes.json";
+import arms from "./arms.json";
 import gestureData from "./gestures.json";
 import gestureSourceData from "./gesture-sources.json";
 import type { Item, Gesture, Source } from "../types";
+import { armsCategories, smokingCategories } from "../constants";
 // JSON is validated by the data integrity tests before production builds.
-export const items = [
+const smokingItems = [
   ...tobacco,
   ...extraTobacco,
   ...pipes,
   ...devices,
   ...cigarettes,
 ] as Item[];
+export const smokingCatalog = {
+  path: "/catalog",
+  label: "銘柄・喫煙具図鑑",
+  description: "ブランド、個別製品、器具の型式を区別して収録しています。",
+  placeholder: "銘柄・英語名・キーワードで検索",
+  filename: "SMOKE-ARCHIVE_資料",
+  items: smokingItems,
+  categories: smokingCategories,
+};
+export const armsCatalog = {
+  path: "/arms",
+  label: "銃・護身具図鑑",
+  description: "銃や護身具の外観、素材、歴史を調べられます。人物設定や小道具の案も掲載しています。",
+  placeholder: "名称・型番・キーワードで検索",
+  filename: "SMOKE-ARCHIVE_銃・護身具",
+  items: arms as Item[],
+  categories: armsCategories,
+};
+export const catalogs = [smokingCatalog, armsCatalog];
+export type CatalogData = (typeof catalogs)[number];
+export const items = catalogs.flatMap((catalog) => catalog.items);
+export function catalogFor(item: Item) {
+  return catalogs.find((catalog) =>
+    catalog.categories.some((category) => category.id === item.category),
+  )!;
+}
 export const gestures = gestureData as Gesture[];
 export const healthSource: Source = {
   id: "who-tobacco",

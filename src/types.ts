@@ -5,16 +5,22 @@ export type Category =
   | "shisha"
   | "vape"
   | "heated"
-  | "kiseru";
-export type FactKey =
+  | "kiseru"
+  | "handgun"
+  | "rifle"
+  | "antique"
+  | "japanese"
+  | "shield"
+  | "armor"
+  | "alarm";
+export type CommonFactKey =
   | "manufacturer"
   | "origin"
   | "history"
   | "appearance"
-  | "aroma"
-  | "culture"
-  | "advertising"
-  | "japanImage";
+  | "culture";
+type SmokingFactKey = "aroma" | "advertising" | "japanImage";
+export type FactKey = CommonFactKey | SmokingFactKey;
 export type Fact = {
   text: string;
   confidence: "confirmed" | "attributed" | "unverified";
@@ -50,7 +56,7 @@ export type Item = {
   status: "current" | "discontinued" | "unknown";
   dateSourceIds: string[];
   statusSourceIds: string[];
-  facts: Record<FactKey, Fact>;
+  facts: Record<CommonFactKey, Fact> & Partial<Record<SmokingFactKey, Fact>>;
   creative: {
     summary: string;
     rationale: string;
@@ -75,24 +81,3 @@ export type Gesture = {
   staging: string;
   sourceIds: string[];
 };
-export type Character = {
-  id: string;
-  name: string;
-  age: string;
-  occupation: string;
-  personality: string;
-  era: string;
-  equipment: string;
-  itemId: string;
-  brand: string;
-  gestures: string;
-  notes: string;
-  updatedAt: string;
-  [key: string]: unknown;
-};
-export type Notebook = {
-  version: 1;
-  characters: Character[];
-  [key: string]: unknown;
-};
-export type MatchMode = "classic" | "gap" | "unexpected";

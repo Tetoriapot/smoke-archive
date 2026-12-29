@@ -1,44 +1,33 @@
+import { ArrowLeft, ExternalLink } from "lucide-react";
+import { armsCatalog, catalogFor } from "../data";
 import {
-  ArrowLeft,
-  Bookmark,
-  GitCompareArrows,
-  Plus,
-  ExternalLink,
-} from "lucide-react";
-import { items } from "../data";
-import {
-  categories,
   confidenceLabels,
   criteria,
-  factLabels,
+  factFieldsFor,
   kindLabels,
 } from "../constants";
 import { Empty, ItemCard, Status } from "../components/Common";
-import type { ItemActions } from "../components/Common";
 import { ItemArtwork } from "../components/Artwork";
 import { similarItems } from "../lib/catalog";
-import type { FactKey, Item } from "../types";
-export function Detail({
-  id,
-  actions,
-  onUse,
-}: {
-  id: string;
-  actions: ItemActions;
-  onUse: (item: Item) => void;
-}) {
-  const item = items.find((i) => i.id === id);
+import type { Item } from "../types";
+export function Detail({ item }: { item?: Item }) {
   if (!item)
     return (
       <Empty title="資料が見つかりません">
-        <a href="#/catalog">図鑑へ戻る</a>
+        <a href="#/">図鑑トップへ戻る</a>
       </Empty>
     );
+  const catalog = catalogFor(item);
+  const { items, categories } = catalog;
   const category = categories.find((c) => c.id === item.category)!;
+  const fields = factFieldsFor(item.category).flatMap(([key, label]) => {
+    const fact = item.facts[key];
+    return fact ? [{ key, label, fact }] : [];
+  });
   const related = similarItems(item, items);
   return (
     <>
-      <a href="#/catalog" className="back-link">
+      <a href={`#${catalog.path}`} className="back-link">
         <ArrowLeft size={16} />
         図鑑に戻る
       </a>
@@ -62,33 +51,11 @@ export function Detail({
             <Status item={item} />
             <span className="tag">{item.subcategory}</span>
           </div>
-          <p className="muted">ブランド：{item.brand || "未確認"}</p>
+          {(catalog !== armsCatalog || item.brand) && (
+            <p className="muted">ブランド：{item.brand || "未確認"}</p>
+          )}
           <p className="detail-summary">{item.creative.summary}</p>
           <span className="interpretation-label">上記は創作上の解釈</span>
-          <div className="detail-buttons">
-            <button className="primary-button" onClick={() => onUse(item)}>
-              <Plus size={16} />
-              設定帳に使う
-            </button>
-            <button
-              className="secondary-button"
-              aria-pressed={actions.favorites.includes(item.id)}
-              onClick={() => actions.onFavorite(item.id)}
-            >
-              <Bookmark size={16} />
-              {actions.favorites.includes(item.id) ? "保存済み" : "お気に入り"}
-            </button>
-            <button
-              className="secondary-button"
-              aria-pressed={actions.compared.includes(item.id)}
-              onClick={() => actions.onCompare(item.id)}
-            >
-              <GitCompareArrows size={16} />
-              {actions.compared.includes(item.id)
-                ? "比較から外す"
-                : "比較に追加"}
-            </button>
-          </div>
         </div>
       </div>
       <div className="detail-layout">
@@ -130,18 +97,18 @@ export function Detail({
             </p>
           </div>
           <dl className="fact-list">
-            {(Object.keys(factLabels) as FactKey[]).map((key) => (
+            {fields.map(({ key, label, fact }) => (
               <div key={key}>
                 <dt>
-                  {factLabels[key]}
-                  <span className={`confidence ${item.facts[key].confidence}`}>
-                    {confidenceLabels[item.facts[key].confidence]}
+                  {label}
+                  <span className={`confidence ${fact.confidence}`}>
+                    {confidenceLabels[fact.confidence]}
                   </span>
                 </dt>
                 <dd>
-                  {item.facts[key].text}
+                  {fact.text}
                   <div className="fact-sources">
-                    {item.facts[key].sourceIds.map((sourceId) => {
+                    {fact.sourceIds.map((sourceId) => {
                       const source = item.sources.find(
                         (s) => s.id === sourceId,
                       );
@@ -192,15 +159,12 @@ export function Detail({
                 </span>
               ))}
           </div>
-          <h3>所作・小道具</h3>
+          <h3>小道具</h3>
           <ul className="plain-list">
-            {[...item.creative.gestures, ...item.creative.props].map((x, i) => (
+            {item.creative.props.map((x, i) => (
               <li key={i}>{x}</li>
             ))}
           </ul>
-          <a className="text-link" href="#/gestures">
-            所作辞典を見る <ExternalLink size={13} />
-          </a>
           <h3>創作用の色パレット</h3>
           <div className="palette">
             {item.palette.map((color) => (
@@ -250,7 +214,6 @@ export function Detail({
               <ItemCard
                 key={other.id}
                 item={other}
-                actions={actions}
                 index={items.indexOf(other)}
               />
             ))}

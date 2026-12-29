@@ -58,6 +58,55 @@ export function Silhouette({
         strokeLinejoin="round"
         strokeLinecap="round"
       >
+        {category === "handgun" && (
+          <>
+            <path d="M36 40h151v23l-12 5 21 56h-47l-16-49H93l-8-12H36z" fill="currentColor" fillOpacity=".055" />
+            <path d="M36 58h150M42 40v-5h7v5M167 40v-5h11v5M112 75q0 17 21 13l4-2M123 75q0 6 5 8M141 69h28l17 48h-31zM147 45l-3 9m10-9-3 9m10-9-3 9m10-9-3 9" />
+          </>
+        )}
+        {category === "rifle" && (
+          <g transform="rotate(16 120 75)">
+            <path d="M16 63h101v-4h36l6 7 61 5v30l-54-19-15-3H70l-6-6H16z" fill="currentColor" fillOpacity=".055" />
+            <path d="M16 68h102M24 63v-8h5v8m34 4v6m10-10v16m45-20v20m31-20v20m-28 0q-1 14 13 13l19-2-7-10m-14-1q-2 6 4 8m77-16v27" />
+          </g>
+        )}
+        {category === "antique" && (
+          <g transform="rotate(-13 120 75)">
+            <path d="M21 83q4-15 22-20l53-6h119v12H101q-43 0-60 36z" fill="currentColor" fillOpacity=".055" />
+            <path d="M98 57q-15-34-24-12l-6 15M88 58q-10-25-14 3M108 57v12m84-12v12M97 63h118M66 79q9 13 25-9m-11 2 1 6M38 83l12-9" />
+          </g>
+        )}
+        {category === "japanese" && (
+          <>
+            <path d="M120 128 37 68Q120-16 203 68z" fill="currentColor" fillOpacity=".055" />
+            <path d="m44 62 76 59 76-59M61 48l59 73 59-73M79 37l41 84 41-84m-61-90 20 90 20-90M120 27v94M88 95q32-29 64 0" />
+            <circle cx="120" cy="121" r="2.5" />
+          </>
+        )}
+        {category === "shield" && (
+          <>
+            <circle cx="120" cy="75" r="54" fill="currentColor" fillOpacity=".055" />
+            <circle cx="120" cy="75" r="48" />
+            <circle cx="120" cy="75" r="39" strokeDasharray="1 9.2" strokeWidth="3" />
+            <circle cx="120" cy="75" r="25" />
+            <circle cx="120" cy="75" r="19" />
+            <path d="M108 75q0-11 11-12" />
+          </>
+        )}
+        {category === "armor" && (
+          <>
+            <path d="M79 27l22-6q19 27 38 0l22 6q-5 40 13 48l-5 51q-49 9-98 0l-5-51q18-8 13-48z" fill="currentColor" fillOpacity=".055" />
+            <path d="M95 23q25 42 50 0m-65 8 18-5 6 14-20 7zM160 31l-18-5-6 14 20 7zM68 89h37v20H70m102-20h-37v20h35M73 120q47 9 94 0" />
+          </>
+        )}
+        {category === "alarm" && (
+          <g transform="rotate(25 120 75)">
+            <rect x="93" y="34" width="54" height="78" rx="20" fill="currentColor" fillOpacity=".055" />
+            <circle cx="120" cy="92" r="9" />
+            <circle cx="120" cy="24" r="10" />
+            <path d="M109 53h22m-26 8h30m-26 8h22M117 112q-11 27 3 27t3-27" />
+          </g>
+        )}
         {category === "cigarette" && (
           <>
             <path

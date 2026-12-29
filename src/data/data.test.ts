@@ -1,20 +1,24 @@
 import { describe, expect, it } from "vitest";
-import { items, gestures, sources } from ".";
-import { categories, criteria, factLabels } from "../constants";
+import { items, gestures, sources, catalogs, catalogFor } from ".";
+import { categories, criteria, factFieldsFor } from "../constants";
 describe("source-backed data integrity", () => {
-  it("covers all seven categories with stable, unique item IDs", () => {
+  it("covers all categories with stable, unique item IDs across catalogs", () => {
     expect(new Set(items.map((i) => i.id)).size).toBe(items.length);
     expect(new Set(items.map((i) => `${i.kind}:${i.originalName}`)).size).toBe(
       items.length,
     );
-    for (const c of categories)
-      expect(items.some((i) => i.category === c.id)).toBe(true);
+    expect(new Set(categories.map((c) => c.id)).size).toBe(categories.length);
+    for (const catalog of catalogs) {
+      expect(new Set(catalog.items.map((i) => i.category))).toEqual(
+        new Set(catalog.categories.map((c) => c.id)),
+      );
+    }
   });
   it("requires sources for factual claims and dates", () => {
     for (const item of items) {
       const ids = item.sources.map((s) => s.id);
       expect(Object.keys(item.facts).sort()).toEqual(
-        Object.keys(factLabels).sort(),
+        factFieldsFor(item.category).map(([key]) => key).sort(),
       );
       for (const fact of Object.values(item.facts)) {
         expect(fact.text.length).toBeGreaterThan(0);
@@ -50,7 +54,7 @@ describe("source-backed data integrity", () => {
         }
       for (const related of item.relatedIds)
         expect(
-          items.some((i) => i.id === related),
+          catalogFor(item).items.some((i) => i.id === related && i.id !== item.id),
           related,
         ).toBe(true);
     }

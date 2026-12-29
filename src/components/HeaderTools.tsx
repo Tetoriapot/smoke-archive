@@ -44,7 +44,7 @@ export function HeaderTools({ notify }: { notify: (text: string, error?: boolean
               <ul>{update.changes.map((change) => <li key={change}>{change}</li>)}</ul>
             </article>)}
           </> : <>
-            <p className="utility-intro">検索、人物設定の保存、データの移行など、主な操作を確認できます。</p>
+            <p className="utility-intro">資料の検索と書き出し、表示モードの変更、出典の確認方法を説明します。</p>
             {help.map((section) => <details className="help-section" key={section.id} open={section.id === "search"}>
               <summary>{section.title}</summary>
               {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}

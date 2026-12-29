@@ -1,16 +1,31 @@
 import { describe, expect, it } from "vitest";
-import { items } from "../data";
+import { armsCatalog, items } from "../data";
 import {
   existsInYear,
   filterItems,
   initialFilters,
   normalize,
   randomItem,
-  rankItems,
   similarItems,
-  toggleCompare,
 } from "./catalog";
 describe("catalog search and history", () => {
+  it("finds guns and protection by aliases, model numbers and tags", () => {
+    const search = (query: string, tags: string[] = []) =>
+      filterItems(armsCatalog.items, { ...initialFilters, query, tags }).map((i) => i.id);
+    expect(search("るがー Ｐ０８")).toEqual(["luger-p08"]);
+    expect(search("じって", ["江戸", "捕物"])).toEqual(["jitte"]);
+    expect(search("防犯 ぶざー")).toEqual(["raymay-ebb141"]);
+    expect(search("護身具")).toHaveLength(8);
+    expect(search("セブンスター")).toEqual([]);
+  });
+  it("distinguishes a service date from a museum specimen date", () => {
+    const search = (year: string, includeUnknown = false) =>
+      filterItems(armsCatalog.items, { ...initialFilters, year, includeUnknown }).map((i) => i.id);
+    expect(search("1910")).not.toContain("colt-m1911");
+    expect(search("1911")).toContain("colt-m1911");
+    expect(search("1911")).not.toContain("boutet-flintlock");
+    expect(search("1911", true)).toContain("boutet-flintlock");
+  });
   it("normalizes width, case, and kana", () => {
     expect(normalize("ＭＥＶＩＵＳ")).toBe("mevius");
     expect(normalize("セブンスター")).toBe(normalize("せぶんすたー"));
@@ -27,19 +42,20 @@ describe("catalog search and history", () => {
       ),
     ).toContain("mevius");
   });
-  it("combines tags, category, and favorites", () => {
+  it("requires the selected category and every selected tag", () => {
     const item = items.find((x) => x.id === "seven-stars")!;
-    const result = filterItems(
-      items,
-      {
+    const pool = [
+      item,
+      { ...item, tags: item.tags.slice(0, 1) },
+      { ...item, category: "pipe" as const },
+    ];
+    expect(
+      filterItems(pool, {
         ...initialFilters,
         category: "cigarette",
         tags: item.tags.slice(0, 2),
-        favoritesOnly: true,
-      },
-      [item.id],
-    );
-    expect(result).toEqual([item]);
+      }),
+    ).toEqual([item]);
   });
   it("does not match an unknown search", () =>
     expect(
@@ -74,28 +90,7 @@ describe("catalog search and history", () => {
       ),
     ).toBe(true));
 });
-describe("creative matching and selection", () => {
-  it("requires a condition and explains every result", () => {
-    expect(rankItems(items, {}, "classic")).toEqual([]);
-    const result = rankItems(items, { occupation: "探偵" }, "classic");
-    expect(result.length).toBeGreaterThan(0);
-    expect(result.every((r) => r.reasons.length > 0)).toBe(true);
-  });
-  it("uses gap metadata for unexpected recommendations", () => {
-    const result = rankItems(items, { personality: "大胆" }, "unexpected");
-    expect(result.length).toBeGreaterThan(0);
-    expect(
-      result.every((r) => r.item.creative.gaps.personality?.includes("大胆")),
-    ).toBe(true);
-  });
-  it("excludes technology introduced after the selected era", () => {
-    const result = rankItems(items, { era: "江戸", age: "30代" }, "gap");
-    expect(
-      result.every(
-        (r) => !r.item.introducedYear || r.item.introducedYear <= 1868,
-      ),
-    ).toBe(true);
-  });
+describe("catalog selection", () => {
   it("does not suggest an item as similar to itself", () =>
     expect(
       similarItems(items[0], items).every((x) => x.id !== items[0].id),
@@ -104,10 +99,5 @@ describe("creative matching and selection", () => {
     expect(randomItem([])).toBeUndefined();
     expect(randomItem([items[0]], items[0].id)).toBe(items[0]);
     expect(randomItem(items, items[0].id)?.id).not.toBe(items[0].id);
-  });
-  it("limits comparison to three and permits removing", () => {
-    expect(toggleCompare(["a", "b"], "c")).toEqual(["a", "b", "c"]);
-    expect(() => toggleCompare(["a", "b", "c"], "d")).toThrow("3件");
-    expect(toggleCompare(["a", "b", "c"], "b")).toEqual(["a", "c"]);
   });
 });

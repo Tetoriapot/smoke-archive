@@ -1,34 +1,17 @@
 import { useId, useLayoutEffect, useRef } from "react";
 import type { ReactNode } from "react";
-import {
-  ArrowUpRight,
-  Bookmark,
-  Check,
-  GitCompareArrows,
-  SearchX,
-  X,
-} from "lucide-react";
+import { ArrowUpRight, SearchX, X } from "lucide-react";
 import type { Item } from "../types";
 import { categories, kindLabels, statusLabels } from "../constants";
 import { ItemArtwork } from "./Artwork";
-export type ItemActions = {
-  favorites: string[];
-  compared: string[];
-  onFavorite: (id: string) => void;
-  onCompare: (id: string) => void;
-};
 export function ItemCard({
   item,
-  actions,
   index = 0,
 }: {
   item: Item;
-  actions: ItemActions;
   index?: number;
 }) {
   const category = categories.find((c) => c.id === item.category)!;
-  const saved = actions.favorites.includes(item.id),
-    compared = actions.compared.includes(item.id);
   return (
     <article className="item-card">
       <a
@@ -70,22 +53,6 @@ export function ItemCard({
               ? `${item.introducedYear}年〜`
               : "登場年 未確認"}
           </span>
-          <button
-            className={`icon-button ${saved ? "selected" : ""}`}
-            aria-label={`${item.name}をお気に入り${saved ? "から解除" : "に登録"}`}
-            aria-pressed={saved}
-            onClick={() => actions.onFavorite(item.id)}
-          >
-            <Bookmark size={17} fill={saved ? "currentColor" : "none"} />
-          </button>
-          <button
-            className={`compare-button ${compared ? "selected" : ""}`}
-            aria-pressed={compared}
-            onClick={() => actions.onCompare(item.id)}
-          >
-            {compared ? <Check size={15} /> : <GitCompareArrows size={15} />}
-            比較
-          </button>
         </div>
       </div>
     </article>
