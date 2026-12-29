@@ -61,7 +61,7 @@ export const armsCategories: CategoryInfo[] = [
   { id: "handgun", label: "拳銃", short: "拳銃", en: "HANDGUNS", number: "01" },
   { id: "rifle", label: "小銃・ライフル", short: "小銃", en: "RIFLES", number: "02" },
   { id: "antique", label: "古式銃", short: "古式銃", en: "ANTIQUE GUNS", number: "03" },
-  { id: "japanese", label: "日本の護身具・捕具", short: "十手・鉄扇", en: "JITTE & TESSEN", number: "04" },
+  { id: "japanese", label: "日本の護身具・捕具", short: "護身具・捕具", en: "JAPANESE DEFENSE & POLICING", number: "04" },
   { id: "shield", label: "盾", short: "盾", en: "SHIELDS", number: "05" },
   { id: "armor", label: "着用する防具", short: "防具", en: "BODY ARMOR", number: "06" },
   { id: "alarm", label: "警笛・防犯ブザー", short: "警笛・ブザー", en: "ALARMS", number: "07" },

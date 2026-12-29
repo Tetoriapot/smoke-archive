@@ -1,10 +1,10 @@
 # サムネイルの作成記録
 
-2026年12月29日に、Codex内蔵の画像生成ツール（imagegen）で図版15枚を作成しました。各図版を8点に分け、余白を調整して720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
+2026年12月29日に、Codex内蔵の画像生成ツール（imagegen）で図版18枚を作成しました。各図版から切り出した144点と、別に描いた拳銃8点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
 
 ## 出所と利用範囲
 
-全120点は文章から生成した創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
+全152点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
 
 生成物の権利については、[OpenAIの利用規約](https://openai.com/policies/terms-of-use/)の「Ownership of content」と[サービス契約](https://openai.com/policies/services-agreement/)の第4条を確認しました。OpenAIとの関係では、適用法が認める範囲で利用者または契約者が出力を所有します。この記録は各メーカーからの商標の使用許諾を示すものではありません。
 
@@ -166,9 +166,9 @@ Row 4 left: Extra tall burgundy packet with a single subtle gold raised medallio
 Row 4 right: A red and white Spanish soft pack with red and navy geometric top band, wide red field near bottom and bold navy serif “FORTUNA” in the white center.
 ```
 
-## 図版10・11の共通部分
+## 図版10・11・16〜18の共通部分
 
-銃・護身具の16点にも、上記の「出所と利用範囲」を適用します。図版10・11には次の共通部分に各図版の本文を続けたプロンプトを使いました。
+銃・護身具の48点にも、上記の「出所と利用範囲」を適用します。図版10・11・16〜18には次の共通部分に各図版の本文を続けたプロンプトを使いました。
 
 ```text
 Use case: scientific-educational
@@ -272,4 +272,58 @@ Row 3 left: A full bent Oom Paul Hungarian. Tall deep cylindrical dark chestnut 
 Row 3 right: Traditional gourd Calabash pipe. Large creamy white porcelain-like meerschaum insert with domed mushroom rim overhangs the top of a broad rich yellow ochre hollow gourd tapering to a small neck curled sharply UP to right like a horn. Short curved black mouthpiece with silver ferrule.
 Row 4 left: An antique white clay Cutty pipe, ONE PIECE of ivory white fired clay (no black). Small delicate egg-shaped bowl leaning prominently forward towards LEFT, a clearly visible little protruding downward clay peg or spur UNDER bowl, long thin straight off-white clay stem to right.
 Row 4 right: A traditional Cavalier pipe. Reddish smooth upright wood bowl visibly branches upward from a diagonal cylindrical shank like the letter Y. The thick wooden shank slopes STEEPLY from bottom left to upper right and visibly continues PAST and BELOW heel of bowl to terminate in a conspicuous removable round silver drain cap at BOTTOM LEFT. Bent black stem on upper right.
+```
+
+## 拳銃のイラスト8点
+
+`mauser-c96`、`walther-ppk`、`browning-hi-power`、`webley-mk-vi`、`nambu-type-14`、`glock-17`、`colt-python`、`beretta-m9`
+
+握りの輪郭や金属の色、木目を資料ごとに描き分けた独自のSVGイラストです。図版16の余白から作った紙地と重ねてWebPに変換しました。
+
+## 図版16
+
+`lee-enfield-smle`、`springfield-m1903`、`m16a1`、`ak-47`、`arisaka-type-38`、`baker-rifle`、`brown-bess`、`pennsylvania-longrifle`
+
+```text
+Eight inactive historical museum long guns, broad side profiles, barrels to LEFT. Full length each: absolutely no cropped tips or stocks. Place each diagonally rising 18 degrees from lower left to upper right within its cell, filling roughly 83% of cell width. Leave room around all sides. No slings, bayonets, ammunition, accessories or labels. Exact order:
+Row 1 left: British Lee-Enfield SMLE Mk III* rifle, chestnut full-length wooden stock, short box magazine, blunt dark metal nose cap and brass butt.
+Row 1 right: American Springfield M1903 rifle, dark walnut fore-end ending well before its slim protruding dark steel barrel.
+Row 2 left: 1960s American M16A1 rifle, iconic triangular handguard and integral carry handle, short straight box magazine, fixed solid black synthetic stock and charcoal grey metal.
+Row 2 right: Soviet AK-47 rifle, distinctive long curved dark magazine and honey brown wooden handguards, reddish solid wood stock.
+Row 3 left: Japanese Arisaka Type 38 long rifle with golden brown slender straight wooden stock and dark barrel, finger groove and no protruding magazine.
+Row 3 right: British Baker flintlock rifle with short thick walnut stock with rectangular brass patch box in butt and brass fittings.
+Row 4 left: 18th century British Long Land Pattern Brown Bess flintlock musket, very long full mahogany brown wood stock, bright steel barrel end, swan neck lock and brass furniture.
+Row 4 right: ornate 18th-century Pennsylvanian flintlock longrifle: striped tiger-maple wood, curved drop butt with long decorative brass inlay patch box and a very slender exceptionally long octagonal barrel.
+```
+
+## 図版17
+
+`pavise`、`persian-sipar`、`zulu-shield`、`asmat-shield`、`menpo`、`suji-kabuto`、`sallet`、`gauntlet`
+
+```text
+Historical objects from museum collections, one per cell. Top four are front views of shields. Bottom four are individual pieces of armor displayed empty, no people or stands. Each whole artifact must have blank breathing space around it and be exactly centered.
+Row 1 left: Late medieval Bohemian wooden pavise shield, tall rectangular with rounded upper edges and vertical ridge, aged leather and painted gesso, faded ochre heraldic lion on russet red ground with small corner quatrefoils.
+Row 1 right: round Persian sipar shield, dark steel, four small central brass bosses, fine gold floral decoration, eight oval ornamental cartouches around rim, no text.
+Row 2 left: tall oval slightly pointed Zulu cowhide shield, ivory with brown-black patches, two central rows of leather lacing along the wooden spine and a small dark tuft on the tip.
+Row 2 right: wooden Asmat tall narrow shield of West Papua, carved swirling symmetrical geometric motifs in red ochre, charcoal and chalk white, small plant fiber tassels along the edges.
+Row 3 left: Japanese iron menpo half-mask only, dark russet lacquered cheek, chin and nose guard with sculpted grimacing mouth, empty eye area above, small moustache, three-quarter angle.
+Row 3 right: Edo era Japanese suji kabuto helmet, bowl of many tight radiating russet ridges, small visor, blue laced tiered neck guard, no horns, no mask.
+Row 4 left: German steel sallet around 1500 in profile, swept back neck tail, narrow eye slit, visor perforations in an X, smooth brushed silver.
+Row 4 right: late fourteenth century German hourglass steel gauntlet, single right glove with flared bell cuff, articulated knuckle ridges and steel fingers, evocative of medieval Tannenberg castle, aged grey iron finish, viewed from the back of the hand, fingers pointing left.
+```
+
+## 図版18
+
+`sasumata`、`sodegarami`、`tsukubo`、`reinforcing-breastplate`、`sonic-gs120`、`asmix-ge073p`、`debika-703546`、`debika-103105`
+
+```text
+Collection of Japanese historical police equipment, antique armor and small contemporary public safety accessories. Eight complete miniatures, each object isolated on its own, with generous blank space on all sides. The three long wooden poles each run diagonally from bottom left to top right within their own cell and are shown in their entirety. No written symbols, no people.
+Row 1 left: an Edo period sasumata. Long brown wooden pole ending in a large single plain U-shaped aged dark iron fork.
+Row 1 right: an Edo period sodegarami. Long brown wooden pole with a cluster of small opposed black iron hooks near the tip, a museum artifact.
+Row 2 left: an Edo period tsukubo. Long natural wood staff capped by a narrow, clearly T-shaped crossbar in dark iron with a comb-like edge.
+Row 2 right: a single Italian heavy cavalry steel reinforcing breastplate from the 1620s, rounded and tapered at waist, elegant subtle silver line inlay, displayed empty with no other armor, three-quarter angle.
+Row 3 left: modern Japanese keychain personal alarm in pastel violet ABS, round domed plastic body with a big lilac pull ring below and a small silver clip on top.
+Row 3 right: modern Japanese pink heart-shaped glossy faceted personal alarm charm, a short silver ball chain, no decoration or writing.
+Row 4 left: Japanese compact cobalt blue sports personal alarm, vertical rounded rectangular case with navy vents, short metal hook on top, dark looped pull strap below.
+Row 4 right: a modern white slim emergency whistle, long flat rectangular with a little rectangular air vent near the tip, attached by a short cord to a round black retractable reel and a black clip. Slightly diagonal, single connected accessory.
 ```

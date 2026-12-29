@@ -14,8 +14,11 @@ describe("catalog search and history", () => {
       filterItems(armsCatalog.items, { ...initialFilters, query, tags }).map((i) => i.id);
     expect(search("るがー Ｐ０８")).toEqual(["luger-p08"]);
     expect(search("じって", ["江戸", "捕物"])).toEqual(["jitte"]);
-    expect(search("防犯 ぶざー")).toEqual(["raymay-ebb141"]);
-    expect(search("護身具")).toHaveLength(8);
+    expect(search("防犯 ぶざー")).toEqual([
+      "raymay-ebb141", "sonic-gs120", "asmix-ge073p",
+    ]);
+    expect(search("防犯 ぶざー ＥＢＢ１４１")).toEqual(["raymay-ebb141"]);
+    expect(search("護身具")).toHaveLength(24);
     expect(search("セブンスター")).toEqual([]);
   });
   it("distinguishes a service date from a museum specimen date", () => {
