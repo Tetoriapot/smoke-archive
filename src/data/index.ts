@@ -2,6 +2,7 @@ import tobacco from "./tobacco.json";
 import extraTobacco from "./tobacco-extra.json";
 import pipes from "./pipes.json";
 import devices from "./devices.json";
+import cigarettes from "./cigarettes.json";
 import gestureData from "./gestures.json";
 import gestureSourceData from "./gesture-sources.json";
 import type { Item, Gesture, Source } from "../types";
@@ -11,6 +12,7 @@ export const items = [
   ...extraTobacco,
   ...pipes,
   ...devices,
+  ...cigarettes,
 ] as Item[];
 export const gestures = gestureData as Gesture[];
 export const healthSource: Source = {

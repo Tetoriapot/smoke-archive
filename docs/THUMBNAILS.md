@@ -1,10 +1,10 @@
 # サムネイルの作成記録
 
-2026年12月29日に、Codex内蔵の画像生成ツール（imagegen）で図版6枚を作成しました。各図版を8点に分け、余白を調整して720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
+2026年12月29日に、Codex内蔵の画像生成ツール（imagegen）で図版9枚を作成しました。各図版を8点に分け、余白を調整して720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
 
 ## 出所と利用範囲
 
-全48点は文章から生成した創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
+全72点は文章から生成した創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
 
 生成物の権利については、[OpenAIの利用規約](https://openai.com/policies/terms-of-use/)の「Ownership of content」と[サービス契約](https://openai.com/policies/services-agreement/)の第4条を確認しました。OpenAIとの関係では、適用法が認める範囲で利用者または契約者が出力を所有します。この記録は各メーカーからの商標の使用許諾を示すものではありません。
 
@@ -116,4 +116,52 @@ Row 3 left: ONLY a small stainless steel cylindrical atomizer tank with open hon
 Row 3 right: One buttonless smooth compact pebble-like silver-grey heated tobacco device, rounded rectangular body with a glossy graphite curved front panel, tiny slit LED, dark oval opening on flat top, thickness visible. No protruding tip.
 Row 4 left: A two-part teal blue heated tobacco device: A closed metallic teal tall rounded rectangular charging case standing upright AND a separate very slender matching straight cylindrical teal pen-like holder with subtle touch display leaning against it.
 Row 4 right: One slim tall dark olive brushed metal oblong rectangular heat device, rounded edges, circular black button with subtle indicator ring near top front, oval top opening, black lower section. No mouthpiece.
+```
+
+## 図版7
+
+`hi-lite`、`wakaba`、`echo`、`golden-bat`、`uruma`、`cabin`、`caster`、`pianissimo-aria`
+
+```text
+Draw individual small Japanese cigarette packets from different eras upright viewed at slight three-quarter angle from a little above, showing front, narrow side and top flap, folded paper seams. Each box looks distinct. Vary angle left and right slightly. For each carton, place one or two unlit intact paper cigarettes lying diagonally on ground close to base, not obscuring design. Only the quoted words in simple legible period typesetting on the package, no invented letters, no slogans. Follow EXACT row order left then right.
+Row 1 left: Light bright azure blue and white box. Large blue field with white lowercase italic “hi-lite”, a thin gold rule and tiny red and gold emblem.
+Row 1 right: Pale lime-green soft paper pack, a white angled panel and a dark green abstract pair of seedling leaves. Black lowercase “wakaba”.
+Row 2 left: Vivid orange soft packet with fine darker thin vertical stripes and a horizontal brown ribbon band, white lowercase word “echo”.
+Row 2 right: Faded dark green vintage soft paper pack, ornamental antique gold border, a large illustrated golden bat with outstretched wings, small serif “GOLDEN BAT”. Two unfiltered white paper cigarettes.
+Row 3 left: Soft pack in ivory and crimson, thin dark blue pinstripes, with two dark blue seahorse motifs and red Japanese hiragana “うるま”.
+Row 3 right: Classic rich wine-red box with broad burgundy horizontal band under gold line and thin white edges, white tall condensed “CABIN”.
+Row 4 left: Light ivory box with a cobalt outlined deep blue heraldic crest in the upper center and thin muted red line. Elegant large navy “CASTER”.
+Row 4 right: Tall slim white carton, pale turquoise translucent panes in a geometric pattern, slender blue serif word “Pianissimo”. One thin white paper cigarette.
+```
+
+## 図版8
+
+`shikishima-1904`、`yamato-1904`、`asahi-1904`、`yamazakura-1904`、`star-1904`、`cherry-1904`、`lily-1904`、`camellia-1904`
+
+```text
+Eight distinct cigarette packets from early 1900s Japan. Individual softly creased paper packages lying flat, seen at three-quarter angle from slightly above with letterpress printing on the face, horizontal landscape format in most cases, restrained Meiji 1904 era Japanese woodblock printed patterns. In each cell there are two slender white unlit cigarettes with paper ends lying very close to the base, no modern filter tips. Avoid modern branding, no Western flip top boxes. No lettering except the titles quoted in each instruction. All motifs are original historical interpretations. Follow exact order left then right.
+Row 1 left: Cream paper horizontal pack with a deep purple ornate guilloche border and a small Japanese mountain with the sun, brush ink kanji “敷島”.
+Row 1 right: Rectangular ivory horizontal packet with dark vermilion and gold fine waves around the edges, a wooden sailing ship, and bold “大和”.
+Row 2 left: Pale rectangular packet decorated with a large circular red sun rising above navy blue stylized waves and black ink “朝日”.
+Row 2 right: Horizontal flat pale pink pack with a single branch of Japanese mountain cherry blossoms in deep rose and olive, small Japanese “山桜”.
+Row 3 left: Antique navy blue and cream paper pack with a large gold five pointed star within a round medallion, fine engraving and “STAR”.
+Row 3 right: Cream horizontal cigarette packet with a maroon border, botanical illustration of a pair of cherries with green leaves and large red serif “CHERRY”.
+Row 4 left: Slim olive green antique paper packet with elaborate engraved white lilies, thin mustard gold rule at border, old style serif “LILY”.
+Row 4 right: Landscape format warm ivory flat paper packet with muted teal fine geometric border, two red camellia blossoms with waxy deep green leaves, no text.
+```
+
+## 図版9
+
+`natural-american-spirit`、`kent`、`kool`、`newport`、`virginia-slims`、`old-gold`、`davidoff-premium-line`、`fortuna`
+
+```text
+Draw individual small historical cigarette cartons upright viewed at slight three-quarter angle from a little above, showing front, narrow side and top flap, folded paper seams. Each box looks distinct. Vary angle left and right slightly. For each carton, place one or two unlit paper cigarettes lying diagonally on ground close to base, not obscuring design. Only the quoted words in simple legible period typesetting on the package, no invented letters, no slogans. Follow EXACT row order left then right.
+Row 1 left: Muted turquoise packet, small rust red circle with an abstract feather detail, black serif “NATURAL AMERICAN SPIRIT”.
+Row 1 right: Ivory and silver white box, tiny blue and gold crown ornament over wide blue serif “KENT”, thin blue baseline.
+Row 2 left: Dark green top panel with large white “KOOL”, pale cream lower half with a small gold horizontal line and green forest pattern.
+Row 2 right: Ridged seafoam green box with broad white top and black serif “Newport” and thin gold line.
+Row 3 left: Tall extra slim ivory carton with decorative narrow vertical bands in wine red, gold and olive, dark brown narrow serif “VIRGINIA SLIMS” one single thin unlit white cigarette.
+Row 3 right: Golden yellow 1930s soft pack with red and black circular art deco ornamental border and black lettering “Old Gold”. Two unfiltered white paper cigarettes.
+Row 4 left: Extra tall burgundy packet with a single subtle gold raised medallion and gold cursive “Davidoff”, straight long white paper cigarettes.
+Row 4 right: A red and white Spanish soft pack with red and navy geometric top band, wide red field near bottom and bold navy serif “FORTUNA” in the white center.
 ```
