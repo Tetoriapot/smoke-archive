@@ -841,6 +841,8 @@ main {
 }
 .card-title h3 {
   font-family: var(--serif);
+  word-break: auto-phrase;
+  text-wrap: balance;
   font-size: 17px;
   line-height: 1.6;
   color: var(--theme-text, #e2dfd4);
@@ -1012,6 +1014,8 @@ main {
 }
 .detail-intro h1 {
   font-family: var(--serif);
+  word-break: auto-phrase;
+  text-wrap: balance;
   font-size: 32px;
   letter-spacing: 2px;
   line-height: 1.6;

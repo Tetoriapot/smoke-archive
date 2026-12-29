@@ -1,16 +1,16 @@
 # サムネイルの作成記録
 
-2026年12月29日に、Codex内蔵の画像生成ツール（imagegen）で図版18枚を作成しました。各図版から切り出した144点と、別に描いた拳銃8点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
+2026年12月29日に、Codex内蔵の画像生成ツール（imagegen）で図版20枚を作成しました。各図版から切り出した160点と、別に描いた拳銃8点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
 
 ## 出所と利用範囲
 
-全152点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
+全168点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
 
 生成物の権利については、[OpenAIの利用規約](https://openai.com/policies/terms-of-use/)の「Ownership of content」と[サービス契約](https://openai.com/policies/services-agreement/)の第4条を確認しました。OpenAIとの関係では、適用法が認める範囲で利用者または契約者が出力を所有します。この記録は各メーカーからの商標の使用許諾を示すものではありません。
 
 アプリでは同梱の画像を読み込みます。実行時に画像生成サービスへの通信は発生しません。資料JSONや設定帳の保存形式は変わりません。
 
-## 図版1〜9・12〜15の生成プロンプトの共通部分
+## 図版1〜9・12〜15・19・20の生成プロンプトの共通部分
 
 各図版のプロンプトは、共通部分の後に図版ごとの本文を続けたものです。資料IDは図版の左上から、各行の左、右の順に並べています。
 
@@ -326,4 +326,38 @@ Row 3 left: modern Japanese keychain personal alarm in pastel violet ABS, round 
 Row 3 right: modern Japanese pink heart-shaped glossy faceted personal alarm charm, a short silver ball chain, no decoration or writing.
 Row 4 left: Japanese compact cobalt blue sports personal alarm, vertical rounded rectangular case with navy vents, short metal hook on top, dark looped pull strap below.
 Row 4 right: a modern white slim emergency whistle, long flat rectangular with a little rectangular air vent near the tip, attached by a short cord to a round black retractable reel and a black clip. Slightly diagonal, single connected accessory.
+```
+
+## 図版19
+
+`mya-qt-263`、`shishabucks-cloud-micro`、`mya-royal-blue-4020`、`wookah-xxl`、`huqqa-bidri-roses`、`qalian-kirman`、`huqqa-cobalt-poppies`、`huqqa-silver-beads`
+
+```text
+An adult ethnographic museum reference sheet of eight DIFFERENT water pipe exhibits. Absolutely no text, labels, people, flames, contents, charcoal or smoke. Carefully keep each artifact within its assigned cell, leaving negative space all around, full object. First and second rows show four complete standing shisha pipes with elegant single hose coiled loosely close around foot to the right, shown fully. Last two rows show ONLY historic antique water vessels (bases), each isolated alone with NO pipes, NO stems and NO hoses attached. Differ sharply in material and silhouette. Use the full height available for each exhibit, clear space between rows.
+Row 1 left: Short compact vintage-style hookah, a very squat chunky amber fluted pressed-glass globular reservoir with a flat bottom, black gasket, short turned silver chromed brass column and circular tray with a tiny unlit clay head. Single slender curled dark brown leather hose.
+Row 1 right: Very modern portable square hookah. A transparent clear acrylic CUBE tank with rounded corners, short internal down tube visible inside, dark metallic teal anodized aluminum flat square lid and just a very short central metal bowl mount on top. No column. One black hose and slim metal mouthpiece resting beside cube.
+Row 2 left: Tall ornamental slender blue Bohemian cut glass shisha with a blue and crystal flared footed water bottle, multiple delicately cut matching blue glass segments along slender vertical stem and matching blue tray, white geometric flower facets, single matching blue hose curled on ground.
+Row 2 right: An extra large monumental wooden modern standing hookah with a very thick elongated turned walnut column in a smooth tapered spindle shape on a substantial clear cut-glass broad vase, steel collar, wide flat metal disc tray and very small top. A long dark hose forming two neat loops to the side with a very long wooden mouthpiece.
+Row 3 left: ONLY a historic 1650s Indian Bidri vessel. Squat bulbous ball-shaped body and short flared neck with ridge. Matte charcoal-black metal, opulent silver-inlaid flowering rose bushes with brass centers on the round belly. Delicate small silver flowers on neck and thin gold bands. No hose, no stem.
+Row 3 right: ONLY a 17th-century Iranian stonepaste water pipe vase, rounded pearlike ceramic body and short narrow neck. Intricate white serrated curved saz leaves and lotus leaves carved into a turquoise blue glaze, aged copper protective bands on neck and base. No hose, no stem.
+Row 4 left: ONLY a translucent deep cobalt blue glass Mughal water vessel, spherical blown-glass body and short, flared neck. A gilded poppy plant with serrated leaves and three large round gold blooms on front, bands of tiny gold blossoms around shoulder, foot and wide rim. No hose, no stem.
+Row 4 right: ONLY a bell-shaped Indian transparent glass hookah reservoir. A very wide flat bottom, tapering bell body, slender straight neck with a projecting glass collar and flared lip. Dense glittering silver bead appliques in tiny textile-like lattice patterns with scarlet and emerald colored glass dots on the bell and neck, leave a clear space at lower neck. No hose, no stem.
+```
+
+## 図版20
+
+フレーバーの図には、メーカーの香味説明をもとにした独自のラベルを描きました。市販品の包装や原材料を確認するための図ではありません。
+
+`al-fakher-blueberry-mint`、`al-fakher-lemon-mint`、`al-fakher-grape`、`al-fakher-vanilla`、`fumari-mandarin-zest`、`fumari-white-peach`、`fumari-spiced-chai`、`fumari-mint-chocolate-chill`
+
+```text
+Eight anonymous closed containers from an adult museum's shisha flavor reference file. Purpose is documentary identification by motif, not consumer marketing. Each label carries a DIFFERENT original finely engraved botanical or ingredient motif indicating the aromatic notes, printed directly ON the package front with fine border rules. No added objects whatsoever, no food beside or outside the container. Absolutely NO lettering, no logos, no mascots, no advertising or promotional symbols. Shaded, realistic archival illustrations. Rows one and two contain squat cylindrical black tins with matte dark labels and well-defined lid edges; rows three and four contain rectangular standing zip pouches in graphite with a restrained colored label. All eight objects centered and upright, slight natural three-quarter top view; realistic subtle reflections. Keep all complete with clear horizontal gaps between rows.
+Row 1 left: One wide short cylindrical matte black tin, black lid, dark indigo border. Botanical vignette of small dusky blue blueberries with star-shaped calyx details and two large crinkled green mint leaves, on front of tin.
+Row 1 right: One squat matte black round jar with a dark screw lid and ochre-yellow border lines. Front vignette is an unmistakable bright ochre-yellow whole lemon, half a lemon in cross section and a sprig of green mint.
+Row 2 left: A single short round matte black canister with shallow ridges on the lid, olive border. Detailed bunch of pale GREEN grapes with one large serrated grapevine leaf and a curling tendril printed on front.
+Row 2 right: One black round lidded tobacco tin with a fine cream-gold border on its label. A cream white vanilla orchid flower above three elongated dark brown slender vanilla pods, on front of tin.
+Row 3 left: Rectangular standing flexible dark charcoal resealable pouch with crimped zip top, subtle foil crinkles and an ochre botanical label panel bearing an engraved mandarin orange with a long curl of spiral orange peel.
+Row 3 right: Rectangular standing charcoal foil pouch with zip seal, side gussets. Muted dusty rose and ivory front panel printed with a single pale pink white peach next to a cut half showing pale white flesh and brown pit.
+Row 4 left: Standing charcoal zip pouch, a slightly creased foil packet. Cinnamon-brown panel with a printed still-life vignette of cinnamon bark scrolls, star anise, green cardamom pods and nutmeg. No fruit.
+Row 4 right: Standing charcoal zip pouch with teal front panel, detailed printed illustration ON label of three segmented dark chocolate squares and fresh pointed veined mint leaves.
 ```

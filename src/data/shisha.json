@@ -1,0 +1,2468 @@
+[
+  {
+    "id": "mya-qt-263",
+    "name": "マイヤ QT 263-100",
+    "originalName": "MYA QT 263-100",
+    "category": "shisha",
+    "subcategory": "小型の水たばこ器具",
+    "kind": "product",
+    "brand": "MYA",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "MYA SarayのQTシリーズ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mya-qt-263"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "appearance": {
+        "text": "全高12インチ。色ガラスの水入れに黒いパッキンが付き、支柱はクロム仕上げの真鍮製。付属品にはアルミ製のかごと革のホースがある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mya-qt-263"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "メーカーは、小型のQTシリーズを「Cage Hookah」の通称で紹介している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "mya-qt-263"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "巡業先で舞台道具を点検する小道具係。小型のシーシャをかごごと運ぶ。",
+      "rationale": "かごの隙間から色ガラスが見えるので、荷造りの場面でも中身が分かる。",
+      "counterpoint": "旅人なら、かごに前の旅の荷札を何枚も残しておく。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "かごの持ち手に荷札を結ぶ"
+      ],
+      "props": [
+        "金属のかご",
+        "荷札",
+        "道具台帳"
+      ]
+    },
+    "tags": [
+      "本体",
+      "小型",
+      "ガラス",
+      "器具",
+      "ケージ",
+      "真鍮",
+      "MYA",
+      "ミヤ",
+      "シーシャ",
+      "水たばこ",
+      "Hookah",
+      "職人",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#C38A40",
+      "#4E3629",
+      "#C3BEB1"
+    ],
+    "relatedIds": [
+      "shishabucks-cloud-micro",
+      "mya-royal-blue-4020",
+      "wookah-mini-smooth-oak"
+    ],
+    "sources": [
+      {
+        "id": "mya-qt-263",
+        "title": "QT 263-100 Hookah",
+        "publisher": "MYA Hookah",
+        "url": "https://myahookah.com/products/qt-263-100-classic-hookahs",
+        "checkedAt": "2026-12-29",
+        "scope": "QT 263-100の寸法、ガラス製の水入れ、真鍮製の支柱、ケージ。"
+      }
+    ]
+  },
+  {
+    "id": "shishabucks-cloud-micro",
+    "name": "シーシャバックス クラウド・マイクロ",
+    "originalName": "Shishabucks Cloud|Micro",
+    "category": "shisha",
+    "subcategory": "卓上の水たばこ器具",
+    "kind": "product",
+    "brand": "Shishabucks",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ShishabucksのCloudシリーズ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "shishabucks-cloud-micro"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "appearance": {
+        "text": "全体の寸法は18×15×15cm、重さは2kg。角形の水入れはアクリル製で、本体にはアルマイト処理を施したアルミを使っている。ホースはシリコーン製。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "shishabucks-cloud-micro"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "展示ブースの配置を考えるデザイナー。卓上の器具を真上から図面に描く。",
+      "rationale": "四角い水入れと丸く巻いたホースを描き分ければ、平面図でも器具の向きが分かる。",
+      "counterpoint": "曲線を好む彫刻家なら、丸い作品の間に角形の器具を一つだけ置く。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "方眼紙に四角い輪郭を写す"
+      ],
+      "props": [
+        "方眼紙",
+        "縮尺定規",
+        "アルミの見本片"
+      ]
+    },
+    "tags": [
+      "本体",
+      "小型",
+      "アクリル",
+      "器具",
+      "アルミ",
+      "角形",
+      "クラウドマイクロ",
+      "シーシャ",
+      "水たばこ",
+      "Hookah",
+      "芸術家",
+      "几帳面",
+      "現代",
+      "洗練"
+    ],
+    "palette": [
+      "#285C66",
+      "#A8B7B7",
+      "#252826"
+    ],
+    "relatedIds": [
+      "mya-qt-263",
+      "wookah-mini-smooth-oak",
+      "wookah-xxl"
+    ],
+    "sources": [
+      {
+        "id": "shishabucks-cloud-micro",
+        "title": "Cloud|Micro Hookah",
+        "publisher": "Shishabucks",
+        "url": "https://www.shishabucks.com/world/hookahs/cloudmicro-hookah/",
+        "checkedAt": "2026-12-29",
+        "scope": "立方体に近い本体の寸法と重量、水入れと金属部の素材。"
+      }
+    ]
+  },
+  {
+    "id": "mya-royal-blue-4020",
+    "name": "マイヤ ロイヤルブルー 4020-23",
+    "originalName": "MYA Royal Blue 4020-23",
+    "category": "shisha",
+    "subcategory": "装飾ガラスの水たばこ器具",
+    "kind": "product",
+    "brand": "MYA",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "MYAのRoyalシリーズ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mya-royal-4020"
+        ]
+      },
+      "origin": {
+        "text": "メーカーによると、ガラスの産地はチェコ。器具全体の製作地は未確認。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "mya-royal-4020"
+        ]
+      },
+      "history": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "appearance": {
+        "text": "高さは27インチ。支柱、水入れ、受け皿に共通の意匠を施してある。色の異なるガラスを重ね、表面を削って内側の色を見せる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mya-royal-4020"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "ガラス工芸展の担当者。青いカット模様を手掛かりに、別々に届いた部品を照合する。",
+      "rationale": "水入れと受け皿の模様を同じ角度から見せると、二つが一組だと伝わる。",
+      "counterpoint": "探偵なら、模様の違う部品が一つだけ混ざった理由を調べる。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "受け皿と水入れの模様を見比べる"
+      ],
+      "props": [
+        "展示台",
+        "梱包票",
+        "白手袋"
+      ]
+    },
+    "tags": [
+      "本体",
+      "ガラス",
+      "カットガラス",
+      "器具",
+      "ボヘミアガラス",
+      "青",
+      "ミヤ",
+      "シーシャ",
+      "水たばこ",
+      "Hookah",
+      "会社員",
+      "几帳面",
+      "現代",
+      "伝統"
+    ],
+    "palette": [
+      "#234786",
+      "#B4C5DB",
+      "#E4DDCB"
+    ],
+    "relatedIds": [
+      "mya-qt-263",
+      "huqqa-cobalt-poppies",
+      "huqqa-silver-beads"
+    ],
+    "sources": [
+      {
+        "id": "mya-royal-4020",
+        "title": "Royal Blue 4020-23",
+        "publisher": "MYA Hookah",
+        "url": "https://myahookah.com/products/royal-blue-4020-23",
+        "checkedAt": "2026-12-29",
+        "scope": "チェコ産ガラスの加工法、全高、各部の装飾。"
+      }
+    ]
+  },
+  {
+    "id": "wookah-xxl",
+    "name": "ウーカ XXL",
+    "originalName": "WOOKAH XXL",
+    "category": "shisha",
+    "subcategory": "大型の水たばこ器具",
+    "kind": "product",
+    "brand": "WOOKAH",
+    "introducedYear": 2025,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "wookah-xxl"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "WOOKAHの大型モデル。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "wookah-xxl"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "2025年、フランクフルトの展示会「ShishaMesse」で発表された。登場年にはこの発表年を採用した。発売日は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "wookah-xxl"
+        ]
+      },
+      "appearance": {
+        "text": "全高約206.6cm、重さ約60kg。水入れの高さは81.5cm、ホースの長さは約5m。メーカーは木部の仕上げとしてNox、Walnut、Irokoの3種類を挙げている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "wookah-xxl"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "展示会場の搬入経路を調べる設営責任者。出入口の高さを測り直す。",
+      "rationale": "扉の横に全高約2mの器具を描くと、卓上型との大きさの違いを一目で示せる。",
+      "counterpoint": "写真家なら、接写した木目から始め、全景で初めて大きさを明かす。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "扉の高さを巻き尺で測る"
+      ],
+      "props": [
+        "会場図",
+        "巻き尺",
+        "搬入表"
+      ]
+    },
+    "tags": [
+      "本体",
+      "大型",
+      "木材",
+      "器具",
+      "クルミ",
+      "ウォールナット",
+      "シーシャ",
+      "水たばこ",
+      "Hookah",
+      "会社員",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#925332",
+      "#4D362D",
+      "#B3A699"
+    ],
+    "relatedIds": [
+      "wookah-mini-smooth-oak",
+      "shishabucks-cloud-micro",
+      "mya-royal-blue-4020"
+    ],
+    "sources": [
+      {
+        "id": "wookah-xxl",
+        "title": "WOOKAH XXL Collection",
+        "publisher": "WOOKAH",
+        "url": "https://xxl.wookah.com/",
+        "checkedAt": "2026-12-29",
+        "scope": "2025年の発表、木材の種類、各部の寸法と重量。"
+      }
+    ]
+  },
+  {
+    "id": "huqqa-bidri-roses",
+    "name": "バラの象嵌を施した水入れ",
+    "originalName": "Bidri Hookah Bowl with Roses",
+    "category": "shisha",
+    "subcategory": "金属製の水入れ",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "インド南西部、デカン地方のビーダル。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cma-2020-207"
+        ]
+      },
+      "history": {
+        "text": "クリーブランド美術館は、収蔵品2020.207の製作時期を1650年代頃としている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cma-2020-207"
+        ]
+      },
+      "appearance": {
+        "text": "高さ18.5cm、直径16.5cm。黒い亜鉛合金の丸い胴に、銀と真鍮をはめ込んでバラの花と枝を表している。首の部分には小ぶりな花が並ぶ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cma-2020-207"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "クリーブランド美術館は、バラの意匠がペルシアの詩人サアディーの『薔薇園』などを連想させた可能性に触れている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cma-2020-207"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "古い金工品の図録を作る研究者。バラの花弁と芯を別の色で記録する。",
+      "rationale": "銀と真鍮の使い分けを拡大図で見せると、遠くからは一色に見えた花の細部が分かる。",
+      "counterpoint": "舞台の衣装作家なら、花の輪郭だけを布に写して刺繍の下絵にする。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "花の中心にだけ色を付ける"
+      ],
+      "props": [
+        "拡大鏡",
+        "細筆",
+        "図録の校正刷り"
+      ]
+    },
+    "tags": [
+      "水入れ",
+      "金属",
+      "象嵌",
+      "歴史資料",
+      "器具",
+      "インド",
+      "ビードリー",
+      "バラ",
+      "銀",
+      "真鍮",
+      "17世紀",
+      "シーシャ",
+      "水たばこ",
+      "Hookah",
+      "研究者",
+      "几帳面",
+      "現代",
+      "伝統"
+    ],
+    "palette": [
+      "#39302C",
+      "#C4BBA8",
+      "#B69A56"
+    ],
+    "relatedIds": [
+      "huqqa-cobalt-poppies",
+      "huqqa-silver-beads",
+      "qalian-kirman"
+    ],
+    "sources": [
+      {
+        "id": "cma-2020-207",
+        "title": "Bidri Hookah Bowl with Roses",
+        "publisher": "Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/art/2020.207",
+        "checkedAt": "2026-12-29",
+        "scope": "収蔵番号2020.207。製作地と年代、亜鉛合金と象嵌の素材、バラの文様。"
+      }
+    ]
+  },
+  {
+    "id": "qalian-kirman",
+    "name": "青地に葉を彫った水入れ",
+    "originalName": "Water Pipe Base (Qalian, Kirman)",
+    "category": "shisha",
+    "subcategory": "陶製の水入れ",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "イランのケルマーン。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-1975-61-3"
+        ]
+      },
+      "history": {
+        "text": "メトロポリタン美術館の収蔵品1975.61.3は17世紀の作。突き出した部分を保護する銅の金具は後から取り付けられた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-1975-61-3"
+        ]
+      },
+      "appearance": {
+        "text": "高さ22.2cm、直径17.8cm。青いガラス質の層を彫って白い素地を見せ、その上に透明な釉薬を掛けている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-1975-61-3"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "メトロポリタン美術館は、縁に刻みのある葉にはオスマン朝の、ハスの葉には中国の意匠が見られると説明している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "met-1975-61-3"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "器の補修歴を調べる学芸員。青い器と後から付いた金具を別々に図示する。",
+      "rationale": "輪郭図で金具の範囲だけを塗り分けると、器が作られた時期と補強された時期を区別できる。",
+      "counterpoint": "挿絵画家なら、器と金具の両方を描いた旅の記録から補修の時期を推測する。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "中東"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "金具の位置を図面に書き込む"
+      ],
+      "props": [
+        "収蔵台帳",
+        "色鉛筆",
+        "トレーシングペーパー"
+      ]
+    },
+    "tags": [
+      "水入れ",
+      "陶器",
+      "葉文様",
+      "歴史資料",
+      "器具",
+      "イラン",
+      "青",
+      "ガリヤーン",
+      "銅",
+      "17世紀",
+      "シーシャ",
+      "水たばこ",
+      "Hookah",
+      "研究者",
+      "寡黙",
+      "現代",
+      "伝統"
+    ],
+    "palette": [
+      "#2B7885",
+      "#C9A068",
+      "#EDE4CC"
+    ],
+    "relatedIds": [
+      "huqqa-bidri-roses",
+      "huqqa-cobalt-poppies",
+      "huqqa-silver-beads"
+    ],
+    "sources": [
+      {
+        "id": "met-1975-61-3",
+        "title": "Water Pipe Base",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/452733",
+        "checkedAt": "2026-12-29",
+        "scope": "収蔵番号1975.61.3。製作地、年代、彫りの技法、葉の文様と後付けの金具。"
+      }
+    ]
+  },
+  {
+    "id": "huqqa-cobalt-poppies",
+    "name": "金彩のケシを描いた青ガラスの水入れ",
+    "originalName": "Hookah Base (Gold on Blue Glass)",
+    "category": "shisha",
+    "subcategory": "吹きガラスの水入れ",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "ムガル朝のインド。クリーブランド美術館は製作地の候補にラクナウを挙げている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cma-1961-44"
+        ]
+      },
+      "history": {
+        "text": "クリーブランド美術館の収蔵品1961.44は1750年頃の作。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cma-1961-44"
+        ]
+      },
+      "appearance": {
+        "text": "高さ19.8cm。コバルトブルーの丸い胴に、ケシの花を金で描いている。吹きガラスの胴と外側に開いた短い首は、別々に作ってから接合した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cma-1961-44"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "古い器の模様を写す画家。青い胴に描かれたケシの花を一輪ずつ数える。",
+      "rationale": "器の正面と背面を並べて描けば、丸い胴を一周する花の配置を見せられる。",
+      "counterpoint": "金工職人なら、絵柄の代わりに首と胴の継ぎ目を細かく記録する。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "質素"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "スケッチの裏に花の数を記す"
+      ],
+      "props": [
+        "写生帳",
+        "金色の絵の具",
+        "丸筆"
+      ]
+    },
+    "tags": [
+      "水入れ",
+      "ガラス",
+      "金彩",
+      "歴史資料",
+      "器具",
+      "インド",
+      "ムガル朝",
+      "花文様",
+      "ケシ",
+      "青",
+      "18世紀",
+      "シーシャ",
+      "水たばこ",
+      "Hookah",
+      "芸術家",
+      "内向的",
+      "現代",
+      "伝統"
+    ],
+    "palette": [
+      "#20418A",
+      "#C9973F",
+      "#E9D4A4"
+    ],
+    "relatedIds": [
+      "huqqa-bidri-roses",
+      "huqqa-silver-beads",
+      "mya-royal-blue-4020"
+    ],
+    "sources": [
+      {
+        "id": "cma-1961-44",
+        "title": "Hookah Base",
+        "publisher": "Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/art/1961.44",
+        "checkedAt": "2026-12-29",
+        "scope": "収蔵番号1961.44。製作地と年代、青い吹きガラスの構造、金彩のケシの花。"
+      }
+    ]
+  },
+  {
+    "id": "huqqa-silver-beads",
+    "name": "銀の粒で飾った釣鐘形の水入れ",
+    "originalName": "Huqqa Base with Silver Beads",
+    "category": "shisha",
+    "subcategory": "ガラスの水入れ",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "インド。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-2023-555"
+        ]
+      },
+      "history": {
+        "text": "メトロポリタン美術館は、収蔵品2023.555の製作時期を18〜19世紀としている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-2023-555"
+        ]
+      },
+      "appearance": {
+        "text": "高さ17cm、直径14cm。透明なガラスの胴は裾の広い釣鐘形で、首が細い。銀の装飾の間に、赤と緑の色ガラスが部分的に残る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-2023-555"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "メトロポリタン美術館は、このように装飾を施した水たばこ器具が、南アジアの宮廷で君主やその妻に使われたと説明している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "met-2023-555"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "装飾の欠けた箇所を記録する修復士。残った赤と緑のガラスに番号を振る。",
+      "rationale": "釣鐘形の輪郭に沿って格子を描き、色ガラスが残る部分だけを塗れば、保存状態を記録できる。",
+      "counterpoint": "織物作家なら、銀の粒の並びを布地の模様に置き換えて描く。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "器の写真に透明なシートを重ねる"
+      ],
+      "props": [
+        "拡大写真",
+        "透明シート",
+        "記録用紙"
+      ]
+    },
+    "tags": [
+      "水入れ",
+      "ガラス",
+      "銀",
+      "歴史資料",
+      "器具",
+      "インド",
+      "色ガラス",
+      "釣鐘形",
+      "18世紀",
+      "19世紀",
+      "シーシャ",
+      "水たばこ",
+      "Hookah",
+      "職人",
+      "几帳面",
+      "現代",
+      "伝統"
+    ],
+    "palette": [
+      "#C8C7B8",
+      "#8D3B32",
+      "#367458"
+    ],
+    "relatedIds": [
+      "huqqa-cobalt-poppies",
+      "huqqa-bidri-roses",
+      "qalian-kirman"
+    ],
+    "sources": [
+      {
+        "id": "met-2023-555",
+        "title": "Huqqa Base with Silver Beads",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/901236",
+        "checkedAt": "2026-12-29",
+        "scope": "収蔵番号2023.555。製作地と年代、釣鐘形の器、銀と色ガラスの装飾。"
+      }
+    ]
+  },
+  {
+    "id": "al-fakher-blueberry-mint",
+    "name": "アルファーヘル ブルーベリー・ウィズ・ミント",
+    "originalName": "Al Fakher Blueberry with Mint",
+    "category": "shisha",
+    "subcategory": "シーシャ用フレーバー",
+    "kind": "product",
+    "brand": "Al Fakher",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "Al Fakherの米国向け製品一覧に掲載。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "af-us-signature"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "appearance": {
+        "text": "米国向けの容器は黒地で、正面にブルーベリーの実と緑のミントの葉が描かれている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "af-us-signature"
+        ]
+      },
+      "aroma": {
+        "text": "メーカーはブルーベリーの風味にミントの清涼感を合わせたと説明している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "af-us-signature"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "ラベルの版下を保管する印刷職人。青い実と緑の葉を別々の色見本に照らす。",
+      "rationale": "黒い背景に青と緑の二色を置くと、印刷のずれを指先で示す場面を描きやすい。",
+      "counterpoint": "作家なら、絵柄を文章に書き留め、商品名だけを思い出せずにいる。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "色見本をラベルに重ねる"
+      ],
+      "props": [
+        "色見本",
+        "版下",
+        "ルーペ"
+      ]
+    },
+    "tags": [
+      "フレーバー",
+      "ベリー",
+      "ミント",
+      "果実",
+      "ブルーベリーミント",
+      "シーシャ",
+      "水たばこ",
+      "Hookah",
+      "職人",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#283454",
+      "#68814D",
+      "#20232A"
+    ],
+    "relatedIds": [
+      "al-fakher-lemon-mint",
+      "al-fakher-mint",
+      "fumari-mint-chocolate-chill"
+    ],
+    "sources": [
+      {
+        "id": "af-us-signature",
+        "title": "Classic Signature Flavors（米国向け製品一覧）",
+        "publisher": "Al Fakher",
+        "url": "https://www.alfakher.com/products-usa",
+        "checkedAt": "2026-12-29",
+        "scope": "米国向けの製品名、容器の絵柄とメーカーによる香味の説明。"
+      }
+    ]
+  },
+  {
+    "id": "al-fakher-lemon-mint",
+    "name": "アルファーヘル レモン・ウィズ・ミント",
+    "originalName": "Al Fakher Lemon with Mint",
+    "category": "shisha",
+    "subcategory": "シーシャ用フレーバー",
+    "kind": "product",
+    "brand": "Al Fakher",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "Al Fakherの米国向け製品一覧に掲載。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "af-us-signature"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "appearance": {
+        "text": "米国向けの黒い容器にはレモンとミントの葉が描かれている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "af-us-signature"
+        ]
+      },
+      "aroma": {
+        "text": "メーカーによると、レモンの柑橘香にミントの清涼感を重ねている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "af-us-signature"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "夜の撮影を担当するカメラマン。レモンの黄色を目印に小道具の位置を記録する。",
+      "rationale": "別の日に撮った映像でも、レモンとミントの絵の向きで容器が動いたことを示せる。",
+      "counterpoint": "小道具の管理者なら、絵柄が見えないよう裏返して整理番号だけを手前に向ける。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "写真と実物の向きをそろえる"
+      ],
+      "props": [
+        "記録写真",
+        "撮影台本",
+        "マスキングテープ"
+      ]
+    },
+    "tags": [
+      "フレーバー",
+      "柑橘",
+      "ミント",
+      "果実",
+      "レモンミント",
+      "シーシャ",
+      "水たばこ",
+      "Hookah",
+      "芸術家",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#E1B74A",
+      "#607847",
+      "#24262B"
+    ],
+    "relatedIds": [
+      "al-fakher-blueberry-mint",
+      "fumari-mandarin-zest",
+      "al-fakher-mint"
+    ],
+    "sources": [
+      {
+        "id": "af-us-signature",
+        "title": "Classic Signature Flavors（米国向け製品一覧）",
+        "publisher": "Al Fakher",
+        "url": "https://www.alfakher.com/products-usa",
+        "checkedAt": "2026-12-29",
+        "scope": "米国向けの製品名、容器の絵柄とメーカーによる香味の説明。"
+      }
+    ]
+  },
+  {
+    "id": "al-fakher-grape",
+    "name": "アルファーヘル グレープ",
+    "originalName": "Al Fakher Grape",
+    "category": "shisha",
+    "subcategory": "シーシャ用フレーバー",
+    "kind": "product",
+    "brand": "Al Fakher",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "Al Fakherの米国向け製品一覧に掲載。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "af-us-signature"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "appearance": {
+        "text": "米国向けの容器は黒地に緑色のブドウの房をあしらっている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "af-us-signature"
+        ]
+      },
+      "aroma": {
+        "text": "メーカーは、複数のブドウを合わせたような味と穏やかな香りを挙げている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "af-us-signature"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "紛失物の聞き取りをする探偵。証言に出た緑色の実が一粒か一房かを尋ねる。",
+      "rationale": "緑のブドウと青リンゴのラベルを並べると、目撃者が色しか覚えていなかったことを示せる。",
+      "counterpoint": "絵を描く旅人なら、果物の名前が分からなくても房の形を記憶している。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "二枚の資料写真を並べる"
+      ],
+      "props": [
+        "聞き取りメモ",
+        "資料写真",
+        "鉛筆"
+      ]
+    },
+    "tags": [
+      "フレーバー",
+      "ブドウ",
+      "果実",
+      "葡萄",
+      "シーシャ",
+      "水たばこ",
+      "Hookah",
+      "探偵",
+      "寡黙",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#90964F",
+      "#516135",
+      "#2D2922"
+    ],
+    "relatedIds": [
+      "al-fakher-two-apples",
+      "al-fakher-blueberry-mint",
+      "fumari-white-peach"
+    ],
+    "sources": [
+      {
+        "id": "af-us-signature",
+        "title": "Classic Signature Flavors（米国向け製品一覧）",
+        "publisher": "Al Fakher",
+        "url": "https://www.alfakher.com/products-usa",
+        "checkedAt": "2026-12-29",
+        "scope": "米国向けの製品名、容器の絵柄とメーカーによる香味の説明。"
+      }
+    ]
+  },
+  {
+    "id": "al-fakher-vanilla",
+    "name": "アルファーヘル バニラ",
+    "originalName": "Al Fakher Vanilla",
+    "category": "shisha",
+    "subcategory": "シーシャ用フレーバー",
+    "kind": "product",
+    "brand": "Al Fakher",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "Al Fakherの米国向け製品一覧に掲載。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "af-us-signature"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "appearance": {
+        "text": "米国向けの黒い容器には、バニラの花と細長いさやが描かれている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "af-us-signature"
+        ]
+      },
+      "aroma": {
+        "text": "メーカーは、クリームを思わせる香りが後に残ると説明している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "af-us-signature"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "植物の図柄を集める装丁家。花とさやを描いた容器を資料棚に置く。",
+      "rationale": "花とさやを別々に写し取る手元を描けば、表紙の図案を考えていることが伝わる。",
+      "counterpoint": "経理担当者なら、容器を裏返して備品番号を記す。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "花の輪郭を薄紙に写す"
+      ],
+      "props": [
+        "装丁見本",
+        "薄紙",
+        "ペン先"
+      ]
+    },
+    "tags": [
+      "フレーバー",
+      "バニラ",
+      "クリーム",
+      "ヴァニラ",
+      "シーシャ",
+      "水たばこ",
+      "Hookah",
+      "芸術家",
+      "内向的",
+      "現代",
+      "洗練"
+    ],
+    "palette": [
+      "#ECE0BA",
+      "#745036",
+      "#252222"
+    ],
+    "relatedIds": [
+      "fumari-spiced-chai",
+      "fumari-mint-chocolate-chill",
+      "al-fakher-grape"
+    ],
+    "sources": [
+      {
+        "id": "af-us-signature",
+        "title": "Classic Signature Flavors（米国向け製品一覧）",
+        "publisher": "Al Fakher",
+        "url": "https://www.alfakher.com/products-usa",
+        "checkedAt": "2026-12-29",
+        "scope": "米国向けの製品名、容器の絵柄とメーカーによる香味の説明。"
+      }
+    ]
+  },
+  {
+    "id": "fumari-mandarin-zest",
+    "name": "フマリ マンダリンゼスト",
+    "originalName": "Fumari Mandarin Zest",
+    "category": "shisha",
+    "subcategory": "シーシャ用フレーバー",
+    "kind": "product",
+    "brand": "Fumari",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "フマリの公式一覧に載っている同社製のフレーバー。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fumari-official-flavors"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "フマリの2022年1月の記事に「Mandarin Zest」の名がある。発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fumari-flavors-2022"
+        ]
+      },
+      "appearance": {
+        "text": "メーカーによると、袋（パウチ）の裏面にロット番号が印字されている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fumari-packaging-faq"
+        ]
+      },
+      "aroma": {
+        "text": "フマリはマンダリンオレンジの皮と果肉を思わせる風味と説明している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "fumari-flavors-2022"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "香りにまつわる随筆を書く作家。マンダリンの果肉と皮を別の項目に書き分ける。",
+      "rationale": "柑橘類の資料を並べた机で、同じ果実でも部位によって描写を変える様子を見せられる。",
+      "counterpoint": "写真家なら、果実の断面を並べた一枚の写真で違いを伝える。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "質素"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "メモを果肉と皮の二列に分ける"
+      ],
+      "props": [
+        "随筆の草稿",
+        "付箋",
+        "果物の図鑑"
+      ]
+    },
+    "tags": [
+      "フレーバー",
+      "柑橘",
+      "パウチ",
+      "果実",
+      "ミカン",
+      "マンダリンオレンジ",
+      "シーシャ",
+      "水たばこ",
+      "Hookah",
+      "作家",
+      "内向的",
+      "現代",
+      "実用",
+      "マンダリン・ゼスト"
+    ],
+    "palette": [
+      "#D67E2B",
+      "#6C6B31",
+      "#38302B"
+    ],
+    "relatedIds": [
+      "al-fakher-lemon-mint",
+      "fumari-white-peach",
+      "fumari-spiced-chai"
+    ],
+    "sources": [
+      {
+        "id": "fumari-official-flavors",
+        "title": "Official Fumari Hookah Flavors",
+        "publisher": "Fumari",
+        "url": "https://www.fumari.com/official-hookah-flavors/",
+        "checkedAt": "2026-12-29",
+        "scope": "フマリが製造するシーシャ用フレーバーの名称。"
+      },
+      {
+        "id": "fumari-packaging-faq",
+        "title": "Fumari FAQ",
+        "publisher": "Fumari",
+        "url": "https://www.fumari.com/faq/",
+        "checkedAt": "2026-12-29",
+        "scope": "パウチの裏にあるロットコードの記載。"
+      },
+      {
+        "id": "fumari-flavors-2022",
+        "title": "The Top 10 Fumari Hookah Flavors, Chosen By YOU!",
+        "publisher": "Fumari",
+        "url": "https://www.fumari.com/blog/top-10-fumari-flavors-chosen-by-you/",
+        "checkedAt": "2026-12-29",
+        "scope": "2022年1月4日の紹介記事に記載された製品名と香味の説明。"
+      }
+    ]
+  },
+  {
+    "id": "fumari-white-peach",
+    "name": "フマリ ホワイトピーチ",
+    "originalName": "Fumari White Peach (Hola Peaches)",
+    "category": "shisha",
+    "subcategory": "シーシャ用フレーバー",
+    "kind": "product",
+    "brand": "Fumari",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "フマリの公式一覧に載っている同社製のフレーバー。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fumari-official-flavors"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "2020年8月のフマリの記事では「White Peach」の名で登場する。公式製品ページには「Hola Peaches」と「White Peach」が併記されている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fumari-white-peach-2020",
+          "fumari-hola-peaches"
+        ]
+      },
+      "appearance": {
+        "text": "メーカーによると、袋（パウチ）の裏面にロット番号が印字されている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fumari-packaging-faq"
+        ]
+      },
+      "aroma": {
+        "text": "メーカーは、白桃の甘さに加えて、かすかに土を思わせる香りがあると説明している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "fumari-white-peach-2020"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "昔の取材ノートを読み返す編集者。白桃の資料に載った二つの英語名を照合する。",
+      "rationale": "ノートと製品一覧で表記が違う理由を調べ、同じ資料の重複を発見する場面に使える。",
+      "counterpoint": "旅の記録を絵で残す画家なら、名前より先に桃の断面を描き足す。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "二つの英語名を線で結ぶ"
+      ],
+      "props": [
+        "取材ノート",
+        "索引カード",
+        "赤ペン"
+      ]
+    },
+    "tags": [
+      "フレーバー",
+      "白桃",
+      "パウチ",
+      "果実",
+      "桃",
+      "シーシャ",
+      "水たばこ",
+      "Hookah",
+      "会社員",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#D9A59A",
+      "#F1DCB9",
+      "#58423A"
+    ],
+    "relatedIds": [
+      "fumari-mandarin-zest",
+      "al-fakher-grape",
+      "fumari-mint-chocolate-chill"
+    ],
+    "sources": [
+      {
+        "id": "fumari-official-flavors",
+        "title": "Official Fumari Hookah Flavors",
+        "publisher": "Fumari",
+        "url": "https://www.fumari.com/official-hookah-flavors/",
+        "checkedAt": "2026-12-29",
+        "scope": "フマリが製造するシーシャ用フレーバーの名称。"
+      },
+      {
+        "id": "fumari-packaging-faq",
+        "title": "Fumari FAQ",
+        "publisher": "Fumari",
+        "url": "https://www.fumari.com/faq/",
+        "checkedAt": "2026-12-29",
+        "scope": "パウチの裏にあるロットコードの記載。"
+      },
+      {
+        "id": "fumari-white-peach-2020",
+        "title": "Featured Flavor: White Peach",
+        "publisher": "Fumari",
+        "url": "https://www.fumari.com/blog/featured-flavor-white-peach/",
+        "checkedAt": "2026-12-29",
+        "scope": "2020年8月の紹介記事に掲載された商品名と白桃の香味。"
+      },
+      {
+        "id": "fumari-hola-peaches",
+        "title": "Hola Peaches (White Peach)",
+        "publisher": "Fumari",
+        "url": "https://www.fumari.com/white-peach/",
+        "checkedAt": "2026-12-29",
+        "scope": "Hola PeachesとWhite Peachが併記された公式の製品名。"
+      }
+    ]
+  },
+  {
+    "id": "fumari-spiced-chai",
+    "name": "フマリ スパイスドチャイ",
+    "originalName": "Fumari Spiced Chai",
+    "category": "shisha",
+    "subcategory": "シーシャ用フレーバー",
+    "kind": "product",
+    "brand": "Fumari",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "フマリの公式一覧に載っている同社製のフレーバー。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fumari-official-flavors"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "フマリの年表によると、同社がパウチを導入したのは2006年。スパイスドチャイの発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fumari-timeline"
+        ]
+      },
+      "appearance": {
+        "text": "メーカーによると、袋（パウチ）の裏面にロット番号が印字されている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fumari-packaging-faq"
+        ]
+      },
+      "aroma": {
+        "text": "メーカーが香味の特徴として挙げるのは、バニラ、ナツメグ、八角、シナモン、カルダモン。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "fumari-flavors-2022"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "香辛料の呼び名を調べる翻訳家。八角とスターアニスの表記を一つにそろえる。",
+      "rationale": "台本の余白に星形の実を描き添えると、別の言葉が同じものを指すと分かる。",
+      "counterpoint": "美術担当者なら、名前を訳す前に香辛料の形を紙の模型で再現する。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "台本の余白に八角を描く"
+      ],
+      "props": [
+        "対訳台本",
+        "香辛料の図鑑",
+        "単語カード"
+      ]
+    },
+    "tags": [
+      "フレーバー",
+      "香辛料",
+      "パウチ",
+      "チャイ",
+      "バニラ",
+      "シナモン",
+      "スパイスチャイ",
+      "シーシャ",
+      "水たばこ",
+      "Hookah",
+      "作家",
+      "几帳面",
+      "現代",
+      "伝統",
+      "スパイスド・チャイ"
+    ],
+    "palette": [
+      "#955134",
+      "#C2995E",
+      "#3C2A22"
+    ],
+    "relatedIds": [
+      "al-fakher-vanilla",
+      "fumari-mint-chocolate-chill",
+      "fumari-mandarin-zest"
+    ],
+    "sources": [
+      {
+        "id": "fumari-official-flavors",
+        "title": "Official Fumari Hookah Flavors",
+        "publisher": "Fumari",
+        "url": "https://www.fumari.com/official-hookah-flavors/",
+        "checkedAt": "2026-12-29",
+        "scope": "フマリが製造するシーシャ用フレーバーの名称。"
+      },
+      {
+        "id": "fumari-packaging-faq",
+        "title": "Fumari FAQ",
+        "publisher": "Fumari",
+        "url": "https://www.fumari.com/faq/",
+        "checkedAt": "2026-12-29",
+        "scope": "パウチの裏にあるロットコードの記載。"
+      },
+      {
+        "id": "fumari-flavors-2022",
+        "title": "The Top 10 Fumari Hookah Flavors, Chosen By YOU!",
+        "publisher": "Fumari",
+        "url": "https://www.fumari.com/blog/top-10-fumari-flavors-chosen-by-you/",
+        "checkedAt": "2026-12-29",
+        "scope": "2022年1月4日の紹介記事に記載された製品名と香味の説明。"
+      },
+      {
+        "id": "fumari-timeline",
+        "title": "The Story of Fumari",
+        "publisher": "Fumari",
+        "url": "https://www.fumari.com/blog/story-of-fumari/",
+        "checkedAt": "2026-12-29",
+        "scope": "サンディエゴでの創業と包装の変遷。個々の製品の発売年とは区別する。"
+      }
+    ]
+  },
+  {
+    "id": "fumari-mint-chocolate-chill",
+    "name": "フマリ ミントチョコレートチル",
+    "originalName": "Fumari Mint Chocolate Chill",
+    "category": "shisha",
+    "subcategory": "シーシャ用フレーバー",
+    "kind": "product",
+    "brand": "Fumari",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "フマリの公式一覧に載っている同社製のフレーバー。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fumari-official-flavors"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "フマリが2022年1月に公開した記事に「Mint Chocolate Chill」として掲載されている。発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fumari-flavors-2022"
+        ]
+      },
+      "appearance": {
+        "text": "メーカーによると、袋（パウチ）の裏面にロット番号が印字されている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fumari-packaging-faq"
+        ]
+      },
+      "aroma": {
+        "text": "フマリはチョコレート、ミント、アイスクリームを組み合わせたような風味と説明している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "fumari-flavors-2022"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "小道具の色を決める舞台美術家。茶色と緑の組み合わせを配色表に残す。",
+      "rationale": "板チョコの四角とミントの葉の輪郭を使うと、色の見えにくい照明でも絵柄を区別できる。",
+      "counterpoint": "会計係なら、色も絵柄も記録せず、袋の裏のロット番号だけを控える。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "前衛"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "照明の下で配色表を開く"
+      ],
+      "props": [
+        "照明図",
+        "色紙",
+        "配色表"
+      ]
+    },
+    "tags": [
+      "フレーバー",
+      "ミント",
+      "チョコレート",
+      "パウチ",
+      "チョコミント",
+      "アイスクリーム",
+      "シーシャ",
+      "水たばこ",
+      "Hookah",
+      "芸術家",
+      "大胆",
+      "現代",
+      "前衛",
+      "ミント・チョコレート・チル"
+    ],
+    "palette": [
+      "#4E3028",
+      "#5E7D64",
+      "#80A098"
+    ],
+    "relatedIds": [
+      "al-fakher-mint",
+      "al-fakher-blueberry-mint",
+      "fumari-spiced-chai"
+    ],
+    "sources": [
+      {
+        "id": "fumari-official-flavors",
+        "title": "Official Fumari Hookah Flavors",
+        "publisher": "Fumari",
+        "url": "https://www.fumari.com/official-hookah-flavors/",
+        "checkedAt": "2026-12-29",
+        "scope": "フマリが製造するシーシャ用フレーバーの名称。"
+      },
+      {
+        "id": "fumari-packaging-faq",
+        "title": "Fumari FAQ",
+        "publisher": "Fumari",
+        "url": "https://www.fumari.com/faq/",
+        "checkedAt": "2026-12-29",
+        "scope": "パウチの裏にあるロットコードの記載。"
+      },
+      {
+        "id": "fumari-flavors-2022",
+        "title": "The Top 10 Fumari Hookah Flavors, Chosen By YOU!",
+        "publisher": "Fumari",
+        "url": "https://www.fumari.com/blog/top-10-fumari-flavors-chosen-by-you/",
+        "checkedAt": "2026-12-29",
+        "scope": "2022年1月4日の紹介記事に記載された製品名と香味の説明。"
+      }
+    ]
+  }
+]
