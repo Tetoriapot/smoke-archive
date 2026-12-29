@@ -1,16 +1,16 @@
 # サムネイルの作成記録
 
-2026年12月29日と30日に、Codex内蔵の画像生成ツール（imagegen）で図版34枚を作成しました。各図版から切り出した267点と、個別に描いた古式銃4点、拳銃20点、小銃8点、ナイフ16点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
+2026年12月29日と30日に、Codex内蔵の画像生成ツール（imagegen）で図版37枚を作成しました。各図版から切り出した291点と、個別に描いた古式銃4点、拳銃20点、小銃8点、ナイフ16点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
 
 ## 出所と利用範囲
 
-全317点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
+全341点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
 
 生成物の権利については、[OpenAIの利用規約](https://openai.com/policies/terms-of-use/)の「Ownership of content」と[サービス契約](https://openai.com/policies/services-agreement/)の第4条を確認しました。OpenAIとの関係では、適用法が認める範囲で利用者または契約者が出力を所有します。この記録は各メーカーからの商標の使用許諾を示すものではありません。
 
 アプリでは同梱の画像を読み込みます。実行時に画像生成サービスへの通信は発生しません。資料JSONや設定帳の保存形式は変わりません。
 
-## 図版1〜9・12〜15・19〜22・24・25・27・28・31・32の生成プロンプトの共通部分
+## 図版1〜9・12〜15・19〜22・24・25・27・28・31・32・35〜37の生成プロンプトの共通部分
 
 各図版のプロンプトは、共通部分の後に図版ごとの本文を続けたものです。資料IDは図版の左上から、各行の左、右の順に並べています。
 
@@ -659,3 +659,53 @@ Row 4 right: US civil war Remington New Model Army 1863 percussion revolver, lon
 `rajput-toradar`、`saxon-wheellock`、`british-blunderbuss`、`terry-carbine`、`dreyse-m1841`、`chassepot-m1866`、`sharps-m1859`、`henry-m1860`
 
 2026年12月30日に、古式銃4点と小銃4点をSVGで個別に描きました。ザクセン選帝侯の護衛用拳銃は球形の柄頭、ブランダーバスはラッパ状の銃口、ヘンリー銃は真鍮製の機関部が見分けられるようにしています。図版34の余白から取った紙地に重ねました。図は各型のイメージです。特定の収蔵品の刻印や装飾を正確に再現したものではありません。
+
+## 図版35
+
+`snuff-gletscherprise`、`snuff-gawith-original`、`snuff-loewenprise`、`snuff-ozona-president`、`snuff-schmalzler-d`、`snuff-schmalzler-sf`、`snus-ettan`、`snus-goteborgs-rape`
+
+```text
+Museum sheet of historical smokeless tobacco packaging. Each item is UNBRANDED with its own simple decorative engraving, in a three-quarter view angled to show its top face. The first SIX objects have a small separate pinch of brown ground tobacco beside them at lower right, FINELY MILLED POWDER, not threads, and the last TWO are closed round drums only. No lettering, no words, no logos, no characters, no other accessories. Dark spent natural colors. All decorations printed on container only.
+Row 1 left: A pocket sized, flat cobalt blue and silver rectangular plastic dispenser tin, smooth rounded corners with a print of white glacier mountain peaks in a broad panorama. Small patch of dark umber powder on right.
+Row 1 right: A squat, square flat black snuff box with rounded edges, gold outline and an engraved cluster of tiny gold stars on the lid. Patch of rusty ochre powder to the right.
+Row 2 left: A dappled olive green and gold rectangular box with an old heraldic lion rampant in a cream oval on the face, a narrow slider visible in a corner. A little warm brown powder.
+Row 2 right: An elegant thin circular silver case with a dark petrol blue top, an intricate gilded ornamental floral crest on the cover, tiny patch of reddish brown powder.
+Row 3 left: A horizontal slightly crumpled dark brown kraft paper packet, ochre red folded edges, an old engraving of a Bavarian farmhouse in a valley. A scattering of very dark coarsely ground tobacco on its right.
+Row 3 right: An old flat folded off-white paper sachet with a burgundy and yellow overprint, hints of citrus leaves and a lemon in a delicate ink engraving on the label. Pinch of dark crushed tobacco beside it.
+Row 4 left: A cylindrical Swedish snus container. Large LOW round mustard-yellow lidded tin with amber enamel side and a sepia etched scene of the historical city of Stockholm across the top. No powder.
+Row 4 right: A LOW wide cylindrical royal-blue snus container decorated with gilt lines, on the lid an engraved tall ship viewed from the side on waves. No powder.
+```
+
+## 図版36
+
+`snus-general`、`snus-grov`、`chew-levi-garrett`、`chew-taylors-pride`、`chew-mammoth-cave`、`chew-warren-county`、`chew-cannon-ball`、`chew-bloodhound`
+
+```text
+Museum sheet of different historic smokeless tobacco shapes, from Swedish snus cans to US loose leaf pouches, twists and pressed plug tobacco. Illustrated as cultural history specimens. Each object in 3/4 view showing depth. Absolutely NO text, numerals, letters, brands or logos. Decorations are understated engravings printed on packaging only. No extra accessories.
+Row 1 left: A broad LOW closed flat cylindrical Swedish snus container in matte charcoal and white, wide brushed silver band, a subtle stylized silver laurel wreath drawn on top of the black lid.
+Row 1 right: Round low wide cylindrical black snus container with a copper bronze lid embossed with a pine forest landscape, and a few brown paper mini sachets lying on the right, flat tiny sealed rectangles of porous tea bag paper.
+Row 2 left: A slim aged yellow ochre and burnt orange paper pouch with crimped edges shown at a slant, delicate vintage engraving of an old mill. A few dark broad flakes of roughly torn tobacco leaves to the right.
+Row 2 right: A bright silver foil pouch, with a blue engraved pattern of delicate scrollwork on the face, deep blue edge. A few curled ruddy scraps of cut tobacco leaves beside the packet.
+Row 3 left: A SINGLE old fashioned twist tobacco: a thick short rope made of twisted dark tobacco leaves bent into a narrow elongated U, both ends together on the right tied with a small red paper band decorated with a cave entrance. Deep chestnut tightly furled deeply veined leaves. No pouch.
+Row 3 right: A single slim, straight long rustic cigar-like rope of twisted golden brown tobacco leaves, spiralling with knobbly uneven pointed ends. A thin printed green and cream paper band with a wheat sheaf binds the middle.
+Row 4 left: Old fashioned American plug chewing tobacco, a chunky brick of dark densely pressed tobacco leaves with cut ends, partly wrapped with a deep red vintage paper sleeve marked with an engraved black iron sphere. Rectangular shape with worn corners, visible pressed layers.
+Row 4 right: Two small rectangular solid blocks of dark brown compressed tobacco, one propped at an angle across the other. A faded ochre and forest green label with the etching of a small hound dog head on the upper block. Layers of fibrous leaves visible.
+```
+
+## 図版37
+
+`snus-zero-spice`、`snus-zero-black-menthol`、`chew-americas-best`、`chew-beech-nut`、`chew-stokers`、`chew-trophy`、`chew-star`、`chew-climax`
+
+```text
+An archival illustration of Japanese oral snus, historic American loose leaf and pressed plug chewing tobacco. Unbranded containers in 3/4 view presented as museum specimens. No lettering or numbers whatsoever, no logos. The drawings decorating the packages are flat and printed. No additional objects except as listed.
+Row 1 left: A flat round snus tin, short in height, broad lid of metallic copper decorated with an understated etching of a bergamot twig, a slim ivory stripe around the black rim. Two tiny offwhite linen rectangular sachets arranged on the paper beside the tin.
+Row 1 right: A short black round snus can with reflective metallic teal top, engraving of mint leaves and two concentric silver lines on the lid. A single tiny white rectangular linen sachet by the right edge.
+Row 2 left: A vintage broad white foil pouch with forest green sides and a single wide red stripe across the face, bearing a delicate field landscape etching. A few large pieces of curly brown tobacco leaf lying beside the pouch.
+Row 2 right: A vintage foil pouch lying on the paper, warm amber, cream and orange with a drawing of a beech branch in a burgundy oval. Little cluster of roughly torn brown tobacco leaves next to it.
+Row 3 left: An oversized wide russet-red and kraft brown folded zip bag with bulging sides, a wide gold horizontal stripe and a small engraved barn. A few chunks of coarse leaf tobacco spilling on the right.
+Row 3 right: A low broad navy blue and silver vintage foil pouch with a central print of a brass two-handled trophy cup framed by tiny olive twigs. A little bunch of broad brown tobacco leaf scraps next to it.
+Row 4 left: A single dark brown brick-shaped flat slab of densely compressed leaf tobacco with a tiny golden five-point star on its top face, resting against a small worn pinewood shipping crate with a black five-point star insignia. Dark layered fibers in the cut edges.
+Row 4 right: A neat stack of three rectangular red-brown compressed chewing tobacco slabs partly bound with a faded blue paper strip printed with an engraving of a mountain summit. Thin dark layers of pressed leaf visible in the edges.
+```
+
+嗅ぎタバコと噛みタバコは、粉末や小袋、ばら葉、縄状の葉、固めた葉の違いが分かるように描きました。箱の色や図柄、帯紙は創作用の意匠です。各資料の外観欄には出典で確認した特徴を記載しています。

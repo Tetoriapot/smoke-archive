@@ -10,6 +10,7 @@ import vape from "./vape.json";
 import heated from "./heated.json";
 import kiseru from "./kiseru.json";
 import rollingTobacco from "./rolling-tobacco.json";
+import smokeless from "./smokeless.json";
 import arms from "./arms.json";
 import gestureData from "./gestures.json";
 import gestureSourceData from "./gesture-sources.json";
@@ -29,6 +30,7 @@ const smokingItems = [
   ...heated,
   ...kiseru,
   ...rollingTobacco,
+  ...smokeless,
 ] as Item[];
 export const smokingCatalog = {
   path: "/catalog",
@@ -62,9 +64,9 @@ export const healthSource: Source = {
   title: "Tobacco and nicotine",
   publisher: "World Health Organization",
   url: "https://www.who.int/news-room/fact-sheets/detail/tobacco",
-  checkedAt: "2026-10-26",
+  checkedAt: "2026-12-30",
   scope:
-    "紙巻き・葉巻・パイプ・水たばこ・加熱式の健康リスクと、電子タバコの有害性。",
+    "嗅ぎタバコ・噛みタバコなどの無煙たばこを含む、すべてのたばこ製品の健康リスクと電子タバコの有害性。",
 };
 export const sources: Source[] = Array.from(
   new Map(

@@ -7,6 +7,8 @@ export type Category =
   | "heated"
   | "kiseru"
   | "ryo"
+  | "snuff"
+  | "chew"
   | "handgun"
   | "rifle"
   | "antique"

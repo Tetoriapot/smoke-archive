@@ -1,0 +1,4191 @@
+[
+  {
+    "id": "snuff-gletscherprise",
+    "name": "グレッチャープリーゼ",
+    "originalName": "Gletscherprise Snuff",
+    "category": "snuff",
+    "subcategory": "鼻用・スナッフ",
+    "kind": "product",
+    "brand": "グレッチャープリーゼ",
+    "introducedYear": 1971,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "smokeless-gletscherprise-year"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ペシュル・タバコ（Pöschl Tabak）。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-g"
+        ]
+      },
+      "origin": {
+        "text": "ドイツのペシュルが扱う鼻用の嗅ぎタバコ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-gh",
+          "smokeless-g"
+        ]
+      },
+      "history": {
+        "text": "ペシュル兄弟が開発し、1971年に発売した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-gh",
+          "smokeless-gletscherprise-year"
+        ]
+      },
+      "appearance": {
+        "text": "青い長方形の箱に白い雪山を描いた製品。10gの箱と詰め替え用の包装がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-g",
+          "smokeless-gl"
+        ]
+      },
+      "aroma": {
+        "text": "同社はメントールとコロンビアオイルを組み合わせたと説明している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "smokeless-gh"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "メーカーの冊子では、青い箱をスナッフの容器デザインの一例として紹介している。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-gl"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "山岳画家の机に、雪山を描いた青い箱と描きかけの風景画を並べる。",
+      "rationale": "箱と絵で稜線の形を少し変え、画家が実景を知っていることを示す。",
+      "counterpoint": "旅人が雪山を見たのは箱の絵だけだった。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "稜線を鉛筆でなぞる"
+      ],
+      "props": [
+        "写生帳",
+        "登山地図",
+        "鉛筆"
+      ]
+    },
+    "tags": [
+      "鼻用",
+      "スナッフ",
+      "氷河",
+      "メントール",
+      "箱",
+      "山岳",
+      "グレッシャープライズ",
+      "グレッシャープリゼ",
+      "嗅ぎタバコ",
+      "嗅ぎ煙草",
+      "嗅煙草",
+      "嗅たばこ",
+      "かぎたばこ",
+      "かぎ煙草",
+      "鼻腔用",
+      "粉末",
+      "Snuff",
+      "Schnupftabak",
+      "ドイツ",
+      "ペシュル",
+      "ポッシェル",
+      "無煙たばこ",
+      "Smokeless Tobacco",
+      "芸術家",
+      "大胆",
+      "現代",
+      "洗練"
+    ],
+    "palette": [
+      "#264671",
+      "#C3D1DE",
+      "#594233"
+    ],
+    "relatedIds": [
+      "snuff-loewenprise",
+      "snuff-gawith-original",
+      "snuff-ozona-president"
+    ],
+    "sources": [
+      {
+        "id": "smokeless-g",
+        "title": "Products – Snuff and Schmalzler",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/en/products/",
+        "checkedAt": "2026-12-30",
+        "scope": "鼻用の製品名、箱や小袋の容量、シュマルツラーの区分。"
+      },
+      {
+        "id": "smokeless-gh",
+        "title": "Unternehmensgeschichte",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/unternehmen/unternehmensgeschichte/",
+        "checkedAt": "2026-12-30",
+        "scope": "グレッチャープリーゼの開発時期と香り、シュマルツラーの歴史。"
+      },
+      {
+        "id": "smokeless-gl",
+        "title": "Schnupftabak Lexikon（2023年版）",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/wp-content/uploads/Schnupftabak_Lexikon_2023_web.pdf#page=10",
+        "checkedAt": "2026-12-30",
+        "scope": "10〜12ページ。粉の色や粒の大きさ、箱の意匠、欧州でのスナッフの分類。"
+      },
+      {
+        "id": "smokeless-gletscherprise-year",
+        "title": "Pöschl Unternehmensgruppe – Meilensteine（2026年版）",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/wp-content/uploads/Unternehmensgruppe_2026_2.pdf#page=2",
+        "checkedAt": "2026-12-30",
+        "scope": "会社の年表にあるグレッチャープリーゼの発売年。"
+      }
+    ]
+  },
+  {
+    "id": "snuff-gawith-original",
+    "name": "ガウィズ・オリジナル",
+    "originalName": "Gawith Original Snuff",
+    "category": "snuff",
+    "subcategory": "鼻用・スナッフ",
+    "kind": "product",
+    "brand": "ガウィズ",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ペシュル・タバコ（Pöschl Tabak）。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-g"
+        ]
+      },
+      "origin": {
+        "text": "ドイツのペシュルが扱う鼻用の嗅ぎタバコ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-gh",
+          "smokeless-g"
+        ]
+      },
+      "history": {
+        "text": "旧製品名は「Gawith Apricot Snuff」。メーカーの対照表では新名称が「Gawith Original Snuff」となっている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-gt"
+        ]
+      },
+      "appearance": {
+        "text": "黒地に金色の星と製品名を配した箱。製品一覧には10gの箱と25gの小袋が載っている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-gl",
+          "smokeless-g"
+        ]
+      },
+      "aroma": {
+        "text": "メーカーはアプリコットの香りを挙げている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "smokeless-gt"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "探偵は黒い箱の星印を手掛かりに、旧名で書かれた預かり証を探す。",
+      "rationale": "控えの「Apricot」が果物の欄に紛れている。",
+      "counterpoint": "倉庫係は品名が変わっても同じ棚番号を使い続けた。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "控えの束をめくる"
+      ],
+      "props": [
+        "預かり証",
+        "台帳",
+        "棚札"
+      ]
+    },
+    "tags": [
+      "鼻用",
+      "スナッフ",
+      "杏",
+      "アプリコット",
+      "ブラック",
+      "箱",
+      "ガウィス",
+      "ガウィズオリジナル",
+      "GawithApricot",
+      "嗅ぎタバコ",
+      "嗅ぎ煙草",
+      "嗅煙草",
+      "嗅たばこ",
+      "かぎたばこ",
+      "かぎ煙草",
+      "鼻腔用",
+      "粉末",
+      "Snuff",
+      "Schnupftabak",
+      "ドイツ",
+      "ペシュル",
+      "ポッシェル",
+      "無煙たばこ",
+      "Smokeless Tobacco",
+      "探偵",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#28221E",
+      "#C79242",
+      "#9C5425"
+    ],
+    "relatedIds": [
+      "snuff-gletscherprise",
+      "snuff-ozona-president",
+      "snuff-schmalzler-sf"
+    ],
+    "sources": [
+      {
+        "id": "smokeless-g",
+        "title": "Products – Snuff and Schmalzler",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/en/products/",
+        "checkedAt": "2026-12-30",
+        "scope": "鼻用の製品名、箱や小袋の容量、シュマルツラーの区分。"
+      },
+      {
+        "id": "smokeless-gh",
+        "title": "Unternehmensgeschichte",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/unternehmen/unternehmensgeschichte/",
+        "checkedAt": "2026-12-30",
+        "scope": "グレッチャープリーゼの開発時期と香り、シュマルツラーの歴史。"
+      },
+      {
+        "id": "smokeless-gt",
+        "title": "TPD 2 – Schnupftabak und Schmalzler",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/wp-content/uploads/TPD2_InfoBroschuere.pdf#page=7",
+        "checkedAt": "2026-12-30",
+        "scope": "ガウィズとシュマルツラーの新旧名称、パッケージ、メーカーによる香りの説明。"
+      },
+      {
+        "id": "smokeless-gl",
+        "title": "Schnupftabak Lexikon（2023年版）",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/wp-content/uploads/Schnupftabak_Lexikon_2023_web.pdf#page=10",
+        "checkedAt": "2026-12-30",
+        "scope": "10〜12ページ。粉の色や粒の大きさ、箱の意匠、欧州でのスナッフの分類。"
+      }
+    ]
+  },
+  {
+    "id": "snuff-loewenprise",
+    "name": "レーヴェン・プリーゼ",
+    "originalName": "Löwen-Prise Snuff",
+    "category": "snuff",
+    "subcategory": "鼻用・スナッフ",
+    "kind": "product",
+    "brand": "レーヴェン・プリーゼ",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ペシュル・タバコ（Pöschl Tabak）。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-g"
+        ]
+      },
+      "origin": {
+        "text": "ドイツのペシュルが扱う鼻用の嗅ぎタバコ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-gh",
+          "smokeless-g"
+        ]
+      },
+      "history": {
+        "text": "2026年版のメーカー資料に掲載。発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-gi"
+        ]
+      },
+      "appearance": {
+        "text": "製品図では濃い茶色の地に金色の獅子が描かれている。箱入りと小袋入りがあり、どちらも10g。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-g",
+          "smokeless-gi"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "看板職人の下絵に、獅子の付いた箱を重し代わりに置く。",
+      "rationale": "箱の獅子と看板の獅子で前脚の向きを変えると、図案を直した箇所が伝わる。",
+      "counterpoint": "作家はその看板を架空の宿の目印に使う。",
+      "matches": {
+        "age": [
+          "20代"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "下絵を裏返す"
+      ],
+      "props": [
+        "転写紙",
+        "金箔",
+        "刷毛"
+      ]
+    },
+    "tags": [
+      "鼻用",
+      "スナッフ",
+      "獅子",
+      "箱",
+      "小袋",
+      "レーベンプリゼ",
+      "レーヴェンプリゼ",
+      "Lowenprise",
+      "Loewenprise",
+      "Lowen-Prise",
+      "嗅ぎタバコ",
+      "嗅ぎ煙草",
+      "嗅煙草",
+      "嗅たばこ",
+      "かぎたばこ",
+      "かぎ煙草",
+      "鼻腔用",
+      "粉末",
+      "Snuff",
+      "Schnupftabak",
+      "ドイツ",
+      "ペシュル",
+      "ポッシェル",
+      "無煙たばこ",
+      "Smokeless Tobacco",
+      "職人",
+      "寡黙",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#6B6022",
+      "#D6A549",
+      "#513924"
+    ],
+    "relatedIds": [
+      "snuff-gletscherprise",
+      "snuff-gawith-original",
+      "snuff-ozona-president"
+    ],
+    "sources": [
+      {
+        "id": "smokeless-g",
+        "title": "Products – Snuff and Schmalzler",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/en/products/",
+        "checkedAt": "2026-12-30",
+        "scope": "鼻用の製品名、箱や小袋の容量、シュマルツラーの区分。"
+      },
+      {
+        "id": "smokeless-gh",
+        "title": "Unternehmensgeschichte",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/unternehmen/unternehmensgeschichte/",
+        "checkedAt": "2026-12-30",
+        "scope": "グレッチャープリーゼの開発時期と香り、シュマルツラーの歴史。"
+      },
+      {
+        "id": "smokeless-gi",
+        "title": "Snuff – Tipps und Infos（2026年版）",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/wp-content/uploads/Snuff_Tipps_und_Infos_2026_DE.pdf#page=2",
+        "checkedAt": "2026-12-30",
+        "scope": "2ページの製品図にある獅子の図柄と、プレジデントの容器の配色。"
+      }
+    ]
+  },
+  {
+    "id": "snuff-ozona-president",
+    "name": "オゾナ・プレジデント",
+    "originalName": "Ozona President Snuff",
+    "category": "snuff",
+    "subcategory": "鼻用・スナッフ",
+    "kind": "product",
+    "brand": "オゾナ",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ペシュル・タバコ（Pöschl Tabak）。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-g"
+        ]
+      },
+      "origin": {
+        "text": "ドイツのペシュルが扱う鼻用の嗅ぎタバコ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-gh",
+          "smokeless-g"
+        ]
+      },
+      "history": {
+        "text": "ペシュルの2026年版資料に掲載。発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-gi"
+        ]
+      },
+      "appearance": {
+        "text": "7g入りの箱。製品図では金属のような銀灰色の地に、黒い文字で銘柄名が入る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-g",
+          "smokeless-gi"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "古物商の店員が、銀色の箱の寸法と重さを別々の欄に記す。",
+      "rationale": "7gという表示と、箱ごと量った値の違いを会話のきっかけにする。",
+      "counterpoint": "写真家は重さに関心がなく、反射を抑える黒い紙を探している。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "はかりの目盛りを読む"
+      ],
+      "props": [
+        "はかり",
+        "方眼紙",
+        "黒い厚紙"
+      ]
+    },
+    "tags": [
+      "鼻用",
+      "スナッフ",
+      "銀色",
+      "箱",
+      "オゾーナ",
+      "オゾナプレジデント",
+      "嗅ぎタバコ",
+      "嗅ぎ煙草",
+      "嗅煙草",
+      "嗅たばこ",
+      "かぎたばこ",
+      "かぎ煙草",
+      "鼻腔用",
+      "粉末",
+      "Snuff",
+      "Schnupftabak",
+      "ドイツ",
+      "ペシュル",
+      "ポッシェル",
+      "無煙たばこ",
+      "Smokeless Tobacco",
+      "会社員",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#193B4D",
+      "#C4AF7F",
+      "#B8BDBC"
+    ],
+    "relatedIds": [
+      "snuff-loewenprise",
+      "snuff-gawith-original",
+      "snuff-gletscherprise"
+    ],
+    "sources": [
+      {
+        "id": "smokeless-g",
+        "title": "Products – Snuff and Schmalzler",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/en/products/",
+        "checkedAt": "2026-12-30",
+        "scope": "鼻用の製品名、箱や小袋の容量、シュマルツラーの区分。"
+      },
+      {
+        "id": "smokeless-gh",
+        "title": "Unternehmensgeschichte",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/unternehmen/unternehmensgeschichte/",
+        "checkedAt": "2026-12-30",
+        "scope": "グレッチャープリーゼの開発時期と香り、シュマルツラーの歴史。"
+      },
+      {
+        "id": "smokeless-gi",
+        "title": "Snuff – Tipps und Infos（2026年版）",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/wp-content/uploads/Snuff_Tipps_und_Infos_2026_DE.pdf#page=2",
+        "checkedAt": "2026-12-30",
+        "scope": "2ページの製品図にある獅子の図柄と、プレジデントの容器の配色。"
+      }
+    ]
+  },
+  {
+    "id": "snuff-schmalzler-d",
+    "name": "シュマルツラー D",
+    "originalName": "Schmalzler D",
+    "category": "snuff",
+    "subcategory": "鼻用・シュマルツラー",
+    "kind": "product",
+    "brand": "シュマルツラー",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ペシュル・タバコ（Pöschl Tabak）。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-g"
+        ]
+      },
+      "origin": {
+        "text": "ドイツのペシュルが扱う鼻用の嗅ぎタバコ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-gh",
+          "smokeless-g"
+        ]
+      },
+      "history": {
+        "text": "旧名は「Doppelaroma」。ペシュルの社史には1923年の製品拡充とともに旧名が登場する。現名称への変更年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-gt",
+          "smokeless-gh"
+        ]
+      },
+      "appearance": {
+        "text": "メーカーの対照表では青い袋に暗赤色のラベルが付く。100g入りと25gの小袋がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-gt",
+          "smokeless-g"
+        ]
+      },
+      "aroma": {
+        "text": "製品説明ではメントールを使っていない。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "smokeless-gt"
+        ]
+      },
+      "culture": {
+        "text": "バイエルンのシュマルツラーは、色が濃く、粒が中程度で湿り気のある粉が特徴。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-gl"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "研究者が古い袋の「Doppelaroma」と新しい袋の「D」を対照表で結ぶ。",
+      "rationale": "赤いラベルを手掛かりに、名前が変わる前の資料を探す場面に使う。",
+      "counterpoint": "旅人の手帳では「D」は宿の部屋番号を指す。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "対照表に線を引く"
+      ],
+      "props": [
+        "旧版の目録",
+        "色鉛筆",
+        "見本袋"
+      ]
+    },
+    "tags": [
+      "鼻用",
+      "シュマルツラー",
+      "小袋",
+      "ドッペルアロマ",
+      "Doppelaroma",
+      "SchmalzlerD",
+      "シュマルツラーD",
+      "嗅ぎタバコ",
+      "嗅ぎ煙草",
+      "嗅煙草",
+      "嗅たばこ",
+      "かぎたばこ",
+      "かぎ煙草",
+      "鼻腔用",
+      "粉末",
+      "スナッフ",
+      "Snuff",
+      "Schnupftabak",
+      "ドイツ",
+      "ペシュル",
+      "ポッシェル",
+      "無煙たばこ",
+      "Smokeless Tobacco",
+      "研究者",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#A66530",
+      "#61412B",
+      "#C9AB7E"
+    ],
+    "relatedIds": [
+      "snuff-schmalzler-sf",
+      "snuff-loewenprise",
+      "snuff-gawith-original"
+    ],
+    "sources": [
+      {
+        "id": "smokeless-g",
+        "title": "Products – Snuff and Schmalzler",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/en/products/",
+        "checkedAt": "2026-12-30",
+        "scope": "鼻用の製品名、箱や小袋の容量、シュマルツラーの区分。"
+      },
+      {
+        "id": "smokeless-gh",
+        "title": "Unternehmensgeschichte",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/unternehmen/unternehmensgeschichte/",
+        "checkedAt": "2026-12-30",
+        "scope": "グレッチャープリーゼの開発時期と香り、シュマルツラーの歴史。"
+      },
+      {
+        "id": "smokeless-gt",
+        "title": "TPD 2 – Schnupftabak und Schmalzler",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/wp-content/uploads/TPD2_InfoBroschuere.pdf#page=7",
+        "checkedAt": "2026-12-30",
+        "scope": "ガウィズとシュマルツラーの新旧名称、パッケージ、メーカーによる香りの説明。"
+      },
+      {
+        "id": "smokeless-gl",
+        "title": "Schnupftabak Lexikon（2023年版）",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/wp-content/uploads/Schnupftabak_Lexikon_2023_web.pdf#page=10",
+        "checkedAt": "2026-12-30",
+        "scope": "10〜12ページ。粉の色や粒の大きさ、箱の意匠、欧州でのスナッフの分類。"
+      }
+    ]
+  },
+  {
+    "id": "snuff-schmalzler-sf",
+    "name": "シュマルツラー SF",
+    "originalName": "Schmalzler SF",
+    "category": "snuff",
+    "subcategory": "鼻用・シュマルツラー",
+    "kind": "product",
+    "brand": "シュマルツラー",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ペシュル・タバコ（Pöschl Tabak）。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-g"
+        ]
+      },
+      "origin": {
+        "text": "ドイツのペシュルが扱う鼻用の嗅ぎタバコ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-gh",
+          "smokeless-g"
+        ]
+      },
+      "history": {
+        "text": "旧名は「Südfrucht」。メーカーの新旧対照表に、名称とラベルを変えた前後の袋が並ぶ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-gt"
+        ]
+      },
+      "appearance": {
+        "text": "旧袋のラベルには果物が描かれている。変更後は青い袋に黄みの強いオレンジ色のラベル。100g入りと25g入りがある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-gt",
+          "smokeless-g"
+        ]
+      },
+      "aroma": {
+        "text": "メーカーの説明では南国の果物の香りがあり、メントールは加えていない。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "smokeless-gt"
+        ]
+      },
+      "culture": {
+        "text": "バイエルンのシュマルツラーは、色が濃く、粒が中程度で湿り気のある粉が特徴。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-gl"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "翻訳者が古い広告にある「Südfrucht」の横に「SF」と書き込む。",
+      "rationale": "果物の絵がある旧袋を辞書の横に置くと、略称の由来を示せる。",
+      "counterpoint": "印刷職人は文字の変更よりもラベルの色の違いを気にする。",
+      "matches": {
+        "age": [
+          "20代"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "辞書に紙片を挟む"
+      ],
+      "props": [
+        "広告の切り抜き",
+        "辞書",
+        "色見本"
+      ]
+    },
+    "tags": [
+      "鼻用",
+      "シュマルツラー",
+      "小袋",
+      "南国の果物",
+      "Südfrucht",
+      "Sudfrucht",
+      "SchmalzlerSF",
+      "シュマルツラーSF",
+      "嗅ぎタバコ",
+      "嗅ぎ煙草",
+      "嗅煙草",
+      "嗅たばこ",
+      "かぎたばこ",
+      "かぎ煙草",
+      "鼻腔用",
+      "粉末",
+      "スナッフ",
+      "Snuff",
+      "Schnupftabak",
+      "ドイツ",
+      "ペシュル",
+      "ポッシェル",
+      "無煙たばこ",
+      "Smokeless Tobacco",
+      "作家",
+      "几帳面",
+      "現代",
+      "実用",
+      "Suedfrucht"
+    ],
+    "palette": [
+      "#E6CC92",
+      "#893833",
+      "#837C3D"
+    ],
+    "relatedIds": [
+      "snuff-schmalzler-d",
+      "snuff-gawith-original",
+      "snuff-loewenprise"
+    ],
+    "sources": [
+      {
+        "id": "smokeless-g",
+        "title": "Products – Snuff and Schmalzler",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/en/products/",
+        "checkedAt": "2026-12-30",
+        "scope": "鼻用の製品名、箱や小袋の容量、シュマルツラーの区分。"
+      },
+      {
+        "id": "smokeless-gh",
+        "title": "Unternehmensgeschichte",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/unternehmen/unternehmensgeschichte/",
+        "checkedAt": "2026-12-30",
+        "scope": "グレッチャープリーゼの開発時期と香り、シュマルツラーの歴史。"
+      },
+      {
+        "id": "smokeless-gt",
+        "title": "TPD 2 – Schnupftabak und Schmalzler",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/wp-content/uploads/TPD2_InfoBroschuere.pdf#page=7",
+        "checkedAt": "2026-12-30",
+        "scope": "ガウィズとシュマルツラーの新旧名称、パッケージ、メーカーによる香りの説明。"
+      },
+      {
+        "id": "smokeless-gl",
+        "title": "Schnupftabak Lexikon（2023年版）",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/wp-content/uploads/Schnupftabak_Lexikon_2023_web.pdf#page=10",
+        "checkedAt": "2026-12-30",
+        "scope": "10〜12ページ。粉の色や粒の大きさ、箱の意匠、欧州でのスナッフの分類。"
+      }
+    ]
+  },
+  {
+    "id": "snus-ettan",
+    "name": "エッタン",
+    "originalName": "Ettan",
+    "category": "snuff",
+    "subcategory": "口腔用・スヌース",
+    "kind": "brand",
+    "brand": "エッタン",
+    "introducedYear": 1822,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "smokeless-et"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "スウェディッシュ・マッチの年次報告書に載るスヌースの銘柄。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-sw"
+        ]
+      },
+      "origin": {
+        "text": "スウェーデンのスヌース。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-sw",
+          "smokeless-ml"
+        ]
+      },
+      "history": {
+        "text": "1822年にヤコブ・フレドリク・ユングローフが発売した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-et"
+        ]
+      },
+      "appearance": {
+        "text": "2009年の年次報告書の年表には、黄とオレンジの丸型容器を3個重ねた写真がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-sw"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "日本の厚生労働省の資料では、口腔用のスヌースをかぎたばこの一種としている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-ml"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "舞台の小道具係が、黄色い丸型容器を三つ積んで高さを測る。",
+      "rationale": "年表の写真と同じ配置にして、背景の棚の縮尺を確かめる。",
+      "counterpoint": "監修者は1822年当時の包装を示す別の資料を求める。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "物差しを横に立てる"
+      ],
+      "props": [
+        "物差し",
+        "年表",
+        "棚の模型"
+      ]
+    },
+    "tags": [
+      "口腔用",
+      "スヌース",
+      "エタン",
+      "ユングローフ",
+      "19世紀",
+      "嗅ぎタバコ",
+      "嗅ぎ煙草",
+      "嗅煙草",
+      "嗅たばこ",
+      "かぎたばこ",
+      "かぎ煙草",
+      "口腔内",
+      "口に含む",
+      "Snus",
+      "スウェーデン",
+      "無煙たばこ",
+      "Smokeless Tobacco",
+      "職人",
+      "寡黙",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#E5AF48",
+      "#95511E",
+      "#5B3422"
+    ],
+    "relatedIds": [
+      "snus-goteborgs-rape",
+      "snus-general",
+      "snus-grov"
+    ],
+    "sources": [
+      {
+        "id": "smokeless-sw",
+        "title": "Annual Report 2009 – Snus history, Scandinavia",
+        "publisher": "Swedish Match",
+        "url": "https://www.swedishmatch.com/globalassets/investors/annual-report-documents/2009_swedishmatchannualreport_en.pdf#page=14",
+        "checkedAt": "2026-12-30",
+        "scope": "スヌース4銘柄の年表と容器の写真。グローヴの粒の粗さと小袋入りが登場した年。"
+      },
+      {
+        "id": "smokeless-ml",
+        "title": "第5節　無煙たばこ、電子たばこ等の健康影響",
+        "publisher": "厚生労働省",
+        "url": "https://www.mhlw.go.jp/file/05-Shingikai-10901000-Kenkoukyoku-Soumuka/0000105624_1.pdf#page=320",
+        "checkedAt": "2026-12-30",
+        "scope": "無煙たばこの分類。スヌースをかぎたばこに含める根拠。"
+      },
+      {
+        "id": "smokeless-et",
+        "title": "Our History – The launch of Ettan",
+        "publisher": "Swedish Match",
+        "url": "https://www.swedishmatch.com/about-us/our-history/",
+        "checkedAt": "2026-12-30",
+        "scope": "エッタンの発売年と発売者。"
+      }
+    ]
+  },
+  {
+    "id": "snus-goteborgs-rape",
+    "name": "ヨーテボリ・ラペ",
+    "originalName": "Göteborgs Rapé",
+    "category": "snuff",
+    "subcategory": "口腔用・スヌース",
+    "kind": "brand",
+    "brand": "ヨーテボリ・ラペ",
+    "introducedYear": 1919,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "smokeless-got"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "スウェディッシュ・マッチの年次報告書に載るスヌースの銘柄。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-sw"
+        ]
+      },
+      "origin": {
+        "text": "スウェーデンのスヌース。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-sw",
+          "smokeless-ml"
+        ]
+      },
+      "history": {
+        "text": "1919年に登場。2014年の報告書には小袋入りと、葉を小袋に分けずに詰めた製品が載っている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-got"
+        ]
+      },
+      "appearance": {
+        "text": "青い丸型容器に金色の縁取りがあり、ふたには頭文字の「GR」が入る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-sw",
+          "smokeless-got"
+        ]
+      },
+      "aroma": {
+        "text": "メーカーはハーブとジュニパーの香りを挙げている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "smokeless-got"
+        ]
+      },
+      "culture": {
+        "text": "銘柄名の「ラペ」はフランス語で、細かくほぐしたタバコを指す言葉に由来する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-got"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "装丁家が青いふたの金の縁取りを、古い本の背の箔押しと見比べる。",
+      "rationale": "机の上に同じ青を使った二つの品を置き、金の線の太さを描き分ける。",
+      "counterpoint": "探偵はふたの「GR」を持ち主の頭文字だと思い込む。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "本を背表紙が見える向きに置く"
+      ],
+      "props": [
+        "製本布",
+        "箔見本",
+        "古書"
+      ]
+    },
+    "tags": [
+      "口腔用",
+      "スヌース",
+      "ハーブ",
+      "ジュニパー",
+      "ポーション",
+      "ヨーテボリラペ",
+      "ヨーテボリスラペ",
+      "GoteborgsRape",
+      "Goteborgs",
+      "Rape",
+      "嗅ぎタバコ",
+      "嗅ぎ煙草",
+      "嗅煙草",
+      "嗅たばこ",
+      "かぎたばこ",
+      "かぎ煙草",
+      "口腔内",
+      "口に含む",
+      "Snus",
+      "スウェーデン",
+      "無煙たばこ",
+      "Smokeless Tobacco",
+      "芸術家",
+      "大胆",
+      "現代",
+      "洗練"
+    ],
+    "palette": [
+      "#213C79",
+      "#E0BB6F",
+      "#303B54"
+    ],
+    "relatedIds": [
+      "snus-ettan",
+      "snus-general",
+      "snus-grov"
+    ],
+    "sources": [
+      {
+        "id": "smokeless-sw",
+        "title": "Annual Report 2009 – Snus history, Scandinavia",
+        "publisher": "Swedish Match",
+        "url": "https://www.swedishmatch.com/globalassets/investors/annual-report-documents/2009_swedishmatchannualreport_en.pdf#page=14",
+        "checkedAt": "2026-12-30",
+        "scope": "スヌース4銘柄の年表と容器の写真。グローヴの粒の粗さと小袋入りが登場した年。"
+      },
+      {
+        "id": "smokeless-ml",
+        "title": "第5節　無煙たばこ、電子たばこ等の健康影響",
+        "publisher": "厚生労働省",
+        "url": "https://www.mhlw.go.jp/file/05-Shingikai-10901000-Kenkoukyoku-Soumuka/0000105624_1.pdf#page=320",
+        "checkedAt": "2026-12-30",
+        "scope": "無煙たばこの分類。スヌースをかぎたばこに含める根拠。"
+      },
+      {
+        "id": "smokeless-got",
+        "title": "Half Year Report 2014 – Göteborgs Rapé",
+        "publisher": "Swedish Match",
+        "url": "https://www.swedishmatch.com/globalassets/reports/interim-reports/2014_q2_swedishmatch_en.pdf#page=16",
+        "checkedAt": "2026-12-30",
+        "scope": "1919年の発売、名称の由来と香味の説明。"
+      }
+    ]
+  },
+  {
+    "id": "snus-general",
+    "name": "ジェネラル",
+    "originalName": "General Snus",
+    "category": "snuff",
+    "subcategory": "口腔用・スヌース",
+    "kind": "brand",
+    "brand": "ジェネラル",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "スウェディッシュ・マッチの年次報告書に載るスヌースの銘柄。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-sw"
+        ]
+      },
+      "origin": {
+        "text": "スウェーデンのスヌース。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-sw",
+          "smokeless-ml"
+        ]
+      },
+      "history": {
+        "text": "1866年はヨハン・A・ボーマンが配合をまとめた年。2009年の年表では1915年の欄に銘柄が載る。初発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-ge",
+          "smokeless-sw"
+        ]
+      },
+      "appearance": {
+        "text": "2009年の年次報告書に掲載された容器は丸く、黒、銀、白を組み合わせている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-sw"
+        ]
+      },
+      "aroma": {
+        "text": "メーカーによると、当時の配合は22種類のタバコ葉とベルガモット油。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "smokeless-ge"
+        ]
+      },
+      "culture": {
+        "text": "日本の厚生労働省の資料では、口腔用のスヌースをかぎたばこの一種としている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-ml"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "年表を校正する研究者が、1866年の横に「配合」と赤字で書き添える。",
+      "rationale": "年表の1915年にも同じ名が出るため、二つの年の意味を調べる動機になる。",
+      "counterpoint": "小説家は年代の根拠が確かな場面だけに製品名を出す。",
+      "matches": {
+        "age": [
+          "20代"
+        ],
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "欄外に注記する"
+      ],
+      "props": [
+        "校正刷り",
+        "赤鉛筆",
+        "年次報告書"
+      ]
+    },
+    "tags": [
+      "口腔用",
+      "スヌース",
+      "ベルガモット",
+      "ボーマン",
+      "シトラス",
+      "ポーション",
+      "ゼネラル",
+      "GeneralSnus",
+      "嗅ぎタバコ",
+      "嗅ぎ煙草",
+      "嗅煙草",
+      "嗅たばこ",
+      "かぎたばこ",
+      "かぎ煙草",
+      "口腔内",
+      "口に含む",
+      "Snus",
+      "スウェーデン",
+      "無煙たばこ",
+      "Smokeless Tobacco",
+      "研究者",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#282626",
+      "#C9C0B2",
+      "#87796A"
+    ],
+    "relatedIds": [
+      "snus-goteborgs-rape",
+      "snus-grov",
+      "snus-zero-spice"
+    ],
+    "sources": [
+      {
+        "id": "smokeless-sw",
+        "title": "Annual Report 2009 – Snus history, Scandinavia",
+        "publisher": "Swedish Match",
+        "url": "https://www.swedishmatch.com/globalassets/investors/annual-report-documents/2009_swedishmatchannualreport_en.pdf#page=14",
+        "checkedAt": "2026-12-30",
+        "scope": "スヌース4銘柄の年表と容器の写真。グローヴの粒の粗さと小袋入りが登場した年。"
+      },
+      {
+        "id": "smokeless-ml",
+        "title": "第5節　無煙たばこ、電子たばこ等の健康影響",
+        "publisher": "厚生労働省",
+        "url": "https://www.mhlw.go.jp/file/05-Shingikai-10901000-Kenkoukyoku-Soumuka/0000105624_1.pdf#page=320",
+        "checkedAt": "2026-12-30",
+        "scope": "無煙たばこの分類。スヌースをかぎたばこに含める根拠。"
+      },
+      {
+        "id": "smokeless-ge",
+        "title": "Årsredovisning 2016 – General, 150 år av snushistoria",
+        "publisher": "Swedish Match",
+        "url": "https://www.swedishmatch.com/globalassets/reports/annual-reports/2016_swedishmatcharsredovisning_sv.pdf#page=22",
+        "checkedAt": "2026-12-30",
+        "scope": "ヨハン・A・ボーマンが1866年にまとめた配合とベルガモット油。"
+      }
+    ]
+  },
+  {
+    "id": "snus-grov",
+    "name": "グローヴ",
+    "originalName": "Grov Snus",
+    "category": "snuff",
+    "subcategory": "口腔用・スヌース",
+    "kind": "brand",
+    "brand": "グローヴ",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "スウェディッシュ・マッチの年次報告書に載るスヌースの銘柄。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-sw"
+        ]
+      },
+      "origin": {
+        "text": "スウェーデン北部のノールランド地方で最初に製造された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-sw"
+        ]
+      },
+      "history": {
+        "text": "メーカーの年表には1915年の欄に銘柄名がある。小袋入りの「Original Portion」は1983年に登場した。銘柄自体の初出年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-sw"
+        ]
+      },
+      "appearance": {
+        "text": "粗く挽いた葉が特徴。2009年の年次報告書の写真では丸型容器のふたは金茶色で、側面は黒い。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-sw"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "日本の厚生労働省の資料では、口腔用のスヌースをかぎたばこの一種としている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-ml"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "探偵は1980年の撮影とされる写真に、小袋入りのグローヴの製品名を見つける。",
+      "rationale": "小袋入りが登場したのは1983年。ふたの表記を拡大して、写真の日付と照合する。",
+      "counterpoint": "額装職人は写真と台紙が別の時期のものだと気づく。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "写真の一部を拡大する"
+      ],
+      "props": [
+        "写真台紙",
+        "ルーペ",
+        "日付印"
+      ]
+    },
+    "tags": [
+      "口腔用",
+      "スヌース",
+      "粗挽き",
+      "北部",
+      "ポーション",
+      "グローブ",
+      "グロヴ",
+      "GrovSnus",
+      "嗅ぎタバコ",
+      "嗅ぎ煙草",
+      "嗅煙草",
+      "嗅たばこ",
+      "かぎたばこ",
+      "かぎ煙草",
+      "口腔内",
+      "口に含む",
+      "Snus",
+      "スウェーデン",
+      "無煙たばこ",
+      "Smokeless Tobacco",
+      "探偵",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#935834",
+      "#24221E",
+      "#D3AF83"
+    ],
+    "relatedIds": [
+      "snus-general",
+      "snus-goteborgs-rape",
+      "snus-ettan"
+    ],
+    "sources": [
+      {
+        "id": "smokeless-sw",
+        "title": "Annual Report 2009 – Snus history, Scandinavia",
+        "publisher": "Swedish Match",
+        "url": "https://www.swedishmatch.com/globalassets/investors/annual-report-documents/2009_swedishmatchannualreport_en.pdf#page=14",
+        "checkedAt": "2026-12-30",
+        "scope": "スヌース4銘柄の年表と容器の写真。グローヴの粒の粗さと小袋入りが登場した年。"
+      },
+      {
+        "id": "smokeless-ml",
+        "title": "第5節　無煙たばこ、電子たばこ等の健康影響",
+        "publisher": "厚生労働省",
+        "url": "https://www.mhlw.go.jp/file/05-Shingikai-10901000-Kenkoukyoku-Soumuka/0000105624_1.pdf#page=320",
+        "checkedAt": "2026-12-30",
+        "scope": "無煙たばこの分類。スヌースをかぎたばこに含める根拠。"
+      }
+    ]
+  },
+  {
+    "id": "snus-zero-spice",
+    "name": "ゼロスタイル・スヌース・スパイス",
+    "originalName": "Zerostyle Snus Spice",
+    "category": "snuff",
+    "subcategory": "口腔用・スヌース",
+    "kind": "product",
+    "brand": "ゼロスタイル",
+    "introducedYear": 2019,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "smokeless-jt"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "日本たばこ産業（JT）が日本向けに開発したシリーズ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-jt"
+        ]
+      },
+      "origin": {
+        "text": "日本。スウェーデンなどに伝わるスヌースをもとにした日本向けの製品。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-jt"
+        ]
+      },
+      "history": {
+        "text": "日本向けのゼロスタイル・スヌースは2013年8月に発売。スパイスの発売時期は2019年4月上旬と発表された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-jt"
+        ]
+      },
+      "appearance": {
+        "text": "直径71.1mm、高さ20.3mmの丸型ケース。天面と側面に金属光沢のあるラベルが付き、小袋が標準で20個入る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-jt"
+        ]
+      },
+      "aroma": {
+        "text": "JTは、甘さを抑えたベルガモット風味と説明している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "smokeless-jt"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "小道具係が直径71.1mmの丸型ケースに合わせて、展示台のくぼみを削る。",
+      "rationale": "ケースの高さも図面に書き、側面のラベルが客席から見える位置に置く。",
+      "counterpoint": "制作担当者は寸法よりも2019年という登場年を先に確かめる。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "ノギスを閉じる"
+      ],
+      "props": [
+        "ノギス",
+        "展示台",
+        "図面"
+      ]
+    },
+    "tags": [
+      "口腔用",
+      "スヌース",
+      "ベルガモット",
+      "ポーション",
+      "柑橘",
+      "ゼロスタイルスヌーススパイス",
+      "ZeroStyle",
+      "嗅ぎタバコ",
+      "嗅ぎ煙草",
+      "嗅煙草",
+      "嗅たばこ",
+      "かぎたばこ",
+      "かぎ煙草",
+      "口腔内",
+      "口に含む",
+      "Snus",
+      "日本",
+      "無煙たばこ",
+      "Smokeless Tobacco",
+      "職人",
+      "寡黙",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#AD5A2B",
+      "#E3C393",
+      "#38322E"
+    ],
+    "relatedIds": [
+      "snus-zero-black-menthol",
+      "snus-general",
+      "snus-goteborgs-rape"
+    ],
+    "sources": [
+      {
+        "id": "smokeless-jt",
+        "title": "ゼロスタイル・スヌース2銘柄の発売発表（2019年3月5日）",
+        "publisher": "日本たばこ産業",
+        "url": "https://www.jti.co.jp/investors/library/press_releases/20190305_01.html",
+        "checkedAt": "2026-12-30",
+        "scope": "日本向けシリーズと各製品の発売時期、容器の寸法とラベル、ポーション、香味の説明。"
+      }
+    ]
+  },
+  {
+    "id": "snus-zero-black-menthol",
+    "name": "ゼロスタイル・スヌース・ブラック・メンソール",
+    "originalName": "Zerostyle Snus Black Menthol",
+    "category": "snuff",
+    "subcategory": "口腔用・スヌース",
+    "kind": "product",
+    "brand": "ゼロスタイル",
+    "introducedYear": 2019,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "smokeless-jt"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "日本たばこ産業（JT）が日本向けに開発したシリーズ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-jt"
+        ]
+      },
+      "origin": {
+        "text": "日本。スウェーデンなどに伝わるスヌースをもとにした日本向けの製品。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-jt"
+        ]
+      },
+      "history": {
+        "text": "2019年3月5日にJTが発表。発売時期は同年4月上旬で、スパイスと同時にシリーズに加わった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-jt"
+        ]
+      },
+      "appearance": {
+        "text": "天面と側面に金属光沢のあるラベルを使った丸型ケース。直径71.1mm、高さ20.3mmで、中身は標準20袋。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-jt"
+        ]
+      },
+      "aroma": {
+        "text": "JTの説明ではペパーミント風味で、メンソール感が強い。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "smokeless-jt"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "撮影担当者が丸いケースの反射を避けながら、側面のラベルに光を当てる。",
+      "rationale": "金属光沢のある天面と側面で光の方向を変え、容器の厚みを描く。",
+      "counterpoint": "大道具係は遠景用の模型に光沢のない塗料を選ぶ。",
+      "matches": {
+        "age": [
+          "20代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "反射板を傾ける"
+      ],
+      "props": [
+        "反射板",
+        "撮影台",
+        "色見本"
+      ]
+    },
+    "tags": [
+      "口腔用",
+      "スヌース",
+      "ペパーミント",
+      "ポーション",
+      "ミント",
+      "メントール",
+      "ブラックメンソール",
+      "ブラックメントール",
+      "ZeroStyle",
+      "嗅ぎタバコ",
+      "嗅ぎ煙草",
+      "嗅煙草",
+      "嗅たばこ",
+      "かぎたばこ",
+      "かぎ煙草",
+      "口腔内",
+      "口に含む",
+      "Snus",
+      "日本",
+      "無煙たばこ",
+      "Smokeless Tobacco",
+      "芸術家",
+      "大胆",
+      "現代",
+      "洗練"
+    ],
+    "palette": [
+      "#19584F",
+      "#282629",
+      "#CED8C1"
+    ],
+    "relatedIds": [
+      "snus-zero-spice",
+      "snus-grov",
+      "snus-general"
+    ],
+    "sources": [
+      {
+        "id": "smokeless-jt",
+        "title": "ゼロスタイル・スヌース2銘柄の発売発表（2019年3月5日）",
+        "publisher": "日本たばこ産業",
+        "url": "https://www.jti.co.jp/investors/library/press_releases/20190305_01.html",
+        "checkedAt": "2026-12-30",
+        "scope": "日本向けシリーズと各製品の発売時期、容器の寸法とラベル、ポーション、香味の説明。"
+      }
+    ]
+  },
+  {
+    "id": "chew-levi-garrett",
+    "name": "リーヴァイ・ギャレット（ルーズリーフ）",
+    "originalName": "Levi Garrett Loose Leaf",
+    "category": "chew",
+    "subcategory": "ばら葉・ルーズリーフ",
+    "kind": "brand",
+    "brand": "リーヴァイ・ギャレット",
+    "introducedYear": 1974,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "smokeless-us"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "アメリカン・スナッフ（American Snuff Company）の銘柄。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-us"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "1795年の社名にも登場するリーヴァイ・ギャレットの名を冠する。ルーズリーフの製品は1974年に登場した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-us",
+          "smokeless-ush"
+        ]
+      },
+      "appearance": {
+        "text": "刻んだ葉がばらばらの状態で入ったルーズリーフ。メーカーは同じ名前のモイストスナッフを別の区分に載せている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-us"
+        ]
+      },
+      "aroma": {
+        "text": "メーカーは従来のルーズリーフに比べて甘みを強めたと説明している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "smokeless-us"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "研究者が古い帳簿の人名と、1974年に登場した製品名を別々のカードに記す。",
+      "rationale": "同じ名を人名索引と商品索引の両方に置き、時代を取り違えた原因を示す。",
+      "counterpoint": "作家は二枚のカードを別々の章の冒頭に置く。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "資料カードを二列に並べる"
+      ],
+      "props": [
+        "カード箱",
+        "古い帳簿",
+        "仕切り板"
+      ]
+    },
+    "tags": [
+      "ばら葉",
+      "ルーズリーフ",
+      "リーバイギャレット",
+      "リーヴァイギャレット",
+      "レビギャレット",
+      "LeviGarrett",
+      "噛みタバコ",
+      "噛み煙草",
+      "噛煙草",
+      "噛たばこ",
+      "かみたばこ",
+      "かみ煙草",
+      "チューイングタバコ",
+      "Chewing Tobacco",
+      "米国",
+      "袋入り",
+      "Loose Leaf",
+      "ルースリーフ",
+      "無煙たばこ",
+      "Smokeless Tobacco",
+      "研究者",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#C99443",
+      "#6D3720",
+      "#EBD5A2"
+    ],
+    "relatedIds": [
+      "chew-taylors-pride",
+      "chew-americas-best",
+      "chew-beech-nut"
+    ],
+    "sources": [
+      {
+        "id": "smokeless-us",
+        "title": "Brands – Loose Leaf, Twist and Plug",
+        "publisher": "American Snuff Company",
+        "url": "https://americansnuffco.com/home/brands/",
+        "checkedAt": "2026-12-30",
+        "scope": "噛みタバコ6銘柄の形状、ルーズリーフ2銘柄の発売年と特徴。"
+      },
+      {
+        "id": "smokeless-ush",
+        "title": "Timeline – American Snuff Company",
+        "publisher": "American Snuff Company",
+        "url": "https://americansnuffco.com/home/heritage/timeline/",
+        "checkedAt": "2026-12-30",
+        "scope": "ギャレット家の事業、テイラー・ブラザーズとスコット・タバコの買収年、各社の銘柄。"
+      }
+    ]
+  },
+  {
+    "id": "chew-taylors-pride",
+    "name": "テイラーズ・プライド",
+    "originalName": "Taylor’s Pride",
+    "category": "chew",
+    "subcategory": "ばら葉・ルーズリーフ",
+    "kind": "brand",
+    "brand": "テイラーズ・プライド",
+    "introducedYear": 1986,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "smokeless-us"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "アメリカン・スナッフ（American Snuff Company）の銘柄。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-us"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "1986年に銀色の袋入りで登場した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-us"
+        ]
+      },
+      "appearance": {
+        "text": "刻んだ葉を固めずに袋に詰めたルーズリーフ。発売当時の袋の色がメーカーの銘柄紹介に記録されている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-us"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "探偵は1986年の写真に写った銀色の袋を、倉庫の記録と突き合わせる。",
+      "rationale": "照明で白く見える袋の折り目に、細い銀色の反射を残す。",
+      "counterpoint": "旅人は袋に映り込んだ窓の形から建物を見分ける。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "写真の向きを変える"
+      ],
+      "props": [
+        "古写真",
+        "倉庫の図面",
+        "虫眼鏡"
+      ]
+    },
+    "tags": [
+      "ばら葉",
+      "ルーズリーフ",
+      "銀色",
+      "テイラーズプライド",
+      "テーラーズプライド",
+      "Taylor's",
+      "Taylors",
+      "噛みタバコ",
+      "噛み煙草",
+      "噛煙草",
+      "噛たばこ",
+      "かみたばこ",
+      "かみ煙草",
+      "チューイングタバコ",
+      "Chewing Tobacco",
+      "米国",
+      "袋入り",
+      "Loose Leaf",
+      "ルースリーフ",
+      "無煙たばこ",
+      "Smokeless Tobacco",
+      "探偵",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#C7C6BE",
+      "#24416D",
+      "#8F5028"
+    ],
+    "relatedIds": [
+      "chew-levi-garrett",
+      "chew-trophy",
+      "chew-beech-nut"
+    ],
+    "sources": [
+      {
+        "id": "smokeless-us",
+        "title": "Brands – Loose Leaf, Twist and Plug",
+        "publisher": "American Snuff Company",
+        "url": "https://americansnuffco.com/home/brands/",
+        "checkedAt": "2026-12-30",
+        "scope": "噛みタバコ6銘柄の形状、ルーズリーフ2銘柄の発売年と特徴。"
+      }
+    ]
+  },
+  {
+    "id": "chew-mammoth-cave",
+    "name": "マンモス・ケーブ",
+    "originalName": "Mammoth Cave",
+    "category": "chew",
+    "subcategory": "縄状・ツイスト",
+    "kind": "brand",
+    "brand": "マンモス・ケーブ",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "アメリカン・スナッフ（American Snuff Company）の銘柄。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-us"
+        ]
+      },
+      "origin": {
+        "text": "米国ケンタッキー州ボーリンググリーンのスコット・タバコが製造した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-ush"
+        ]
+      },
+      "history": {
+        "text": "1967年にアメリカン・スナッフが買収したスコット・タバコの銘柄。発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-ush"
+        ]
+      },
+      "appearance": {
+        "text": "複数の葉を巻いて縄のようによったツイスト。個々の包装の意匠は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-us"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "画家が縄状の葉の見本と、麻縄の切れ端を並べて描く。",
+      "rationale": "葉脈と麻の繊維で線の向きを変え、材質の違いを見せる。",
+      "counterpoint": "研究者は見本を収めた箱の旧社名に注目する。",
+      "matches": {
+        "age": [
+          "20代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "鉛筆を寝かせて陰影を付ける"
+      ],
+      "props": [
+        "麻縄",
+        "素描帳",
+        "木炭"
+      ]
+    },
+    "tags": [
+      "縄状",
+      "ツイスト",
+      "ケンタッキー州",
+      "マンモスケーブ",
+      "マンモスケイブ",
+      "MammothCave",
+      "噛みタバコ",
+      "噛み煙草",
+      "噛煙草",
+      "噛たばこ",
+      "かみたばこ",
+      "かみ煙草",
+      "チューイングタバコ",
+      "Chewing Tobacco",
+      "米国",
+      "より葉",
+      "Twist",
+      "無煙たばこ",
+      "Smokeless Tobacco",
+      "芸術家",
+      "大胆",
+      "現代",
+      "洗練"
+    ],
+    "palette": [
+      "#583322",
+      "#AB4C33",
+      "#D3B498"
+    ],
+    "relatedIds": [
+      "chew-warren-county",
+      "chew-cannon-ball",
+      "chew-bloodhound"
+    ],
+    "sources": [
+      {
+        "id": "smokeless-us",
+        "title": "Brands – Loose Leaf, Twist and Plug",
+        "publisher": "American Snuff Company",
+        "url": "https://americansnuffco.com/home/brands/",
+        "checkedAt": "2026-12-30",
+        "scope": "噛みタバコ6銘柄の形状、ルーズリーフ2銘柄の発売年と特徴。"
+      },
+      {
+        "id": "smokeless-ush",
+        "title": "Timeline – American Snuff Company",
+        "publisher": "American Snuff Company",
+        "url": "https://americansnuffco.com/home/heritage/timeline/",
+        "checkedAt": "2026-12-30",
+        "scope": "ギャレット家の事業、テイラー・ブラザーズとスコット・タバコの買収年、各社の銘柄。"
+      }
+    ]
+  },
+  {
+    "id": "chew-warren-county",
+    "name": "ウォーレン・カウンティ",
+    "originalName": "Warren County",
+    "category": "chew",
+    "subcategory": "縄状・ツイスト",
+    "kind": "brand",
+    "brand": "ウォーレン・カウンティ",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "アメリカン・スナッフ（American Snuff Company）の銘柄。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-us"
+        ]
+      },
+      "origin": {
+        "text": "米国ケンタッキー州ボーリンググリーンのスコット・タバコが製造した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-ush"
+        ]
+      },
+      "history": {
+        "text": "スコット・タバコの製品として、1967年の買収を記した社史にマンモス・ケーブとともに登場する。発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-ush"
+        ]
+      },
+      "appearance": {
+        "text": "葉を細長い縄状によったツイストの一つ。帯の色や図柄は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-us"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "買収後の倉庫で、事務員がウォーレン・カウンティの荷札に旧社名を見つける。",
+      "rationale": "社名が変わっても同じ銘柄を扱うことを、二種類の伝票で伝える。",
+      "counterpoint": "旅人は荷札の銘柄名を目的地と読み違える。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "伝票を荷札に重ねる"
+      ],
+      "props": [
+        "荷札",
+        "地図",
+        "納品書"
+      ]
+    },
+    "tags": [
+      "縄状",
+      "ツイスト",
+      "ケンタッキー州",
+      "ウォーレンカウンティ",
+      "ウォーレン郡",
+      "WarrenCounty",
+      "噛みタバコ",
+      "噛み煙草",
+      "噛煙草",
+      "噛たばこ",
+      "かみたばこ",
+      "かみ煙草",
+      "チューイングタバコ",
+      "Chewing Tobacco",
+      "米国",
+      "より葉",
+      "Twist",
+      "無煙たばこ",
+      "Smokeless Tobacco",
+      "会社員",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#A56830",
+      "#6F713E",
+      "#E2CC96"
+    ],
+    "relatedIds": [
+      "chew-mammoth-cave",
+      "chew-bloodhound",
+      "chew-cannon-ball"
+    ],
+    "sources": [
+      {
+        "id": "smokeless-us",
+        "title": "Brands – Loose Leaf, Twist and Plug",
+        "publisher": "American Snuff Company",
+        "url": "https://americansnuffco.com/home/brands/",
+        "checkedAt": "2026-12-30",
+        "scope": "噛みタバコ6銘柄の形状、ルーズリーフ2銘柄の発売年と特徴。"
+      },
+      {
+        "id": "smokeless-ush",
+        "title": "Timeline – American Snuff Company",
+        "publisher": "American Snuff Company",
+        "url": "https://americansnuffco.com/home/heritage/timeline/",
+        "checkedAt": "2026-12-30",
+        "scope": "ギャレット家の事業、テイラー・ブラザーズとスコット・タバコの買収年、各社の銘柄。"
+      }
+    ]
+  },
+  {
+    "id": "chew-cannon-ball",
+    "name": "キャノン・ボール",
+    "originalName": "Cannon Ball Plug",
+    "category": "chew",
+    "subcategory": "固形・プラグ",
+    "kind": "brand",
+    "brand": "キャノン・ボール",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "アメリカン・スナッフ（American Snuff Company）の銘柄。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-us"
+        ]
+      },
+      "origin": {
+        "text": "米国ノースカロライナ州ウィンストン・セーラムのテイラー・ブラザーズの銘柄。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-ush"
+        ]
+      },
+      "history": {
+        "text": "テイラー・ブラザーズの銘柄。1883年は同社の創業年、1952年はアメリカン・スナッフによる買収年で、銘柄の発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-ush"
+        ]
+      },
+      "appearance": {
+        "text": "葉をひとかたまりに固めたプラグ。メーカーの一覧ではブラッドハウンドと同じ区分に入る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-us"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "古物店主がテイラー・ブラザーズの社名入りの伝票を、プラグの見本と一緒に飾る。",
+      "rationale": "創業年と買収年を別の札に記し、展示の年代幅を示す。",
+      "counterpoint": "探偵は伝票の裏に残った別の筆跡を追う。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "見本の向きをそろえる"
+      ],
+      "props": [
+        "展示札",
+        "古い伝票",
+        "ガラスケース"
+      ]
+    },
+    "tags": [
+      "固形",
+      "プラグ",
+      "キャノンボール",
+      "カノンボール",
+      "Cannonball",
+      "テイラー・ブラザーズ",
+      "噛みタバコ",
+      "噛み煙草",
+      "噛煙草",
+      "噛たばこ",
+      "かみたばこ",
+      "かみ煙草",
+      "チューイングタバコ",
+      "Chewing Tobacco",
+      "米国",
+      "板状",
+      "Plug",
+      "無煙たばこ",
+      "Smokeless Tobacco",
+      "経営者",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#8F3625",
+      "#C79C68",
+      "#563221"
+    ],
+    "relatedIds": [
+      "chew-bloodhound",
+      "chew-star",
+      "chew-climax"
+    ],
+    "sources": [
+      {
+        "id": "smokeless-us",
+        "title": "Brands – Loose Leaf, Twist and Plug",
+        "publisher": "American Snuff Company",
+        "url": "https://americansnuffco.com/home/brands/",
+        "checkedAt": "2026-12-30",
+        "scope": "噛みタバコ6銘柄の形状、ルーズリーフ2銘柄の発売年と特徴。"
+      },
+      {
+        "id": "smokeless-ush",
+        "title": "Timeline – American Snuff Company",
+        "publisher": "American Snuff Company",
+        "url": "https://americansnuffco.com/home/heritage/timeline/",
+        "checkedAt": "2026-12-30",
+        "scope": "ギャレット家の事業、テイラー・ブラザーズとスコット・タバコの買収年、各社の銘柄。"
+      }
+    ]
+  },
+  {
+    "id": "chew-bloodhound",
+    "name": "ブラッドハウンド",
+    "originalName": "Bloodhound Plug",
+    "category": "chew",
+    "subcategory": "固形・プラグ",
+    "kind": "brand",
+    "brand": "ブラッドハウンド",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "アメリカン・スナッフ（American Snuff Company）の銘柄。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-us"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "アメリカン・スナッフの銘柄一覧にプラグとして記載されている。登場年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-us"
+        ]
+      },
+      "appearance": {
+        "text": "葉を固めた塊状のプラグ。メーカーは包装の違う製品をまとめて紹介しており、ブラッドハウンドだけの包装の種類は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-us"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "模型職人がプラグの断面に、重なった葉の細い筋を描き込む。",
+      "rationale": "隣に縄状の見本を置くと、固めた葉との違いが一目で分かる。",
+      "counterpoint": "挿絵画家は銘柄名から連想した猟犬を包み紙に描く。",
+      "matches": {
+        "age": [
+          "20代"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "断面に細筆を当てる"
+      ],
+      "props": [
+        "細筆",
+        "模型用粘土",
+        "包み紙"
+      ]
+    },
+    "tags": [
+      "固形",
+      "プラグ",
+      "ブラッドハウンド",
+      "Bloodhound",
+      "噛みタバコ",
+      "噛み煙草",
+      "噛煙草",
+      "噛たばこ",
+      "かみたばこ",
+      "かみ煙草",
+      "チューイングタバコ",
+      "Chewing Tobacco",
+      "米国",
+      "板状",
+      "Plug",
+      "無煙たばこ",
+      "Smokeless Tobacco",
+      "職人",
+      "寡黙",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#705237",
+      "#C49B5D",
+      "#485134"
+    ],
+    "relatedIds": [
+      "chew-cannon-ball",
+      "chew-climax",
+      "chew-star"
+    ],
+    "sources": [
+      {
+        "id": "smokeless-us",
+        "title": "Brands – Loose Leaf, Twist and Plug",
+        "publisher": "American Snuff Company",
+        "url": "https://americansnuffco.com/home/brands/",
+        "checkedAt": "2026-12-30",
+        "scope": "噛みタバコ6銘柄の形状、ルーズリーフ2銘柄の発売年と特徴。"
+      }
+    ]
+  },
+  {
+    "id": "chew-americas-best",
+    "name": "アメリカズ・ベスト・チュー（旧レッドマン）",
+    "originalName": "America’s Best Chew",
+    "category": "chew",
+    "subcategory": "ばら葉・ルーズリーフ",
+    "kind": "brand",
+    "brand": "アメリカズ・ベスト・チュー",
+    "introducedYear": 1904,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "smokeless-red"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "スウェディッシュ・マッチが改称を発表した銘柄。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-red2"
+        ]
+      },
+      "origin": {
+        "text": "米国で展開した銘柄。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-red"
+        ]
+      },
+      "history": {
+        "text": "1904年にレッドマンとして登場。2022年1月にスウェディッシュ・マッチが「America’s Best Chew」への改称を発表した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-red",
+          "smokeless-red2"
+        ]
+      },
+      "appearance": {
+        "text": "旧名の袋は緑と白が基調で、銘柄名は赤い文字。2010年の資料では袋の表にルーズリーフと記されている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-red",
+          "smokeless-red3"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "かつて袋に印刷されていた標語が、改称後の銘柄名になった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-red2",
+          "smokeless-red3"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "編集者が2022年より前の写真に付いた新しい銘柄名を、当時の表記に直す。",
+      "rationale": "旧袋の標語と後の製品名が同じなので、写真のどこを読んだかを示す。",
+      "counterpoint": "探偵は表記の違いから写真に説明が付いた時期を調べる。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "写真の説明文を差し替える"
+      ],
+      "props": [
+        "紙焼き写真",
+        "校正紙",
+        "鉛筆"
+      ]
+    },
+    "tags": [
+      "ばら葉",
+      "ルーズリーフ",
+      "レッドマン",
+      "レッド・マン",
+      "RedMan",
+      "Red",
+      "Man",
+      "America's",
+      "Americas",
+      "アメリカズベストチュー",
+      "緑色",
+      "噛みタバコ",
+      "噛み煙草",
+      "噛煙草",
+      "噛たばこ",
+      "かみたばこ",
+      "かみ煙草",
+      "チューイングタバコ",
+      "Chewing Tobacco",
+      "米国",
+      "袋入り",
+      "Loose Leaf",
+      "ルースリーフ",
+      "無煙たばこ",
+      "Smokeless Tobacco",
+      "作家",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#365F48",
+      "#B64432",
+      "#EFE0B9"
+    ],
+    "relatedIds": [
+      "chew-levi-garrett",
+      "chew-beech-nut",
+      "chew-taylors-pride"
+    ],
+    "sources": [
+      {
+        "id": "smokeless-red2",
+        "title": "Red Man Rebrands as America’s Best Chew",
+        "publisher": "Swedish Match",
+        "url": "https://www.prnewswire.com/news-releases/red-man-rebrands-as-americas-best-chew-301465071.html",
+        "checkedAt": "2026-12-30",
+        "scope": "2022年の改称発表、旧パッケージの標語と新しい名称の関係。"
+      },
+      {
+        "id": "smokeless-red",
+        "title": "Annual Report 1996 – Chewing Tobacco",
+        "publisher": "Swedish Match",
+        "url": "https://www.swedishmatch.com/globalassets/investors/annual-report-documents/1996_swedishmatchannualreport_en.pdf#page=25",
+        "checkedAt": "2026-12-30",
+        "scope": "23ページ。旧銘柄の発売年、米国での展開と当時の袋の配色。"
+      },
+      {
+        "id": "smokeless-red3",
+        "title": "Annual Report 2010 – Chewing Tobacco",
+        "publisher": "Swedish Match",
+        "url": "https://www.swedishmatch.com/globalassets/investors/annual-report-documents/2010_swedishmatchannualreport_en.pdf#page=20",
+        "checkedAt": "2026-12-30",
+        "scope": "18ページ。袋の表に記載されたルーズリーフの表記と当時の標語。"
+      }
+    ]
+  },
+  {
+    "id": "chew-beech-nut",
+    "name": "ビーチナット",
+    "originalName": "Beech-Nut",
+    "category": "chew",
+    "subcategory": "ばら葉・ルーズリーフ",
+    "kind": "brand",
+    "brand": "ビーチナット",
+    "introducedYear": 1897,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "smokeless-tp"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ターニング・ポイント・ブランズの製品群に含まれる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-tp"
+        ]
+      },
+      "origin": {
+        "text": "米国で展開したルーズリーフの銘柄。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-sec"
+        ]
+      },
+      "history": {
+        "text": "1897年に銘柄が登場。ウィンターグリーンが加わったのは1979年。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-tp",
+          "smokeless-sec"
+        ]
+      },
+      "appearance": {
+        "text": "2004年の目論見書では、箔の袋に詰めるルーズリーフとして紹介されている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-sec"
+        ]
+      },
+      "aroma": {
+        "text": "当時の資料にはレギュラーとウィンターグリーンの2種類が載っている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "smokeless-sec"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "郷土資料館で、研究者がビーチナットの古い袋を種類ごとに分ける。",
+      "rationale": "ウィンターグリーンの名前があれば、1979年以降の資料として扱える。",
+      "counterpoint": "寄贈した会社員は日付の代わりに店の所在地を袋の裏に記録していた。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "袋を透明な封筒に入れる"
+      ],
+      "props": [
+        "資料封筒",
+        "目録",
+        "地図"
+      ]
+    },
+    "tags": [
+      "ばら葉",
+      "ルーズリーフ",
+      "ビーチ・ナット",
+      "ウィンターグリーン",
+      "Beechnut",
+      "19世紀",
+      "噛みタバコ",
+      "噛み煙草",
+      "噛煙草",
+      "噛たばこ",
+      "かみたばこ",
+      "かみ煙草",
+      "チューイングタバコ",
+      "Chewing Tobacco",
+      "米国",
+      "袋入り",
+      "Loose Leaf",
+      "ルースリーフ",
+      "無煙たばこ",
+      "Smokeless Tobacco",
+      "研究者",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#A64724",
+      "#DEBC7C",
+      "#742F24"
+    ],
+    "relatedIds": [
+      "chew-trophy",
+      "chew-stokers",
+      "chew-americas-best"
+    ],
+    "sources": [
+      {
+        "id": "smokeless-tp",
+        "title": "Our Business – Stoker’s Products",
+        "publisher": "Turning Point Brands",
+        "url": "https://www.turningpointbrands.com/our-business/default.aspx",
+        "checkedAt": "2026-12-30",
+        "scope": "ビーチナットの発売年、ストーカーズの来歴と大袋の容量。"
+      },
+      {
+        "id": "smokeless-sec",
+        "title": "Final Prospectus – Loose Leaf Chewing Tobacco（2004年）",
+        "publisher": "米国証券取引委員会（EDGAR）",
+        "url": "https://www.sec.gov/Archives/edgar/data/1290677/000119312504110681/d424b3.htm",
+        "checkedAt": "2026-12-30",
+        "scope": "ナショナル・タバコの銘柄、ルーズリーフの包装、ビーチナットの種類、トロフィーの登場年。"
+      }
+    ]
+  },
+  {
+    "id": "chew-stokers",
+    "name": "ストーカーズ（噛みタバコ）",
+    "originalName": "Stoker’s Chewing Tobacco",
+    "category": "chew",
+    "subcategory": "ばら葉・ルーズリーフ",
+    "kind": "brand",
+    "brand": "ストーカーズ",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ターニング・ポイント・ブランズの製品群に含まれる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-tp"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "メーカーが銘柄の起源とするのは1940年。噛みタバコの初発売年は未確認。2008年の記録は別のモイストスナッフに関するもの。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-tp"
+        ]
+      },
+      "appearance": {
+        "text": "8オンスと16オンスの大袋入りがある。米国の開示資料でもストーカーの銘柄群をルーズリーフに分類している。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-tp",
+          "smokeless-big"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "展示棚を作る職人が、8オンスと16オンスの大袋を並べる場所を測る。",
+      "rationale": "二つの袋に同じ銘柄の札を付けて、容量違いだと示す。",
+      "counterpoint": "撮影担当者は袋の大きさが分かるよう、横に物差しを置く。",
+      "matches": {
+        "age": [
+          "20代"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "棚板に印を付ける"
+      ],
+      "props": [
+        "巻尺",
+        "棚板",
+        "見本袋"
+      ]
+    },
+    "tags": [
+      "ばら葉",
+      "ルーズリーフ",
+      "大袋",
+      "Stoker's",
+      "Stokers",
+      "8oz",
+      "16oz",
+      "噛みタバコ",
+      "噛み煙草",
+      "噛煙草",
+      "噛たばこ",
+      "かみたばこ",
+      "かみ煙草",
+      "チューイングタバコ",
+      "Chewing Tobacco",
+      "米国",
+      "袋入り",
+      "Loose Leaf",
+      "ルースリーフ",
+      "無煙たばこ",
+      "Smokeless Tobacco",
+      "職人",
+      "寡黙",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#8D3626",
+      "#D59D4A",
+      "#66422F"
+    ],
+    "relatedIds": [
+      "chew-beech-nut",
+      "chew-trophy",
+      "chew-levi-garrett"
+    ],
+    "sources": [
+      {
+        "id": "smokeless-tp",
+        "title": "Our Business – Stoker’s Products",
+        "publisher": "Turning Point Brands",
+        "url": "https://www.turningpointbrands.com/our-business/default.aspx",
+        "checkedAt": "2026-12-30",
+        "scope": "ビーチナットの発売年、ストーカーズの来歴と大袋の容量。"
+      },
+      {
+        "id": "smokeless-big",
+        "title": "Form 10-K/A – Loose Leaf Chewing Tobacco（2005年）",
+        "publisher": "米国証券取引委員会（EDGAR）",
+        "url": "https://www.sec.gov/Archives/edgar/data/1042787/000090951805000670/mv8-17natc_10ka.txt",
+        "checkedAt": "2026-12-30",
+        "scope": "ストーカー傘下のルーズリーフの包装と容量。"
+      }
+    ]
+  },
+  {
+    "id": "chew-trophy",
+    "name": "トロフィー（噛みタバコ）",
+    "originalName": "Trophy Chewing Tobacco",
+    "category": "chew",
+    "subcategory": "ばら葉・ルーズリーフ",
+    "kind": "brand",
+    "brand": "トロフィー",
+    "introducedYear": 1992,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "smokeless-sec"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "2004年の資料によると、ナショナル・タバコの銘柄。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-sec"
+        ]
+      },
+      "origin": {
+        "text": "米国で展開したルーズリーフの銘柄。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-sec"
+        ]
+      },
+      "history": {
+        "text": "ナショナル・タバコが1992年にマイルド系の銘柄として発売した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-sec"
+        ]
+      },
+      "appearance": {
+        "text": "箔の袋に詰めるルーズリーフ。2004年の目論見書にはビーチナットと並んで記載がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-sec"
+        ]
+      },
+      "aroma": {
+        "text": "同社の区分ではマイルド系。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "smokeless-sec"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "翻訳者が1992年の資料にある「Trophy」を、賞品の欄から銘柄の欄に移す。",
+      "rationale": "前後の行にある別の銘柄名を読んで誤訳に気づく場面に使う。",
+      "counterpoint": "事務員の帳簿では表彰用のカップも同じ綴りで記録されている。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "索引の一行を訂正する"
+      ],
+      "props": [
+        "原稿",
+        "鉛筆",
+        "商品索引"
+      ]
+    },
+    "tags": [
+      "ばら葉",
+      "ルーズリーフ",
+      "ナショナル・タバコ",
+      "トロフィー",
+      "噛みタバコ",
+      "噛み煙草",
+      "噛煙草",
+      "噛たばこ",
+      "かみたばこ",
+      "かみ煙草",
+      "チューイングタバコ",
+      "Chewing Tobacco",
+      "米国",
+      "袋入り",
+      "Loose Leaf",
+      "ルースリーフ",
+      "無煙たばこ",
+      "Smokeless Tobacco",
+      "作家",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#2F4763",
+      "#BB8B46",
+      "#DAD0BF"
+    ],
+    "relatedIds": [
+      "chew-beech-nut",
+      "chew-stokers",
+      "chew-taylors-pride"
+    ],
+    "sources": [
+      {
+        "id": "smokeless-sec",
+        "title": "Final Prospectus – Loose Leaf Chewing Tobacco（2004年）",
+        "publisher": "米国証券取引委員会（EDGAR）",
+        "url": "https://www.sec.gov/Archives/edgar/data/1290677/000119312504110681/d424b3.htm",
+        "checkedAt": "2026-12-30",
+        "scope": "ナショナル・タバコの銘柄、ルーズリーフの包装、ビーチナットの種類、トロフィーの登場年。"
+      }
+    ]
+  },
+  {
+    "id": "chew-star",
+    "name": "スター（プラグ）",
+    "originalName": "Star Plug Tobacco",
+    "category": "chew",
+    "subcategory": "固形・プラグ",
+    "kind": "brand",
+    "brand": "スター",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "リゲット・アンド・マイヤーズ・タバコ社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-star"
+        ]
+      },
+      "origin": {
+        "text": "製造元の所在地は米国ミズーリ州セントルイス。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-star"
+        ]
+      },
+      "history": {
+        "text": "製造元は1873年に法人化し、1885年にはプラグの大手になっていた。スターの初発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-star"
+        ]
+      },
+      "appearance": {
+        "text": "糖蜜を使った固形の噛みタバコ。米国立アメリカ歴史博物館にはスターの商標を印刷した出荷用木箱の側板が残る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-star"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "同社は1899年から1911年にかけてアメリカン・タバコの傘下にあった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-star"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "古い木箱を家具に作り替える職人が、星の商標のある板を引き出しの前面に残す。",
+      "rationale": "木目を横切るインクと古い釘穴を描くと、板の来歴が見える。",
+      "counterpoint": "研究者は板の裏から輸送先の書き込みを見つける。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "板の裏を確かめる"
+      ],
+      "props": [
+        "木箱",
+        "釘抜き",
+        "差し金"
+      ]
+    },
+    "tags": [
+      "固形",
+      "プラグ",
+      "木箱",
+      "輸送箱",
+      "糖蜜",
+      "19世紀",
+      "ミズーリ州",
+      "リゲット",
+      "スタープラグ",
+      "噛みタバコ",
+      "噛み煙草",
+      "噛煙草",
+      "噛たばこ",
+      "かみたばこ",
+      "かみ煙草",
+      "チューイングタバコ",
+      "Chewing Tobacco",
+      "米国",
+      "板状",
+      "Plug",
+      "無煙たばこ",
+      "Smokeless Tobacco",
+      "職人",
+      "寡黙",
+      "現代",
+      "伝統"
+    ],
+    "palette": [
+      "#985B32",
+      "#C9903D",
+      "#473226"
+    ],
+    "relatedIds": [
+      "chew-climax",
+      "chew-cannon-ball",
+      "chew-bloodhound"
+    ],
+    "sources": [
+      {
+        "id": "smokeless-star",
+        "title": "Tobacco Shipping Crate – Star（NMAH 1361904）",
+        "publisher": "Smithsonian National Museum of American History",
+        "url": "https://www.americanhistory.si.edu/collections/object/nmah_1361904",
+        "checkedAt": "2026-12-30",
+        "scope": "木箱にあるスターの商標、製造会社の沿革、糖蜜を使ったプラグの記録。"
+      }
+    ]
+  },
+  {
+    "id": "chew-climax",
+    "name": "クライマックス（プラグ）",
+    "originalName": "Climax Plug Tobacco",
+    "category": "chew",
+    "subcategory": "固形・プラグ",
+    "kind": "brand",
+    "brand": "クライマックス",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "P・ロリラード社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-cl"
+        ]
+      },
+      "origin": {
+        "text": "米国のロリラード社が製造した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-cl"
+        ]
+      },
+      "history": {
+        "text": "P・ロリラード社が1870年代に製造を始めた。正確な登場年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-cl"
+        ]
+      },
+      "appearance": {
+        "text": "葉を板状に押し固め、糖蜜でまとめたプラグ。1890年代の出荷用木箱の側面に社名と銘柄名が並ぶ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-cl"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "米国立アメリカ歴史博物館が輸送用木箱の側板を所蔵している。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "smokeless-cl"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "旅先の倉庫で、古い木箱に残る「Climax」の文字を旅人が手帳に写す。",
+      "rationale": "隣の社名まで書き取ったことで、後から木箱の用途が分かる。",
+      "counterpoint": "探偵は木箱の年代と、中に残された手紙の日付を別々に調べる。",
+      "matches": {
+        "age": [
+          "20代"
+        ],
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "文字の輪郭を写し取る"
+      ],
+      "props": [
+        "手帳",
+        "薄紙",
+        "封書"
+      ]
+    },
+    "tags": [
+      "固形",
+      "プラグ",
+      "木箱",
+      "輸送箱",
+      "糖蜜",
+      "19世紀",
+      "ロリラード",
+      "クライマックスプラグ",
+      "噛みタバコ",
+      "噛み煙草",
+      "噛煙草",
+      "噛たばこ",
+      "かみたばこ",
+      "かみ煙草",
+      "チューイングタバコ",
+      "Chewing Tobacco",
+      "米国",
+      "板状",
+      "Plug",
+      "無煙たばこ",
+      "Smokeless Tobacco",
+      "旅人",
+      "社交的",
+      "現代",
+      "伝統"
+    ],
+    "palette": [
+      "#843C26",
+      "#B7AB90",
+      "#504838"
+    ],
+    "relatedIds": [
+      "chew-star",
+      "chew-bloodhound",
+      "chew-cannon-ball"
+    ],
+    "sources": [
+      {
+        "id": "smokeless-cl",
+        "title": "Tobacco Shipping Crate – Climax（NMAH 1361857）",
+        "publisher": "Smithsonian National Museum of American History",
+        "url": "https://americanhistory.si.edu/collections/object/nmah_1361857",
+        "checkedAt": "2026-12-30",
+        "scope": "1890年代の木箱にある社名と銘柄名、製造開始の年代、板状の葉と糖蜜。"
+      }
+    ]
+  }
+]

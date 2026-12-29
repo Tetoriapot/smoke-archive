@@ -200,6 +200,26 @@ export function Silhouette({
             <path d="M141 122h65v-16h-65q-8 8 0 16Zm6-6q6-7 13-4t13 0m-7 6 9-3m-32-14q6-4 11-2t10-1m12 3 11-3m5 14h9m-9 5h9" />
           </g>
         )}
+        {category === "snuff" && (
+          <>
+            <ellipse cx="101" cy="58" rx="65" ry="31" fill="currentColor" fillOpacity=".08" />
+            <ellipse cx="101" cy="58" rx="55" ry="23" />
+            <path d="M36 58v29a65 31 0 0 0 130 0V58M36 68a65 31 0 0 0 130 0" />
+            <path d="M74 65q1-23 53-17-14 23-53 17Zm-7 3 43-14" />
+            <g transform="rotate(-17 186 107)">
+              <rect x="155" y="95" width="62" height="28" rx="6" />
+              <path d="M162 99v20m48-20v20" />
+            </g>
+          </>
+        )}
+        {category === "chew" && (
+          <>
+            <path d="m34 67 72-35 85 14v30l-71 37-86-15z" fill="currentColor" fillOpacity=".07" />
+            <path d="m34 67 86 15 71-36m-71 36v31M60 102V72l71-36m-34 73V78l71-36" />
+            <path d="m39 77 15 2m-16 6 12 2m56 2 9 2m-10 6 10 2m13-13 27-14m4-2 26-14m-56 41 13-7m4-2 38-19" />
+            <path d="M146 117q6-23 61-22-13 30-61 22Zm-8 5 52-21m-21 9 15 1m-26 3 4-7" />
+          </>
+        )}
         {category === "kiseru" && (
           <>
             <path

@@ -63,6 +63,20 @@ export const smokingCategories: CategoryInfo[] = [
     en: "ROLL YOUR OWN",
     number: "08",
   },
+  {
+    id: "snuff",
+    label: "嗅ぎタバコ",
+    short: "嗅ぎ",
+    en: "SNUFF & SNUS",
+    number: "09",
+  },
+  {
+    id: "chew",
+    label: "噛みタバコ",
+    short: "噛み",
+    en: "CHEWING TOBACCO",
+    number: "10",
+  },
 ];
 export const armsCategories: CategoryInfo[] = [
   { id: "handgun", label: "拳銃", short: "拳銃", en: "HANDGUNS", number: "01" },

@@ -10,6 +10,7 @@ export default defineConfig({
         manualChunks: {
           "arms-data": ["./src/data/arms.json"],
           "rolling-tobacco-data": ["./src/data/rolling-tobacco.json"],
+          "smokeless-data": ["./src/data/smokeless.json"],
           "archive-data": ["./src/data/index.ts"],
         },
       },
