@@ -11,6 +11,7 @@ export type Category =
   | "chew"
   | "lighter"
   | "match"
+  | "ashtray"
   | "handgun"
   | "rifle"
   | "antique"

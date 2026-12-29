@@ -22,6 +22,10 @@ export const initialFilters: Filters = {
   includeUnknown: false,
   status: "all",
 };
+const categoryAliases: Partial<Record<Category, string>> = {
+  cigarette: "紙巻きたばこ 紙巻たばこ 紙巻き煙草 紙巻煙草 紙巻きシガレット cigarettes",
+  ashtray: "灰皿 灰ざら はいざら アシュトレイ アッシュトレイ ashtray ash tray",
+};
 export function existsInYear(item: Item, year: number, includeUnknown = false) {
   if (item.discontinuedYear !== null && item.discontinuedYear < year)
     return false;
@@ -40,6 +44,7 @@ export function filterItems(items: Item[], filters: Filters) {
         item.originalName,
         item.brand,
         item.subcategory,
+        categoryAliases[item.category],
         ...item.tags,
         ...Object.values(item.facts).map((f) => f.text),
         item.creative.summary,

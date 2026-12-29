@@ -2001,15 +2001,27 @@ main {
   --surface: #fffcf5;
 }
 @media (max-width: 1270px) {
-  .category-grid:has(> :nth-child(12)) {
+  .category-grid:has(> :nth-child(13)) {
     grid-auto-flow: row;
-    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-columns: repeat(14, minmax(0, 1fr));
+  }
+  .category-grid:has(> :nth-child(13)) .category-tile {
+    grid-column: span 2;
+  }
+  .category-grid:has(> :nth-child(13)) .category-tile:nth-child(8) {
+    grid-column: 2 / span 2;
   }
 }
 @media (max-width: 540px) {
-  .category-grid:has(> :nth-child(12)) {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+  .category-grid:has(> :nth-child(13)) {
+    grid-template-columns: repeat(20, minmax(0, 1fr));
     gap: 5px;
+  }
+  .category-grid:has(> :nth-child(13)) .category-tile:nth-child(-n+8) {
+    grid-column: span 5;
+  }
+  .category-grid:has(> :nth-child(13)) .category-tile:nth-child(n+9) {
+    grid-column: span 4;
   }
   .category-tile {
     padding-top: 8px;

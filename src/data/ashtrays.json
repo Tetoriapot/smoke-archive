@@ -1,0 +1,2497 @@
+[
+  {
+    "id": "ashtray-walter-fish",
+    "name": "浪に魚のガラス灰皿",
+    "originalName": "Fish in Waves – Pâte de verre ashtray",
+    "category": "ashtray",
+    "subcategory": "卓上・練りガラス",
+    "kind": "product",
+    "brand": "アマルリック・ワルター",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "アマルリック・ワルターの作品。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-fish"
+        ]
+      },
+      "origin": {
+        "text": "フランス。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-fish"
+        ]
+      },
+      "history": {
+        "text": "旧「世界のたばこ工芸館」の収蔵品。土屋陽三郎の灰皿コレクションは1999年にたばこと塩の博物館に移った。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-fish",
+          "pack-tray-collection"
+        ]
+      },
+      "appearance": {
+        "text": "魚をかたどった練りガラスの灰皿。高さ10.3 cm、直径18.3 cm。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-fish"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "砕いたガラスと糊を型に詰めて焼くパート・ド・ヴェールという技法が使われている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-fish"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "ガラス工芸家が波から飛び出す魚の高さを粘土の原型で調整する。",
+      "rationale": "魚と水面の境に光を当て、立体の起伏を描く。",
+      "counterpoint": "旅人は魚の形だけを覚えていて、灰皿だったことを忘れている。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "魚の背に沿って指を動かす"
+      ],
+      "props": [
+        "原型",
+        "へら",
+        "作業台"
+      ]
+    },
+    "tags": [
+      "ガラス",
+      "魚",
+      "卓上",
+      "フランス",
+      "パート・ド・ヴェール",
+      "練りガラス",
+      "アマルリック",
+      "Amalric",
+      "Walter",
+      "灰皿",
+      "卓上灰皿",
+      "芸術家",
+      "大胆",
+      "現代",
+      "洗練"
+    ],
+    "palette": [
+      "#3b887f",
+      "#b79044",
+      "#345644"
+    ],
+    "relatedIds": [
+      "ashtray-fujita-saiun",
+      "ashtray-murano-gondola",
+      "ashtray-swan-set"
+    ],
+    "sources": [
+      {
+        "id": "pack-tray-fish",
+        "title": "パート・ド・ヴェール 浪に魚造形灰皿",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/other/ashtray/a4/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "作者、国、寸法と練りガラスの技法。"
+      },
+      {
+        "id": "pack-tray-collection",
+        "title": "ヴェネチアン・グラス製灰皿",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/other/ashtray/a19/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "土屋陽三郎のコレクションと1999年の移管。"
+      }
+    ]
+  },
+  {
+    "id": "ashtray-fujita-saiun",
+    "name": "藤田喬平「彩雲」",
+    "originalName": "Saiun – Kyohei Fujita",
+    "category": "ashtray",
+    "subcategory": "卓上・ガラス",
+    "kind": "product",
+    "brand": "藤田喬平",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "藤田喬平の作品。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-sai"
+        ]
+      },
+      "origin": {
+        "text": "日本。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-sai"
+        ]
+      },
+      "history": {
+        "text": "土屋陽三郎が集めた灰皿の一つ。旧「世界のたばこ工芸館」のコレクションをたばこと塩の博物館が1999年に引き継いだ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-sai",
+          "pack-tray-collection"
+        ]
+      },
+      "appearance": {
+        "text": "幅15.7 cm、奥行き10.6 cm、厚さ4.6 cm。幅と奥行きが異なるガラスの灰皿。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-sai"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "応接室の窓際で、社長が「彩雲」の向きを変えて机の端に置く。",
+      "rationale": "厚みのあるガラス越しに紙の罫線がずれて見える様子を描ける。",
+      "counterpoint": "画家は机の上に落ちる色のついた影を写し取る。",
+      "matches": {
+        "age": [
+          "20代"
+        ],
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "裕福"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "長辺を窓枠とそろえる"
+      ],
+      "props": [
+        "便箋",
+        "万年筆",
+        "ガラスの文鎮"
+      ]
+    },
+    "tags": [
+      "ガラス",
+      "卓上",
+      "日本",
+      "さいうん",
+      "ふじたきょうへい",
+      "工芸",
+      "灰皿",
+      "卓上灰皿",
+      "経営者",
+      "社交的",
+      "現代",
+      "洗練"
+    ],
+    "palette": [
+      "#695b88",
+      "#538c99",
+      "#c9a05b"
+    ],
+    "relatedIds": [
+      "ashtray-walter-fish",
+      "ashtray-murano-gondola",
+      "ashtray-shell"
+    ],
+    "sources": [
+      {
+        "id": "pack-tray-sai",
+        "title": "ガラス製灰皿「彩雲」",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/other/ashtray/a6/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "作者、材質、所蔵の経緯と寸法。"
+      },
+      {
+        "id": "pack-tray-collection",
+        "title": "ヴェネチアン・グラス製灰皿",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/other/ashtray/a19/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "土屋陽三郎のコレクションと1999年の移管。"
+      }
+    ]
+  },
+  {
+    "id": "ashtray-petal-set",
+    "name": "花弁型の組み灰皿",
+    "originalName": "Petal ashtray set",
+    "category": "ashtray",
+    "subcategory": "卓上・組み灰皿",
+    "kind": "type",
+    "brand": "花弁型",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "イタリア。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-petal"
+        ]
+      },
+      "history": {
+        "text": "たばこと塩の博物館に収蔵されている。旧「世界のたばこ工芸館」のコレクションに由来する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-petal",
+          "pack-tray-collection"
+        ]
+      },
+      "appearance": {
+        "text": "高さ3 cm、直径14.5 cm。金属の小皿を花の形に組み合わせている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-petal"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "花びらを一枚ずつ取り外し、別々の灰皿として使える。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-petal"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "店主が花びら形の小皿を外し、客の数だけテーブルに配る。",
+      "rationale": "客が帰った後に一枚分だけ隙間を残すと、持ち去られたことを示せる。",
+      "counterpoint": "探偵は花びら一枚を別の店で見つけ、元のセットに戻してみる。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "花びらを中央に寄せる"
+      ],
+      "props": [
+        "丸テーブル",
+        "伝票",
+        "水差し"
+      ]
+    },
+    "tags": [
+      "組み灰皿",
+      "金属",
+      "イタリア",
+      "卓上",
+      "花びら",
+      "花弁型",
+      "セット",
+      "分割",
+      "灰皿",
+      "卓上灰皿",
+      "経営者",
+      "社交的",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#b48c47",
+      "#edc276",
+      "#80562c"
+    ],
+    "relatedIds": [
+      "ashtray-swan-set",
+      "ashtray-pipe-rest",
+      "ashtray-silver-matchbox"
+    ],
+    "sources": [
+      {
+        "id": "pack-tray-petal",
+        "title": "花弁型金属製組み灰皿",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/other/ashtray/a8/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "製作国、寸法と花弁ごとに分ける構造。"
+      },
+      {
+        "id": "pack-tray-collection",
+        "title": "ヴェネチアン・グラス製灰皿",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/other/ashtray/a19/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "土屋陽三郎のコレクションと1999年の移管。"
+      }
+    ]
+  },
+  {
+    "id": "ashtray-pipe-rest",
+    "name": "パイプレスト付き灰皿",
+    "originalName": "Metal ashtray with pipe rest",
+    "category": "ashtray",
+    "subcategory": "卓上・パイプ用",
+    "kind": "type",
+    "brand": "パイプレスト付き",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "イタリア。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-rest"
+        ]
+      },
+      "history": {
+        "text": "旧「世界のたばこ工芸館」の収蔵品。土屋陽三郎の灰皿コレクションは1999年にたばこと塩の博物館に移った。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-rest",
+          "pack-tray-collection"
+        ]
+      },
+      "appearance": {
+        "text": "高さ14 cm、幅と奥行きはともに17 cm。金属製の受け皿にパイプを置く台が付く。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-rest"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "灰を受ける皿とパイプを支えるパイプレストを一体にした喫煙具。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-rest"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "作家が原稿を広げる前に、パイプを灰皿の台へ戻す。",
+      "rationale": "机に置く物の高さを変えると、紙の山越しにもパイプの位置が分かる。",
+      "counterpoint": "修理職人は台に残った傷から普段置かれていた向きを推測する。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "パイプの向きを直す"
+      ],
+      "props": [
+        "パイプ",
+        "原稿用紙",
+        "ペン立て"
+      ]
+    },
+    "tags": [
+      "パイプ用",
+      "卓上",
+      "金属",
+      "イタリア",
+      "パイプ置き",
+      "パイプレスト",
+      "灰皿",
+      "卓上灰皿",
+      "作家",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#85643b",
+      "#be9658",
+      "#53402d"
+    ],
+    "relatedIds": [
+      "ashtray-silver-matchbox",
+      "ashtray-petal-set",
+      "ashtray-teramoto-st015"
+    ],
+    "sources": [
+      {
+        "id": "pack-tray-rest",
+        "title": "パイプレスト付パイプ喫煙用金属製灰皿",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/other/ashtray/a9/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "製作国、寸法とパイプ置きの用途。"
+      },
+      {
+        "id": "pack-tray-collection",
+        "title": "ヴェネチアン・グラス製灰皿",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/other/ashtray/a19/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "土屋陽三郎のコレクションと1999年の移管。"
+      }
+    ]
+  },
+  {
+    "id": "ashtray-silver-matchbox",
+    "name": "マッチ箱立て付き銀製灰皿",
+    "originalName": "Silver ashtray with matchbox holder",
+    "category": "ashtray",
+    "subcategory": "卓上・マッチ箱立て付き",
+    "kind": "type",
+    "brand": "マッチ箱立て付き",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "英国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-silver"
+        ]
+      },
+      "history": {
+        "text": "土屋陽三郎が集めた灰皿の一つ。旧「世界のたばこ工芸館」のコレクションをたばこと塩の博物館が1999年に引き継いだ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-silver",
+          "pack-tray-collection"
+        ]
+      },
+      "appearance": {
+        "text": "銀製の皿にマッチ箱を立てる部分がある。高さ7 cm、直径11.5 cm。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-silver"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "ホテルの支配人が、銀の灰皿のマッチ箱を新しい店名のものに替える。",
+      "rationale": "古い箱を一つだけ引き出しに残して、改称前の名を後で見せられる。",
+      "counterpoint": "探偵は店名よりも、銀の表面に映り込んだ室内の様子を気にする。",
+      "matches": {
+        "age": [
+          "20代"
+        ],
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "マッチ箱を立て直す"
+      ],
+      "props": [
+        "古いマッチ箱",
+        "宿帳",
+        "銀磨き布"
+      ]
+    },
+    "tags": [
+      "銀製",
+      "マッチ箱立て",
+      "卓上",
+      "金属",
+      "英国",
+      "イギリス",
+      "シルバー",
+      "マッチ箱立て付き",
+      "灰皿",
+      "卓上灰皿",
+      "経営者",
+      "社交的",
+      "現代",
+      "伝統"
+    ],
+    "palette": [
+      "#b8aca1",
+      "#f0dfba",
+      "#934b39"
+    ],
+    "relatedIds": [
+      "ashtray-pipe-rest",
+      "ashtray-swan-set",
+      "ashtray-petal-set"
+    ],
+    "sources": [
+      {
+        "id": "pack-tray-silver",
+        "title": "マッチ箱立て付銀製灰皿",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/other/ashtray/a10/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "マッチ箱立て、材質、製作国と寸法。"
+      },
+      {
+        "id": "pack-tray-collection",
+        "title": "ヴェネチアン・グラス製灰皿",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/other/ashtray/a19/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "土屋陽三郎のコレクションと1999年の移管。"
+      }
+    ]
+  },
+  {
+    "id": "ashtray-swan-set",
+    "name": "白鳥の組み灰皿",
+    "originalName": "Swan ashtray set",
+    "category": "ashtray",
+    "subcategory": "卓上・組み灰皿",
+    "kind": "type",
+    "brand": "白鳥型",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "イタリア。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-swan"
+        ]
+      },
+      "history": {
+        "text": "たばこと塩の博物館に収蔵されている。旧「世界のたばこ工芸館」のコレクションに由来する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-swan",
+          "pack-tray-collection"
+        ]
+      },
+      "appearance": {
+        "text": "白鳥の形をした金属製の組み灰皿。高さ11.5 cm、幅13 cm、奥行き6.5 cm。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-swan"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "左右の翼を別々の灰皿として使える。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-swan"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "舞台監督が白鳥の翼を一枚ずつ取り分け、二人の役者に渡す。",
+      "rationale": "別々の場面に出てきた小皿が、最後に一羽の白鳥としてそろう。",
+      "counterpoint": "探偵には、片方の翼が欠けた台座だけが届く。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "左右の翼を台座に戻す"
+      ],
+      "props": [
+        "台本",
+        "小道具箱",
+        "整理札"
+      ]
+    },
+    "tags": [
+      "組み灰皿",
+      "白鳥",
+      "金属",
+      "卓上",
+      "イタリア",
+      "スワン",
+      "翼",
+      "ハクチョウ",
+      "動物",
+      "分割",
+      "灰皿",
+      "卓上灰皿",
+      "芸術家",
+      "大胆",
+      "現代",
+      "洗練"
+    ],
+    "palette": [
+      "#ada298",
+      "#e1d6bf",
+      "#736254"
+    ],
+    "relatedIds": [
+      "ashtray-petal-set",
+      "ashtray-copper-turtle",
+      "ashtray-walter-fish"
+    ],
+    "sources": [
+      {
+        "id": "pack-tray-swan",
+        "title": "白鳥造形金属製組み灰皿",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/other/ashtray/a12/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "製作国、寸法と翼の構造。"
+      },
+      {
+        "id": "pack-tray-collection",
+        "title": "ヴェネチアン・グラス製灰皿",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/other/ashtray/a19/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "土屋陽三郎のコレクションと1999年の移管。"
+      }
+    ]
+  },
+  {
+    "id": "ashtray-copper-turtle",
+    "name": "甲羅が開くカメの灰皿",
+    "originalName": "Copper turtle ashtray",
+    "category": "ashtray",
+    "subcategory": "卓上・蓋付き",
+    "kind": "type",
+    "brand": "カメ型",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "日本。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-turtle"
+        ]
+      },
+      "history": {
+        "text": "旧「世界のたばこ工芸館」の収蔵品。土屋陽三郎の灰皿コレクションは1999年にたばこと塩の博物館に移った。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-turtle",
+          "pack-tray-collection"
+        ]
+      },
+      "appearance": {
+        "text": "銅製で、甲羅を開くと内側が灰皿になる。高さ5 cm、幅19 cm、奥行き10 cm。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-turtle"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "骨董店の修理職人がカメを手に取り、甲羅を起こして内側を見る。",
+      "rationale": "閉じた姿を先に見せ、開いたときに用途が分かる構図にする。",
+      "counterpoint": "旅人は置物だと思って、甲羅を閉じたまま棚に飾っている。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "甲羅の縁に指を掛ける"
+      ],
+      "props": [
+        "柔らかい布",
+        "竹べら",
+        "仕切り箱"
+      ]
+    },
+    "tags": [
+      "蓋付き",
+      "銅製",
+      "カメ",
+      "日本",
+      "亀",
+      "金属",
+      "卓上",
+      "動物",
+      "ふた付き",
+      "灰皿",
+      "卓上灰皿",
+      "職人",
+      "寡黙",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#90582d",
+      "#b6854f",
+      "#4a4236"
+    ],
+    "relatedIds": [
+      "ashtray-swan-set",
+      "ashtray-walter-fish",
+      "ashtray-shell"
+    ],
+    "sources": [
+      {
+        "id": "pack-tray-turtle",
+        "title": "カメ造形銅製灰皿",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/other/ashtray/a14/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "製作国、材質、寸法と甲羅の開閉。"
+      },
+      {
+        "id": "pack-tray-collection",
+        "title": "ヴェネチアン・グラス製灰皿",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/other/ashtray/a19/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "土屋陽三郎のコレクションと1999年の移管。"
+      }
+    ]
+  },
+  {
+    "id": "ashtray-shell",
+    "name": "貝殻の灰皿",
+    "originalName": "Seashell ashtray",
+    "category": "ashtray",
+    "subcategory": "卓上・貝製",
+    "kind": "type",
+    "brand": "貝製",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "米国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-shell"
+        ]
+      },
+      "history": {
+        "text": "土屋陽三郎が集めた灰皿の一つ。旧「世界のたばこ工芸館」のコレクションをたばこと塩の博物館が1999年に引き継いだ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-shell",
+          "pack-tray-collection"
+        ]
+      },
+      "appearance": {
+        "text": "貝殻を利用した灰皿。幅22 cm、奥行き9.8 cm、高さ6 cm。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-shell"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "博物館は海辺の土産物として作られた可能性に触れている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "pack-tray-shell"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "旅人が細長い貝殻の灰皿に、海辺で拾った小さな貝を並べる。",
+      "rationale": "内側と外側の模様を描き分けると、天然の殻を使った器だと分かる。",
+      "counterpoint": "研究者は土産物という説明に疑問符を付け、産地の欄を空白にしておく。",
+      "matches": {
+        "age": [
+          "20代"
+        ],
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "裏返して殻の模様を見る"
+      ],
+      "props": [
+        "貝殻の標本",
+        "絵はがき",
+        "古い地図"
+      ]
+    },
+    "tags": [
+      "貝",
+      "貝殻",
+      "米国",
+      "卓上",
+      "シェル",
+      "アメリカ",
+      "土産",
+      "貝製",
+      "灰皿",
+      "卓上灰皿",
+      "旅人",
+      "社交的",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#d08c73",
+      "#f5d7ac",
+      "#b48b55"
+    ],
+    "relatedIds": [
+      "ashtray-murano-gondola",
+      "ashtray-walter-fish",
+      "ashtray-copper-turtle"
+    ],
+    "sources": [
+      {
+        "id": "pack-tray-shell",
+        "title": "貝製灰皿",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/other/ashtray/a20/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "国、寸法、素材と土産物についての解説。"
+      },
+      {
+        "id": "pack-tray-collection",
+        "title": "ヴェネチアン・グラス製灰皿",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/other/ashtray/a19/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "土屋陽三郎のコレクションと1999年の移管。"
+      }
+    ]
+  },
+  {
+    "id": "ashtray-windmill-wa03",
+    "name": "ウインドミル・アルミニウムモデル",
+    "originalName": "Windmill Aluminium MDL",
+    "category": "ashtray",
+    "subcategory": "携帯・スライド式",
+    "kind": "product",
+    "brand": "ウインドミル",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ウインドミル。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-pocket"
+        ]
+      },
+      "origin": {
+        "text": "日本製。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-pocket"
+        ]
+      },
+      "history": {
+        "text": "ウインドミルが日本製の携帯灰皿として紹介している。発売年の記載はない。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-pocket"
+        ]
+      },
+      "appearance": {
+        "text": "丸いアルミ製の本体にスライド式の蓋が付く。重さは48.7 g。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-pocket"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "蓋とは別に、ケース自体も上下に分かれる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-pocket"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "会社員が小銭入れと一緒に丸い携帯灰皿を鞄の外ポケットへしまう。",
+      "rationale": "丸い蓋が横にずれる様子を描けば、ねじ蓋の缶と区別できる。",
+      "counterpoint": "職人の作業台には上下に分けたケースが並び、片方にだけ管理番号がある。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "丸い蓋を指で横に滑らせる"
+      ],
+      "props": [
+        "小銭入れ",
+        "鞄",
+        "回数券"
+      ]
+    },
+    "tags": [
+      "携帯灰皿",
+      "アルミ",
+      "スライド式",
+      "日本",
+      "金属",
+      "丸型",
+      "蓋付き",
+      "ふた付き",
+      "携帯用",
+      "ポケット",
+      "WA03",
+      "携帯",
+      "灰皿",
+      "会社員",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#bbaa95",
+      "#e3d7c6",
+      "#514638"
+    ],
+    "relatedIds": [
+      "ashtray-field-max",
+      "ashtray-jacobsen-cylinda",
+      "ashtray-copper-turtle"
+    ],
+    "sources": [
+      {
+        "id": "pack-tray-pocket",
+        "title": "携帯灰皿 ALUMINIUM MDL",
+        "publisher": "ウインドミル",
+        "url": "https://windmill.co.jp/product/wa03/",
+        "checkedAt": "2026-12-30",
+        "scope": "製造国、重さ、スライド式の蓋と上下に分かれる構造。"
+      }
+    ]
+  },
+  {
+    "id": "ashtray-field-max",
+    "name": "フィールドマックス FMR-5000",
+    "originalName": "Field Max FMR-5000",
+    "category": "ashtray",
+    "subcategory": "携帯・コンパス付き",
+    "kind": "product",
+    "brand": "フィールドマックス",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ウインドミル。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-field"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "FMR-5000のシリーズにはコンパスを備えたモデルもある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-field"
+        ]
+      },
+      "appearance": {
+        "text": "アルミ製。上蓋は横に滑り、底蓋は本体から取り外せる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-field"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "旅人が地図の隣にコンパス付きの携帯灰皿を置く。",
+      "rationale": "横にずれた蓋と底の継ぎ目を一緒に見せると、方位磁針だけの道具と区別できる。",
+      "counterpoint": "研究者は方角を確かめるための別のコンパスを持ち歩く。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "地図の折り目を伸ばす"
+      ],
+      "props": [
+        "地形図",
+        "コンパス",
+        "帆布袋"
+      ]
+    },
+    "tags": [
+      "携帯灰皿",
+      "コンパス",
+      "アルミ",
+      "金属",
+      "方位磁針",
+      "スライド式",
+      "蓋付き",
+      "ふた付き",
+      "携帯用",
+      "ポケット",
+      "ウインドミル",
+      "FMR5000",
+      "携帯",
+      "コンパス付き",
+      "灰皿",
+      "旅人",
+      "社交的",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#756e3a",
+      "#b3995b",
+      "#423e35"
+    ],
+    "relatedIds": [
+      "ashtray-windmill-wa03",
+      "ashtray-copper-turtle",
+      "ashtray-teramoto-k"
+    ],
+    "sources": [
+      {
+        "id": "pack-tray-field",
+        "title": "携帯灰皿 FIELD MAX FMR-5000",
+        "publisher": "ウインドミル",
+        "url": "https://windmill.co.jp/product/ashtrayfmr-5000-%E6%96%B0%E8%89%B2/",
+        "checkedAt": "2026-12-30",
+        "scope": "本体の材質、上蓋と底蓋、コンパス付きモデル。"
+      }
+    ]
+  },
+  {
+    "id": "ashtray-teramoto-st015",
+    "name": "テラモト・卓上灰皿 ST-015",
+    "originalName": "Teramoto ST-015",
+    "category": "ashtray",
+    "subcategory": "卓上・皿型",
+    "kind": "product",
+    "brand": "テラモト",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "テラモト。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-st"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "テラモトの卓上灰皿のうち、型番ST-015は直径153 mmの皿型。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-st"
+        ]
+      },
+      "appearance": {
+        "text": "厚さ0.3 mmのステンレスを使った浅い皿。高さ25 mmで、重さは約50 g。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-st"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "喫茶店の閉店後、厨房の職人が浅い金属皿を拭いてカウンターに伏せる。",
+      "rationale": "直径をそろえた円を繰り返し描き、作業の進み具合を見せる。",
+      "counterpoint": "経営者は皿を一枚だけ表に返し、鍵の置き場にしている。",
+      "matches": {
+        "age": [
+          "20代"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "布で縁を一周拭く"
+      ],
+      "props": [
+        "布巾",
+        "カウンター",
+        "店の鍵"
+      ]
+    },
+    "tags": [
+      "卓上灰皿",
+      "ステンレス",
+      "皿型",
+      "金属",
+      "丸型",
+      "卓上用",
+      "ST015",
+      "卓上",
+      "灰皿",
+      "職人",
+      "寡黙",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#a3998d",
+      "#ddd5c1",
+      "#645649"
+    ],
+    "relatedIds": [
+      "ashtray-jacobsen-cylinda",
+      "ashtray-pipe-rest",
+      "ashtray-teramoto-k"
+    ],
+    "sources": [
+      {
+        "id": "pack-tray-st",
+        "title": "卓上灰皿 ST-015 153φ皿型",
+        "publisher": "テラモト",
+        "url": "https://www.teramoto.co.jp/products/7328/",
+        "checkedAt": "2026-12-30",
+        "scope": "皿の直径、高さ、重さとステンレスの厚さ。"
+      }
+    ]
+  },
+  {
+    "id": "ashtray-teramoto-k",
+    "name": "テラモト・屋外スタンド K型",
+    "originalName": "Teramoto Outdoor Stand K",
+    "category": "ashtray",
+    "subcategory": "屋外・スタンド型",
+    "kind": "product",
+    "brand": "テラモト",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "テラモト。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-stand"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "テラモトの屋外喫煙スペース向けの組み立て式スタンド。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-stand"
+        ]
+      },
+      "appearance": {
+        "text": "塗装した鋼管の脚に印刷鋼板の中缶を載せる。幅と奥行きは約35 cm、高さは約80 cm。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-stand"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "中缶の直径は15.7 cm、高さは18.3 cm。容量は約3 L。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-stand"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "現場の作業員が休憩所の移動に合わせて脚付きの吸い殻入れを運ぶ。",
+      "rationale": "缶と細い脚の形を決めておくと、背景が変わっても同じ備品だと分かる。",
+      "counterpoint": "探偵は地面に残った脚の跡から元の位置を探す。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "脚の上部を片手で持つ"
+      ],
+      "props": [
+        "軍手",
+        "ヘルメット",
+        "折り畳み椅子"
+      ]
+    },
+    "tags": [
+      "スタンド灰皿",
+      "屋外用",
+      "金属",
+      "スタンド型",
+      "吸い殻入れ",
+      "吸殻入れ",
+      "すいがら入れ",
+      "スチール",
+      "屋外",
+      "灰皿",
+      "職人",
+      "寡黙",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#b2452c",
+      "#50483d",
+      "#c6b49d"
+    ],
+    "relatedIds": [
+      "ashtray-teramoto-st015",
+      "ashtray-field-max",
+      "ashtray-jacobsen-cylinda"
+    ],
+    "sources": [
+      {
+        "id": "pack-tray-stand",
+        "title": "屋外スタンド K型",
+        "publisher": "テラモト",
+        "url": "https://www.teramoto.co.jp/products/1813/",
+        "checkedAt": "2026-12-30",
+        "scope": "屋外用の脚と中缶の材質、寸法と容量。"
+      }
+    ]
+  },
+  {
+    "id": "ashtray-jacobsen-cylinda",
+    "name": "ステルトン・シリンダライン 回転灰皿",
+    "originalName": "Stelton Cylinda-line Revolving Ashtray",
+    "category": "ashtray",
+    "subcategory": "卓上・回転式",
+    "kind": "product",
+    "brand": "ステルトン",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "アルネ・ヤコブセンがデザインし、ステルトンが製作した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-cyl"
+        ]
+      },
+      "origin": {
+        "text": "デンマーク。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-cyl"
+        ]
+      },
+      "history": {
+        "text": "シリンダラインは1967年に発売されたシリーズ。パワーハウスが所蔵する回転灰皿は1990年製。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-line",
+          "pack-tray-cyl"
+        ]
+      },
+      "appearance": {
+        "text": "ステンレス製の回転式。収蔵品の高さは65 mm、幅は109 mm、奥行きは75 mm。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-cyl"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "家庭のバーで使う道具をそろえる企画から生まれたシリーズ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-line"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "写真家が金属の円筒を真横から撮影し、続いて上の受け皿を傾ける。",
+      "rationale": "回転軸の位置が分かる角度を選べば、静止画でも動きが伝わる。",
+      "counterpoint": "会社員は受け皿が回ることに気付かず、普通の小鉢として使っている。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "受け皿の縁を軽く押す"
+      ],
+      "props": [
+        "カメラ",
+        "白い反射板",
+        "三脚"
+      ]
+    },
+    "tags": [
+      "回転式",
+      "ステンレス",
+      "デンマーク",
+      "卓上",
+      "金属",
+      "回転灰皿",
+      "アルネ・ヤコブセン",
+      "北欧",
+      "シリンダライン",
+      "Arne",
+      "Jacobsen",
+      "灰皿",
+      "卓上灰皿",
+      "芸術家",
+      "大胆",
+      "現代",
+      "洗練"
+    ],
+    "palette": [
+      "#998875",
+      "#d5c8b9",
+      "#524b42"
+    ],
+    "relatedIds": [
+      "ashtray-teramoto-st015",
+      "ashtray-pipe-rest",
+      "ashtray-windmill-wa03"
+    ],
+    "sources": [
+      {
+        "id": "pack-tray-cyl",
+        "title": "Revolving ashtray, 1990",
+        "publisher": "Powerhouse",
+        "url": "https://collection.powerhouse.com.au/object/111900",
+        "checkedAt": "2026-12-30",
+        "scope": "収蔵品の製作年、製作者、材質と大きさ。"
+      },
+      {
+        "id": "pack-tray-line",
+        "title": "Cylinda-line by Arne Jacobsen",
+        "publisher": "Stelton",
+        "url": "https://www.stelton.com/pages/cylinda-line",
+        "checkedAt": "2026-12-30",
+        "scope": "シリーズの開発経緯、発売年と回転灰皿。"
+      }
+    ]
+  },
+  {
+    "id": "ashtray-dunlop-tyre",
+    "name": "ダンロップ・タイヤ型灰皿",
+    "originalName": "Dunlop Tyre Ashtray",
+    "category": "ashtray",
+    "subcategory": "卓上・広告灰皿",
+    "kind": "product",
+    "brand": "ダンロップ",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ダンロップ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-tyre"
+        ]
+      },
+      "origin": {
+        "text": "オーストラリアのシドニー。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-tyre"
+        ]
+      },
+      "history": {
+        "text": "パワーハウスの所蔵品は1960〜1970年にシドニーで製造された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-tyre"
+        ]
+      },
+      "appearance": {
+        "text": "小型のゴムタイヤの中央に、丸いガラスの灰皿がはまっている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-tyre"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "タイヤメーカーが広告用に配った品の一例。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-tyre"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "整備士の事務机に、小さなタイヤに収まったガラスの灰皿がある。",
+      "rationale": "窓の外のタイヤと同じ向きに溝を描けば、仕事と小物のつながりが見える。",
+      "counterpoint": "旅人は車を持たず、訪れた町で集めた広告品を飾っている。",
+      "matches": {
+        "age": [
+          "20代"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "指でタイヤの溝をたどる"
+      ],
+      "props": [
+        "整備記録",
+        "車の鍵",
+        "部品表"
+      ]
+    },
+    "tags": [
+      "広告灰皿",
+      "タイヤ",
+      "ゴム",
+      "ガラス",
+      "卓上",
+      "オーストラリア",
+      "ノベルティ",
+      "自動車",
+      "灰皿",
+      "卓上灰皿",
+      "職人",
+      "寡黙",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#373332",
+      "#b3a796",
+      "#806b56"
+    ],
+    "relatedIds": [
+      "ashtray-ricard",
+      "ashtray-murano-gondola",
+      "ashtray-fujita-saiun"
+    ],
+    "sources": [
+      {
+        "id": "pack-tray-tyre",
+        "title": "Tyre ashtray",
+        "publisher": "Powerhouse",
+        "url": "https://collection.powerhouse.com.au/object/380223",
+        "checkedAt": "2026-12-30",
+        "scope": "製造地、年代、タイヤとガラスの組み合わせ、広告用途。"
+      }
+    ]
+  },
+  {
+    "id": "ashtray-murano-gondola",
+    "name": "ムラーノのゴンドラ型灰皿",
+    "originalName": "Murano Gondola Ashtray",
+    "category": "ashtray",
+    "subcategory": "卓上・吹きガラス",
+    "kind": "type",
+    "brand": "ゴンドラ型",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "イタリアのヴェネツィアにあるムラーノ島。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-boat"
+        ]
+      },
+      "history": {
+        "text": "パワーハウスの所蔵品は1950年代のものとされる。製作者は分かっていない。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-boat"
+        ]
+      },
+      "appearance": {
+        "text": "黄色と水色の細長いガラスの舟に透明な脚が付く。左右の縁にくぼみのあるガラスの突起が向かい合う。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-boat"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "ゴンドラ型の灰皿は1950〜1970年代にヴェネツィアの観光土産として広まった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-boat"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "旅先から帰った人物が、運河の絵はがきの前に舟形の灰皿を置く。",
+      "rationale": "端が反り上がった舟と、縁の小さなくぼみが見える位置から描く。",
+      "counterpoint": "職人は舟の形よりも透明な脚と本体の接合部を見ている。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "窓辺で舟の向きを変える"
+      ],
+      "props": [
+        "絵はがき",
+        "船の切符",
+        "包装紙"
+      ]
+    },
+    "tags": [
+      "ゴンドラ",
+      "ガラス",
+      "イタリア",
+      "卓上",
+      "ベネチア",
+      "ヴェネツィア",
+      "ムラノ",
+      "ムラーノ島",
+      "土産",
+      "舟形",
+      "吹きガラス",
+      "灰皿",
+      "卓上灰皿",
+      "旅人",
+      "社交的",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#2c8388",
+      "#e5b237",
+      "#d4d5c1"
+    ],
+    "relatedIds": [
+      "ashtray-walter-fish",
+      "ashtray-fujita-saiun",
+      "ashtray-shell"
+    ],
+    "sources": [
+      {
+        "id": "pack-tray-boat",
+        "title": "Murano glass gondola ashtray",
+        "publisher": "Powerhouse",
+        "url": "https://collection.powerhouse.com.au/object/127695",
+        "checkedAt": "2026-12-30",
+        "scope": "産地、ガラスの色と形、観光土産としての流通時期。"
+      }
+    ]
+  },
+  {
+    "id": "ashtray-ricard",
+    "name": "リカールの三角灰皿",
+    "originalName": "Ricard Triangular Ashtray",
+    "category": "ashtray",
+    "subcategory": "卓上・広告灰皿",
+    "kind": "product",
+    "brand": "リカール",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "リカール向けに製作された灰皿。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-ric"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "ミュージアムズ・ビクトリアはこの灰皿を1950年代のものと推定している。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-ric"
+        ]
+      },
+      "appearance": {
+        "text": "三角形の角を切り落とした黄色い灰皿。中央に丸いくぼみがあり、縁には3本の溝がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-ric"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "メルボルン港で移民船を迎えていたマーガレット・ウッドが集めた船にまつわる記念品の一つ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-ric"
+        ]
+      },
+      "advertising": {
+        "text": "外側の三つの面には青い文字が入っている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pack-tray-ric"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "港で働く職員が、船ごとに分けた記念品の棚に黄色い三角灰皿を戻す。",
+      "rationale": "棚の写真に三角形の空き場所を残すと、どの品が持ち出されたかが分かる。",
+      "counterpoint": "探偵は底の形を見ず、三方の青い文字を手帳に写す。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "棚の仕切りに角を合わせる"
+      ],
+      "props": [
+        "船名札",
+        "寄港予定表",
+        "手帳"
+      ]
+    },
+    "tags": [
+      "広告灰皿",
+      "三角形",
+      "卓上",
+      "黄色",
+      "リカール",
+      "船",
+      "ノベルティ",
+      "灰皿",
+      "卓上灰皿",
+      "会社員",
+      "几帳面",
+      "昭和",
+      "実用"
+    ],
+    "palette": [
+      "#de9222",
+      "#263d60",
+      "#f0c063"
+    ],
+    "relatedIds": [
+      "ashtray-dunlop-tyre",
+      "ashtray-teramoto-st015",
+      "ashtray-murano-gondola"
+    ],
+    "sources": [
+      {
+        "id": "pack-tray-ric",
+        "title": "Ashtray – Ricard, circa 1950s",
+        "publisher": "Museums Victoria",
+        "url": "https://collections.museumsvictoria.com.au/items/817529",
+        "checkedAt": "2026-12-30",
+        "scope": "外形、色、溝の数と船に関連する収集品の来歴。"
+      }
+    ]
+  }
+]

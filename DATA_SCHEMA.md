@@ -6,7 +6,7 @@
 
 | 図鑑 | データ | カテゴリーID |
 | --- | --- | --- |
-| 銘柄・喫煙具 | `smokingCatalog` | `cigarette`、`cigar`、`pipe`、`shisha`、`vape`、`heated`、`kiseru`、`ryo`、`snuff`、`chew`、`lighter`、`match` |
+| 銘柄・喫煙具 | `smokingCatalog` | `cigarette`、`cigar`、`pipe`、`shisha`、`vape`、`heated`、`kiseru`、`ryo`、`snuff`、`chew`、`lighter`、`match`、`ashtray` |
 | 銃・護身具 | `armsCatalog`（`arms.json`） | `handgun`、`rifle`、`antique`、`japanese`、`shield`、`armor`、`alarm`、`knife` |
 
 `id`は表示名に依存しない英数字・ハイフンの固定識別子です。`kind`は`brand`、`product`、`type`のいずれかで、ブランド・個別製品・器具の型式を区別します。別名表記を別項目として数えません。同一のブランドとその製品を件数の水増しのために併記しません。

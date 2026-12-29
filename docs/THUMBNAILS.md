@@ -1,16 +1,16 @@
 # サムネイルの作成記録
 
-2026年12月29日と30日に、Codex内蔵の画像生成ツール（imagegen）で図版41枚を作成しました。各図版から切り出した323点と、個別に描いた古式銃8点、拳銃20点、小銃12点、ナイフ16点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
+2026年12月29日と30日に、Codex内蔵の画像生成ツール（imagegen）で図版45枚を作成しました。各図版から切り出した355点と、個別に描いた古式銃8点、拳銃20点、小銃12点、ナイフ16点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
 
 ## 出所と利用範囲
 
-全381点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
+全413点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
 
 生成物の権利については、[OpenAIの利用規約](https://openai.com/policies/terms-of-use/)の「Ownership of content」と[サービス契約](https://openai.com/policies/services-agreement/)の第4条を確認しました。OpenAIとの関係では、適用法が認める範囲で利用者または契約者が出力を所有します。この記録は各メーカーからの商標の使用許諾を示すものではありません。
 
 アプリでは同梱の画像を読み込みます。実行時に画像生成サービスへの通信は発生しません。資料JSONや設定帳の保存形式は変わりません。
 
-## 図版1〜9・12〜15・19〜22・24・25・27・28・31・32・35〜37・39〜41の生成プロンプトの共通部分
+## 図版1〜9・12〜15・19〜22・24・25・27・28・31・32・35〜37・39〜45の生成プロンプトの共通部分
 
 各図版のプロンプトは、共通部分の後に図版ごとの本文を続けたものです。資料IDは図版の左上から、各行の左、右の順に並べています。
 
@@ -781,3 +781,69 @@ Row 4 right: Vintage Australian matchbox, decorative 1940s print of an adult wom
 ```
 
 ライターは風防、レバー、外装、持ち手の形を描き分けました。マッチは軸の材質や箱の厚み、蓋の構造を比較できます。ラベルの絵と配色は創作用に変えており、ソールスティッカンの図では少年の代わりに太陽を描いています。実物の特徴は各資料の外観欄と出典で確認してください。
+
+## 図版42
+
+`cig-murai-hero`、`cig-yachiyo`、`cig-minori`、`cig-hibiki`、`cig-akatsuki`、`cig-hikari`、`cig-okinawa-violet`、`cig-okinawa-hi-tone`
+
+```text
+A curator's inventory of historical unlit cigarette packs from Japan, inspired by period Japanese packaging, decorative motif only: no words, letters, or legible writing. Individual packages in a three-quarter view, lying at an angle so the rectangular front faces the viewer. No cigarettes outside the packages, no props or scenery. Use period appropriate decorative lines, simple decorative motifs, with no legible writing and no brand logos. Center each object within its cell with generous empty space around it.
+Row 1 left: An 1890s white Japanese cigarette packet, slim and oblong with delicate blue Victorian decorative engraving around a red and blue heraldic shield motif, thin ornate gold border. A single small illustrated botanical collecting card peeks from underneath.
+Row 1 right: 1915 commemorative Japanese cigarette pack: pale cream flat rectangular paper carton with a single very large gold and mauve many-petalled chrysanthemum flower and leaves, fine purple frame, exquisite delicate patterned edges.
+Row 2 left: 1930 Japanese paper packet in yellow ochre, scarlet and black with a bold art deco illustration of ripe golden sheaves of rice. Strong geometric design, vintage print texture.
+Row 2 right: 1932 tall ivory Japanese cigarette pack with a graphic blue industrial silhouette of a factory skyline along the bottom edge, and narrow dark blue concentric wave circles across the rest of the face, small vermilion circle in the middle.
+Row 3 left: Early Showa period classic short Japanese nonfilter plain cigarettes, five sticks half protruding in a neat line from a flat open red paper pack with stylised cream dawn sunbeams rising above an indigo mountain at the lower edge.
+Row 3 right: 1936 Japanese orange paper cigarette packet with a golden low sun on the horizon and long narrow nearly horizontal white and yellow clouds, deco style.
+Row 4 left: 1950s Okinawan cigarette pack in white and violet-purple with narrow purple vertical stripes and a small violet flower in a central cream circle, blue sealing paper folded over the top.
+Row 4 right: Vintage Okinawan paper packet with turquoise blue sea waves and an elegant abstract white bird in flight against dark teal on the lower part together with a small red accent at the top, blue paper seal folded over top edge.
+```
+
+## 図版43
+
+`cig-craven-a`、`cig-players-navy-cut`、`cig-capstan`、`cig-benson-special`、`cig-mills-filtertips`、`cig-tenner`、`cig-egyptian-blend`、`cig-gudang-international`
+
+```text
+A curator's inventory of historical unlit cigarette packs from several countries. Individual packages in a three-quarter view, lying at an angle so the rectangular front faces the viewer. No cigarettes outside the packages, no props or scenery. Use period appropriate decorative lines, simple decorative motifs, with no legible writing and no brand logos. Center each object within its cell with generous empty space around it.
+Row 1 left: A 20-count Australian paper cigarette packet with scarlet red top and bottom and a central black horizontal panel, fine ivory pinstripes, small black cat motif in an ivory oval, thin crinkled clear cellophane.
+Row 1 right: A 1930s British off-white vintage cigarette pack, a miniature bearded mariner illustration in an ocean blue lifebuoy on the face. Thin red and navy rules.
+Row 2 left: 1910s pale sky blue ten-count flat cardboard packet with a horizontally running navy panel, gold and ivory line work, brass ship capstan emblem, an eight-pointed star visible on the side.
+Row 2 right: A tall 1990s king-size 20-count cardboard flip-top cigarette pack in matte antique gold with subtle vertical brushing and a tiny raised dark burgundy crest-like abstract diamond.
+Row 3 left: A rectangular paper pack with a white upper half and rich crimson lower half divided by a narrow horizontal gold line, two tiny golden heraldic lions on the cream portion holding a plain oval. Thin cellophane.
+Row 3 right: A large size English vintage cigarette carton in dark bottle green with a large geometric ivory frame decorated with stylised art deco sheaves of wheat. Slightly crushed corners.
+Row 4 left: Edwardian black card hotel cigarette box, very narrow and thin for five, with a delicate silver engraved architectural border and a silver pyramid illustration, antique 1910s.
+Row 4 right: A 1990s Indonesian kretek carton in deep burgundy red with a warm ochre band and a small maritime line engraving of brown warehouses by a river, landscape orientation.
+```
+
+## 図版44
+
+`ashtray-walter-fish`、`ashtray-fujita-saiun`、`ashtray-petal-set`、`ashtray-pipe-rest`、`ashtray-silver-matchbox`、`ashtray-swan-set`、`ashtray-copper-turtle`、`ashtray-shell`
+
+```text
+Museum inventory of 8 EMPTY ASHTRAYS seen in three-quarter view from slightly above, all clean, no ash or cigarettes, no writing or logos. Clearly show the hollow dish that collects the ash. One specimen per tile. Please leave at least 15 percent blank on every edge in every cell; blank cream paper between adjacent specimens is essential.
+Row 1 left: Round turquoise and honey colored pâte de verre bowl, sculptural green glass fish with scales arching up at the far rim among raised waves of glass, Art Nouveau France.
+Row 1 right: Japanese art glass ashtray, thick low softly rounded rectangular block with an oval hollow depression. Clouds of translucent violet, ocean blue and teal with delicate suspended foil flecks.
+Row 2 left: Italian 1960s brushed brass flower ashtray set: six shallow separate petal-shaped gold metal dishes tightly assembled like petals of a single flat flower, one petal slightly slid outward to show the separation.
+Row 2 right: Round bronze metal pipe smoker's ashtray with a small central cork knocker button in the bottom and a tall rounded U-shaped open metal pipe saddle attached at the rear. No pipe.
+Row 3 left: Bright polished British silver round low dish ashtray with a vertical narrow hollow rectangular box holder mounted on its rear lip, holding a tan matchbox with a blank vermilion rectangle and a brown side.
+Row 3 right: Silver metal swan on a small base with a graceful raised curved neck and two shallow hollow wing trays at its sides. Feather engraving on the outer surface of the wings.
+Row 4 left: Japanese antique patinated copper turtle shaped container facing left, engraved domed shell hinged at back and tilted half open exposing an empty copper ashtray inside. Copper turtle head and feet.
+Row 4 right: A broad sculptural fluted pink and ivory sea shell, its mother of pearl interior serving as the dish, with a tiny golden cigarette rest clipped on its lip.
+```
+
+## 図版45
+
+`ashtray-windmill-wa03`、`ashtray-field-max`、`ashtray-teramoto-st015`、`ashtray-teramoto-k`、`ashtray-jacobsen-cylinda`、`ashtray-dunlop-tyre`、`ashtray-murano-gondola`、`ashtray-ricard`
+
+```text
+Museum inventory of 8 EMPTY ASHTRAYS seen in three-quarter view from slightly above, all clean, no ash or cigarettes, no writing or logos. Clearly show the hollow dish that collects the ash. One specimen per tile. Please leave at least 15 percent blank on every edge in every cell; blank cream paper between adjacent specimens is essential.
+Row 1 left: Thick silver aluminium pocket ashtray shaped like a squat circular puck. A brushed round top plate has been slid partly to one side to reveal the dark inset cavity. Flat base.
+Row 1 right: Pocket ashtray shaped like a small stout military olive cylinder of anodised aluminium, finely grooved grip and a black screw bottom cap, tiny compass dial built into top of slightly offset disc lid.
+Row 2 left: Very plain round shallow Japanese stamped silver stainless steel cafe ashtray with slightly flared lip, three notched cigarette rests and fine concentric machining lines. No logo.
+Row 2 right: A Japanese outdoor standing ashtray: small red cylindrical metal can with round silver lid and dark circular holes, held aloft in a tall, slim freestanding black tubular steel frame on four splayed feet. Show entire stand with feet.
+Row 3 left: Danish minimalist revolving ashtray, two short horizontal axle pegs on a thick cylindrical satin stainless steel cup, a smooth shallow round metal bowl on top swivels downwards, unadorned. 1960s Scandinavian design.
+Row 3 right: 1960s round clear pressed glass ashtray nested inside a miniature black rubber tire lying flat with authentic cross-hatched wear tread, no lettering.
+Row 4 left: A long narrow Venetian glass ashtray shaped like a gondola boat, high curved upturned ends. Translucent yellow and aqua blue with a small clear pedestal foot and glass rests on the rim.
+Row 4 right: 1950s French golden yellow glossy triangular bistro ashtray, three clipped angular corners, circular round central well, three cigarette rest notches and navy blue horizontal dashes on the outside faces.
+```
+
+図版42・43は日本と海外の紙巻きたばこ、図版44・45は灰皿です。箱の図柄や色、文字、付録、灰皿の装飾は創作用にアレンジしています。寸法や製作年代、実物の意匠は各資料の解説と出典で確認してください。

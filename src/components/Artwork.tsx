@@ -225,6 +225,14 @@ export function Silhouette({
             <ellipse cx="181" cy="24.5" rx="9" ry="5" fill="currentColor" />
           </g>
         )}
+        {category === "ashtray" && (
+          <g>
+            <path d="M29 73v24c0 19 41 34 91 34s91-15 91-34V73" fill="currentColor" fillOpacity=".08" />
+            <ellipse cx="120" cy="73" rx="91" ry="34" />
+            <ellipse cx="120" cy="73" rx="65" ry="22" />
+            <path d="M59 81c22-17 100-17 122 0M57 62 36 60m21 9-26-2m151-5 22-2m-21 9 26-2m-98 28v5q9 11 18 0v-5M38 102c23 25 141 26 164 0" />
+          </g>
+        )}
         {category === "snuff" && (
           <>
             <ellipse cx="101" cy="58" rx="65" ry="31" fill="currentColor" fillOpacity=".08" />

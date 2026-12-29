@@ -91,6 +91,13 @@ export const smokingCategories: CategoryInfo[] = [
     en: "MATCHES",
     number: "12",
   },
+  {
+    id: "ashtray",
+    label: "灰皿",
+    short: "灰皿",
+    en: "ASHTRAYS",
+    number: "13",
+  },
 ];
 export const armsCategories: CategoryInfo[] = [
   { id: "handgun", label: "拳銃", short: "拳銃", en: "HANDGUNS", number: "01" },
