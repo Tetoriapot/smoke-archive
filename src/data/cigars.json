@@ -1,0 +1,2461 @@
+[
+  {
+    "id": "cuaba-cuba",
+    "name": "クアバ（キューバ）",
+    "originalName": "Cuaba (Cuba)",
+    "category": "cigar",
+    "subcategory": "キューバ葉巻ブランド",
+    "kind": "brand",
+    "brand": "Cuaba (Cuba)",
+    "introducedYear": 1996,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cigar-cuaba",
+      "cigar-cuaba-date"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "1996年にロメオ・イ・フリエタ工場で伝統的な型を復活させた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-cuaba"
+        ]
+      },
+      "origin": {
+        "text": "キューバ",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-cuaba"
+        ]
+      },
+      "history": {
+        "text": "1996年にロンドンで発表。小型の4種類で始まり、2003年に大型の3種類が加わった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-cuaba",
+          "cigar-cuaba-date"
+        ]
+      },
+      "appearance": {
+        "text": "中央が太く、両端に向かって細くなるダブルフィグラド。19世紀に流行した形を取り入れている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-cuaba",
+          "cigar-cuaba-date"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "ハバノス社によると、銘柄名はタイノの人々が儀式で火をつけるのに使った低木の名に由来する。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cigar-cuaba"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "古い木型を復元する工房の職人。",
+      "rationale": "中央から両端へ細くなる曲線を型紙に写す場面で、職人が寸法を確かめる癖を描く。",
+      "counterpoint": "新しい道具を次々と試しても、曲線を引くときだけは祖父の定規を使う。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "キューバ"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "葉巻の輪郭に沿って鉛筆を動かす"
+      ],
+      "props": [
+        "型紙",
+        "雲形定規"
+      ]
+    },
+    "tags": [
+      "職人",
+      "几帳面",
+      "現代",
+      "伝統",
+      "キューバ",
+      "手巻き",
+      "ダブルフィグラド",
+      "両端絞り",
+      "ロンドン"
+    ],
+    "palette": [
+      "#203C63",
+      "#BD914A",
+      "#693821"
+    ],
+    "relatedIds": [
+      "la-aurora-preferidos",
+      "romeo-julieta-cuba",
+      "oliva-melanio"
+    ],
+    "sources": [
+      {
+        "id": "cigar-cuaba",
+        "title": "Marca Cuaba",
+        "publisher": "Habanos, S.A.",
+        "url": "https://www.habanos.com/es/el-mundo-del-habano/las-marcas-de-habanos-academia/marca-cuaba/",
+        "checkedAt": "2026-12-29",
+        "scope": "両端が細い形の由来、1996年の復活、2003年に加わった大型の型、名称の由来。"
+      },
+      {
+        "id": "cigar-cuaba-date",
+        "title": "Habanos Collection Presentation — Cuaba Humidor",
+        "publisher": "Habanos, S.A.",
+        "url": "https://www.habanos.com/en/news/presentacion-de-la-coleccion-habanos-humidor-cuaba-en/",
+        "checkedAt": "2026-12-29",
+        "scope": "1996年のロンドンでの発売と、2001年の5周年の記録。"
+      }
+    ]
+  },
+  {
+    "id": "san-cristobal-de-la-habana-cuba",
+    "name": "サン・クリストバル・デ・ラ・ハバナ（キューバ）",
+    "originalName": "San Cristóbal de la Habana (Cuba)",
+    "category": "cigar",
+    "subcategory": "キューバ葉巻ブランド",
+    "kind": "brand",
+    "brand": "San Cristóbal de la Habana (Cuba)",
+    "introducedYear": 1999,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cigar-san"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "キューバ",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-san"
+        ]
+      },
+      "history": {
+        "text": "1999年に4種類で登場。2004年にはハバナ旧市街の通りにちなんだ3種類が加わった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-san"
+        ]
+      },
+      "appearance": {
+        "text": "長い葉を芯に使う手巻き葉巻。発売時の型にはエル・モロ、ラ・フエルサ、ラ・プンタ、エル・プリンシペがある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-san"
+        ]
+      },
+      "aroma": {
+        "text": "ハバノス社は風味の強さを軽めから中程度としている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cigar-san"
+        ]
+      },
+      "culture": {
+        "text": "銘柄名は1519年につけられたハバナの旧称で、最初の4種類の型名は市内の要塞に由来する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-san"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "ハバナ旧市街の路地を歩く紀行作家。",
+      "rationale": "葉巻の型名にある要塞と通りを地図に書き込み、取材した順路を示す。",
+      "counterpoint": "方角には疎いが、一度聞いた通りの名前は忘れない。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "作家",
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "キューバ"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "地図の余白に型名を控える"
+      ],
+      "props": [
+        "市街図",
+        "取材手帳"
+      ]
+    },
+    "tags": [
+      "作家",
+      "旅人",
+      "社交的",
+      "現代",
+      "伝統",
+      "キューバ",
+      "手巻き",
+      "ハバナ",
+      "要塞",
+      "San",
+      "Cristobal",
+      "サンクリストバル",
+      "サン・クリストバル・デ・ラ・アバナ"
+    ],
+    "palette": [
+      "#A87D3C",
+      "#405D49",
+      "#9F493C"
+    ],
+    "relatedIds": [
+      "quai-dorsay-cuba",
+      "trinidad-cuba",
+      "hoyo-monterrey-cuba"
+    ],
+    "sources": [
+      {
+        "id": "cigar-san",
+        "title": "San Cristóbal de la Habana Brand",
+        "publisher": "Habanos, S.A.",
+        "url": "https://www.habanos.com/en/the-habanos-brands-academia/san-cristobal-de-la-habana-brand/",
+        "checkedAt": "2026-12-29",
+        "scope": "発売年、ハバナの旧称、要塞や通りに由来する型名と葉の産地。"
+      }
+    ]
+  },
+  {
+    "id": "quai-dorsay-cuba",
+    "name": "ケ・ドルセー（キューバ）",
+    "originalName": "Quai d’Orsay (Cuba)",
+    "category": "cigar",
+    "subcategory": "キューバ葉巻ブランド",
+    "kind": "brand",
+    "brand": "Quai d’Orsay (Cuba)",
+    "introducedYear": 1974,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cigar-quai"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "キューバのクバタバコ社がフランスのセイタ社の依頼で創設した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-quai"
+        ]
+      },
+      "origin": {
+        "text": "キューバ",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-quai"
+        ]
+      },
+      "history": {
+        "text": "1974年にフランス向けの銘柄として誕生。後にNo.50とNo.54の発売を機に、フランス以外にも販路を広げた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-quai"
+        ]
+      },
+      "appearance": {
+        "text": "No.50は長さ110mm、リングゲージ50。No.54は長さ135mm、リングゲージ54。数字は太さを示す。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-quai"
+        ]
+      },
+      "aroma": {
+        "text": "ハバノス社の分類では風味は軽め。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cigar-quai"
+        ]
+      },
+      "culture": {
+        "text": "セイタ社の事務所があったパリのセーヌ川沿いの通りにちなんだ名前。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-quai"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "パリとハバナを行き来する通訳。",
+      "rationale": "封筒に記した通りの名と葉巻の名前が同じだと気づき、出張先の話を始める。",
+      "counterpoint": "会話は滑らかでも、宛名を書く前には必ず地図を開く。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "会社員",
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "昭和",
+          "現代"
+        ],
+        "country": [
+          "その他",
+          "キューバ"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "帯を封筒の宛名と見比べる"
+      ],
+      "props": [
+        "航空便の封筒",
+        "手帳"
+      ]
+    },
+    "tags": [
+      "会社員",
+      "旅人",
+      "社交的",
+      "昭和",
+      "現代",
+      "洗練",
+      "キューバ",
+      "手巻き",
+      "フランス",
+      "パリ",
+      "ケドルセー",
+      "Quai",
+      "d'Orsay",
+      "ケ・ドルセ",
+      "ケ・ドルセイ"
+    ],
+    "palette": [
+      "#B05B28",
+      "#E3B36C",
+      "#8B482F"
+    ],
+    "relatedIds": [
+      "san-cristobal-de-la-habana-cuba",
+      "h-upmann-cuba",
+      "montecristo-cuba"
+    ],
+    "sources": [
+      {
+        "id": "cigar-quai",
+        "title": "Quai d’Orsay Brand",
+        "publisher": "Habanos, S.A.",
+        "url": "https://www.habanos.com/en/the-habanos-brands-academia/quai-dorsay-brand/",
+        "checkedAt": "2026-12-29",
+        "scope": "フランス向けの創設年、名称の由来、型ごとの長さと太さ。"
+      }
+    ]
+  },
+  {
+    "id": "sancho-panza-cuba",
+    "name": "サンチョ・パンサ（キューバ）",
+    "originalName": "Sancho Panza (Cuba)",
+    "category": "cigar",
+    "subcategory": "キューバ葉巻ブランド",
+    "kind": "brand",
+    "brand": "Sancho Panza (Cuba)",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "キューバ",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-sancho"
+        ]
+      },
+      "history": {
+        "text": "最初の商標登録は1848年。初発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-sancho"
+        ]
+      },
+      "appearance": {
+        "text": "長い葉を芯に使い、手作業で巻く。芯と、その外側を包む葉にはブエルタ・アバホ産を使う。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-sancho"
+        ]
+      },
+      "aroma": {
+        "text": "ハバノス社は風味の強さを中程度としている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cigar-sancho"
+        ]
+      },
+      "culture": {
+        "text": "名前はセルバンテスの小説『ドン・キホーテ』に登場する従者サンチョ・パンサに由来する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-sancho"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "脇役の視点で古典を翻案する劇作家。",
+      "rationale": "従者の名を冠した葉巻と台本を机に並べ、誰を主人公にしたいのかを示す。",
+      "counterpoint": "稽古中は聞き役に回るが、舞台の結末は原作から大きく変える。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "キューバ"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "葉巻の帯を台本のしおりにする"
+      ],
+      "props": [
+        "台本",
+        "ドン・キホーテの訳本"
+      ]
+    },
+    "tags": [
+      "作家",
+      "内向的",
+      "現代",
+      "伝統",
+      "キューバ",
+      "手巻き",
+      "文学",
+      "ドン・キホーテ",
+      "サンチョパンサ"
+    ],
+    "palette": [
+      "#6F4228",
+      "#E8D3A9",
+      "#B78647"
+    ],
+    "relatedIds": [
+      "montecristo-cuba",
+      "romeo-julieta-cuba",
+      "diplomaticos-cuba"
+    ],
+    "sources": [
+      {
+        "id": "cigar-sancho",
+        "title": "Sancho Panza Brand",
+        "publisher": "Habanos, S.A.",
+        "url": "https://www.habanos.com/en/the-habanos-brands-academia/sancho-panza-brand/",
+        "checkedAt": "2026-12-29",
+        "scope": "最初の登録年、文学作品に由来する名前、原料の産地と製法。"
+      }
+    ]
+  },
+  {
+    "id": "vegueros-cuba",
+    "name": "ベゲロス（キューバ）",
+    "originalName": "Vegueros (Cuba)",
+    "category": "cigar",
+    "subcategory": "キューバ葉巻ブランド",
+    "kind": "brand",
+    "brand": "Vegueros (Cuba)",
+    "introducedYear": 1996,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cigar-vegu"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ピナール・デル・リオのフランシスコ・ドナティエン工場。建物は1868年に完成し、1961年に葉巻工場となった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-vegu"
+        ]
+      },
+      "origin": {
+        "text": "キューバ",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-vegu"
+        ]
+      },
+      "history": {
+        "text": "1996年発売。キューバのピナール・デル・リオで代々たばこを栽培してきた農家にちなんだ銘柄。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-vegu"
+        ]
+      },
+      "appearance": {
+        "text": "刷新後は16本入りの金属缶を採用。マニャニータスは長さ100mm、セントロフィノスは130mm。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-vegu"
+        ]
+      },
+      "aroma": {
+        "text": "ハバノス社によると、セントロフィノスの風味は中程度から強め。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cigar-vegu"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "ピナール・デル・リオの農家を取材する写真家。",
+      "rationale": "空いた金属缶に取材先の名刺を入れ、訪ねた農家ごとに仕切りを挟む。",
+      "counterpoint": "人前では寡黙だが、写真の裏には長い聞き書きを残す。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家",
+          "旅人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "キューバ"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "缶を開いて名刺を探す"
+      ],
+      "props": [
+        "金属缶",
+        "名刺",
+        "カメラ"
+      ]
+    },
+    "tags": [
+      "芸術家",
+      "旅人",
+      "寡黙",
+      "現代",
+      "実用",
+      "キューバ",
+      "手巻き",
+      "金属缶",
+      "農園",
+      "ベゲーロス"
+    ],
+    "palette": [
+      "#357257",
+      "#C49A50",
+      "#796654"
+    ],
+    "relatedIds": [
+      "vegas-robaina-cuba",
+      "hoyo-monterrey-cuba",
+      "cuaba-cuba"
+    ],
+    "sources": [
+      {
+        "id": "cigar-vegu",
+        "title": "Vegueros Brand",
+        "publisher": "Habanos, S.A.",
+        "url": "https://www.habanos.com/en/the-habanos-brands-academia/vegueros-brand/",
+        "checkedAt": "2026-12-29",
+        "scope": "発売年、工場の来歴、型の寸法と金属缶の仕様。"
+      }
+    ]
+  },
+  {
+    "id": "diplomaticos-cuba",
+    "name": "ディプロマティコス（キューバ）",
+    "originalName": "Diplomáticos (Cuba)",
+    "category": "cigar",
+    "subcategory": "キューバ葉巻ブランド",
+    "kind": "brand",
+    "brand": "Diplomáticos (Cuba)",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "キューバ",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-dip"
+        ]
+      },
+      "history": {
+        "text": "1960年代に誕生。創設年はハバノス社の銘柄紹介に記載がなく、未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-dip"
+        ]
+      },
+      "appearance": {
+        "text": "モンテクリストと同様に、型を番号で区別する。ブエルタ・アバホ産の長い芯葉を使った手巻き葉巻。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-dip"
+        ]
+      },
+      "aroma": {
+        "text": "ハバノス社は風味の強さを中程度から強めに分類している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cigar-dip"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "箱の番号から持ち主を探す私立探偵。",
+      "rationale": "番号の付け方が似た別の銘柄を登場させ、番号だけで箱を特定した証言に疑問を持たせる。",
+      "counterpoint": "頼まれた調査は素早く進めるのに、自分の机の整理は後回しにする。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "昭和",
+          "現代"
+        ],
+        "country": [
+          "キューバ"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "二つの箱を並べて番号を読む"
+      ],
+      "props": [
+        "虫眼鏡",
+        "伝票"
+      ]
+    },
+    "tags": [
+      "探偵",
+      "几帳面",
+      "昭和",
+      "現代",
+      "実用",
+      "キューバ",
+      "手巻き",
+      "Diplomaticos",
+      "番号",
+      "ディプロマティコ",
+      "1960年代"
+    ],
+    "palette": [
+      "#A9542E",
+      "#872F29",
+      "#C89D5B"
+    ],
+    "relatedIds": [
+      "montecristo-cuba",
+      "sancho-panza-cuba",
+      "padron-1964"
+    ],
+    "sources": [
+      {
+        "id": "cigar-dip",
+        "title": "Marca Diplomáticos",
+        "publisher": "Habanos, S.A.",
+        "url": "https://www.habanos.com/es/el-mundo-del-habano/las-marcas-de-habanos-academia/marca-diplomaticos/",
+        "checkedAt": "2026-12-29",
+        "scope": "創設年代、型の番号、材料の産地と製法。"
+      }
+    ]
+  },
+  {
+    "id": "vegas-robaina-cuba",
+    "name": "ベガス・ロバイナ（キューバ）",
+    "originalName": "Vegas Robaina (Cuba)",
+    "category": "cigar",
+    "subcategory": "キューバ葉巻ブランド",
+    "kind": "brand",
+    "brand": "Vegas Robaina (Cuba)",
+    "introducedYear": 1997,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cigar-vegas"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "キューバ",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-vegas"
+        ]
+      },
+      "history": {
+        "text": "1997年に誕生。ロバイナ家が農園で葉たばこの栽培を始めたのは1845年。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-vegas"
+        ]
+      },
+      "appearance": {
+        "text": "ハバノス社が紹介する5種類はいずれも、芯に長い葉を使って手で巻く。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-vegas"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "アレハンドロ・ロバイナを通じて、葉巻の外巻き葉を育てるキューバの農家をたたえた銘柄。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cigar-vegas"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "農園の家系図をまとめる郷土史家。",
+      "rationale": "家業の始まりと銘柄の誕生を別々の年表に記し、世代をまたぐ取材の経緯を描く。",
+      "counterpoint": "普段は数字に細かいが、家族の呼び名だけは聞いたままを書き残す。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "キューバ"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "年表の該当箇所に帯を置く"
+      ],
+      "props": [
+        "家系図",
+        "古い写真"
+      ]
+    },
+    "tags": [
+      "研究者",
+      "几帳面",
+      "現代",
+      "伝統",
+      "キューバ",
+      "手巻き",
+      "農園",
+      "ロバイナ",
+      "ベガスロバイナ"
+    ],
+    "palette": [
+      "#80332D",
+      "#E0BD69",
+      "#533924"
+    ],
+    "relatedIds": [
+      "vegueros-cuba",
+      "hoyo-monterrey-cuba",
+      "oliva-melanio"
+    ],
+    "sources": [
+      {
+        "id": "cigar-vegas",
+        "title": "Vegas Robaina Brand",
+        "publisher": "Habanos, S.A.",
+        "url": "https://www.habanos.com/en/the-habanos-brands-academia/vegas-robaina-brand/",
+        "checkedAt": "2026-12-29",
+        "scope": "ロバイナ家の栽培歴と銘柄の創設年、名称の由来、製法。"
+      }
+    ]
+  },
+  {
+    "id": "la-gloria-cubana-cuba",
+    "name": "ラ・グロリア・クバーナ（キューバ）",
+    "originalName": "La Gloria Cubana (Cuba)",
+    "category": "cigar",
+    "subcategory": "キューバ葉巻ブランド",
+    "kind": "brand",
+    "brand": "La Gloria Cubana (Cuba)",
+    "introducedYear": 1885,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cigar-gloria"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "キューバ",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-gloria"
+        ]
+      },
+      "history": {
+        "text": "1885年に創設されたキューバの葉巻ブランド。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-gloria"
+        ]
+      },
+      "appearance": {
+        "text": "芯とその周囲を包む葉はブエルタ・アバホ産。長い葉を芯に使い、手作業で巻く。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-gloria"
+        ]
+      },
+      "aroma": {
+        "text": "ハバノス社は風味の強さを中程度としている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cigar-gloria"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "ハバノス社はメダイユ・ドールを例に挙げ、包装の意匠を銘柄の特徴としている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cigar-gloria"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "葉巻の帯の装飾を写し取る版画家。",
+      "rationale": "銘柄を示す細かな線を拡大して描き、版木の試し刷りと比較する。",
+      "counterpoint": "普段の作品は単色だが、資料帳には色刷りの帯を集める。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家",
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "19世紀",
+          "現代"
+        ],
+        "country": [
+          "キューバ"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "質素"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "ピンセットで帯を台紙に置く"
+      ],
+      "props": [
+        "版木",
+        "試し刷り",
+        "台紙"
+      ]
+    },
+    "tags": [
+      "芸術家",
+      "職人",
+      "寡黙",
+      "19世紀",
+      "現代",
+      "洗練",
+      "キューバ",
+      "手巻き",
+      "ラ・グロリア・クバナ",
+      "ラグロリアクバーナ",
+      "メダイユ・ドール"
+    ],
+    "palette": [
+      "#A82D2C",
+      "#D2A340",
+      "#734328"
+    ],
+    "relatedIds": [
+      "fonseca-cuba",
+      "por-larranaga-cuba",
+      "ramon-allones-cuba"
+    ],
+    "sources": [
+      {
+        "id": "cigar-gloria",
+        "title": "La Gloria Cubana Brand",
+        "publisher": "Habanos, S.A.",
+        "url": "https://www.habanos.com/en/the-habanos-brands-academia/la-gloria-cubana-brand/",
+        "checkedAt": "2026-12-29",
+        "scope": "創設年、メダイユ・ドールの包装、原料と製法。"
+      }
+    ]
+  },
+  {
+    "id": "joya-antano",
+    "name": "ホヤ・デ・ニカラグア アンターニョ",
+    "originalName": "Joya de Nicaragua Antaño",
+    "category": "cigar",
+    "subcategory": "ニカラグアの手巻き葉巻",
+    "kind": "product",
+    "brand": "Joya de Nicaragua",
+    "introducedYear": 2001,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cigar-joya"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ホヤ・デ・ニカラグア社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-joya"
+        ]
+      },
+      "origin": {
+        "text": "ニカラグア",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-joya",
+          "cigar-antano"
+        ]
+      },
+      "history": {
+        "text": "2001年、米国の葉巻業界の催しで正式に発表された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-joya"
+        ]
+      },
+      "appearance": {
+        "text": "外巻き葉にはニカラグア産のクリオロを使う。中の葉もすべて同国産で、手作業で巻く。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-antano"
+        ]
+      },
+      "aroma": {
+        "text": "メーカーは香辛料や土を思わせる香りと説明している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cigar-antano"
+        ]
+      },
+      "culture": {
+        "text": "アンターニョはスペイン語で「往時」を意味する。メーカーは1970年代の自社製品を念頭に置いたと説明している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cigar-antano"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "展示会の記録を整理するニカラグアの通訳。",
+      "rationale": "2001年の発表資料と1970年代のパンフレットを分け、名前が指す時代を説明する。",
+      "counterpoint": "原稿には忠実でも、昔の製品の話になると身振りを交える。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国",
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "パンフレットに付箋を貼る"
+      ],
+      "props": [
+        "名札",
+        "パンフレット"
+      ]
+    },
+    "tags": [
+      "会社員",
+      "社交的",
+      "現代",
+      "実用",
+      "ニカラグア",
+      "手巻き",
+      "Antano",
+      "アンターノ",
+      "アンターニョ",
+      "ホヤデニカラグア"
+    ],
+    "palette": [
+      "#8D322B",
+      "#50613B",
+      "#BD8F42"
+    ],
+    "relatedIds": [
+      "padron-1964",
+      "oliva-melanio",
+      "cao-brazilia"
+    ],
+    "sources": [
+      {
+        "id": "cigar-joya",
+        "title": "How our legendary Antaño was conceived?",
+        "publisher": "Joya de Nicaragua",
+        "url": "https://joyacigars.com/how-we-conceived-the-blend-of-our-legendary-antano/",
+        "checkedAt": "2026-12-29",
+        "scope": "製品の開発と2001年の米国での発表。"
+      },
+      {
+        "id": "cigar-antano",
+        "title": "Antaño Original",
+        "publisher": "Joya de Nicaragua",
+        "url": "https://joyacigars.com/cigars/antano-1970/",
+        "checkedAt": "2026-12-29",
+        "scope": "名称の意味、葉の産地、手巻きの製法と型の寸法。"
+      }
+    ]
+  },
+  {
+    "id": "padron-1964",
+    "name": "パドロン 1964 アニバーサリー",
+    "originalName": "Padrón 1964 Anniversary Series",
+    "category": "cigar",
+    "subcategory": "ボックスプレスの葉巻",
+    "kind": "product",
+    "brand": "Padrón",
+    "introducedYear": 1994,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cigar-padron"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "パドロン社。トルペードのナチュラルはニカラグアの工場で製造。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-torpedo"
+        ]
+      },
+      "origin": {
+        "text": "ニカラグア（トルペードのナチュラルの製造地）。シリーズの発祥地は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-torpedo"
+        ]
+      },
+      "history": {
+        "text": "パドロン社の創業30周年を記念して1994年に発売。名称には創業年の1964が入る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-padron"
+        ]
+      },
+      "appearance": {
+        "text": "四隅に角がつくように成形したボックスプレスの葉巻。外巻き葉にはナチュラルとマデューロがあり、帯には個別の番号が入る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-padron"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "出張用の革ケースを注文で作る職人。",
+      "rationale": "角のある断面に合わせ、丸い型と角のある型を作業台で使い分ける。",
+      "counterpoint": "服には無頓着だが、ケースの角を縫う糸の色にはこだわる。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "断面を型紙に写す"
+      ],
+      "props": [
+        "革ケース",
+        "型紙",
+        "糸見本"
+      ]
+    },
+    "tags": [
+      "職人",
+      "几帳面",
+      "現代",
+      "実用",
+      "ニカラグア",
+      "ボックスプレス",
+      "Padron",
+      "周年記念"
+    ],
+    "palette": [
+      "#68402C",
+      "#C9A66A",
+      "#E1C99C"
+    ],
+    "relatedIds": [
+      "oliva-melanio",
+      "joya-antano",
+      "la-aurora-preferidos"
+    ],
+    "sources": [
+      {
+        "id": "cigar-padron",
+        "title": "Padrón 1964 Anniversary Series",
+        "publisher": "Padrón",
+        "url": "https://padron.com/padron-1964-anniversary-series/",
+        "checkedAt": "2026-12-29",
+        "scope": "1994年の発売、角のある形状、帯の番号と外巻き葉。"
+      },
+      {
+        "id": "cigar-torpedo",
+        "title": "Padrón 1964 Anniversary Series Torpedo (Natural)",
+        "publisher": "Cigar Aficionado",
+        "url": "https://www.cigaraficionado.com/top25cigar/padron-1964-anniversary-series-torpedo-natural",
+        "checkedAt": "2026-12-29",
+        "scope": "トルペードの工場所在地、葉の産地、断面の形を決めた経緯。"
+      }
+    ]
+  },
+  {
+    "id": "fuente-opus-x",
+    "name": "フエンテ・フエンテ オーパスX",
+    "originalName": "Fuente Fuente OpusX",
+    "category": "cigar",
+    "subcategory": "ドミニカの葉巻",
+    "kind": "product",
+    "brand": "Arturo Fuente",
+    "introducedYear": 1995,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cigar-opus"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "アルトゥーロ・フエンテ社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-opus"
+        ]
+      },
+      "origin": {
+        "text": "ドミニカ共和国",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-opus"
+        ]
+      },
+      "history": {
+        "text": "1991年に試験栽培を始め、1992年に最初の葉を収穫。オーパスXは1995年に登場した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-opus"
+        ]
+      },
+      "appearance": {
+        "text": "定番のオーパスXは外巻き葉を含め、ドミニカ共和国の自社農園で育てた葉だけを使う。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-opus"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "試験農場に残る栽培日誌を読む研究者。",
+      "rationale": "播種、初収穫、製品の登場を別の日付で示し、調査の進み方を描く。",
+      "counterpoint": "報告書は簡潔だが、栽培日誌の余白には細密な葉の絵を描く。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "年ごとに栽培日誌を開く"
+      ],
+      "props": [
+        "栽培日誌",
+        "スケッチ帳"
+      ]
+    },
+    "tags": [
+      "研究者",
+      "寡黙",
+      "現代",
+      "実用",
+      "ドミニカ共和国",
+      "オーパスX",
+      "オーパスエックス",
+      "フエンテフエンテ",
+      "オーパス・エックス",
+      "アルトゥーロ・フエンテ"
+    ],
+    "palette": [
+      "#9E3631",
+      "#4C2E25",
+      "#D3A45B"
+    ],
+    "relatedIds": [
+      "la-aurora-preferidos",
+      "vegas-robaina-cuba",
+      "joya-antano"
+    ],
+    "sources": [
+      {
+        "id": "cigar-opus",
+        "title": "OpusX The Undefeated",
+        "publisher": "Arturo Fuente",
+        "url": "https://arturofuente.com/opusx-the-undefeated/",
+        "checkedAt": "2026-12-29",
+        "scope": "定番のオーパスXの産地、試験栽培の時期と発売年。"
+      }
+    ]
+  },
+  {
+    "id": "la-aurora-preferidos",
+    "name": "ラ・アウロラ プレフェリドス 1903",
+    "originalName": "La Aurora Preferidos 1903",
+    "category": "cigar",
+    "subcategory": "ダブルフィグラドの葉巻",
+    "kind": "product",
+    "brand": "La Aurora",
+    "introducedYear": 2003,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cigar-aurora"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ラ・アウロラ社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-aurora"
+        ]
+      },
+      "origin": {
+        "text": "ドミニカ共和国",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-aurora",
+          "cigar-preferidos"
+        ]
+      },
+      "history": {
+        "text": "同社の年表では、創業100周年の2003年に1903シリーズが登場。両端が細い形は創業時からあり、1990年代に復活した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-aurora",
+          "cigar-preferidos"
+        ]
+      },
+      "appearance": {
+        "text": "中央にふくらみがあり、両端が細い。プレフェリドスの筒は種類ごとに色が異なり、ルビーは赤、サファイアは青。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-preferidos"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "旅回りの劇団で衣装を繕う仕立て職人。",
+      "rationale": "色違いの空き筒に衣装ごとの予備ボタンを入れ、楽屋の棚に並べる。",
+      "counterpoint": "色分けは細かいのに、旅先の荷物はひとまとめにしてしまう。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "職人",
+          "旅人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "和装"
+        ]
+      },
+      "gestures": [
+        "空き筒から予備のボタンを出す"
+      ],
+      "props": [
+        "赤と青の筒",
+        "裁縫箱"
+      ]
+    },
+    "tags": [
+      "職人",
+      "旅人",
+      "几帳面",
+      "現代",
+      "洗練",
+      "ドミニカ共和国",
+      "ダブルフィグラド",
+      "両端絞り",
+      "周年記念",
+      "ラ・オーロラ",
+      "ラアウロラ"
+    ],
+    "palette": [
+      "#963335",
+      "#30477A",
+      "#C2944D"
+    ],
+    "relatedIds": [
+      "cuaba-cuba",
+      "fuente-opus-x",
+      "padron-1964"
+    ],
+    "sources": [
+      {
+        "id": "cigar-aurora",
+        "title": "Historia — Series 1903 y La Aurora 100 años",
+        "publisher": "La Aurora",
+        "url": "https://www.laaurora.com.do/historia/",
+        "checkedAt": "2026-12-29",
+        "scope": "年表の2003年の項目。創業100周年とプレフェリドスの1903シリーズ。"
+      },
+      {
+        "id": "cigar-preferidos",
+        "title": "La Aurora Preferidos Double Figurado",
+        "publisher": "La Aurora",
+        "url": "https://www.laaurora.com.do/la-aurora-preferidos-double-figurado-among-the-best-perfectos-according-to-cigar-aficionado/?lang=en",
+        "checkedAt": "2026-12-29",
+        "scope": "創業時の形状、両端が細い型の復活、各種の筒と外巻き葉。"
+      }
+    ]
+  },
+  {
+    "id": "villiger-kiel",
+    "name": "ビリガー キール",
+    "originalName": "Villiger Kiel",
+    "category": "cigar",
+    "subcategory": "吸い口付き葉巻",
+    "kind": "brand",
+    "brand": "Villiger Kiel",
+    "introducedYear": 1907,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cigar-kiel"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ビリガー社。創業者の妻ルイーゼ・ビリガーが発売した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-kiel"
+        ]
+      },
+      "origin": {
+        "text": "スイス",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-kiel",
+          "cigar-kiel-tip"
+        ]
+      },
+      "history": {
+        "text": "1907年発売。初期の吸い口にはガチョウの羽軸を使った。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-kiel",
+          "cigar-kiel-tip"
+        ]
+      },
+      "appearance": {
+        "text": "後年のジュニア・スマトラは樹脂製の吸い口付き。長さ115mm、直径9.8mmで、インドネシア産の葉を外側に巻く。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-kiel-tip"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "筆記具と吸い口を収集するスイスの古物商。",
+      "rationale": "羽根ペンと羽軸の吸い口を同じ引き出しに並べ、素材の違いを調べる場面に使える。",
+      "counterpoint": "客には気前よく品物を見せるが、自分の標本箱はめったに開けない。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "経営者",
+          "研究者"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "大正・明治",
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "裕福"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "吸い口に拡大鏡をかざす"
+      ],
+      "props": [
+        "羽根ペン",
+        "標本箱",
+        "拡大鏡"
+      ]
+    },
+    "tags": [
+      "経営者",
+      "研究者",
+      "社交的",
+      "大正・明治",
+      "現代",
+      "伝統",
+      "スイス",
+      "吸い口付き",
+      "ヴィリガー",
+      "ビリガーキール"
+    ],
+    "palette": [
+      "#314567",
+      "#C6963B",
+      "#E9D2AC"
+    ],
+    "relatedIds": [
+      "toscano-classico",
+      "backwoods",
+      "fonseca-cuba"
+    ],
+    "sources": [
+      {
+        "id": "cigar-kiel",
+        "title": "History — Villiger",
+        "publisher": "Villiger",
+        "url": "https://www.villigercigars.com/en-us/about-villiger/history/",
+        "checkedAt": "2026-12-29",
+        "scope": "創業の経緯、1907年のキールの発売と当初の吸い口。"
+      },
+      {
+        "id": "cigar-kiel-tip",
+        "title": "Villiger Kiel Junior Sumatra",
+        "publisher": "Villiger",
+        "url": "https://www.villigercigars.com/en/product/special-cigars/villiger-kiel/",
+        "checkedAt": "2026-12-29",
+        "scope": "初期と後年の吸い口の素材、ジュニア・スマトラの寸法と製造国。"
+      }
+    ]
+  },
+  {
+    "id": "toscano-classico",
+    "name": "トスカーノ クラシコ",
+    "originalName": "Toscano Classico",
+    "category": "cigar",
+    "subcategory": "イタリアの機械巻き葉巻",
+    "kind": "product",
+    "brand": "Toscano",
+    "introducedYear": 1930,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cigar-toscano"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "トスカーナ州ルッカの工場で製造。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-toscano"
+        ]
+      },
+      "origin": {
+        "text": "イタリア",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-toscano"
+        ]
+      },
+      "history": {
+        "text": "1930年発売。イタリア語版Wikipediaによると、包装を変更した2006年に「クラシコ」の名が加わった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-toscano"
+        ]
+      },
+      "appearance": {
+        "text": "中央部が太く、両端に向かって細くなる茶色の機械巻き葉巻。寸法は資料によって異なる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-toscano"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "古いイタリア映画の小道具を調べる美術担当。",
+      "rationale": "舞台となる年代に合わせ、箱に「Classico」と記すかを古い写真から確かめる。",
+      "counterpoint": "撮影中は即断するが、文字の形が違うと資料室に戻る。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家",
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "箱を写真の角度に合わせる"
+      ],
+      "props": [
+        "場面写真",
+        "ルーペ"
+      ]
+    },
+    "tags": [
+      "芸術家",
+      "研究者",
+      "几帳面",
+      "現代",
+      "伝統",
+      "イタリア",
+      "ルッカ",
+      "両端絞り",
+      "機械巻き",
+      "トスカーノ・クラシコ"
+    ],
+    "palette": [
+      "#633526",
+      "#9A4535",
+      "#E5C894"
+    ],
+    "relatedIds": [
+      "villiger-kiel",
+      "cuaba-cuba",
+      "backwoods"
+    ],
+    "sources": [
+      {
+        "id": "cigar-toscano",
+        "title": "Toscano Classico",
+        "publisher": "Wikipedia（イタリア語版）",
+        "url": "https://it.wikipedia.org/wiki/Toscano_Classico",
+        "checkedAt": "2026-12-29",
+        "scope": "イタリア語の二次資料。発売年、ルッカでの製造、包装と中央部・両端の太さの違い。"
+      }
+    ]
+  },
+  {
+    "id": "cao-brazilia",
+    "name": "CAO ブラジリア",
+    "originalName": "CAO Brazilia",
+    "category": "cigar",
+    "subcategory": "ブラジル産の外巻き葉を使う葉巻",
+    "kind": "product",
+    "brand": "CAO",
+    "introducedYear": 2001,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cigar-brazilia"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "CAOが展開するシリーズ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-cao",
+          "cigar-brazilia"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "2001年に3サイズで発売。ブラジルは外巻き葉の産地で、銘柄の発祥地は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-brazilia",
+          "cigar-cao"
+        ]
+      },
+      "appearance": {
+        "text": "外巻き葉はブラジル産のアラピラカ。芯とその周囲を包む葉はニカラグア産。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-cao",
+          "cigar-brazilia"
+        ]
+      },
+      "aroma": {
+        "text": "CAOは、土やナッツ、花を思わせる香りと説明している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cigar-cao"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "ティム・オズジェナーは、陳列棚で目立つ箱を意図し、素材を厚紙から木質繊維板に変えた経緯を語っている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cigar-boxes"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "箱の素材を見本帳にまとめる包装設計者。",
+      "rationale": "紙と木質繊維板の切れ端を並べ、箱の仕様が変わった理由を同僚と話す。",
+      "counterpoint": "目を引く配色を提案する一方で、自分の見本帳は無地の灰色で統一する。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "会社員",
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "前衛"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "箱の端と素材見本を見比べる"
+      ],
+      "props": [
+        "見本帳",
+        "厚紙"
+      ]
+    },
+    "tags": [
+      "会社員",
+      "芸術家",
+      "大胆",
+      "現代",
+      "前衛",
+      "ブラジル",
+      "ニカラグア",
+      "シーエーオー",
+      "アラピラカ"
+    ],
+    "palette": [
+      "#24633F",
+      "#C89942",
+      "#1F4865"
+    ],
+    "relatedIds": [
+      "joya-antano",
+      "padron-1964",
+      "vegueros-cuba"
+    ],
+    "sources": [
+      {
+        "id": "cigar-brazilia",
+        "title": "CAO Boosts Brazilia with New Carnivale Blend",
+        "publisher": "Cigar Aficionado",
+        "url": "https://www.cigaraficionado.com/article/cao-boosts-brazilia-with-new-carnivale-blend-16994",
+        "checkedAt": "2026-12-29",
+        "scope": "初代のブラジリアの発売年、当初の3サイズと原料。"
+      },
+      {
+        "id": "cigar-cao",
+        "title": "CAO Brazilia",
+        "publisher": "CAO Cigars",
+        "url": "https://www.caocigars.com/cigars/brazilia/",
+        "checkedAt": "2026-12-29",
+        "scope": "巻き葉と中身の産地、サイズの種類、メーカーによる香りの説明。"
+      },
+      {
+        "id": "cigar-boxes",
+        "title": "An Interview with Tim Ozgener",
+        "publisher": "Cigar Aficionado",
+        "url": "https://www.cigaraficionado.com/article/an-interview-with-tim-ozgener-6229",
+        "checkedAt": "2026-12-29",
+        "scope": "ティム・オズジェナーが語るブラジリアの箱の素材とデザイン。"
+      }
+    ]
+  },
+  {
+    "id": "oliva-melanio",
+    "name": "オリバ セリーV メラニオ",
+    "originalName": "Oliva Serie V Melanio",
+    "category": "cigar",
+    "subcategory": "ニカラグアの葉巻",
+    "kind": "product",
+    "brand": "Oliva",
+    "introducedYear": 2012,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cigar-oliva"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "オリバ・シガー社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-oliva"
+        ]
+      },
+      "origin": {
+        "text": "ニカラグア",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-oliva"
+        ]
+      },
+      "history": {
+        "text": "セリーVは2006年に登場。2012年に加わったメラニオは、オリバ家で最初に葉たばこを栽培したメラニオ・オリバの名に由来する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-oliva"
+        ]
+      },
+      "appearance": {
+        "text": "外巻き葉はエクアドルで栽培したスマトラ種。フィグラドは胴に角があり、両端が曲線を描いて細くなる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cigar-oliva"
+        ]
+      },
+      "aroma": {
+        "text": "『シガー・アフィショナード』誌はフィグラドの香りを革やコーヒー、木などに例えている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cigar-oliva"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "一族の栽培記録を題材に小説を書く人物。",
+      "rationale": "一族の人名が後年の製品に残る例を調べ、家族の会話と年表を照合する。",
+      "counterpoint": "人づきあいは苦手だが、取材で会った親戚には長い手紙を送る。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "名前の入った帯を封筒に戻す"
+      ],
+      "props": [
+        "手紙",
+        "家族の年表"
+      ]
+    },
+    "tags": [
+      "作家",
+      "内向的",
+      "現代",
+      "伝統",
+      "ニカラグア",
+      "フィグラド",
+      "ボックスプレス",
+      "オリヴァ",
+      "セリエV"
+    ],
+    "palette": [
+      "#853B2E",
+      "#BF9954",
+      "#563325"
+    ],
+    "relatedIds": [
+      "padron-1964",
+      "vegas-robaina-cuba",
+      "joya-antano"
+    ],
+    "sources": [
+      {
+        "id": "cigar-oliva",
+        "title": "Oliva Serie V Melanio Figurado — Top 25 Cigars of 2014",
+        "publisher": "Cigar Aficionado（Oliva掲載）",
+        "url": "https://olivacigar.com/wp-content/uploads/2019/03/No1of2014.pdf#page=1",
+        "checkedAt": "2026-12-29",
+        "scope": "セリーVとメラニオの登場年、フィグラドの形状、外巻き葉の産地。"
+      }
+    ]
+  }
+]

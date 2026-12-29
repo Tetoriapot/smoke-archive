@@ -1,16 +1,16 @@
 # サムネイルの作成記録
 
-2026年12月29日に、Codex内蔵の画像生成ツール（imagegen）で図版11枚を作成しました。各図版を8点に分け、余白を調整して720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
+2026年12月29日に、Codex内蔵の画像生成ツール（imagegen）で図版13枚を作成しました。各図版を8点に分け、余白を調整して720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
 
 ## 出所と利用範囲
 
-全88点は文章から生成した創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
+全104点は文章から生成した創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
 
 生成物の権利については、[OpenAIの利用規約](https://openai.com/policies/terms-of-use/)の「Ownership of content」と[サービス契約](https://openai.com/policies/services-agreement/)の第4条を確認しました。OpenAIとの関係では、適用法が認める範囲で利用者または契約者が出力を所有します。この記録は各メーカーからの商標の使用許諾を示すものではありません。
 
 アプリでは同梱の画像を読み込みます。実行時に画像生成サービスへの通信は発生しません。資料JSONや設定帳の保存形式は変わりません。
 
-## 図版1〜9の生成プロンプトの共通部分
+## 図版1〜9・12・13の生成プロンプトの共通部分
 
 各図版のプロンプトは、共通部分の後に図版ごとの本文を続けたものです。資料IDは図版の左上から、各行の左、右の順に並べています。
 
@@ -206,4 +206,38 @@ Row 3 left: Edo Japanese armor shirt laid out flat, full length sleeves, dark fi
 Row 3 right: plain modern sleeveless soft body armor vest of dark slate blue fabric with simple broad waist straps, no markings, front view.
 Row 4 left: 19th century English Metropolitan police whistle, a single short tubular silver nickel whistle with a little round attachment ring at one end, angled view.
 Row 4 right: small contemporary Japanese personal safety alarm key fob, rounded blue plastic case with little perforated speaker grille, black attachment strap on top, short pull loop on bottom. Three quarter view.
+```
+
+## 図版12
+
+`cuaba-cuba`、`san-cristobal-de-la-habana-cuba`、`quai-dorsay-cuba`、`sancho-panza-cuba`、`vegueros-cuba`、`diplomaticos-cuba`、`vegas-robaina-cuba`、`la-gloria-cubana-cuba`
+
+```text
+Eight Cuban cigar specimens. Each cell is an independent object study of UNLIT intact rolled leaf cigars, no cartons or props unless specified. Rich dark tobacco wrapper leaves with delicate veins, mottled texture, diagonal seams and visible cut leaf cross-sections; illustrate the paper band around each cigar in distinct saturated colors, tiny intricate engravings of gold on paper. No need for readable text. Give the specimens different thicknesses, lengths and viewpoints. Do not mix the cells. Row order left then right.
+ Leave the middle gutter and the space between rows entirely clear. No captions or writing on the paper. Follow this exact arrangement:
+Row 1 left: One dark mahogany, DOUBLE TAPERED cigar, a long spindle with bulbous middle and clearly narrowed pointed ends on BOTH sides, diagonal from lower left to upper right. Royal blue elliptical band with fine antique gold leaf ornament and a white edge.
+Row 1 right: A short stout caramel brown cigar at a diagonal in front of a small low rectangular cedar case, with a yellow cream label featuring a miniature etched harbor fortress. The band is ivory, green, crimson and gold with a tiny maritime vignette.
+Row 2 left: Two warm honey-brown cigars of noticeably different lengths crossing slightly, one stout and one longer, wide copper orange bands framed in pale gold with intricate geometric ornaments and a small oval cartouche.
+Row 2 right: Single long slender straight chestnut cigar with a simple dark brown band outlined in cream with tiny serif letters SP, resting on the lid of a low slim natural cedar sleeve bearing a fine ink sketch of a windmill.
+Row 3 left: Open squat, square metal tin of upright short leaf cigars viewed obliquely from above, with a brushed silver body and saturated mint green decorative label featuring a bold black letter V. A single short brown cigar with an emerald green and black band in front.
+Row 3 right: Pair of slightly different medium brown rolled leaf cigars angled toward the lower right, one torpedo ended, one straight, burnt orange and antique gold bands with large burgundy octagonal framed D monograms.
+Row 4 left: A full-bodied dark chocolate cigar and a slimmer medium-brown cigar in a shallow V. Ornate wine-red and ivory bands with an etched golden sun over rows of cultivated land. No box.
+Row 4 right: Three very slim, long reddish chestnut brown cigars staggered parallel at a shallow diagonal, small intricate gold and yellow paper bands with ruby oval centers and scalloped filigree edging.
+```
+
+## 図版13
+
+`joya-antano`、`padron-1964`、`fuente-opus-x`、`la-aurora-preferidos`、`villiger-kiel`、`toscano-classico`、`cao-brazilia`、`oliva-melanio`
+
+```text
+Eight distinct cigar specimens from different countries. Each cell is an independent object study of UNLIT intact rolled leaf cigars, no cartons or props unless specified. Rich dark tobacco wrapper leaves with delicate veins, mottled texture, diagonal seams and visible cut leaf cross-sections; illustrate the paper band around each cigar in distinct saturated colors, tiny intricate engravings of gold on paper. No need for readable text. Give the specimens different thicknesses, lengths and viewpoints. Do not mix the cells. Row order left then right.
+ Leave the middle gutter and the space between rows entirely clear. No captions or writing on the paper. Follow this exact arrangement:
+Row 1 left: One very thick short dark brown cigar lying diagonally with an ornate crimson and antique gold band, oval cream medallion with stylised volcano and two green leaves, a small second red band at the foot. No other object.
+Row 1 right: Two rectangular BOX-PRESSED cigars side by side showing pronounced flat sides and square cut faces. One dark brown, one lighter caramel. Narrow tan cream, bronze and dark chocolate square bordered bands with one small printed number 1964.
+Row 2 left: One reddish brown straight cigar across a closed narrow warm cedar case. An ornate wide red, black and burnished gold lace band with an elaborate red X motif inside an oval.
+Row 2 right: A single plump, dark DOUBLE FIGURADO cigar with distinctly tapered ends, a gold band with a tiny lion motif, in front of two shiny cigar-shaped metal tubes, one sapphire blue and one ruby red, rounded pointed ends and minimal engraved gold scroll work.
+Row 3 left: Three very slender cinnamon-brown tipped cigars with short slim off-white projecting quill-like mouthpieces. They lie in a narrow fan over a little flat, yellow and dark blue paper packet with fine traditional patterns. No filters.
+Row 3 right: Two slim rustic Italian dark wrinkled cigars, unbanded, spaghetti western style rough twisted appearance, slightly uneven and tapered at both ends, lying in front of a flat, slim cream and dark red paper sleeve with a tiny etched Tuscan cityscape.
+Row 4 left: One extra stout cylindrical espresso-brown cigar at an angle, prominent vivid emerald green band, golden yellow star details, blue diamond center monogram. A second, shorter parallel cigar beside it.
+Row 4 right: Single long, rectangular box-pressed figurado cigar with sharply pressed corners and curved narrowing ends on both sides. Medium brown wrapper and TWO ornate adjacent bands of gold, dark burgundy and red, tiny oval ivory V. Diagonal from bottom right to top left.
 ```
