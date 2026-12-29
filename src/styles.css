@@ -680,11 +680,23 @@ main {
   cursor: pointer;
 }
 .scope-options span {
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  white-space: nowrap;
   min-height: 36px;
   padding: 4px clamp(8px, 2vw, 18px);
   border-radius: 2px;
+}
+.scope-options small {
+  min-width: calc(3ch + 1em + 10px);
+  padding: 1px 5px;
+  border-radius: 3px;
+  background: color-mix(in srgb, currentColor 10%, transparent);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
 }
 .scope-options label:hover span {
   color: var(--theme-accent, #e7c58b);
@@ -704,7 +716,9 @@ main {
     flex: auto;
   }
   .scope-options span {
-    min-height: 42px;
+    flex-direction: column;
+    gap: 2px;
+    min-height: 54px;
   }
 }
 .search-bar {

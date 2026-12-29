@@ -10,6 +10,7 @@ import {
 import { categories as allCategories } from "../constants";
 import { armsCatalog, catalogs, items as allItems, smokingCatalog } from "../data";
 import type { CatalogData } from "../data";
+import type { Item } from "../types";
 import { filterItems, initialFilters, randomItem } from "../lib/catalog";
 import { catalogCSV, download } from "../lib/export";
 import { ItemCard, Empty, PageHeading } from "../components/Common";
@@ -46,7 +47,16 @@ export function Catalog({
     }
     return [...counts].sort((a, b) => b[1] - a[1]).map(([tag]) => tag);
   }, [items]);
-  const filtered = filterItems(items, filters);
+  const results = useMemo(() => {
+    const byScope = new Map<CatalogData | null, Item[]>();
+    for (const entry of home ? catalogs : [catalog]) {
+      byScope.set(entry, filterItems(entry.items, filters));
+    }
+    if (home) byScope.set(null, [...byScope.values()].flat());
+    return byScope;
+  }, [catalog, filters, home]);
+  // Keep the archive order intact when sorting or switching scopes.
+  const filtered = results.get(target)?.slice() ?? [];
   if (sort === "name")
     filtered.sort((a, b) => a.name.localeCompare(b.name, "ja"));
   if (sort === "year")
@@ -177,10 +187,17 @@ export function Catalog({
                     type="radio"
                     name="search-scope"
                     value={option.value}
+                    aria-label={option.label}
+                    aria-describedby={`scope-count-${option.value}`}
                     checked={scope === option}
                     onChange={() => setScope(option)}
                   />
-                  <span>{option.label}</span>
+                  <span>
+                    {option.label}
+                    <small id={`scope-count-${option.value}`}>
+                      {results.get(option.catalog)?.length ?? 0}件
+                    </small>
+                  </span>
                 </label>
               ))}
             </div>

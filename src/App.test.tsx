@@ -39,10 +39,24 @@ describe("archive navigation", () => {
     const group = html.match(/role="radiogroup" aria-labelledby="scope-label">(.*?)<\/div>/s)?.[1] ?? "";
     expect(group).toContain('id="scope-label">検索対象</span>');
     const options = Array.from(
-      group.matchAll(/<input type="radio" name="search-scope"([^>]*)\/><span>([^<]+)<\/span>/g),
-      (match) => [match[2], match[1].includes("checked")],
+      group.matchAll(/<input\b([^>]+)\/><span>([^<]+)<small /g),
+      ([, attrs, label]) => {
+        expect(attrs).toContain('type="radio"');
+        expect(attrs).toContain('name="search-scope"');
+        expect(attrs).toContain('aria-label="' + label + '"');
+        return [label, attrs.includes("checked")];
+      },
     );
     expect(options).toEqual([["すべて", true], ["銘柄・喫煙具", false], ["銃・護身具", false]]);
+  });
+
+  it("shows the matching count for every scope, including unselected catalogs", () => {
+    const html = renderRoute("#/");
+    const counts = { all: items.length, smoking: smokingCatalog.items.length, arms: armsCatalog.items.length };
+    for (const [scope, total] of Object.entries(counts)) {
+      expect(html).toContain('aria-describedby="scope-count-' + scope + '"');
+      expect(html).toContain('<small id="scope-count-' + scope + '">' + total + '件</small>');
+    }
   });
 
   it("keeps catalog cards and category filters separate", () => {
