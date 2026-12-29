@@ -757,10 +757,11 @@ main {
 .search-bar > svg {
   flex-shrink: 0;
 }
-.scope-notice:not(:empty) {
-  display: flex;
-  align-items: flex-start;
-  gap: 8px;
+.scope-notice:has(button) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px 16px;
   padding: 8px 14px;
   border: 1px solid var(--theme-border, #4c4e46);
   border-top: 0;
@@ -769,9 +770,27 @@ main {
   font-size: 12px;
   line-break: strict;
 }
+.scope-notice p {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
 .scope-notice svg {
   flex-shrink: 0;
   margin-top: 3px;
+}
+.scope-notice .secondary-button {
+  border-color: var(--theme-border-strong, #a18b62);
+  padding: 6px 12px;
+}
+.scope-notice .secondary-button:hover {
+  background: var(--theme-accent, #c8ad7e);
+  color: var(--theme-bg, #15191c);
+}
+@media (max-width: 640px) {
+  .scope-notice:has(button) {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 .filter-button {
   display: inline-flex;

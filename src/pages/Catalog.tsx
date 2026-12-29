@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import {
   ArrowRight,
   Download,
@@ -35,6 +35,7 @@ export function Catalog({
     scope: SearchScope;
     switchedFrom?: SearchScope;
   }>({ scope: searchScopes[0] });
+  const matchingRadio = useRef<HTMLInputElement>(null);
   const target = home ? scope.catalog : catalog;
   const items = target?.items ?? allItems;
   const { categories, filename } = target ?? catalog;
@@ -202,6 +203,7 @@ export function Catalog({
                 return (
                   <label key={option.value}>
                     <input
+                      ref={option === matchingScope ? matchingRadio : undefined}
                       type="radio"
                       name="search-scope"
                       value={option.value}
@@ -254,14 +256,28 @@ export function Catalog({
           </button>
         </div>
         {home && (
-          <p id="scope-notice" className="scope-notice" role="status" aria-atomic="true">
+          <div className="scope-notice">
+            <p id="scope-notice" role="status" aria-atomic="true">
+              {switchedFrom && matchingScope && (
+                <>
+                  <Info size={15} aria-hidden="true" />
+                  <span>「{switchedFrom.label}」が0件で、「{matchingScope.label}」に{scopeCount(matchingScope)}件あるため、検索対象を「すべて」に切り替えました。</span>
+                </>
+              )}
+            </p>
             {switchedFrom && matchingScope && (
-              <>
-                <Info size={15} aria-hidden="true" />
-                <span>「{switchedFrom.label}」が0件で、「{matchingScope.label}」に{scopeCount(matchingScope)}件あるため、検索対象を「すべて」に切り替えました。</span>
-              </>
+              <button
+                type="button"
+                className="secondary-button"
+                onClick={() => {
+                  setSelection({ scope: matchingScope });
+                  matchingRadio.current?.focus();
+                }}
+              >
+                {matchingScope.label}だけに絞り込む
+              </button>
             )}
-          </p>
+          </div>
         )}
         {expanded && (
           <div className="advanced-filters" id="advanced-filters">

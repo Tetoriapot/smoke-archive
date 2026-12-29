@@ -62,7 +62,7 @@ describe("archive navigation", () => {
 
   it("places an empty live region below the home search bar before any automatic switch", () => {
     const html = renderRoute("#/");
-    expect(html).toMatch(/class="search-bar".*?<\/button><\/div><p id="scope-notice"[^>]*role="status"[^>]*><\/p>/s);
+    expect(html).toMatch(/class="search-bar".*?<\/button><\/div><div class="scope-notice"><p id="scope-notice"[^>]*role="status"[^>]*><\/p><\/div>/s);
     expect(html).not.toContain('aria-describedby="scope-notice"');
   });
 
@@ -85,6 +85,7 @@ describe("archive navigation", () => {
         .map((radio) => radio.match(/value="([^"]+)"/)?.[1]);
       expect(disabledScopes).toEqual(disabled);
       expect(html).not.toContain("検索対象を「すべて」に切り替えました");
+      expect(html).not.toContain("だけに絞り込む</button>");
       for (const scope of disabled) {
         expect(html).toContain('<small id="scope-count-' + scope + '">0件</small>');
       }
