@@ -14,6 +14,13 @@ import { filterItems, initialFilters, randomItem } from "../lib/catalog";
 import { catalogCSV, download } from "../lib/export";
 import { ItemCard, Empty, PageHeading } from "../components/Common";
 import { HeroArtwork, Silhouette } from "../components/Artwork";
+
+const searchScopes = [
+  { value: "all", label: "すべて", catalog: null },
+  { value: "smoking", label: "銘柄・喫煙具", catalog: smokingCatalog },
+  { value: "arms", label: "銃・護身具", catalog: armsCatalog },
+];
+
 export function Catalog({
   home = false,
   catalog = smokingCatalog,
@@ -21,9 +28,11 @@ export function Catalog({
   home?: boolean;
   catalog?: CatalogData;
 }) {
-  const items = home ? allItems : catalog.items;
-  const { categories } = catalog;
-  const searchHint = home ? "銘柄・喫煙具と銃・護身具を検索" : catalog.placeholder;
+  const [scope, setScope] = useState(searchScopes[0]);
+  const target = home ? scope.catalog : catalog;
+  const items = target?.items ?? allItems;
+  const { categories, filename } = target ?? catalog;
+  const searchHint = target?.placeholder ?? "銘柄・喫煙具と銃・護身具を検索";
   const CollectionTitle = home ? "h1" : "h2";
   const [filters, setFilters] = useState(initialFilters);
   const [sort, setSort] = useState("archive");
@@ -45,11 +54,16 @@ export function Catalog({
       (a, b) => (a.introducedYear ?? Infinity) - (b.introducedYear ?? Infinity),
     );
   const active =
+    scope.catalog ||
     filters.query ||
     filters.category !== "all" ||
     filters.tags.length ||
     filters.year ||
     filters.status !== "all";
+  function resetFilters() {
+    setScope(searchScopes[0]);
+    setFilters(initialFilters);
+  }
   function random() {
     const item = randomItem(filtered);
     if (item) window.location.hash = `/item/${item.id}`;
@@ -153,6 +167,25 @@ export function Catalog({
             ランダムに表示
           </button>
         </div>
+        {home && (
+          <div className="search-scope" role="radiogroup" aria-labelledby="scope-label">
+            <span id="scope-label">検索対象</span>
+            <div className="scope-options">
+              {searchScopes.map((option) => (
+                <label key={option.value}>
+                  <input
+                    type="radio"
+                    name="search-scope"
+                    value={option.value}
+                    checked={scope === option}
+                    onChange={() => setScope(option)}
+                  />
+                  <span>{option.label}</span>
+                </label>
+              ))}
+            </div>
+          </div>
+        )}
         <div className="search-bar">
           <Search size={20} />
           <label className="sr-only" htmlFor="archive-search">
@@ -225,11 +258,11 @@ export function Catalog({
             </label>
             <p className="muted small full-width">
               登場年・終売年で絞り込みます。
-              {(home || catalog === armsCatalog) &&
+              {(!target || target === armsCatalog) &&
                 "銃の登場年に軍の採用年を使った資料もあります。"}
-              {home
+              {!target
                 ? "収蔵品の製作年や当時の流通、パッケージ、地域ごとの法規制は別途確認してください。"
-                : catalog === armsCatalog
+                : target === armsCatalog
                   ? "収蔵品の製作年や当時の地域ごとの法規制は別途確認してください。"
                   : "当時の地域別流通、パッケージ、法規制は別途確認してください。"}
               終売年が未確認の資料は除外しません。
@@ -277,16 +310,16 @@ export function Catalog({
         </div>
         <div className="result-toolbar">
           <p aria-live="polite">
-            {filters.category === "all"
-              ? "すべての資料"
-              : categories.find((c) => c.id === filters.category)?.label}
+            {filters.category !== "all"
+              ? categories.find((c) => c.id === filters.category)?.label
+              : scope.catalog ? scope.label : "すべての資料"}
             <span className="muted"> / {filtered.length}件</span>
           </p>
           <div>
             {!!active && (
               <button
                 className="text-button"
-                onClick={() => setFilters(initialFilters)}
+                onClick={resetFilters}
               >
                 条件をリセット
               </button>
@@ -307,7 +340,7 @@ export function Catalog({
               <ItemCard
                 key={item.id}
                 item={item}
-                index={items.indexOf(item)}
+                index={(home ? allItems : items).indexOf(item)}
               />
             ))}
           </div>
@@ -316,7 +349,7 @@ export function Catalog({
             <p>{home ? "検索条件を変更してください。" : "カテゴリーや検索条件を変更してください。"}</p>
             <button
               className="secondary-button"
-              onClick={() => setFilters(initialFilters)}
+              onClick={resetFilters}
             >
               検索条件をリセット
             </button>
@@ -332,7 +365,7 @@ export function Catalog({
             onClick={() =>
               download(
                 JSON.stringify({ version: 1, items: filtered }, null, 2),
-                `${catalog.filename}.json`,
+                `${filename}.json`,
                 "application/json;charset=utf-8",
               )
             }
@@ -346,7 +379,7 @@ export function Catalog({
             onClick={() =>
               download(
                 catalogCSV(filtered),
-                `${catalog.filename}.csv`,
+                `${filename}.csv`,
                 "text/csv;charset=utf-8",
               )
             }

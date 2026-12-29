@@ -34,9 +34,21 @@ describe("archive navigation", () => {
     expect(html).toContain("表示中の" + items.length + "件を書き出す");
   });
 
+  it("offers three search scopes on the home page with both catalogs selected by default", () => {
+    const html = renderRoute("#/");
+    const group = html.match(/role="radiogroup" aria-labelledby="scope-label">(.*?)<\/div>/s)?.[1] ?? "";
+    expect(group).toContain('id="scope-label">検索対象</span>');
+    const options = Array.from(
+      group.matchAll(/<input type="radio" name="search-scope"([^>]*)\/><span>([^<]+)<\/span>/g),
+      (match) => [match[2], match[1].includes("checked")],
+    );
+    expect(options).toEqual([["すべて", true], ["銘柄・喫煙具", false], ["銃・護身具", false]]);
+  });
+
   it("keeps catalog cards and category filters separate", () => {
     for (const catalog of [smokingCatalog, armsCatalog]) {
       const html = renderRoute("#" + catalog.path);
+      expect(html).not.toContain('name="search-scope"');
       expect(html).toContain(`<h1>${catalog.label}</h1>`);
       expect(html).not.toMatch(/<section class="category-section"[^>]* hidden/);
       expect(html.match(/class="category-tile /g)).toHaveLength(catalog.categories.length);
