@@ -11,6 +11,7 @@ export default defineConfig({
           "arms-data": ["./src/data/arms.json"],
           "rolling-tobacco-data": ["./src/data/rolling-tobacco.json"],
           "smokeless-data": ["./src/data/smokeless.json"],
+          "ignition-data": ["./src/data/lighters-matches.json"],
           "archive-data": ["./src/data/index.ts"],
         },
       },

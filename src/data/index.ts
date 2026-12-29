@@ -11,6 +11,7 @@ import heated from "./heated.json";
 import kiseru from "./kiseru.json";
 import rollingTobacco from "./rolling-tobacco.json";
 import smokeless from "./smokeless.json";
+import ignition from "./lighters-matches.json";
 import arms from "./arms.json";
 import gestureData from "./gestures.json";
 import gestureSourceData from "./gesture-sources.json";
@@ -31,6 +32,7 @@ const smokingItems = [
   ...kiseru,
   ...rollingTobacco,
   ...smokeless,
+  ...ignition,
 ] as Item[];
 export const smokingCatalog = {
   path: "/catalog",

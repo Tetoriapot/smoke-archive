@@ -77,6 +77,20 @@ export const smokingCategories: CategoryInfo[] = [
     en: "CHEWING TOBACCO",
     number: "10",
   },
+  {
+    id: "lighter",
+    label: "ライター",
+    short: "ライター",
+    en: "LIGHTERS",
+    number: "11",
+  },
+  {
+    id: "match",
+    label: "マッチ",
+    short: "マッチ",
+    en: "MATCHES",
+    number: "12",
+  },
 ];
 export const armsCategories: CategoryInfo[] = [
   { id: "handgun", label: "拳銃", short: "拳銃", en: "HANDGUNS", number: "01" },

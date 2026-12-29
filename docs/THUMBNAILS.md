@@ -1,16 +1,16 @@
 # サムネイルの作成記録
 
-2026年12月29日と30日に、Codex内蔵の画像生成ツール（imagegen）で図版38枚を作成しました。各図版から切り出した299点と、個別に描いた古式銃8点、拳銃20点、小銃12点、ナイフ16点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
+2026年12月29日と30日に、Codex内蔵の画像生成ツール（imagegen）で図版41枚を作成しました。各図版から切り出した323点と、個別に描いた古式銃8点、拳銃20点、小銃12点、ナイフ16点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
 
 ## 出所と利用範囲
 
-全357点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
+全381点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
 
 生成物の権利については、[OpenAIの利用規約](https://openai.com/policies/terms-of-use/)の「Ownership of content」と[サービス契約](https://openai.com/policies/services-agreement/)の第4条を確認しました。OpenAIとの関係では、適用法が認める範囲で利用者または契約者が出力を所有します。この記録は各メーカーからの商標の使用許諾を示すものではありません。
 
 アプリでは同梱の画像を読み込みます。実行時に画像生成サービスへの通信は発生しません。資料JSONや設定帳の保存形式は変わりません。
 
-## 図版1〜9・12〜15・19〜22・24・25・27・28・31・32・35〜37の生成プロンプトの共通部分
+## 図版1〜9・12〜15・19〜22・24・25・27・28・31・32・35〜37・39〜41の生成プロンプトの共通部分
 
 各図版のプロンプトは、共通部分の後に図版ごとの本文を続けたものです。資料IDは図版の左上から、各行の左、右の順に並べています。
 
@@ -731,3 +731,53 @@ Row 4 right: German 1879 Reichsrevolver with a long, narrow octagonal to cylindr
 `tibetan-matchlock`、`afghan-jezail`、`teschen-tschinke`、`doune-flintlock`、`springfield-m1873`、`krag-m1898`、`arisaka-type-30`、`enfield-p1914`
 
 2026年12月30日に、古式銃4点と小銃4点をSVGで個別に描き、図版38の余白から取った紙地に重ねました。チベットの火縄銃は二本の脚、ドゥーンの拳銃は羊の角のように巻いた握り、三十年式歩兵銃は後部の鉤形の金具が見分けられるように描いています。各図は型式のイメージです。収蔵品ごとの材質や刻印は、図鑑の解説と出典を参照してください。
+
+## 図版39
+
+`lighter-zippo-windproof`、`lighter-zippo-slim`、`lighter-zippo-pipe`、`lighter-ronson-banjo`、`lighter-ronson-standard`、`lighter-ronson-varaflame`、`lighter-dunhill-aquarium`、`lighter-dunhill-rollagas`
+
+```text
+A curator's plate of unlit historical cigarette lighters, one per cell, 3/4 isometric object view. All are single, intact objects, not exploded diagrams. Show the intricate metalwork clearly, brushed steel and patina. Each object occupies no more than 70 percent of cell height. No markings, words, letters, logo, flames, sparks, hands or accessories. Objects fully visible at a uniform scale, NEVER overlap cell boundaries.
+Row 1 left: An open 1930s pocket petrol lighter, squared off rectangular brushed silver case, flat lid hinged and flipped outward to the LEFT, a tiny wheel on the top left of the body and rows of tiny circular holes in the polished rectangular metal chimney on its right. Plain front, no decoration.
+Row 1 right: A very narrow, slender, closed midcentury pocket petrol lighter with rounded corners, a dark burgundy lacquer broad face, fine gold pinstripes along the edges, clear horizontal hinged lid seam across the upper third. Resting at a diagonal.
+Row 2 left: An open bronze rectangular pipe smoker's petrol lighter, hinged lid swung to the left, silver chimney with one prominent large round lateral aperture in the middle. A tiny etching of a curved briar pipe on the front brass face.
+Row 2 right: A rare Art Deco BANJO petrol lighter, a flat circular silver disc with thick stepped rim, short metal neck extending diagonally upper right at 2 o'clock ending in a ridged thumb lever, raised brass radial guilloche on the round body. Like the outline of a banjo. No musical instrument.
+Row 3 left: 1940s squat, rounded rectangular pocket lighter. Classic oval chrome petrol lighter with a ridged horizontal snuffer arm and inset horizontal lever covering the top. Gold metal pinstripes with a small blank rectangle on the face. Round shoulders.
+Row 3 right: 1950s streamlined futuristic pocket gas lighter, wide horizontal polished silver chrome body with a tapering silhouette. Sculptural car-like raised swept-back elongated ignition lever on top, smoothly curving ribbed front with dark green enamel inset.
+Row 4 left: A midcentury aquarium table lighter. A wide and thick low rectangular block of translucent blue acrylic with a tiny hand-painted underwater scene of a fish and water plants embedded inside, brass foot, polished vintage brass lift arm ignition mechanism on the upper edge.
+Row 4 right: A closed slender rectangular gold pocket gas lighter, luxurious gold guilloche finely textured with a vertical knurled roller along the upper right edge just below a straight closed top cap. Lying diagonally on the paper, neat modernist lines.
+```
+
+## 図版40
+
+`lighter-zippo-arc`、`lighter-bic-pocket`、`lighter-bic-ez-reach`、`lighter-tokai-chakkaman`、`match-shinsuisha-edazakura`、`match-seisuisha-nejishi`、`match-nittosha-blue`、`match-sunni-ad`
+
+```text
+Illustrated study sheet for a cultural museum, four modern unlit lighters in the upper two rows, and four separate Japanese matchboxes in the lower two rows. Realistic form, natural 3/4 view, show entire object. Absolutely no writing, no brands or actual labels, no hands, no flames or sparks. Do not add any accessories. The designs on the four matchbox tops are original tiny two-colour woodcuts inside a simple border. The boxes have dark brown striking strips on the long edge. No letters or numbers anywhere.
+Row 1 left: Just the internal rechargeable USB insert unit of a pocket lighter without its outer case. Polished brushed silver flat steel rectangular chassis with a tiny modern black pushbutton, two pairs of small white ceramic posts in a black mounting on top and a silver cam on one side. No flame, arcs, or light.
+Row 1 right: Pocket-sized 1970s disposable butane gas lighter lying at a strong diagonal, gently rounded oval cylinder body in golden orange plastic, simple bright chrome shield, gray ridged thumbwheel and a red lever at the top left end.
+Row 2 left: Compact modern utility lighter placed diagonally. Wide short blue oval plastic handle at lower right, red push button at the top of the handle, narrow short stainless extension wand only half the length of the handle, pointing up left.
+Row 2 right: White and red Japanese kitchen utility gas lighter resting almost horizontally, from left to right a long straight slim silver metal barrel pointing left and large red white gently curved elongated handle with red trigger in a large oval cutout near the barrel. The entire object fits in the panel.
+Row 3 left: A small Meiji Japan wooden matchbox, partly slid open to reveal neat beige splints with dark red heads. A fine Japanese print of a twig of pink cherry blossoms on faded cream on the label, crimson border.
+Row 3 right: A closed Meiji era gold ochre matchbox, its face depicting a reclining sleeping lion, drawn from the side with mane and paws in dark sepia ink, delicate rust ornamental edging.
+Row 4 left: A blue and white matchbox extended half open from its paper sleeve to expose BLUE DYED WOOD MATCHSTICKS WITH PURE WHITE HEADS nested in the tray, navy stylized ocean waves on a white label.
+Row 4 right: Thin flat vintage hotel advertising matchbox, in a low broad, three-quarter perspective displaying its very slim thickness. Sea-green ink on ivory, a little engraved print of a traditional Japanese inn on the face, grey brown friction strip along its edge. A single small unlit wooden match with green head next to it.
+```
+
+## 図版41
+
+`match-paper-book`、`match-walker-friction`、`match-wax-vestas`、`match-flaming-fusees`、`match-three-stars`、`match-solstickan`、`match-de-zwaluw`、`match-redheads`
+
+```text
+Historical matches in a museum curatorial index. All matches intact and unlit. Individual objects in three-quarter view from above. Decorate the containers with original antique engraving illustrations only. No brand names, writing, text or numbers. No hand, flame, smoke, sparks or props. Concentrate on the physical differences of the containers and their contents. All ordinary boxes have a brown abrasive striking strip on one long side.
+Row 1 left: A classic small matchbook standing open: single folded muted maroon paper cover flipped up, revealing a comb-like row of 9 FLAT offwhite paper matches still joined along the base and held by a single centered metal staple. Small rounded dark red heads. Correct bookmatch, NO wooden sticks, NO drawer.
+Row 1 right: A collection of early English 1820s friction matches, an orderly little bundle of rough flat pale hand cut wooden splints with lumpy dark brown heads, tied around the middle with fine cotton string, lying on a small worn folded sheet of tan sandpaper.
+Row 2 left: A delicate vintage rectangular japanned black iron box with gold scroll engraving and hinged lid folded back. A cluster of slim, very short cream wax matches with red heads lie inside the metal tin.
+Row 2 right: Antique late Victorian British reddish-brown matchbox slid half out of its sleeve, yellow ochre label with delicate engraving of an ocean liner on its face. Inside, a few very stout cigar fusee matches with bulbous elongated dark tips and short wooden stems.
+Row 3 left: Classic European bright saffron and dark navy safety matchbox, a vintage astronomical theme with exactly THREE red stars arranged in a triangle on the golden face, thin navy double-line border. Tray slightly open with rows of pale matches, red heads.
+Row 3 right: A Scandinavian matchbox, yellow ochre engraving of a big summer sun with rays above grass on a rich blue label with red edge. Closed rectangular box. Two loose red tipped matches resting in front.
+Row 4 left: Early Dutch vintage matchbox with a print of a single graceful dark blue swallow in flight, swallow's forked tail, on a cream label inside a blue and red frame. Short wooden drawer part open with natural wooden splints visible.
+Row 4 right: Vintage Australian matchbox, decorative 1940s print of an adult woman with bright auburn curly hair in profile, black and red on ivory, decorative slim double red edges. Drawer half open to the right holding rows of red head matches.
+```
+
+ライターは風防、レバー、外装、持ち手の形を描き分けました。マッチは軸の材質や箱の厚み、蓋の構造を比較できます。ラベルの絵と配色は創作用に変えており、ソールスティッカンの図では少年の代わりに太陽を描いています。実物の特徴は各資料の外観欄と出典で確認してください。

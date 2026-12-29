@@ -2000,14 +2000,15 @@ main {
   --line: #c8c0af;
   --surface: #fffcf5;
 }
-@media (max-width: 1110px) {
-  .category-grid:has(> :nth-child(10)) {
+@media (max-width: 1270px) {
+  .category-grid:has(> :nth-child(12)) {
     grid-auto-flow: row;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
   }
 }
 @media (max-width: 540px) {
-  .category-grid:has(> :nth-child(10)) {
+  .category-grid:has(> :nth-child(12)) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 5px;
   }
   .category-tile {

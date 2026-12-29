@@ -200,6 +200,31 @@ export function Silhouette({
             <path d="M141 122h65v-16h-65q-8 8 0 16Zm6-6q6-7 13-4t13 0m-7 6 9-3m-32-14q6-4 11-2t10-1m12 3 11-3m5 14h9m-9 5h9" />
           </g>
         )}
+        {category === "lighter" && (
+          <g transform="rotate(-9 120 80)">
+            <path d="M94 64h88v61q0 9-9 9h-70q-9 0-9-9Z" fill="currentColor" fillOpacity=".08" />
+            <path d="M94 64 38 41l9-22q3-8 11-5l40 16q7 3 4 10ZM38 41l5 8 51 21m0-6 8-24" />
+            <path d="M109 64V48h19v16m3 0V26q0-3 4-3h33q4 0 4 3v38M104 72v50q0 4 4 4h63" />
+            <circle cx="118" cy="44" r="10" />
+            <circle cx="118" cy="44" r="4" />
+            {[33, 44, 55].map((y) => (
+              <g key={y} fill="currentColor" stroke="none">
+                <circle cx="140" cy={y} r="2.7" />
+                <circle cx="151" cy={y} r="2.7" />
+                <circle cx="162" cy={y} r="2.7" />
+              </g>
+            ))}
+          </g>
+        )}
+        {category === "match" && (
+          <g transform="rotate(-13 120 80)">
+            <path d="M39 42h111l29 27H68zM68 69h111v57H68zM39 42v57l29 27V69" fill="currentColor" fillOpacity=".07" />
+            <path d="M41 51l21 20v40L41 92ZM77 77h93v41H77zM124 82l4 10 12 1-9 8 3 11-10-6-10 6 3-11-9-8 12-1z" />
+            <path d="M150 48h32l27 26v45h-30m30-45h-30m-23-20h22l13 13h-14" />
+            <path d="M174 28H55v-7h119" />
+            <ellipse cx="181" cy="24.5" rx="9" ry="5" fill="currentColor" />
+          </g>
+        )}
         {category === "snuff" && (
           <>
             <ellipse cx="101" cy="58" rx="65" ry="31" fill="currentColor" fillOpacity=".08" />

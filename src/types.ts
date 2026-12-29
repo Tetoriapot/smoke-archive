@@ -9,6 +9,8 @@ export type Category =
   | "ryo"
   | "snuff"
   | "chew"
+  | "lighter"
+  | "match"
   | "handgun"
   | "rifle"
   | "antique"
