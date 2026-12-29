@@ -181,25 +181,27 @@ export function Catalog({
           <div className="search-scope" role="radiogroup" aria-labelledby="scope-label">
             <span id="scope-label">検索対象</span>
             <div className="scope-options">
-              {searchScopes.map((option) => (
-                <label key={option.value}>
-                  <input
-                    type="radio"
-                    name="search-scope"
-                    value={option.value}
-                    aria-label={option.label}
-                    aria-describedby={`scope-count-${option.value}`}
-                    checked={scope === option}
-                    onChange={() => setScope(option)}
-                  />
-                  <span>
-                    {option.label}
-                    <small id={`scope-count-${option.value}`}>
-                      {results.get(option.catalog)?.length ?? 0}件
-                    </small>
-                  </span>
-                </label>
-              ))}
+              {searchScopes.map((option) => {
+                const count = results.get(option.catalog)?.length ?? 0;
+                return (
+                  <label key={option.value}>
+                    <input
+                      type="radio"
+                      name="search-scope"
+                      value={option.value}
+                      aria-label={option.label}
+                      aria-describedby={`scope-count-${option.value}`}
+                      checked={scope === option}
+                      disabled={count === 0}
+                      onChange={() => setScope(option)}
+                    />
+                    <span>
+                      {option.label}
+                      <small id={`scope-count-${option.value}`}>{count}件</small>
+                    </span>
+                  </label>
+                );
+              })}
             </div>
           </div>
         )}
@@ -363,7 +365,13 @@ export function Catalog({
           </div>
         ) : (
           <Empty title="条件に一致する資料がありません">
-            <p>{home ? "検索条件を変更してください。" : "カテゴリーや検索条件を変更してください。"}</p>
+            <p>
+              {!home
+                ? "カテゴリーや検索条件を変更してください。"
+                : results.get(null)?.length
+                  ? "検索対象または検索条件を変更してください。"
+                  : "検索条件を変更してください。"}
+            </p>
             <button
               className="secondary-button"
               onClick={resetFilters}

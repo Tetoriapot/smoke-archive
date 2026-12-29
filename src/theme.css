@@ -11,6 +11,8 @@
   --theme-input: #fffdf9;
   --theme-text: #282d2c;
   --theme-muted: #555c57;
+  --theme-disabled-text: #666;
+  --theme-disabled-bg: #e6e6e6;
   --theme-accent: #765522;
   --theme-border: #c8c0af;
   --theme-border-strong: #8b6b35;

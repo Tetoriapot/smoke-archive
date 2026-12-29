@@ -4,6 +4,7 @@ import App from "./App";
 import { armsCatalog, items, smokingCatalog } from "./data";
 import help from "./data/help.json";
 import { storageKeys } from "./constants";
+import * as catalog from "./lib/catalog";
 
 function renderRoute(hash: string, getItem = vi.fn(() => null)) {
   vi.stubGlobal("window", { location: { hash } });
@@ -56,6 +57,32 @@ describe("archive navigation", () => {
     for (const [scope, total] of Object.entries(counts)) {
       expect(html).toContain('aria-describedby="scope-count-' + scope + '"');
       expect(html).toContain('<small id="scope-count-' + scope + '">' + total + '件</small>');
+    }
+  });
+
+  it.each([
+    ["せぶんすたー", ["arms"]],
+    ["るがー Ｐ０８", ["smoking"]],
+    ["存在しない資料XYZ", ["all", "smoking", "arms"]],
+    ["昭和", []],
+  ] as const)("disables only scopes with zero matches for %s", (query, disabled) => {
+    const filter = catalog.filterItems;
+    const search = vi.spyOn(catalog, "filterItems").mockImplementation(
+      (items, filters) => filter(items, { ...filters, query }),
+    );
+    try {
+      const html = renderRoute("#/");
+      const radios = html.match(/<input\b[^>]*name="search-scope"[^>]*>/g) ?? [];
+      expect(radios).toHaveLength(3);
+      const disabledScopes = radios
+        .filter((radio) => radio.includes("disabled"))
+        .map((radio) => radio.match(/value="([^"]+)"/)?.[1]);
+      expect(disabledScopes).toEqual(disabled);
+      for (const scope of disabled) {
+        expect(html).toContain('<small id="scope-count-' + scope + '">0件</small>');
+      }
+    } finally {
+      search.mockRestore();
     }
   });
 
