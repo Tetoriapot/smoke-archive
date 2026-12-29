@@ -756,6 +756,22 @@ main {
 .search-bar > svg {
   flex-shrink: 0;
 }
+.scope-notice:not(:empty) {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 8px 14px;
+  border: 1px solid var(--theme-border, #4c4e46);
+  border-top: 0;
+  background: var(--theme-tint, #c8ad7e15);
+  color: var(--theme-accent, #e7c58b);
+  font-size: 12px;
+  line-break: strict;
+}
+.scope-notice svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
 .filter-button {
   display: inline-flex;
   align-items: center;

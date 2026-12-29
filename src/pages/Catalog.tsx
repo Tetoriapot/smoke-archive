@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import {
   ArrowRight,
   Download,
+  Info,
   Search,
   Shuffle,
   SlidersHorizontal,
@@ -21,6 +22,7 @@ const searchScopes = [
   { value: "smoking", label: "銘柄・喫煙具", catalog: smokingCatalog },
   { value: "arms", label: "銃・護身具", catalog: armsCatalog },
 ];
+type SearchScope = (typeof searchScopes)[number];
 
 export function Catalog({
   home = false,
@@ -29,7 +31,10 @@ export function Catalog({
   home?: boolean;
   catalog?: CatalogData;
 }) {
-  const [scope, setScope] = useState(searchScopes[0]);
+  const [{ scope, switchedFrom }, setSelection] = useState<{
+    scope: SearchScope;
+    switchedFrom?: SearchScope;
+  }>({ scope: searchScopes[0] });
   const target = home ? scope.catalog : catalog;
   const items = target?.items ?? allItems;
   const { categories, filename } = target ?? catalog;
@@ -57,13 +62,16 @@ export function Catalog({
   }, [catalog, filters, home]);
   // Keep the archive order intact when sorting or switching scopes.
   const filtered = results.get(target)?.slice() ?? [];
-  if (
-    home && scope.catalog &&
-    shouldSearchAll(filtered.length, results.get(null)?.length ?? 0)
-  ) {
-    // Keep "all" selected even if the next search matches the previous scope again.
-    setScope(searchScopes[0]);
+  const totalCount = results.get(null)?.length ?? 0;
+  if (home && scope.catalog && shouldSearchAll(filtered.length, totalCount)) {
+    setSelection({ scope: searchScopes[0], switchedFrom: scope });
+  } else if (switchedFrom && (!totalCount || results.get(switchedFrom.catalog)?.length)) {
+    // Keep the notice while typing, but never show it again for an unrelated search.
+    setSelection({ scope });
   }
+  const matchingScope = switchedFrom && searchScopes.find(
+    (option) => option.catalog && results.get(option.catalog)?.length,
+  );
   if (sort === "name")
     filtered.sort((a, b) => a.name.localeCompare(b.name, "ja"));
   if (sort === "year")
@@ -78,7 +86,7 @@ export function Catalog({
     filters.year ||
     filters.status !== "all";
   function resetFilters() {
-    setScope(searchScopes[0]);
+    setSelection({ scope: searchScopes[0] });
     setFilters(initialFilters);
   }
   function random() {
@@ -200,7 +208,7 @@ export function Catalog({
                       aria-describedby={`scope-count-${option.value}`}
                       checked={scope === option}
                       disabled={count === 0}
-                      onChange={() => setScope(option)}
+                      onChange={() => setSelection({ scope: option })}
                     />
                     <span>
                       {option.label}
@@ -219,6 +227,7 @@ export function Catalog({
           </label>
           <input
             id="archive-search"
+            aria-describedby={matchingScope ? "scope-notice" : undefined}
             value={filters.query}
             onChange={(e) => setFilters({ ...filters, query: e.target.value })}
             placeholder={searchHint}
@@ -243,6 +252,16 @@ export function Catalog({
             <span>絞り込み</span>
           </button>
         </div>
+        {home && (
+          <p id="scope-notice" className="scope-notice" role="status" aria-atomic="true">
+            {switchedFrom && matchingScope && (
+              <>
+                <Info size={15} aria-hidden="true" />
+                <span>「{switchedFrom.label}」が0件で、「{matchingScope.label}」に結果があるため、検索対象を「すべて」に切り替えました。</span>
+              </>
+            )}
+          </p>
+        )}
         {expanded && (
           <div className="advanced-filters" id="advanced-filters">
             <label>
