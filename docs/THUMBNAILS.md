@@ -1,16 +1,16 @@
 # サムネイルの作成記録
 
-2026年12月29日と30日に、Codex内蔵の画像生成ツール（imagegen）で図版26枚を作成しました。各図版から切り出した207点と、個別に描いた拳銃16点、ナイフ8点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
+2026年12月29日と30日に、Codex内蔵の画像生成ツール（imagegen）で図版28枚を作成しました。各図版から切り出した223点と、個別に描いた拳銃16点、ナイフ8点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
 
 ## 出所と利用範囲
 
-全233点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
+全249点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
 
 生成物の権利については、[OpenAIの利用規約](https://openai.com/policies/terms-of-use/)の「Ownership of content」と[サービス契約](https://openai.com/policies/services-agreement/)の第4条を確認しました。OpenAIとの関係では、適用法が認める範囲で利用者または契約者が出力を所有します。この記録は各メーカーからの商標の使用許諾を示すものではありません。
 
 アプリでは同梱の画像を読み込みます。実行時に画像生成サービスへの通信は発生しません。資料JSONや設定帳の保存形式は変わりません。
 
-## 図版1〜9・12〜15・19〜22・24・25の生成プロンプトの共通部分
+## 図版1〜9・12〜15・19〜22・24・25・27・28の生成プロンプトの共通部分
 
 各図版のプロンプトは、共通部分の後に図版ごとの本文を続けたものです。資料IDは図版の左上から、各行の左、右の順に並べています。
 
@@ -507,3 +507,37 @@ Row 3 right: Finnish puukko craft knife with a slim short straight steel blade, 
 Row 4 left: Antique Nepalese kukri, slender broadening grey satin blade which bends very distinctly downward like an elbow, concave cutting edge underneath, hand turned dark brown walnut handle, flared pommel. Show a curved object, not a straight one.
 Row 4 right: Alaskan traditional ulu everyday sewing knife, upright in this one cell only, short horizontal curved pale antler handle on TOP in middle of a single polished steel half-moon blade with convex curved edge on bottom. Symmetric shape like an inverted fan. Compact silhouette, centered with ample surrounding blank space.
 ```
+
+## 図版27
+
+`kiseru-hanami`、`kiseru-natamame`、`kiseru-kodaiji`、`kiseru-meoto`、`kiseru-tsugi`、`kiseru-giyaman`、`kiseru-ajiro`、`kiseru-wakamatsu`
+
+```text
+Exactly EIGHT separately illustrated traditional Japanese kiseru smoking pipes from historical collections, all unlit, empty, shown in perspective. Object anatomy matters: each Japanese kiseru has a long thin tube which turns up at the left end into a very tiny flared upward-facing cup for the bowl with visible dark opening. At the right end it tapers toward a slender mouthpiece, a narrow conical tube with a blunt opening. Traditional Japanese, NOT large Western wooden briars or spoons. Overall a continuous, very elongated shape. Place each specimen diagonally rising from left to right to fill its cell, NEVER extending past the centerline or edge. Distinctive material, proportions, silhouette and ornament for every object. No accessories, no text.
+Row 1 left: Oversized 17th-century festive hanami kiseru, very long red lacquered straight central shaft, very ornate polished yellow brass ends, larger and taller flared brass bowl on a gracefully curved swan-like neck at left, long shimmering taper at right, flamboyant but restrained period craftsmanship.
+Row 1 right: Short, thick, slightly up-curved flat silver kiseru shaped like a broad sword-bean pod, no bamboo, flattened and tapered both ends like a curved silver bean pod with a tiny upward flared bowl built into the thicker left end. Broad brushed silver face has subtle fine-line engraving.
+Row 2 left: Distinctive late Edo kiseru with a slender warm pale bamboo center, unusually large ROUND bulbous bronze fittings at BOTH ends, plump and beautifully curved, a particularly tiny upward bowl on the left rounded fitting. The right round fitting narrows down to the tip.
+Row 2 right: One special forked Y-shaped Japanese kiseru: ONE upturned small black iron bowl on the left, then the stem branches at center to TWO splayed long narrow metal mouthpiece tubes, one reaching right upward and the second reaching right downward. Engraved linked silver rings on the dark metal surface. Clear forked silhouette. No other parts.
+Row 3 left: A silver Japanese kiseru with engraved clouds and a coiled dragon motif on its ends and silver-grey shaft, shown separated at the middle into TWO nearly equal halves resting side by side in parallel, offset. One half has the upward cup at left, the other a tapered mouthpiece at right. The simple center slip joint is visible.
+Row 3 right: A single translucent pale aquamarine blown-glass kiseru, entirely glass from the curved-up little bowl to the fine tapered tip. Glassy turquoise outlines, internal reflections, white highlights and transparent core, casting a pale blue shadow, elegant S curve.
+Row 4 left: Long Edo silver kiseru, the stem covered in minute two-tone woven bamboo basketweave, dark black lacquer and brown with thin pale gold strands creating clear diagonal chevrons. Both ends smooth bright silver, gracefully rising into an ample flared silver cup on the left.
+Row 4 right: Short slender refined Meiji artist's kiseru, warm brown shaft, both end fittings dark charcoal black iron with intricate tiny inlay of GOLD YELLOW adonis flowers and young pine needles, delicate gold bands, subtly flared upward bowl with warm metal rim.
+```
+
+## 図版28
+
+`kizami-fukujuso`、`kizami-hakubai`、`kizami-satsuki`、`kizami-ayame`、`kizami-hagi`、`kizami-momiji`、`kizami-nadeshiko`、`kizami-hadano-tengu`
+
+```text
+Eight distinctive historical Japanese fine-cut leaf study illustrations for an adult reference archive. In every cell one small, plain, old-fashioned, low rectangular folded washi paper parcel from the Meiji era, broad face up in a three-quarter view with crisp paper envelope folds. Beside each parcel on the right one small neat tuft of hair-thin curling threads of finely shredded dry light-brown tobacco leaf, close enough to form a single compact composition. NO advertising, no cigarettes, no smoking, no people. These are new illustrations inspired by historic textual descriptions of the patterns on paper parcels, never replica labels. Each packet bears one original botanical woodblock illustration drawn on the paper itself only, no characters, no lettering, no seal, no branding. No actual flowers or plants next to the parcels. The flowers are painted ON the wrappers. Use distinctly different designs per row.
+Row 1 left: A cream folded washi packet printed with golden yellow Japanese adonis flowers, many petals and feathery green foliage within a double orange line border. A small tawny nest of fine-cut brown leaf to the right.
+Row 1 right: An indigo blue washi wrapper with a large pale FULL MOON behind white five-petaled Japanese plum blossoms with gold stamens growing from an angular dark brown twig, ivory edges. Copper-brown fine threads to right.
+Row 2 left: A charcoal BLACK paper parcel, a large scarlet-pink satsuki azalea with delicate stamens and glossy deep green oval leaves on a branch in the middle of the black paper. Neat wisp of finely shredded brown leaf to right.
+Row 2 right: An ivory folded parcel. A rectangular violet frame encloses two purple Japanese iris flowers with tall upright swordlike green leaves around a white oval containing a delicate tiny RED flower. Shredded brown threads to the right.
+Row 3 left: A rich warm ochre-brown paper wrapper with dark brown folds, decorated with arching sprays of tiny magenta Japanese bush clover flowers and BLACK three-lobed oval leaves silhouetted against the brown. No frame on this wrapper. Fine umber leaf threads to right.
+Row 3 right: A silver gray washi parcel with a rectangular ink border around a vermilion red maple tree with pointed maple leaves on a black branch reaching over a flowing stream in woodcut style. Loosely coiled golden brown leaf strands to right.
+Row 4 left: A light ink GRAY folded paper parcel with an elegant bold dark gray double rectangular ink frame. Inside the frame a spray of small very pale blush pink and ivory fringed five-petalled dianthus blossoms with slender curved leaves, Japanese monochrome ink painting. Brown fine strands on the right.
+Row 4 right: A russet brown traditional folded paper packet with a circular cream medallion depicting a traditional Japanese red tengu theatre mask in profile, long nose and dark eyebrows, a simple historic motif. Fine brown threads at the right. No other design or writing.
+```
+
+図版28の包装は創作用のイメージです。福寿草、白梅、さつき、あやめ、はぎ、なでしこは[『煙草専売史』第2巻](https://upload.wikimedia.org/wikipedia/commons/2/2c/NDL954642_%E7%85%99%E8%8D%89%E5%B0%82%E5%A3%B2%E5%8F%B2_%E7%AC%AC%EF%BC%92%E5%B7%BB_part4.pdf#page=75)に記された図柄や配色を参考にしました。もみぢと秦野天狗刻烟草は銘柄名から図柄を考えました。

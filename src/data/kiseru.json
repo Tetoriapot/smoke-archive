@@ -1,0 +1,2619 @@
+[
+  {
+    "id": "kiseru-hanami",
+    "name": "花見煙管",
+    "originalName": "Hanami-kiseru",
+    "category": "kiseru",
+    "subcategory": "大型の煙管・河骨形",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "寛永年間（1624〜1644年）頃には、町歩きや野遊びの際に、大ぶりで装飾の多い煙管を肩に担ぐ風俗があった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-hanami"
+        ]
+      },
+      "appearance": {
+        "text": "たばこと塩の博物館に残る真鍮製の例は全長104.1cm。河骨形は火皿が大きく、雁首が曲がり、中央の管（羅宇）が長い。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-hanami",
+          "kiseru-koubone"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "博物館によると、絵画にはよく登場するが、現存する作例は珍しい。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "kiseru-hanami"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "花見の行列を描く絵師。ひときわ長い煙管を担いだ男を、屋台の前に描き入れる。",
+      "rationale": "隣の人物の肩や頭を目安にすると、煙管の長さを示せる。",
+      "counterpoint": "無口な職人が、絵に描かれた煙管の長さを物差しで確かめる。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "era": [
+          "江戸"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "和装"
+        ],
+        "budget": [
+          "裕福"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "筆の軸を絵の人物の肩に合わせる"
+      ],
+      "props": [
+        "絵草紙",
+        "筆",
+        "花見幕"
+      ]
+    },
+    "tags": [
+      "大型",
+      "真鍮",
+      "江戸初期",
+      "はなみきせる",
+      "花見きせる",
+      "河骨形",
+      "こうぼねがた",
+      "寛永",
+      "煙管",
+      "キセル",
+      "Kiseru",
+      "芸術家",
+      "大胆",
+      "江戸",
+      "伝統"
+    ],
+    "palette": [
+      "#9F3A24",
+      "#C99538",
+      "#F3D99D"
+    ],
+    "relatedIds": [
+      "kiseru-ajiro",
+      "rau-kiseru",
+      "kiseru-kodaiji"
+    ],
+    "sources": [
+      {
+        "id": "kiseru-hanami",
+        "title": "真鍮河骨形きせる（花見きせる）",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/other/kiseru/k1/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "花見煙管の寸法と寛永頃の風俗。"
+      },
+      {
+        "id": "kiseru-koubone",
+        "title": "銅肩付河骨形きせる",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/other/kiseru/k2/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "河骨形の火皿、雁首、羅宇の特徴。"
+      }
+    ]
+  },
+  {
+    "id": "kiseru-natamame",
+    "name": "刀豆形煙管",
+    "originalName": "Natamame-gata kiseru",
+    "category": "kiseru",
+    "subcategory": "平たい煙管・刀豆形",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "江戸後期の作例があり、幕末から明治頃にかけて流行した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-edo-shapes",
+          "kiseru-natamame"
+        ]
+      },
+      "appearance": {
+        "text": "刀豆のさやに似た平たい輪郭が名前の由来。飴売りの姿を刻んだ銀製の作例は全長14.2cm。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-natamame"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "たばこと塩の博物館は、平たくて懐に収まりやすい形と説明している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "kiseru-edo-shapes"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "銀の小物を扱う職人。豆のさやに似た輪郭を薄紙に写し、煙管に合う袋の型を取る。",
+      "rationale": "机に置いたときの平たい形と、懐にしまえる長さを同じ場面で示せる。",
+      "counterpoint": "旅人は道中で拾った袋を見て、中身を扇子だと思い込む。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "江戸"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "和装"
+        ]
+      },
+      "gestures": [
+        "薄紙の端を指で押さえる"
+      ],
+      "props": [
+        "薄紙",
+        "型紙",
+        "銀の留め具"
+      ]
+    },
+    "tags": [
+      "扁平",
+      "銀",
+      "幕末",
+      "なたまめ",
+      "ナタマメ形",
+      "なたまめがたきせる",
+      "明治",
+      "江戸後期",
+      "煙管",
+      "キセル",
+      "Kiseru",
+      "職人",
+      "几帳面",
+      "江戸",
+      "実用"
+    ],
+    "palette": [
+      "#B3A99C",
+      "#71655A",
+      "#DED0BB"
+    ],
+    "relatedIds": [
+      "nobe-kiseru",
+      "kiseru-tsugi",
+      "kiseru-ajiro"
+    ],
+    "sources": [
+      {
+        "id": "kiseru-edo-shapes",
+        "title": "江戸時代のたばこ文化　きせる",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/tobacco/t11/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "江戸後期の刀豆形、光大寺形、夫婦煙管、ぎやまん煙管の形と用途。"
+      },
+      {
+        "id": "kiseru-natamame",
+        "title": "銀刀豆形飴売図きせる",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/other/kiseru/k7/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "刀豆形の名前の由来、流行した時期と銀製の例。"
+      }
+    ]
+  },
+  {
+    "id": "kiseru-kodaiji",
+    "name": "光大寺形煙管",
+    "originalName": "Kōdaiji-gata kiseru",
+    "category": "kiseru",
+    "subcategory": "丸い雁首と吸い口を持つ煙管",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "たばこと塩の博物館が江戸後期の作例を紹介している。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-edo-shapes"
+        ]
+      },
+      "appearance": {
+        "text": "雁首と吸い口がどちらも大きく丸い。雁首の上にある火皿は小さい。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-edo-shapes"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "飛騨の光大寺の客殿で使われた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-edo-shapes"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "飛騨を旅する絵師。客殿で見た煙管を横から描き、丸い両端に寸法を書き添える。",
+      "rationale": "両端のふくらみに比べて火皿が小さく、輪郭だけの下絵でも特徴を出せる。",
+      "counterpoint": "寺の由緒を調べる研究者は、道具の形よりも箱の裏の持ち主の名に注目する。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "江戸"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "和装"
+        ],
+        "budget": [
+          "質素"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "手帳を横向きに開く"
+      ],
+      "props": [
+        "手帳",
+        "矢立",
+        "箱書き"
+      ]
+    },
+    "tags": [
+      "丸形",
+      "飛騨",
+      "江戸後期",
+      "こうだいじ",
+      "こうだいじがたきせる",
+      "Kodaiji",
+      "客殿",
+      "煙管",
+      "キセル",
+      "Kiseru",
+      "芸術家",
+      "内向的",
+      "江戸",
+      "伝統"
+    ],
+    "palette": [
+      "#86603B",
+      "#C88945",
+      "#E1BD82"
+    ],
+    "relatedIds": [
+      "rau-kiseru",
+      "kiseru-hanami",
+      "kiseru-meoto"
+    ],
+    "sources": [
+      {
+        "id": "kiseru-edo-shapes",
+        "title": "江戸時代のたばこ文化　きせる",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/tobacco/t11/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "江戸後期の刀豆形、光大寺形、夫婦煙管、ぎやまん煙管の形と用途。"
+      }
+    ]
+  },
+  {
+    "id": "kiseru-meoto",
+    "name": "夫婦煙管",
+    "originalName": "Meoto-kiseru",
+    "category": "kiseru",
+    "subcategory": "吸い口が二つある煙管",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "江戸後期の煙管の一つとして、たばこと塩の博物館が紹介している。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-edo-shapes"
+        ]
+      },
+      "appearance": {
+        "text": "一つの火皿に二つの吸い口がつく。鉄の火皿と銀の輪つなぎ文を持つ作例は全長21.0cm。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-meoto"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "古道具屋の主人が、荷ほどきした夫婦煙管を二本分と数えた帳面を訂正する。",
+      "rationale": "吸い口を二つ描いてから、一本の管につながるところを見せると勘違いの理由が分かる。",
+      "counterpoint": "無口な職人は、二股の形よりも輪つなぎの文様を丹念に写し取る。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "江戸"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "和装"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "帳面の「二」に線を引く"
+      ],
+      "props": [
+        "荷札",
+        "帳面",
+        "包み布"
+      ]
+    },
+    "tags": [
+      "二股",
+      "輪つなぎ",
+      "江戸後期",
+      "めおときせる",
+      "夫婦きせる",
+      "銀",
+      "鉄",
+      "変わり形",
+      "煙管",
+      "キセル",
+      "Kiseru",
+      "経営者",
+      "社交的",
+      "江戸",
+      "伝統"
+    ],
+    "palette": [
+      "#48403B",
+      "#C6B8A6",
+      "#846447"
+    ],
+    "relatedIds": [
+      "nobe-kiseru",
+      "kiseru-kodaiji",
+      "kiseru-tsugi"
+    ],
+    "sources": [
+      {
+        "id": "kiseru-edo-shapes",
+        "title": "江戸時代のたばこ文化　きせる",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/tobacco/t11/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "江戸後期の刀豆形、光大寺形、夫婦煙管、ぎやまん煙管の形と用途。"
+      },
+      {
+        "id": "kiseru-meoto",
+        "title": "鉄火皿銀輪つなぎ文夫婦きせる",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/other/kiseru/k8/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "火皿と吸い口の数、輪つなぎ文の作例の寸法。"
+      }
+    ]
+  },
+  {
+    "id": "kiseru-tsugi",
+    "name": "継ぎ煙管",
+    "originalName": "Tsugi-kiseru",
+    "category": "kiseru",
+    "subcategory": "中央で二分できる煙管",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "appearance": {
+        "text": "中央の継ぎ目で二つに分かれる。たばこと塩の博物館には、差し込み式で全長25.9cmの雲龍文の作例と、ねじ式で全長24.9cmの鬼図の作例がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-slip-joint",
+          "kiseru-screw-joint"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "外出時に小さくまとめて懐にしまえるよう工夫したものと伝えられる。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "kiseru-slip-joint",
+          "kiseru-screw-joint"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "旅先で荷物を解いた男が、別々の包みに入った銀の部品を机に並べる。",
+      "rationale": "継ぎ目で雲と龍の模様がつながる設定なら、二つの部品が一本の煙管だと絵で示せる。",
+      "counterpoint": "金工の研究者は、継ぎ目の形を見てねじ式と差し込み式の図を別々に描く。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "大正・明治"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "和装"
+        ],
+        "budget": [
+          "質素"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "二つの部品の向きをそろえる"
+      ],
+      "props": [
+        "小袋",
+        "風呂敷",
+        "道中日記"
+      ]
+    },
+    "tags": [
+      "分割式",
+      "銀",
+      "ねじ式",
+      "つぎきせる",
+      "継煙管",
+      "継ぎきせる",
+      "差し込み式",
+      "雲龍文",
+      "煙管",
+      "キセル",
+      "Kiseru",
+      "旅人",
+      "寡黙",
+      "大正・明治",
+      "実用"
+    ],
+    "palette": [
+      "#978674",
+      "#D5C3AC",
+      "#5A5147"
+    ],
+    "relatedIds": [
+      "nobe-kiseru",
+      "rau-kiseru",
+      "kiseru-natamame"
+    ],
+    "sources": [
+      {
+        "id": "kiseru-slip-joint",
+        "title": "銀御殿形雲龍文きせる",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/other/kiseru/k4/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "差し込み式の継ぎ煙管の寸法と携帯方法。"
+      },
+      {
+        "id": "kiseru-screw-joint",
+        "title": "銀吾妻形鬼図きせる",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/other/kiseru/k5/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "ねじ式の継ぎ煙管の寸法と用途。"
+      }
+    ]
+  },
+  {
+    "id": "kiseru-giyaman",
+    "name": "ぎやまん煙管",
+    "originalName": "Giyaman-kiseru",
+    "category": "kiseru",
+    "subcategory": "ガラス製の煙管",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "江戸後期の作例に加え、サントリー美術館には明治から大正にかけての作例が残る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-edo-shapes",
+          "kiseru-glass-collection"
+        ]
+      },
+      "appearance": {
+        "text": "ガラス製の煙管。サントリー美術館が所蔵する日本製の一本は全長15.5cm。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-glass-collection"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "サントリー美術館によると、ガラス製の煙管は夏の茶席で重んじられたという。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "kiseru-glass-collection"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "夏の茶会を記録する作家。障子越しの光で、ガラスの煙管の影だけが淡く見える。",
+      "rationale": "盆に落ちる影の濃さを隣の金属製の道具と描き分けると、素材の違いが伝わる。",
+      "counterpoint": "道具を運ぶ職人は、運搬用の箱の中でガラスが動かないかを気にする。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "大正・明治"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "和装"
+        ],
+        "budget": [
+          "裕福"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "盆を障子のそばへ移す"
+      ],
+      "props": [
+        "黒塗りの盆",
+        "茶碗",
+        "白い布"
+      ]
+    },
+    "tags": [
+      "ガラス",
+      "茶席",
+      "夏",
+      "ぎやまんきせる",
+      "ぎゃまん",
+      "硝子",
+      "江戸後期",
+      "明治",
+      "大正",
+      "煙管",
+      "キセル",
+      "Kiseru",
+      "作家",
+      "内向的",
+      "大正・明治",
+      "洗練"
+    ],
+    "palette": [
+      "#72A9A2",
+      "#D7E8DC",
+      "#3D7476"
+    ],
+    "relatedIds": [
+      "kiseru-ajiro",
+      "rau-kiseru",
+      "kiseru-natamame"
+    ],
+    "sources": [
+      {
+        "id": "kiseru-edo-shapes",
+        "title": "江戸時代のたばこ文化　きせる",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/tobacco/t11/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "江戸後期の刀豆形、光大寺形、夫婦煙管、ぎやまん煙管の形と用途。"
+      },
+      {
+        "id": "kiseru-glass-collection",
+        "title": "煙管（ガラス製）",
+        "publisher": "サントリー美術館",
+        "url": "https://www.suntory.co.jp/sma/collection/data/detail?id=1335",
+        "checkedAt": "2026-12-30",
+        "scope": "ガラス製の作例の年代、寸法と夏の茶席での扱い。"
+      }
+    ]
+  },
+  {
+    "id": "kiseru-ajiro",
+    "name": "網代巻きの銀煙管",
+    "originalName": "Ajiro-wrapped silver kiseru",
+    "category": "kiseru",
+    "subcategory": "銀煙管・網代管",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "サントリー美術館の「肩付河骨形網代管銀煙管」は江戸時代（17〜19世紀）の作。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-ajiro"
+        ]
+      },
+      "appearance": {
+        "text": "全長56.5cmで、雁首と吸い口は銀製。中央の羅宇には、黒漆を塗った竹と煤竹、金めっきした銅の細い帯を網代に編んで巻いている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-ajiro"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "竹細工の職人が、持ち込まれた煙管の網代模様を方眼紙に写している。",
+      "rationale": "銀の両端には模様を入れず、中央の竹と金属の帯が交差する部分を拡大して描く。",
+      "counterpoint": "旅先の古道具市を訪れた作家は、編み目に残った小さな傷を物語の手がかりにする。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "方眼を斜めにたどる"
+      ],
+      "props": [
+        "方眼紙",
+        "竹ひご",
+        "拡大鏡"
+      ]
+    },
+    "tags": [
+      "網代編み",
+      "銀",
+      "黒漆",
+      "あじろ",
+      "肩付河骨形網代管銀煙管",
+      "煤竹",
+      "竹",
+      "金工",
+      "煙管",
+      "キセル",
+      "Kiseru",
+      "職人",
+      "几帳面",
+      "現代",
+      "伝統"
+    ],
+    "palette": [
+      "#574331",
+      "#AC844C",
+      "#CFC0A9"
+    ],
+    "relatedIds": [
+      "rau-kiseru",
+      "kiseru-hanami",
+      "kiseru-wakamatsu"
+    ],
+    "sources": [
+      {
+        "id": "kiseru-ajiro",
+        "title": "肩付河骨形網代管銀煙管",
+        "publisher": "サントリー美術館",
+        "url": "https://www.suntory.co.jp/sma/collection/data/detail?id=2891",
+        "checkedAt": "2026-12-30",
+        "scope": "銀製の両端と網代編みの材料、寸法と年代。"
+      }
+    ]
+  },
+  {
+    "id": "kiseru-wakamatsu",
+    "name": "若松に福寿草図煙管",
+    "originalName": "Kiseru with young pine and adonis flowers",
+    "category": "kiseru",
+    "subcategory": "明治の金工・如信形",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "加納夏雄が装飾を手がけた。煙管本体の製作者は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-wakamatsu"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "たばこと塩の博物館が所蔵する一本の製作年は1893年（明治26年）。如信形が登場した年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-wakamatsu"
+        ]
+      },
+      "appearance": {
+        "text": "全長20.2cm。若松と福寿草を描いた如信形の煙管。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-wakamatsu"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "1876年の廃刀令の後、刀の鍔などを飾ってきた金工家の技術が煙管をはじめとする日用品に生かされた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-wakamatsu"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "明治の金工を調べる研究者が、刀の鍔と煙管の花模様を見比べている。",
+      "rationale": "若松の針葉と福寿草の花弁を別々に写し取る所作で、細工の精密さを示せる。",
+      "counterpoint": "舞台美術家は客席からでも図柄が見えるよう、花の部分だけを大きく描き直す。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "図録の同じ模様に付箋を貼る"
+      ],
+      "props": [
+        "図録",
+        "鍔",
+        "拡大鏡"
+      ]
+    },
+    "tags": [
+      "金工",
+      "加納夏雄",
+      "明治",
+      "わかまつ",
+      "ふくじゅそう",
+      "若松",
+      "かのうなつお",
+      "鉄",
+      "1893年",
+      "煙管",
+      "キセル",
+      "Kiseru",
+      "研究者",
+      "几帳面",
+      "現代",
+      "伝統"
+    ],
+    "palette": [
+      "#44332A",
+      "#C9973B",
+      "#995031"
+    ],
+    "relatedIds": [
+      "kiseru-ajiro",
+      "kiseru-natamame",
+      "kizami-fukujuso"
+    ],
+    "sources": [
+      {
+        "id": "kiseru-wakamatsu",
+        "title": "鉄四所金如信形若松に福寿草図きせる",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/other/kiseru/k10/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "製作年、寸法、加納夏雄による装飾と明治期の金工。"
+      }
+    ]
+  },
+  {
+    "id": "kizami-fukujuso",
+    "name": "福寿草",
+    "originalName": "Fukujusō",
+    "category": "kiseru",
+    "subcategory": "刻みタバコ・官営銘柄",
+    "kind": "product",
+    "brand": "福寿草",
+    "introducedYear": 1905,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "kiseru-monopoly"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "1905年（明治38年）、大蔵省専売局が発売した刻みタバコ6銘柄の一つ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-monopoly"
+        ]
+      },
+      "appearance": {
+        "text": "橙色の枠の中に、福寿草の花を自然の色で描いた包装。山田本店の伝票をまとめた一覧には40匁、20匁、5匁の記載がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-wrapper-designs",
+          "kiseru-yamada"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "川越に残る官営の定価表では、四季の草花にちなんだ銘柄のうち最上位に置かれた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-kawagoe"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "明治の商店主が、定価表の一番上にある「福寿草」を品名札に書き写す。",
+      "rationale": "銘柄名にちなんで黄色い花を札に添える。包装の絵は創作用のイメージ図。",
+      "counterpoint": "金工を調べる研究者が、同じ花を描いた煙管の資料を別の引き出しに戻す。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "大正・明治"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "和装"
+        ],
+        "budget": [
+          "裕福"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "札を定価表の順に並べる"
+      ],
+      "props": [
+        "定価表",
+        "品名札",
+        "小筆"
+      ]
+    },
+    "tags": [
+      "刻み",
+      "官営",
+      "定価表",
+      "ふくじゅそう",
+      "Fukujuso",
+      "歴史資料",
+      "明治",
+      "仕入れ帳",
+      "常呂村",
+      "大正",
+      "刻みタバコ",
+      "刻み煙草",
+      "きざみたばこ",
+      "Kizami",
+      "経営者",
+      "几帳面",
+      "大正・明治",
+      "伝統"
+    ],
+    "palette": [
+      "#DEA42F",
+      "#F9DB82",
+      "#5C703B"
+    ],
+    "relatedIds": [
+      "kizami-hakubai",
+      "kizami-satsuki",
+      "kiseru-wakamatsu"
+    ],
+    "sources": [
+      {
+        "id": "kiseru-monopoly",
+        "title": "専売化された「たばこ」",
+        "publisher": "日本たばこ産業（JT）",
+        "url": "https://www.jti.co.jp/tobacco/knowledge/society/history/japan/04_1.html",
+        "checkedAt": "2026-12-30",
+        "scope": "大蔵省専売局が1905年に発売した刻みタバコ6銘柄の名称と表記。"
+      },
+      {
+        "id": "kiseru-yamada",
+        "title": "「山田本店煙草仕入れ帳」から分かる、大正時代中期の常呂村におけるタバコ喫煙の種類・銘柄及びタバコの定価",
+        "publisher": "北見市立図書館",
+        "url": "https://lib.city.kitami.lg.jp/facility/gs90km0000000yqb-att/t8.9tabako.pdf",
+        "checkedAt": "2026-12-30",
+        "scope": "大正8〜9年の常呂村の仕入れ記録、刻みタバコの銘柄と容量。"
+      },
+      {
+        "id": "kiseru-kawagoe",
+        "title": "万文　ゆかりの品々",
+        "publisher": "川越市立博物館",
+        "url": "https://www.city.kawagoe.saitama.jp/museum/kura/1013741.html",
+        "checkedAt": "2026-12-30",
+        "scope": "秦野天狗刻烟草の看板と製造元、官営の刻煙草定價表に見える銘柄と等級。"
+      },
+      {
+        "id": "kiseru-wrapper-designs",
+        "title": "煙草専売史 第2巻（1915年）第三項「刻煙草」",
+        "publisher": "専売局",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/NDL954642_%E7%85%99%E8%8D%89%E5%B0%82%E5%A3%B2%E5%8F%B2_%E7%AC%AC%EF%BC%92%E5%B7%BB_part4.pdf#page=75",
+        "checkedAt": "2026-12-30",
+        "scope": "福寿草、白梅、さつき、あやめ、はぎ、なでしこの包装の図柄と配色。"
+      }
+    ]
+  },
+  {
+    "id": "kizami-hakubai",
+    "name": "白梅",
+    "originalName": "Hakubai",
+    "category": "kiseru",
+    "subcategory": "刻みタバコ・官営銘柄",
+    "kind": "product",
+    "brand": "白梅",
+    "introducedYear": 1905,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "kiseru-monopoly"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "1905年（明治38年）、大蔵省専売局が発売した刻みタバコ6銘柄の一つ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-monopoly"
+        ]
+      },
+      "appearance": {
+        "text": "月を背景に、斜めに伸びた梅の枝を描いた包装。山田本店の伝票をまとめた一覧には40匁、20匁、5匁の記載がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-wrapper-designs",
+          "kiseru-yamada"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "川越に残る定価表では福寿草に続く銘柄。常呂村の山田本店が1919年に仕入れた白梅は5匁入りだった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-kawagoe",
+          "kiseru-yamada"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "大正の雑貨店。帳簿係が白梅の小包を数え、伝票の「五匁」に丸をつける。",
+      "rationale": "創作用の図では、白い梅を紺地に描き、棚の奥でも見分けやすくした。",
+      "counterpoint": "荷物を届けた旅人は、包みの花を見て故郷の梅の開花を手紙に書く。",
+      "matches": {
+        "age": [
+          "20代"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "大正・明治"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "和装"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "筆先で伝票の一行を追う"
+      ],
+      "props": [
+        "伝票",
+        "小包",
+        "そろばん"
+      ]
+    },
+    "tags": [
+      "刻み",
+      "官営",
+      "仕入れ帳",
+      "はくばい",
+      "しらうめ",
+      "定価表",
+      "歴史資料",
+      "明治",
+      "常呂村",
+      "大正",
+      "刻みタバコ",
+      "刻み煙草",
+      "きざみたばこ",
+      "Kizami",
+      "会社員",
+      "几帳面",
+      "大正・明治",
+      "実用"
+    ],
+    "palette": [
+      "#283E62",
+      "#F7E5C1",
+      "#96633F"
+    ],
+    "relatedIds": [
+      "kizami-fukujuso",
+      "kizami-satsuki",
+      "kizami-ayame"
+    ],
+    "sources": [
+      {
+        "id": "kiseru-monopoly",
+        "title": "専売化された「たばこ」",
+        "publisher": "日本たばこ産業（JT）",
+        "url": "https://www.jti.co.jp/tobacco/knowledge/society/history/japan/04_1.html",
+        "checkedAt": "2026-12-30",
+        "scope": "大蔵省専売局が1905年に発売した刻みタバコ6銘柄の名称と表記。"
+      },
+      {
+        "id": "kiseru-yamada",
+        "title": "「山田本店煙草仕入れ帳」から分かる、大正時代中期の常呂村におけるタバコ喫煙の種類・銘柄及びタバコの定価",
+        "publisher": "北見市立図書館",
+        "url": "https://lib.city.kitami.lg.jp/facility/gs90km0000000yqb-att/t8.9tabako.pdf",
+        "checkedAt": "2026-12-30",
+        "scope": "大正8〜9年の常呂村の仕入れ記録、刻みタバコの銘柄と容量。"
+      },
+      {
+        "id": "kiseru-kawagoe",
+        "title": "万文　ゆかりの品々",
+        "publisher": "川越市立博物館",
+        "url": "https://www.city.kawagoe.saitama.jp/museum/kura/1013741.html",
+        "checkedAt": "2026-12-30",
+        "scope": "秦野天狗刻烟草の看板と製造元、官営の刻煙草定價表に見える銘柄と等級。"
+      },
+      {
+        "id": "kiseru-wrapper-designs",
+        "title": "煙草専売史 第2巻（1915年）第三項「刻煙草」",
+        "publisher": "専売局",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/NDL954642_%E7%85%99%E8%8D%89%E5%B0%82%E5%A3%B2%E5%8F%B2_%E7%AC%AC%EF%BC%92%E5%B7%BB_part4.pdf#page=75",
+        "checkedAt": "2026-12-30",
+        "scope": "福寿草、白梅、さつき、あやめ、はぎ、なでしこの包装の図柄と配色。"
+      }
+    ]
+  },
+  {
+    "id": "kizami-satsuki",
+    "name": "さつき",
+    "originalName": "Satsuki",
+    "category": "kiseru",
+    "subcategory": "刻みタバコ・官営銘柄",
+    "kind": "product",
+    "brand": "さつき",
+    "introducedYear": 1905,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "kiseru-monopoly"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "1905年（明治38年）、大蔵省専売局が発売した刻みタバコ6銘柄の一つ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-monopoly"
+        ]
+      },
+      "appearance": {
+        "text": "黒い地に、花のついたツツジの枝を配した包装。山田本店の伝票をまとめた一覧には40匁、20匁、5匁の記載がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-wrapper-designs",
+          "kiseru-yamada"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "川越の定価表では福寿草、白梅に続く。1919年の山田本店の仕入れ記録には40匁と20匁の二つの容量が並ぶ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-kawagoe",
+          "kiseru-yamada"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "仕入れを任された店員が、さつきの大きな包みと小さな包みに別々の札を置く。",
+      "rationale": "40匁と20匁を取り違えないよう、同じ棚を仕切る。図の赤い花は銘柄名から考えた意匠。",
+      "counterpoint": "大ざっぱな店主は花の色で区別しようとして、同じ銘柄に二つの容量があることに気づく。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "大正・明治"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "和装"
+        ],
+        "budget": [
+          "質素"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "棚板に木札を立てる"
+      ],
+      "props": [
+        "木札",
+        "仕切り板",
+        "仕入れ帳"
+      ]
+    },
+    "tags": [
+      "刻み",
+      "定価表",
+      "明治",
+      "皐月",
+      "五月",
+      "歴史資料",
+      "官営",
+      "仕入れ帳",
+      "常呂村",
+      "大正",
+      "刻みタバコ",
+      "刻み煙草",
+      "きざみたばこ",
+      "Kizami",
+      "会社員",
+      "几帳面",
+      "大正・明治",
+      "実用"
+    ],
+    "palette": [
+      "#CB4E43",
+      "#312C2B",
+      "#586530"
+    ],
+    "relatedIds": [
+      "kizami-hakubai",
+      "kizami-ayame",
+      "kizami-hagi"
+    ],
+    "sources": [
+      {
+        "id": "kiseru-monopoly",
+        "title": "専売化された「たばこ」",
+        "publisher": "日本たばこ産業（JT）",
+        "url": "https://www.jti.co.jp/tobacco/knowledge/society/history/japan/04_1.html",
+        "checkedAt": "2026-12-30",
+        "scope": "大蔵省専売局が1905年に発売した刻みタバコ6銘柄の名称と表記。"
+      },
+      {
+        "id": "kiseru-yamada",
+        "title": "「山田本店煙草仕入れ帳」から分かる、大正時代中期の常呂村におけるタバコ喫煙の種類・銘柄及びタバコの定価",
+        "publisher": "北見市立図書館",
+        "url": "https://lib.city.kitami.lg.jp/facility/gs90km0000000yqb-att/t8.9tabako.pdf",
+        "checkedAt": "2026-12-30",
+        "scope": "大正8〜9年の常呂村の仕入れ記録、刻みタバコの銘柄と容量。"
+      },
+      {
+        "id": "kiseru-kawagoe",
+        "title": "万文　ゆかりの品々",
+        "publisher": "川越市立博物館",
+        "url": "https://www.city.kawagoe.saitama.jp/museum/kura/1013741.html",
+        "checkedAt": "2026-12-30",
+        "scope": "秦野天狗刻烟草の看板と製造元、官営の刻煙草定價表に見える銘柄と等級。"
+      },
+      {
+        "id": "kiseru-wrapper-designs",
+        "title": "煙草専売史 第2巻（1915年）第三項「刻煙草」",
+        "publisher": "専売局",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/NDL954642_%E7%85%99%E8%8D%89%E5%B0%82%E5%A3%B2%E5%8F%B2_%E7%AC%AC%EF%BC%92%E5%B7%BB_part4.pdf#page=75",
+        "checkedAt": "2026-12-30",
+        "scope": "福寿草、白梅、さつき、あやめ、はぎ、なでしこの包装の図柄と配色。"
+      }
+    ]
+  },
+  {
+    "id": "kizami-ayame",
+    "name": "あやめ",
+    "originalName": "Ayame",
+    "category": "kiseru",
+    "subcategory": "刻みタバコ・官営銘柄",
+    "kind": "product",
+    "brand": "あやめ",
+    "introducedYear": 1905,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "kiseru-monopoly"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "1905年（明治38年）、大蔵省専売局が発売した刻みタバコ6銘柄の一つ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-monopoly"
+        ]
+      },
+      "appearance": {
+        "text": "四角い枠に菖蒲を描き、楕円には白地に赤い花を配した包装。山田本店の伝票をまとめた一覧には40匁、20匁、5匁の記載がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-wrapper-designs",
+          "kiseru-yamada"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "常呂村の山田本店は1919年に40匁、20匁、5匁の3種類を仕入れた。集計表には容量ごとに仕入れ数が記されている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-yamada"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "郷土史の研究者が、帳簿の「あやめ」の下に続く空欄を指でたどる。",
+      "rationale": "容量の違う三行が同じ銘柄だと気づいた場面で、紫の花を描いた創作用の包みを三つ並べる。",
+      "counterpoint": "店を継いだ経営者は、三つの包みを一つの引き出しに収める仕切りを考える。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "和装"
+        ]
+      },
+      "gestures": [
+        "帳簿の三行を紙片で囲む"
+      ],
+      "props": [
+        "複写した帳簿",
+        "紙片",
+        "鉛筆"
+      ]
+    },
+    "tags": [
+      "刻み",
+      "明治",
+      "常呂村",
+      "菖蒲",
+      "文目",
+      "歴史資料",
+      "官営",
+      "仕入れ帳",
+      "大正",
+      "刻みタバコ",
+      "刻み煙草",
+      "きざみたばこ",
+      "Kizami",
+      "研究者",
+      "内向的",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#695385",
+      "#E5D6AF",
+      "#667647"
+    ],
+    "relatedIds": [
+      "kizami-satsuki",
+      "kizami-hagi",
+      "kizami-hakubai"
+    ],
+    "sources": [
+      {
+        "id": "kiseru-monopoly",
+        "title": "専売化された「たばこ」",
+        "publisher": "日本たばこ産業（JT）",
+        "url": "https://www.jti.co.jp/tobacco/knowledge/society/history/japan/04_1.html",
+        "checkedAt": "2026-12-30",
+        "scope": "大蔵省専売局が1905年に発売した刻みタバコ6銘柄の名称と表記。"
+      },
+      {
+        "id": "kiseru-yamada",
+        "title": "「山田本店煙草仕入れ帳」から分かる、大正時代中期の常呂村におけるタバコ喫煙の種類・銘柄及びタバコの定価",
+        "publisher": "北見市立図書館",
+        "url": "https://lib.city.kitami.lg.jp/facility/gs90km0000000yqb-att/t8.9tabako.pdf",
+        "checkedAt": "2026-12-30",
+        "scope": "大正8〜9年の常呂村の仕入れ記録、刻みタバコの銘柄と容量。"
+      },
+      {
+        "id": "kiseru-wrapper-designs",
+        "title": "煙草専売史 第2巻（1915年）第三項「刻煙草」",
+        "publisher": "専売局",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/NDL954642_%E7%85%99%E8%8D%89%E5%B0%82%E5%A3%B2%E5%8F%B2_%E7%AC%AC%EF%BC%92%E5%B7%BB_part4.pdf#page=75",
+        "checkedAt": "2026-12-30",
+        "scope": "福寿草、白梅、さつき、あやめ、はぎ、なでしこの包装の図柄と配色。"
+      }
+    ]
+  },
+  {
+    "id": "kizami-hagi",
+    "name": "はぎ",
+    "originalName": "Hagi",
+    "category": "kiseru",
+    "subcategory": "刻みタバコ・官営銘柄",
+    "kind": "product",
+    "brand": "はぎ",
+    "introducedYear": 1905,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "kiseru-monopoly"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "1905年（明治38年）、大蔵省専売局が発売した刻みタバコ6銘柄の一つ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-monopoly"
+        ]
+      },
+      "appearance": {
+        "text": "褐色の地に黒い葉を描き、外枠を設けない意匠。山田本店の伝票をまとめた一覧には40匁、20匁、5匁の記載がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-wrapper-designs",
+          "kiseru-yamada"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "山田本店の仕入れ記録にある「はぎ」は、1919年には40匁入りだけだった。1920年には20匁と5匁の記録もある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-yamada"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "店の一年を描く作家が、年をまたいで「はぎ」の仕入れ欄が増えたことに気づく。",
+      "rationale": "場面の年代を区別するため、翌年の棚には重さの違う包みも置く。褐色の地と黒い葉を共通の目印にする。",
+      "counterpoint": "商店主は二年分の帳面を並べて、増えた品目を赤い線で囲む。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "和装"
+        ]
+      },
+      "gestures": [
+        "二冊の帳簿を同じ月で開く"
+      ],
+      "props": [
+        "古い帳簿",
+        "赤鉛筆",
+        "しおり"
+      ]
+    },
+    "tags": [
+      "刻み",
+      "仕入れ帳",
+      "大正",
+      "萩",
+      "歴史資料",
+      "官営",
+      "明治",
+      "常呂村",
+      "刻みタバコ",
+      "刻み煙草",
+      "きざみたばこ",
+      "Kizami",
+      "作家",
+      "内向的",
+      "現代",
+      "伝統"
+    ],
+    "palette": [
+      "#AF6E33",
+      "#C05B71",
+      "#322A24"
+    ],
+    "relatedIds": [
+      "kizami-ayame",
+      "kizami-nadeshiko",
+      "kizami-satsuki"
+    ],
+    "sources": [
+      {
+        "id": "kiseru-monopoly",
+        "title": "専売化された「たばこ」",
+        "publisher": "日本たばこ産業（JT）",
+        "url": "https://www.jti.co.jp/tobacco/knowledge/society/history/japan/04_1.html",
+        "checkedAt": "2026-12-30",
+        "scope": "大蔵省専売局が1905年に発売した刻みタバコ6銘柄の名称と表記。"
+      },
+      {
+        "id": "kiseru-yamada",
+        "title": "「山田本店煙草仕入れ帳」から分かる、大正時代中期の常呂村におけるタバコ喫煙の種類・銘柄及びタバコの定価",
+        "publisher": "北見市立図書館",
+        "url": "https://lib.city.kitami.lg.jp/facility/gs90km0000000yqb-att/t8.9tabako.pdf",
+        "checkedAt": "2026-12-30",
+        "scope": "大正8〜9年の常呂村の仕入れ記録、刻みタバコの銘柄と容量。"
+      },
+      {
+        "id": "kiseru-wrapper-designs",
+        "title": "煙草専売史 第2巻（1915年）第三項「刻煙草」",
+        "publisher": "専売局",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/NDL954642_%E7%85%99%E8%8D%89%E5%B0%82%E5%A3%B2%E5%8F%B2_%E7%AC%AC%EF%BC%92%E5%B7%BB_part4.pdf#page=75",
+        "checkedAt": "2026-12-30",
+        "scope": "福寿草、白梅、さつき、あやめ、はぎ、なでしこの包装の図柄と配色。"
+      }
+    ]
+  },
+  {
+    "id": "kizami-momiji",
+    "name": "もみぢ",
+    "originalName": "Momiji",
+    "category": "kiseru",
+    "subcategory": "刻みタバコ・官営銘柄",
+    "kind": "product",
+    "brand": "もみぢ",
+    "introducedYear": 1905,
+    "discontinuedYear": null,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "kiseru-monopoly"
+    ],
+    "statusSourceIds": [
+      "kiseru-transition"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "1905年（明治38年）、大蔵省専売局が発売した刻みタバコ6銘柄の一つ。1906年3月末に製造を中止した。販売終了年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-monopoly",
+          "kiseru-transition"
+        ]
+      },
+      "appearance": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "JTの沿革では「もみぢ」、川越に残る官営の定価表の解説では「もみじ」と表記されている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-monopoly",
+          "kiseru-kawagoe"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "校正を担当する社員が、資料ごとに違う「もみぢ」と「もみじ」の表記を原稿の欄外に残す。",
+      "rationale": "二つの表記を見比べる場面で、紅葉と流水を描いた包みを一つだけ置く。図柄は銘柄名から考えた創作案。",
+      "counterpoint": "挿絵画家は品名の文字を省き、紅葉の枝だけで銘柄を描き分ける。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "校正紙に二つの表記を書き添える"
+      ],
+      "props": [
+        "校正紙",
+        "定価表の写し",
+        "赤ペン"
+      ]
+    },
+    "tags": [
+      "刻み",
+      "もみじ",
+      "定価表",
+      "紅葉",
+      "椛",
+      "旧仮名遣い",
+      "Momidi",
+      "歴史資料",
+      "官営",
+      "明治",
+      "刻みタバコ",
+      "刻み煙草",
+      "きざみたばこ",
+      "Kizami",
+      "会社員",
+      "几帳面",
+      "現代",
+      "実用",
+      "製造中止"
+    ],
+    "palette": [
+      "#BD4024",
+      "#BFB1A1",
+      "#473B32"
+    ],
+    "relatedIds": [
+      "kizami-nadeshiko",
+      "kizami-hagi",
+      "kizami-fukujuso"
+    ],
+    "sources": [
+      {
+        "id": "kiseru-monopoly",
+        "title": "専売化された「たばこ」",
+        "publisher": "日本たばこ産業（JT）",
+        "url": "https://www.jti.co.jp/tobacco/knowledge/society/history/japan/04_1.html",
+        "checkedAt": "2026-12-30",
+        "scope": "大蔵省専売局が1905年に発売した刻みタバコ6銘柄の名称と表記。"
+      },
+      {
+        "id": "kiseru-kawagoe",
+        "title": "万文　ゆかりの品々",
+        "publisher": "川越市立博物館",
+        "url": "https://www.city.kawagoe.saitama.jp/museum/kura/1013741.html",
+        "checkedAt": "2026-12-30",
+        "scope": "秦野天狗刻烟草の看板と製造元、官営の刻煙草定價表に見える銘柄と等級。"
+      },
+      {
+        "id": "kiseru-transition",
+        "title": "たばこ（1931年）「刻煙草」",
+        "publisher": "時事新報社",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/CNTS-00047712758_%E3%81%9F%E3%81%B0%E3%81%93.pdf#page=146",
+        "checkedAt": "2026-12-30",
+        "scope": "もみぢの製造中止と、その後に登場したなでしこの記録。"
+      }
+    ]
+  },
+  {
+    "id": "kizami-nadeshiko",
+    "name": "なでしこ",
+    "originalName": "Nadeshiko",
+    "category": "kiseru",
+    "subcategory": "刻みタバコ・官営銘柄",
+    "kind": "product",
+    "brand": "なでしこ",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "官営の「刻煙草定價表」に載る銘柄。1931年刊の『たばこ』では、もみぢの後継として紹介されている。発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-kawagoe",
+          "kiseru-transition"
+        ]
+      },
+      "appearance": {
+        "text": "薄墨色の地に濃い墨色の四角い枠を置き、撫子を描いた包装。山田本店の伝票をまとめた一覧には40匁、20匁、5匁の記載がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-wrapper-designs",
+          "kiseru-yamada"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "川越市の解説では「もみじ」と同じく低い等級に分類されている。1920年の山田本店の帳簿には40匁入りの仕入れ記録が残る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-kawagoe",
+          "kiseru-yamada"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "大正の商店主が、なでしこの仕入れを伝票と照らし合わせている。",
+      "rationale": "創作用の図では墨色の枠の内側に淡い桃色の花を描いた。札に「四十匁」と添えれば容量も示せる。",
+      "counterpoint": "資料を整理する研究者は、帳簿に記録のある年と発売年を別の欄に書き分ける。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "大正・明治"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "和装"
+        ],
+        "budget": [
+          "質素"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "伝票と帳面を重ねて日付を合わせる"
+      ],
+      "props": [
+        "仕入れ帳",
+        "伝票",
+        "袋とじの帳面"
+      ]
+    },
+    "tags": [
+      "刻み",
+      "定価表",
+      "仕入れ帳",
+      "撫子",
+      "歴史資料",
+      "官営",
+      "明治",
+      "常呂村",
+      "大正",
+      "刻みタバコ",
+      "刻み煙草",
+      "きざみたばこ",
+      "Kizami",
+      "経営者",
+      "寡黙",
+      "大正・明治",
+      "実用"
+    ],
+    "palette": [
+      "#CBC1B4",
+      "#DDA099",
+      "#454043"
+    ],
+    "relatedIds": [
+      "kizami-momiji",
+      "kizami-hagi",
+      "kikyo-kizami"
+    ],
+    "sources": [
+      {
+        "id": "kiseru-kawagoe",
+        "title": "万文　ゆかりの品々",
+        "publisher": "川越市立博物館",
+        "url": "https://www.city.kawagoe.saitama.jp/museum/kura/1013741.html",
+        "checkedAt": "2026-12-30",
+        "scope": "秦野天狗刻烟草の看板と製造元、官営の刻煙草定價表に見える銘柄と等級。"
+      },
+      {
+        "id": "kiseru-yamada",
+        "title": "「山田本店煙草仕入れ帳」から分かる、大正時代中期の常呂村におけるタバコ喫煙の種類・銘柄及びタバコの定価",
+        "publisher": "北見市立図書館",
+        "url": "https://lib.city.kitami.lg.jp/facility/gs90km0000000yqb-att/t8.9tabako.pdf",
+        "checkedAt": "2026-12-30",
+        "scope": "大正8〜9年の常呂村の仕入れ記録、刻みタバコの銘柄と容量。"
+      },
+      {
+        "id": "kiseru-wrapper-designs",
+        "title": "煙草専売史 第2巻（1915年）第三項「刻煙草」",
+        "publisher": "専売局",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/NDL954642_%E7%85%99%E8%8D%89%E5%B0%82%E5%A3%B2%E5%8F%B2_%E7%AC%AC%EF%BC%92%E5%B7%BB_part4.pdf#page=75",
+        "checkedAt": "2026-12-30",
+        "scope": "福寿草、白梅、さつき、あやめ、はぎ、なでしこの包装の図柄と配色。"
+      },
+      {
+        "id": "kiseru-transition",
+        "title": "たばこ（1931年）「刻煙草」",
+        "publisher": "時事新報社",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/CNTS-00047712758_%E3%81%9F%E3%81%B0%E3%81%93.pdf#page=146",
+        "checkedAt": "2026-12-30",
+        "scope": "もみぢの製造中止と、その後に登場したなでしこの記録。"
+      }
+    ]
+  },
+  {
+    "id": "kizami-hadano-tengu",
+    "name": "秦野天狗刻烟草",
+    "originalName": "Hadano Tengu kizami",
+    "category": "kiseru",
+    "subcategory": "刻みタバコ・民営銘柄",
+    "kind": "product",
+    "brand": "秦野天狗",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "磯谷伊三郎。製造所は東京の芝にあった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-kawagoe"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "川越に残る看板で確認できる銘柄。磯谷と岩谷商店の双方が天狗印を用い、商標をめぐる訴訟もあった。発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-kawagoe"
+        ]
+      },
+      "appearance": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "川越市立博物館は、看板の記載から万文が磯谷の製品を扱っていた可能性を挙げている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "kiseru-kawagoe"
+        ]
+      },
+      "advertising": {
+        "text": "看板には中央に「秦野天狗刻烟草」、右に製造元の磯谷伊三郎、左に川越の小山商店の名が刻まれている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "kiseru-kawagoe"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "川越の古い店を調べる探偵が、看板の中央より先に左右の小さな文字を写す。",
+      "rationale": "製造元と店名の位置が手がかりになる。包みの天狗面は銘柄名から考えた創作用の図柄。",
+      "counterpoint": "看板職人は文字の配置を写し取り、中央の銘柄名が遠くからどう見えるかを試す。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "手帳の左右に別々の名前を書く"
+      ],
+      "props": [
+        "看板の写真",
+        "手帳",
+        "鉛筆"
+      ]
+    },
+    "tags": [
+      "刻み",
+      "看板",
+      "民営",
+      "はだのてんぐ",
+      "はだのてんぐきざみたばこ",
+      "秦野天狗刻煙草",
+      "天狗印",
+      "磯谷伊三郎",
+      "川越",
+      "歴史資料",
+      "刻みタバコ",
+      "刻み煙草",
+      "きざみたばこ",
+      "Kizami",
+      "探偵",
+      "几帳面",
+      "現代",
+      "伝統"
+    ],
+    "palette": [
+      "#A14B2B",
+      "#D7AE74",
+      "#452F26"
+    ],
+    "relatedIds": [
+      "kizami-fukujuso",
+      "kizami-momiji",
+      "kikyo-kizami"
+    ],
+    "sources": [
+      {
+        "id": "kiseru-kawagoe",
+        "title": "万文　ゆかりの品々",
+        "publisher": "川越市立博物館",
+        "url": "https://www.city.kawagoe.saitama.jp/museum/kura/1013741.html",
+        "checkedAt": "2026-12-30",
+        "scope": "秦野天狗刻烟草の看板と製造元、官営の刻煙草定價表に見える銘柄と等級。"
+      }
+    ]
+  }
+]
