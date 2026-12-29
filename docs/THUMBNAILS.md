@@ -1,16 +1,16 @@
 # サムネイルの作成記録
 
-2026年12月29日に、Codex内蔵の画像生成ツール（imagegen）で図版13枚を作成しました。各図版を8点に分け、余白を調整して720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
+2026年12月29日に、Codex内蔵の画像生成ツール（imagegen）で図版15枚を作成しました。各図版を8点に分け、余白を調整して720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
 
 ## 出所と利用範囲
 
-全104点は文章から生成した創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
+全120点は文章から生成した創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
 
 生成物の権利については、[OpenAIの利用規約](https://openai.com/policies/terms-of-use/)の「Ownership of content」と[サービス契約](https://openai.com/policies/services-agreement/)の第4条を確認しました。OpenAIとの関係では、適用法が認める範囲で利用者または契約者が出力を所有します。この記録は各メーカーからの商標の使用許諾を示すものではありません。
 
 アプリでは同梱の画像を読み込みます。実行時に画像生成サービスへの通信は発生しません。資料JSONや設定帳の保存形式は変わりません。
 
-## 図版1〜9・12・13の生成プロンプトの共通部分
+## 図版1〜9・12〜15の生成プロンプトの共通部分
 
 各図版のプロンプトは、共通部分の後に図版ごとの本文を続けたものです。資料IDは図版の左上から、各行の左、右の順に並べています。
 
@@ -240,4 +240,36 @@ Row 3 left: Three very slender cinnamon-brown tipped cigars with short slim off-
 Row 3 right: Two slim rustic Italian dark wrinkled cigars, unbanded, spaghetti western style rough twisted appearance, slightly uneven and tapered at both ends, lying in front of a flat, slim cream and dark red paper sleeve with a tiny etched Tuscan cityscape.
 Row 4 left: One extra stout cylindrical espresso-brown cigar at an angle, prominent vivid emerald green band, golden yellow star details, blue diamond center monogram. A second, shorter parallel cigar beside it.
 Row 4 right: Single long, rectangular box-pressed figurado cigar with sharply pressed corners and curved narrowing ends on both sides. Medium brown wrapper and TWO ornate adjacent bands of gold, dark burgundy and red, tiny oval ivory V. Diagonal from bottom right to top left.
+```
+
+## 図版14
+
+`pipe-billiard`、`pipe-apple`、`pipe-bulldog`、`pipe-rhodesian`、`pipe-dublin`、`pipe-volcano`、`pipe-poker`、`pipe-cherrywood`
+
+```text
+Exactly eight UNLIT empty vintage tobacco pipes, one single complete pipe in each cell. Each is a DIFFERENT pipe shape; follow silhouette instructions particularly carefully. Show the left bowl upright with visible empty dark aperture in slight three-quarter side profile, mouthpiece to the RIGHT. Keep stems long enough but shown whole. True to historical pipe anatomy. Emphasize characteristic cross-sections of wooden shanks and rich fine briar grain. Most pipes have straight horizontal stems, draw very clear differences in their bowl geometry. No lettering or accessories.
+Row 1 left: Classic straight Billiard. An upright tall softly convex, near cylindrical reddish chestnut briar bowl with rounded heel, round horizontal wooden shank as long as bowl height, then a long tapered glossy black straight mouthpiece.
+Row 1 right: Apple. Very ROUND apple-shaped, plump spherical bowl with gently flattened top, golden blonde smooth briar with golden birds-eye grain, slender horizontal round shank, thin silver band, straight translucent dark reddish amber stem.
+Row 2 left: Straight Bulldog. Crimson polished briar bowl like two cones joined at their wide bases. Distinct sharply angled shoulder with TWO fine grooves encircling its widest point, narrowing to rim above. A straight DIAMOND cross-section shank and black faceted stem, sharp raised horizontal ridge down middle of shank, contrasting facets.
+Row 2 right: Bent Rhodesian. A broad low double-cone bowl tapering above and below paired incised horizontal grooves circling the sharp waist. Dark walnut brown sandblasted wood, warm polished rim. ROUND smooth thick cylindrical shank and bent glossy black mouthpiece sweeping up to right.
+Row 3 left: Straight Dublin. TALL INVERTED CONE bowl visibly flaring OUTWARD to a WIDE flat rim, slender narrow heel. Honey-brown vertical flame grain. Slim horizontal shank and straight jet-black tapered mouthpiece.
+Row 3 right: Volcano. Dramatic MOUNTAIN shape: small top aperture, inward curving concave sides flaring to a very wide flat circular BASE with a sharp ridge. Dark chocolate craggy textured briar sides with a smooth brown base edge, slim amber collar and gently bent black stem.
+Row 4 left: Straight Poker. Stark vertical geometric cylindrical bowl cut flat across BOTH top AND bottom like an upright drum. Perfectly flat broad base sits upright on paper. Deep burgundy coarse rustication. Shank and straight black saddle stem horizontal emerging one third up side of cylinder like a gavel.
+Row 4 right: Cherrywood. Upright chunky cut tree stump bowl with broad FLAT bottom resting on paper, pale smooth rim above cinnamon bark-textured cylindrical body. Wooden shank angled UPWARDS from middle side of bowl, brass ring, black curved bent stem that levels out to right.
+```
+
+## 図版15
+
+`pipe-canadian`、`pipe-lovat`、`pipe-acorn`、`pipe-prince`、`pipe-oom-paul`、`pipe-calabash`、`pipe-cutty`、`pipe-cavalier`
+
+```text
+Precisely eight different antique tobacco smoking pipe specimens, UNLIT and empty, shown individually. Each cell contains only ONE complete tobacco pipe with bowl on the LEFT and mouthpiece tip at RIGHT, in near side profile from slightly above so that each bowl opening is visible. Vary geometry carefully according to the exact names and silhouettes. Highest priority is recognizably distinct shape of each type of pipe. True to historical anatomy, clear material junctions and rich natural woodgrain. No lettering or accessories.
+Row 1 left: A classic Canadian pipe. Modest upright cylindrical Billiard bowl with gently rounded heel. A very LONG horizontally flattened OVAL wooden shank (twice bowl height!) leading to a very SHORT evenly tapered straight black mouthpiece. Honey golden smooth briar extends for 80% of length, black only for last 20%.
+Row 1 right: Classic Lovat. Upright cylindrical bowl with rounded heel, a long perfectly ROUND cylindrical straight reddish-brown briar shank longer than bowl height. A very short black SADDLE stem with a pronounced abrupt step down to a flat bite near right end. Dark mahogany fine sandblast, narrow silver collar.
+Row 2 left: Acorn. A full flared reddish blond bowl like an acorn, swelling near its rounded rim and then tapering to a conspicuous rounded pointed spur hanging well BELOW the shank. Smooth striped wood, a slender, gently rising shank, dark curved mouthpiece.
+Row 2 right: Prince shape. A low, very flattened, squat round polished dark plum wood bowl like a tomato. Short slim shank with narrow silver band, VERY LONG thin tapering black stem, with a very delicate downward curve near tip.
+Row 3 left: A full bent Oom Paul Hungarian. Tall deep cylindrical dark chestnut bowl with black rustication. A deep, narrow U shape: shank runs almost VERTICALLY back UP parallel just beside bowl. Glossy black mouthpiece bends in a tight arch over to right like a shepherd's crook, tip near level of rim.
+Row 3 right: Traditional gourd Calabash pipe. Large creamy white porcelain-like meerschaum insert with domed mushroom rim overhangs the top of a broad rich yellow ochre hollow gourd tapering to a small neck curled sharply UP to right like a horn. Short curved black mouthpiece with silver ferrule.
+Row 4 left: An antique white clay Cutty pipe, ONE PIECE of ivory white fired clay (no black). Small delicate egg-shaped bowl leaning prominently forward towards LEFT, a clearly visible little protruding downward clay peg or spur UNDER bowl, long thin straight off-white clay stem to right.
+Row 4 right: A traditional Cavalier pipe. Reddish smooth upright wood bowl visibly branches upward from a diagonal cylindrical shank like the letter Y. The thick wooden shank slopes STEEPLY from bottom left to upper right and visibly continues PAST and BELOW heel of bowl to terminate in a conspicuous removable round silver drain cap at BOTTOM LEFT. Bent black stem on upper right.
 ```

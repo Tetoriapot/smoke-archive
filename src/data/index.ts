@@ -4,6 +4,7 @@ import pipes from "./pipes.json";
 import devices from "./devices.json";
 import cigarettes from "./cigarettes.json";
 import cigars from "./cigars.json";
+import pipeShapes from "./pipe-shapes.json";
 import arms from "./arms.json";
 import gestureData from "./gestures.json";
 import gestureSourceData from "./gesture-sources.json";
@@ -17,6 +18,7 @@ const smokingItems = [
   ...devices,
   ...cigarettes,
   ...cigars,
+  ...pipeShapes,
 ] as Item[];
 export const smokingCatalog = {
   path: "/catalog",

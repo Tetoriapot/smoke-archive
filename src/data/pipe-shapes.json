@@ -1,0 +1,2499 @@
+[
+  {
+    "id": "pipe-billiard",
+    "name": "ビリヤード",
+    "originalName": "Billiard",
+    "category": "pipe",
+    "subcategory": "円筒形のボウル",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "柘製作所はこの型を1870年代に位置づけ、19世紀半ばのフランス製メシャムパイプに原型が見られると説明している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "tsuge-classic-shapes"
+        ]
+      },
+      "appearance": {
+        "text": "火皿を囲むボウルは、側面がわずかに膨らんだ円筒形。標準的な直管型では、丸い軸（シャンク）の長さはボウルの高さとほぼ同じ。吸い口は先に向かって細くなる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "tsuge-classic-shapes",
+          "billiard-profile"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "校正刷りの行を定規で追う編集者。机の端に直管のパイプを置く。",
+      "rationale": "定規と丸軸を平行に並べると、机の上を整えてから仕事に取りかかる様子を描ける。",
+      "counterpoint": "即興で絵を描く画家なら、パイプだけ毎回同じ位置に戻す癖を持たせる。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "昭和",
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "定規と軸の向きをそろえる"
+      ],
+      "props": [
+        "校正刷り",
+        "竹定規",
+        "赤鉛筆"
+      ]
+    },
+    "tags": [
+      "円筒形",
+      "丸軸",
+      "直管",
+      "テーパード",
+      "会社員",
+      "几帳面",
+      "昭和",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#843D26",
+      "#27211D",
+      "#E9D5AF"
+    ],
+    "relatedIds": [
+      "pipe-apple",
+      "pipe-canadian",
+      "pipe-lovat"
+    ],
+    "sources": [
+      {
+        "id": "tsuge-classic-shapes",
+        "title": "パイプの基本形「クラシックシェイプ」とは？主な形状紹介",
+        "publisher": "柘製作所",
+        "url": "https://tsugepipe.co.jp/column/introduction-to-major-classic-shapes/",
+        "checkedAt": "2026-12-29",
+        "scope": "日本語の型式名、年代の目安、各部の形状、戦前の呼称。"
+      },
+      {
+        "id": "billiard-profile",
+        "title": "The Billiard: Pipedom's Archetypal Shape",
+        "publisher": "Smokingpipes Daily Reader",
+        "url": "https://www.smokingpipes.com/smokingpipesblog/single.cfm/post/the-billiard-pipedoms-archetypal-shape",
+        "checkedAt": "2026-12-29",
+        "scope": "ビリヤードの典型的な比率と輪郭。"
+      }
+    ]
+  },
+  {
+    "id": "pipe-apple",
+    "name": "アップル",
+    "originalName": "Apple",
+    "category": "pipe",
+    "subcategory": "球形のボウル",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "柘製作所は、19世紀後半にロンドンで作られた粘土製パイプをこの型の起源としている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "tsuge-classic-shapes"
+        ]
+      },
+      "appearance": {
+        "text": "リンゴのように丸いボウルで、側面から上縁までが滑らかな曲線を描く。軸は丸いものが多く、まっすぐな型も曲がった型もある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "tsuge-classic-shapes",
+          "pipe-guys-shapes"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "果物の木型を削る職人。棚にはリンゴ形のパイプが紛れている。",
+      "rationale": "丸いボウルと削りかけの木型を並べれば、職人がどんな形を手本にしたかが伝わる。",
+      "counterpoint": "都会の会社員なら、実家の工房から持ち出した品として机の引き出しにしまう。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "昭和",
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "木型とボウルを横から見比べる"
+      ],
+      "props": [
+        "果物の木型",
+        "小刀",
+        "木くず"
+      ]
+    },
+    "tags": [
+      "球形",
+      "丸軸",
+      "リンゴ",
+      "職人",
+      "寡黙",
+      "昭和",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#C98B3E",
+      "#75341D",
+      "#E5D1AE"
+    ],
+    "relatedIds": [
+      "pipe-acorn",
+      "pipe-prince",
+      "pipe-billiard"
+    ],
+    "sources": [
+      {
+        "id": "tsuge-classic-shapes",
+        "title": "パイプの基本形「クラシックシェイプ」とは？主な形状紹介",
+        "publisher": "柘製作所",
+        "url": "https://tsugepipe.co.jp/column/introduction-to-major-classic-shapes/",
+        "checkedAt": "2026-12-29",
+        "scope": "日本語の型式名、年代の目安、各部の形状、戦前の呼称。"
+      },
+      {
+        "id": "pipe-guys-shapes",
+        "title": "Smoking Pipe Shapes Guide",
+        "publisher": "The Pipe Guys",
+        "url": "https://thepipeguys.com/smoking-pipe-shapes-guide/",
+        "checkedAt": "2026-12-29",
+        "scope": "型式別の輪郭、底の形状、素材、名称の由来。"
+      }
+    ]
+  },
+  {
+    "id": "pipe-bulldog",
+    "name": "ブルドッグ",
+    "originalName": "Bulldog",
+    "category": "pipe",
+    "subcategory": "ひし形のシャンク",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "カップ＆ピーターソンの1896年版カタログには、34、35、36の3型が大きさ違いで載っている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "peterson-bulldog-1896"
+        ]
+      },
+      "appearance": {
+        "text": "ボウルは胴の張り出した部分から上下に向かって細くなる。張り出しに沿って溝が一周し、軸（シャンク）の断面はひし形をしている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "tsuge-classic-shapes",
+          "pipe-guys-shapes"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "柘製作所によると、戦前の日本では「算盤型」と呼ばれた。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "tsuge-classic-shapes"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "古い帳簿を調べる探偵。遺品目録にある「算盤型」の正体を探る。",
+      "rationale": "そろばんの珠と溝のあるボウルを並べると、呼び名から遺品を特定する過程を絵で示せる。",
+      "counterpoint": "工房を継いだ職人なら、同じ形を図面で覚えていても昔の呼び名を知らない。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "目録にボウルの輪郭を描く"
+      ],
+      "props": [
+        "遺品目録",
+        "そろばん",
+        "仕訳帳"
+      ]
+    },
+    "tags": [
+      "ひし形の軸",
+      "溝付き",
+      "算盤型",
+      "菱形",
+      "探偵",
+      "几帳面",
+      "昭和",
+      "伝統"
+    ],
+    "palette": [
+      "#882F26",
+      "#35251E",
+      "#D7B892"
+    ],
+    "relatedIds": [
+      "pipe-rhodesian",
+      "pipe-dublin",
+      "pipe-billiard"
+    ],
+    "sources": [
+      {
+        "id": "tsuge-classic-shapes",
+        "title": "パイプの基本形「クラシックシェイプ」とは？主な形状紹介",
+        "publisher": "柘製作所",
+        "url": "https://tsugepipe.co.jp/column/introduction-to-major-classic-shapes/",
+        "checkedAt": "2026-12-29",
+        "scope": "日本語の型式名、年代の目安、各部の形状、戦前の呼称。"
+      },
+      {
+        "id": "pipe-guys-shapes",
+        "title": "Smoking Pipe Shapes Guide",
+        "publisher": "The Pipe Guys",
+        "url": "https://thepipeguys.com/smoking-pipe-shapes-guide/",
+        "checkedAt": "2026-12-29",
+        "scope": "型式別の輪郭、底の形状、素材、名称の由来。"
+      },
+      {
+        "id": "peterson-bulldog-1896",
+        "title": "388. A Visual History of Peterson’s Bulldog Shape, Part 1: The Patent Era (1891-1919).",
+        "publisher": "Peterson Pipe Notes",
+        "url": "https://petersonpipenotes.org/388-a-visual-history-of-petersons-bulldog-shape-part-1-the-patent-era-1891-1919/",
+        "checkedAt": "2026-12-29",
+        "scope": "1896年のカタログに掲載されたブルドッグの番号と溝の図。"
+      }
+    ]
+  },
+  {
+    "id": "pipe-rhodesian",
+    "name": "ローデシアン",
+    "originalName": "Rhodesian",
+    "category": "pipe",
+    "subcategory": "胴に溝のあるボウル",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "柘製作所によれば、同社がローデシアンと呼ぶ型は第二次世界大戦後に英国で輸出用に作られた。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "tsuge-classic-shapes"
+        ]
+      },
+      "appearance": {
+        "text": "図は、胴に溝のあるボウルに丸い軸を合わせた例。Smokingpipesでは軸の断面が丸いものをローデシアン、ひし形のものをブルドッグと呼ぶ。柘製作所では、ひし形の軸でも曲がりのある型をローデシアンと呼ぶ。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "pipe-shanks",
+          "tsuge-classic-shapes",
+          "pipe-guys-shapes"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "古道具の分類表を作る研究者。似た二本を軸の断面で見分ける。",
+      "rationale": "二本のボウルの溝を同じ高さに並べ、片方を回すと、軸の形の違いが見える。",
+      "counterpoint": "舞台美術家なら、客席から見える曲がり具合だけで二本を使い分ける。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "二本の軸を手前に向ける"
+      ],
+      "props": [
+        "分類表",
+        "ノギス",
+        "木箱"
+      ]
+    },
+    "tags": [
+      "溝付き",
+      "丸軸",
+      "曲管",
+      "ベント",
+      "研究者",
+      "几帳面",
+      "現代",
+      "伝統"
+    ],
+    "palette": [
+      "#67432E",
+      "#28201E",
+      "#C7AA85"
+    ],
+    "relatedIds": [
+      "pipe-bulldog",
+      "pipe-prince",
+      "pipe-oom-paul"
+    ],
+    "sources": [
+      {
+        "id": "pipe-shanks",
+        "title": "Shanks for the Memories",
+        "publisher": "Smokingpipes Daily Reader",
+        "url": "https://www.smokingpipes.com/smokingpipesblog/single.cfm/post/shanks-for-the-memories",
+        "checkedAt": "2026-12-29",
+        "scope": "シャンクの断面と長さによる型式の区別。"
+      },
+      {
+        "id": "tsuge-classic-shapes",
+        "title": "パイプの基本形「クラシックシェイプ」とは？主な形状紹介",
+        "publisher": "柘製作所",
+        "url": "https://tsugepipe.co.jp/column/introduction-to-major-classic-shapes/",
+        "checkedAt": "2026-12-29",
+        "scope": "日本語の型式名、年代の目安、各部の形状、戦前の呼称。"
+      },
+      {
+        "id": "pipe-guys-shapes",
+        "title": "Smoking Pipe Shapes Guide",
+        "publisher": "The Pipe Guys",
+        "url": "https://thepipeguys.com/smoking-pipe-shapes-guide/",
+        "checkedAt": "2026-12-29",
+        "scope": "型式別の輪郭、底の形状、素材、名称の由来。"
+      }
+    ]
+  },
+  {
+    "id": "pipe-dublin",
+    "name": "ダブリン",
+    "originalName": "Dublin",
+    "category": "pipe",
+    "subcategory": "上に広がるボウル",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "柘製作所は、アイルランド製のクレーパイプに由来する型と説明している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "tsuge-classic-shapes"
+        ]
+      },
+      "history": {
+        "text": "ピーターソンの417番は1937年のカタログに登場し、1955年の欧州向けカタログでは「Long Dublin」と記載された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "peterson-400-shapes"
+        ]
+      },
+      "appearance": {
+        "text": "ボウルは底が細く、上縁に向かって広がる。横から見ると逆台形で、直管型では丸い軸が底の近くから水平に伸びる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "tsuge-classic-shapes",
+          "pipe-guys-shapes"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "器の輪郭を集める陶芸家。見本帳に上縁の広いボウルを描き込む。",
+      "rationale": "パイプの側面図と湯飲みの断面図を並べて描き、口の開き方を比べる場面に使える。",
+      "counterpoint": "数字を重視する経営者なら、見本帳には輪郭を描かず口径と高さだけを記録する。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "質素"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "見本帳の図に傾きを書き込む"
+      ],
+      "props": [
+        "見本帳",
+        "湯飲み",
+        "鉛筆"
+      ]
+    },
+    "tags": [
+      "逆台形",
+      "直管",
+      "丸軸",
+      "芸術家",
+      "内向的",
+      "現代",
+      "洗練"
+    ],
+    "palette": [
+      "#A95D2C",
+      "#302820",
+      "#F0D7AD"
+    ],
+    "relatedIds": [
+      "pipe-volcano",
+      "pipe-acorn",
+      "pipe-billiard"
+    ],
+    "sources": [
+      {
+        "id": "tsuge-classic-shapes",
+        "title": "パイプの基本形「クラシックシェイプ」とは？主な形状紹介",
+        "publisher": "柘製作所",
+        "url": "https://tsugepipe.co.jp/column/introduction-to-major-classic-shapes/",
+        "checkedAt": "2026-12-29",
+        "scope": "日本語の型式名、年代の目安、各部の形状、戦前の呼称。"
+      },
+      {
+        "id": "pipe-guys-shapes",
+        "title": "Smoking Pipe Shapes Guide",
+        "publisher": "The Pipe Guys",
+        "url": "https://thepipeguys.com/smoking-pipe-shapes-guide/",
+        "checkedAt": "2026-12-29",
+        "scope": "型式別の輪郭、底の形状、素材、名称の由来。"
+      },
+      {
+        "id": "peterson-400-shapes",
+        "title": "123. The 400 Shape Group: A Visual Encyclopedia",
+        "publisher": "Peterson Pipe Notes",
+        "url": "https://petersonpipenotes.org/124-the-400-shape-group-a-visual-encyclopedia/",
+        "checkedAt": "2026-12-29",
+        "scope": "型番406、407、417の掲載年と名称。"
+      }
+    ]
+  },
+  {
+    "id": "pipe-volcano",
+    "name": "ボルケーノ",
+    "originalName": "Volcano",
+    "category": "pipe",
+    "subcategory": "裾の広いボウル",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "appearance": {
+        "text": "上縁が狭く、裾が大きく広がる火山型のボウル。側面は内側にくぼんだ曲線を描くことが多い。底を縁取る稜線がはっきりした作例もある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "stanion-pipe-shapes"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "Smokingpipesは、日本の作家Hiroyuki TokutomiがデンマークのJørn Mickeの作品をもとに独自のボルケーノを作ったと紹介している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "volcano-japan"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "火山の地形模型を作る研究者。山の模型の奥に裾の広いボウルを置く。",
+      "rationale": "低い位置から模型越しに机を描くと、稜線とボウルの曲線を一続きに見せられる。",
+      "counterpoint": "街を描く画家なら、工房に山を連想させる品が一つだけ残る。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "模型の横にパイプを並べる"
+      ],
+      "props": [
+        "地形模型",
+        "等高線図",
+        "製図用紙"
+      ]
+    },
+    "tags": [
+      "火山型",
+      "広い底",
+      "くびれ",
+      "研究者",
+      "寡黙",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#573323",
+      "#B37339",
+      "#353231"
+    ],
+    "relatedIds": [
+      "pipe-dublin",
+      "pipe-poker",
+      "pipe-acorn"
+    ],
+    "sources": [
+      {
+        "id": "stanion-pipe-shapes",
+        "title": "The Many Shapes and Styles of Tobacco Pipes",
+        "publisher": "Smokingpipes Daily Reader",
+        "url": "https://www.smokingpipes.com/smokingpipesblog/single.cfm/post/the-many-shapes-and-styles-tobacco-pipes",
+        "checkedAt": "2026-12-29",
+        "scope": "ボウルやシャンク、吸い口の形、各型式の違いと別名。"
+      },
+      {
+        "id": "volcano-japan",
+        "title": "The History of Pipe Design: Japan",
+        "publisher": "Smokingpipes Daily Reader",
+        "url": "https://www.smokingpipes.com/smokingpipesblog/single.cfm/post/the-history-pipe-design-japan",
+        "checkedAt": "2026-12-29",
+        "scope": "日本のパイプ作家Hiroyuki Tokutomiのボルケーノとデンマークの作家との関係。"
+      }
+    ]
+  },
+  {
+    "id": "pipe-poker",
+    "name": "ポーカー",
+    "originalName": "Poker",
+    "category": "pipe",
+    "subcategory": "平底の直管パイプ",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "柘製作所はポーカーを1890年代の型として紹介し、桜材のパイプに由来する説と米国製のコーンパイプに由来する説を挙げている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "tsuge-classic-shapes"
+        ]
+      },
+      "appearance": {
+        "text": "ボウルは円柱形で、底が平らなため机の上に立てて置ける。軸と吸い口が横にまっすぐ伸びる。シッターとも呼ばれる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "tsuge-classic-shapes",
+          "stanion-pipe-shapes"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "カード卓を管理する支配人。平底のパイプを席札の隣に立てている。",
+      "rationale": "カードを両手で仕分ける場面でも、卓上に立つパイプで持ち主の席を示せる。",
+      "counterpoint": "一人で原稿を書く作家なら、カードの代わりに章ごとのメモを卓上に広げる。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "昭和",
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "裕福"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "席札の横にパイプを立てる"
+      ],
+      "props": [
+        "席札",
+        "トランプ",
+        "緑の敷布"
+      ]
+    },
+    "tags": [
+      "平底",
+      "自立",
+      "直管",
+      "円筒形",
+      "シッター",
+      "経営者",
+      "社交的",
+      "昭和",
+      "現代",
+      "伝統"
+    ],
+    "palette": [
+      "#733426",
+      "#263D36",
+      "#C9B08B"
+    ],
+    "relatedIds": [
+      "pipe-cherrywood",
+      "pipe-billiard",
+      "macarthur-five-star"
+    ],
+    "sources": [
+      {
+        "id": "tsuge-classic-shapes",
+        "title": "パイプの基本形「クラシックシェイプ」とは？主な形状紹介",
+        "publisher": "柘製作所",
+        "url": "https://tsugepipe.co.jp/column/introduction-to-major-classic-shapes/",
+        "checkedAt": "2026-12-29",
+        "scope": "日本語の型式名、年代の目安、各部の形状、戦前の呼称。"
+      },
+      {
+        "id": "stanion-pipe-shapes",
+        "title": "The Many Shapes and Styles of Tobacco Pipes",
+        "publisher": "Smokingpipes Daily Reader",
+        "url": "https://www.smokingpipes.com/smokingpipesblog/single.cfm/post/the-many-shapes-and-styles-tobacco-pipes",
+        "checkedAt": "2026-12-29",
+        "scope": "ボウルやシャンク、吸い口の形、各型式の違いと別名。"
+      }
+    ]
+  },
+  {
+    "id": "pipe-cherrywood",
+    "name": "チェリーウッド",
+    "originalName": "Cherrywood",
+    "category": "pipe",
+    "subcategory": "平底の曲管パイプ",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "Peterson Pipe Notesは、ピーターソンが2010年に発表した作家シリーズの「Yeats」をこの型の一例に挙げている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "peterson-flat-bottom"
+        ]
+      },
+      "appearance": {
+        "text": "ポーカーと同じく、平らな底で自立する。ボウルの横から軸が斜め上に伸び、吸い口が弧を描く。ベントポーカーとも呼ぶ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "stanion-pipe-shapes",
+          "pipe-guys-shapes",
+          "peterson-flat-bottom"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "山小屋の宿帳を預かる管理人。カウンターには平底の曲管が立つ。",
+      "rationale": "鍵と宿帳の奥に立てておけば、斜めの軸が手前の小道具に隠れにくい。",
+      "counterpoint": "旅人の持ち物なら、宿帳の横に残したまま出発し、忘れ物が再訪の理由になる。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "宿帳を閉じて鍵を並べる"
+      ],
+      "props": [
+        "宿帳",
+        "部屋の鍵",
+        "木のカウンター"
+      ]
+    },
+    "tags": [
+      "平底",
+      "自立",
+      "曲管",
+      "ベントポーカー",
+      "経営者",
+      "寡黙",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#945628",
+      "#B99350",
+      "#282522"
+    ],
+    "relatedIds": [
+      "pipe-poker",
+      "pipe-oom-paul",
+      "pipe-cavalier"
+    ],
+    "sources": [
+      {
+        "id": "stanion-pipe-shapes",
+        "title": "The Many Shapes and Styles of Tobacco Pipes",
+        "publisher": "Smokingpipes Daily Reader",
+        "url": "https://www.smokingpipes.com/smokingpipesblog/single.cfm/post/the-many-shapes-and-styles-tobacco-pipes",
+        "checkedAt": "2026-12-29",
+        "scope": "ボウルやシャンク、吸い口の形、各型式の違いと別名。"
+      },
+      {
+        "id": "pipe-guys-shapes",
+        "title": "Smoking Pipe Shapes Guide",
+        "publisher": "The Pipe Guys",
+        "url": "https://thepipeguys.com/smoking-pipe-shapes-guide/",
+        "checkedAt": "2026-12-29",
+        "scope": "型式別の輪郭、底の形状、素材、名称の由来。"
+      },
+      {
+        "id": "peterson-flat-bottom",
+        "title": "33. Peterson Flat Bottom Shapes: A Visual History",
+        "publisher": "Peterson Pipe Notes",
+        "url": "https://petersonpipenotes.org/the-peterson-flat-bottom-shapes-a-visual-history/",
+        "checkedAt": "2026-12-29",
+        "scope": "ポーカーとチェリーウッドに分類されるピーターソンの作例。"
+      }
+    ]
+  },
+  {
+    "id": "pipe-canadian",
+    "name": "カナディアン",
+    "originalName": "Canadian",
+    "category": "pipe",
+    "subcategory": "楕円形のロングシャンク",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "Peterson Pipe Notesは、カップ＆ピーターソンが「Long Flat」と呼んだ型を、現在のカナディアンとして紹介している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "peterson-long-shanks"
+        ]
+      },
+      "appearance": {
+        "text": "円筒形のボウルの高さを超える長い軸（シャンク）が特徴。軸の断面は横長の楕円で、短い吸い口は先端に向かって徐々に細くなる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "tsuge-classic-shapes",
+          "canadian-shapes",
+          "pipe-shanks"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "古地図の複製を手がける製図工。長い木の軸を地図の余白に沿わせる。",
+      "rationale": "鉛筆や定規と並べると、木の部分が長く、黒い吸い口が短いことが目に留まる。",
+      "counterpoint": "旅先で地図を描く人なら、折り畳んだ地図から長い軸だけがはみ出す。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "地図の端に軸を合わせる"
+      ],
+      "props": [
+        "古地図",
+        "三角定規",
+        "製図ペン"
+      ]
+    },
+    "tags": [
+      "長い軸",
+      "楕円軸",
+      "テーパード",
+      "ロングシャンク",
+      "職人",
+      "几帳面",
+      "昭和",
+      "実用"
+    ],
+    "palette": [
+      "#BF7832",
+      "#E0C490",
+      "#292425"
+    ],
+    "relatedIds": [
+      "pipe-lovat",
+      "pipe-billiard",
+      "savinelli-churchwarden-921"
+    ],
+    "sources": [
+      {
+        "id": "tsuge-classic-shapes",
+        "title": "パイプの基本形「クラシックシェイプ」とは？主な形状紹介",
+        "publisher": "柘製作所",
+        "url": "https://tsugepipe.co.jp/column/introduction-to-major-classic-shapes/",
+        "checkedAt": "2026-12-29",
+        "scope": "日本語の型式名、年代の目安、各部の形状、戦前の呼称。"
+      },
+      {
+        "id": "canadian-shapes",
+        "title": "Canadian Pipe Shapes",
+        "publisher": "Smokingpipes Daily Reader",
+        "url": "https://www.smokingpipes.com/smokingpipesblog/single.cfm/post/canadian-pipe-shapes",
+        "checkedAt": "2026-12-29",
+        "scope": "長いシャンクを持つ4型の断面と吸い口の違い。"
+      },
+      {
+        "id": "pipe-shanks",
+        "title": "Shanks for the Memories",
+        "publisher": "Smokingpipes Daily Reader",
+        "url": "https://www.smokingpipes.com/smokingpipesblog/single.cfm/post/shanks-for-the-memories",
+        "checkedAt": "2026-12-29",
+        "scope": "シャンクの断面と長さによる型式の区別。"
+      },
+      {
+        "id": "peterson-long-shanks",
+        "title": "335. A Visual History of the Peterson Long Shanks, 1893-2023",
+        "publisher": "Peterson Pipe Notes",
+        "url": "https://petersonpipenotes.org/335-a-visual-history-of-peterson-long-shanks-in-the-ephemera-1893-2023/",
+        "checkedAt": "2026-12-29",
+        "scope": "1937年のカタログに見られる長いシャンクの型式と呼称。"
+      }
+    ]
+  },
+  {
+    "id": "pipe-lovat",
+    "name": "ロバット",
+    "originalName": "Lovat",
+    "category": "pipe",
+    "subcategory": "丸いロングシャンク",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "Peterson Pipe Notesによれば、カップ＆ピーターソンの1937年版カタログには、長い軸を持つ型の一つとしてロバットが載っている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "peterson-long-shanks"
+        ]
+      },
+      "appearance": {
+        "text": "長い丸軸に短いサドル型の吸い口をつなぐ。吸い口の根元に段差があり、そこから先は薄く平たい。ボウルはビリヤードに近い円筒形。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "tsuge-classic-shapes",
+          "canadian-shapes",
+          "stanion-pipe-shapes"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "道具に合わせて革のケースを縫う職人。型紙に吸い口の段差まで写す。",
+      "rationale": "型紙の線と短いサドル型の吸い口を重ねると、持ち主のパイプに合わせて仕立てる様子が伝わる。",
+      "counterpoint": "大ざっぱな旅人なら、専用ケースを使わず布にまとめて包む。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "型紙に吸い口の段差を写す"
+      ],
+      "props": [
+        "革の端切れ",
+        "型紙",
+        "目打ち"
+      ]
+    },
+    "tags": [
+      "長い軸",
+      "丸軸",
+      "サドル",
+      "ロングシャンク",
+      "段付き",
+      "職人",
+      "几帳面",
+      "現代",
+      "伝統"
+    ],
+    "palette": [
+      "#803E26",
+      "#B8AA95",
+      "#272321"
+    ],
+    "relatedIds": [
+      "pipe-canadian",
+      "pipe-billiard",
+      "pipe-poker"
+    ],
+    "sources": [
+      {
+        "id": "tsuge-classic-shapes",
+        "title": "パイプの基本形「クラシックシェイプ」とは？主な形状紹介",
+        "publisher": "柘製作所",
+        "url": "https://tsugepipe.co.jp/column/introduction-to-major-classic-shapes/",
+        "checkedAt": "2026-12-29",
+        "scope": "日本語の型式名、年代の目安、各部の形状、戦前の呼称。"
+      },
+      {
+        "id": "canadian-shapes",
+        "title": "Canadian Pipe Shapes",
+        "publisher": "Smokingpipes Daily Reader",
+        "url": "https://www.smokingpipes.com/smokingpipesblog/single.cfm/post/canadian-pipe-shapes",
+        "checkedAt": "2026-12-29",
+        "scope": "長いシャンクを持つ4型の断面と吸い口の違い。"
+      },
+      {
+        "id": "stanion-pipe-shapes",
+        "title": "The Many Shapes and Styles of Tobacco Pipes",
+        "publisher": "Smokingpipes Daily Reader",
+        "url": "https://www.smokingpipes.com/smokingpipesblog/single.cfm/post/the-many-shapes-and-styles-tobacco-pipes",
+        "checkedAt": "2026-12-29",
+        "scope": "ボウルやシャンク、吸い口の形、各型式の違いと別名。"
+      },
+      {
+        "id": "peterson-long-shanks",
+        "title": "335. A Visual History of the Peterson Long Shanks, 1893-2023",
+        "publisher": "Peterson Pipe Notes",
+        "url": "https://petersonpipenotes.org/335-a-visual-history-of-peterson-long-shanks-in-the-ephemera-1893-2023/",
+        "checkedAt": "2026-12-29",
+        "scope": "1937年のカタログに見られる長いシャンクの型式と呼称。"
+      }
+    ]
+  },
+  {
+    "id": "pipe-acorn",
+    "name": "エイコーン",
+    "originalName": "Acorn",
+    "category": "pipe",
+    "subcategory": "どんぐり形のボウル",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "appearance": {
+        "text": "ボウルは上縁のすぐ下で膨らみ、底に向かって急に細くなる。どんぐりの先のような突起が軸より下に伸びるものもある。先端の丸みは作例によって異なる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pipe-guys-shapes",
+          "stanion-pipe-shapes"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "Smokingpipesの型式の解説では、エイコーンと洋ナシ形のペア（Pear）を、輪郭の似た二つの型として同じ項目にまとめている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "stanion-pipe-shapes"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "木の実を描く植物画家。机の上にどんぐりと先の尖ったボウルを並べる。",
+      "rationale": "実とボウルの先端を同じ方向に向けると、スケッチの中で二つの輪郭が対応する。",
+      "counterpoint": "機械の設計者なら、曲線をいくつかの円弧に分けて図面に起こす。",
+      "matches": {
+        "age": [
+          "20代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "質素"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "どんぐりとパイプを交互に描く"
+      ],
+      "props": [
+        "木の実",
+        "標本箱",
+        "画用紙"
+      ]
+    },
+    "tags": [
+      "どんぐり形",
+      "尖った底",
+      "丸軸",
+      "エーコーン",
+      "芸術家",
+      "内向的",
+      "現代",
+      "洗練"
+    ],
+    "palette": [
+      "#AA642D",
+      "#583824",
+      "#D7B888"
+    ],
+    "relatedIds": [
+      "pipe-apple",
+      "pipe-dublin",
+      "pipe-volcano"
+    ],
+    "sources": [
+      {
+        "id": "pipe-guys-shapes",
+        "title": "Smoking Pipe Shapes Guide",
+        "publisher": "The Pipe Guys",
+        "url": "https://thepipeguys.com/smoking-pipe-shapes-guide/",
+        "checkedAt": "2026-12-29",
+        "scope": "型式別の輪郭、底の形状、素材、名称の由来。"
+      },
+      {
+        "id": "stanion-pipe-shapes",
+        "title": "The Many Shapes and Styles of Tobacco Pipes",
+        "publisher": "Smokingpipes Daily Reader",
+        "url": "https://www.smokingpipes.com/smokingpipesblog/single.cfm/post/the-many-shapes-and-styles-tobacco-pipes",
+        "checkedAt": "2026-12-29",
+        "scope": "ボウルやシャンク、吸い口の形、各型式の違いと別名。"
+      }
+    ]
+  },
+  {
+    "id": "pipe-prince",
+    "name": "プリンス",
+    "originalName": "Prince",
+    "category": "pipe",
+    "subcategory": "扁平なボウル",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "ピーターソンの1937年の型式表に406番と407番が登場する。1947年の表には大きさの違う二つのプリンスが並ぶ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "peterson-400-shapes"
+        ]
+      },
+      "appearance": {
+        "text": "丸みのある低いボウルと短い丸軸に、細長い吸い口を組み合わせる。吸い口の先がわずかに下を向くものが多い。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pipe-guys-shapes",
+          "stanion-pipe-shapes"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "演奏会の幕間を描く劇作家。譜面の下から細長い吸い口がのぞく。",
+      "rationale": "譜面をめくる動作に合わせて、長い吸い口から低く丸いボウルまで順に見せられる。",
+      "counterpoint": "楽器の修理職人なら、仕事場で細長い道具と一緒にしまう。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "裕福"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "譜面を持ち上げる"
+      ],
+      "props": [
+        "譜面",
+        "演奏会の半券",
+        "万年筆"
+      ]
+    },
+    "tags": [
+      "扁平",
+      "丸軸",
+      "長い吸い口",
+      "プリンス・オブ・ウエールズ",
+      "作家",
+      "社交的",
+      "昭和",
+      "洗練"
+    ],
+    "palette": [
+      "#622F22",
+      "#26252A",
+      "#D9CABC"
+    ],
+    "relatedIds": [
+      "pipe-apple",
+      "pipe-billiard",
+      "savinelli-churchwarden-921"
+    ],
+    "sources": [
+      {
+        "id": "pipe-guys-shapes",
+        "title": "Smoking Pipe Shapes Guide",
+        "publisher": "The Pipe Guys",
+        "url": "https://thepipeguys.com/smoking-pipe-shapes-guide/",
+        "checkedAt": "2026-12-29",
+        "scope": "型式別の輪郭、底の形状、素材、名称の由来。"
+      },
+      {
+        "id": "stanion-pipe-shapes",
+        "title": "The Many Shapes and Styles of Tobacco Pipes",
+        "publisher": "Smokingpipes Daily Reader",
+        "url": "https://www.smokingpipes.com/smokingpipesblog/single.cfm/post/the-many-shapes-and-styles-tobacco-pipes",
+        "checkedAt": "2026-12-29",
+        "scope": "ボウルやシャンク、吸い口の形、各型式の違いと別名。"
+      },
+      {
+        "id": "peterson-400-shapes",
+        "title": "123. The 400 Shape Group: A Visual Encyclopedia",
+        "publisher": "Peterson Pipe Notes",
+        "url": "https://petersonpipenotes.org/124-the-400-shape-group-a-visual-encyclopedia/",
+        "checkedAt": "2026-12-29",
+        "scope": "型番406、407、417の掲載年と名称。"
+      }
+    ]
+  },
+  {
+    "id": "pipe-oom-paul",
+    "name": "オームポール",
+    "originalName": "Oom Paul",
+    "category": "pipe",
+    "subcategory": "深い曲がりのあるパイプ",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "Peterson Pipe Notesは、ピーターソンの1896年版カタログに載った02番から、後のオームポールへの形の変化をたどっている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "peterson-oom-paul"
+        ]
+      },
+      "appearance": {
+        "text": "深い円筒形のボウルのすぐ横で、軸がほぼ垂直に立ち上がる。上端で吸い口が大きく曲がるため、横から見ると全体が深いU字を描く。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "stanion-pipe-shapes",
+          "tsuge-classic-shapes"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "ハンガリアン（Hungarian）とも呼ばれる。オームポールは南アフリカ共和国（トランスヴァール）の大統領ポール・クリューガーの愛称に由来する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "stanion-pipe-shapes",
+          "pipe-guys-shapes",
+          "tsuge-classic-shapes"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "写真館の古い台紙を整理する探偵。深いU字のパイプを手掛かりに人物を照合する。",
+      "rationale": "横顔の一部が切れている集合写真でも、ボウルと軸が並んだ輪郭を残せば別の写真と比較できる。",
+      "counterpoint": "肖像画家なら、注文主の希望で特徴的な曲がりを控えめに描く。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "二枚の写真を重ねる"
+      ],
+      "props": [
+        "写真台紙",
+        "拡大鏡",
+        "封筒"
+      ]
+    },
+    "tags": [
+      "曲管",
+      "フルベント",
+      "円筒形",
+      "ハンガリアン",
+      "Hungarian",
+      "探偵",
+      "寡黙",
+      "昭和",
+      "伝統"
+    ],
+    "palette": [
+      "#582F22",
+      "#C0A27E",
+      "#272221"
+    ],
+    "relatedIds": [
+      "peterson-system",
+      "pipe-calabash",
+      "pipe-cavalier"
+    ],
+    "sources": [
+      {
+        "id": "stanion-pipe-shapes",
+        "title": "The Many Shapes and Styles of Tobacco Pipes",
+        "publisher": "Smokingpipes Daily Reader",
+        "url": "https://www.smokingpipes.com/smokingpipesblog/single.cfm/post/the-many-shapes-and-styles-tobacco-pipes",
+        "checkedAt": "2026-12-29",
+        "scope": "ボウルやシャンク、吸い口の形、各型式の違いと別名。"
+      },
+      {
+        "id": "tsuge-classic-shapes",
+        "title": "パイプの基本形「クラシックシェイプ」とは？主な形状紹介",
+        "publisher": "柘製作所",
+        "url": "https://tsugepipe.co.jp/column/introduction-to-major-classic-shapes/",
+        "checkedAt": "2026-12-29",
+        "scope": "日本語の型式名、年代の目安、各部の形状、戦前の呼称。"
+      },
+      {
+        "id": "peterson-oom-paul",
+        "title": "206. Something About the 02 and 02BB Oom Paul Shapes",
+        "publisher": "Peterson Pipe Notes",
+        "url": "https://petersonpipenotes.org/206-something-about-the-02-and-02bb-oom-paul-shapes/",
+        "checkedAt": "2026-12-29",
+        "scope": "深く曲がった型式とポール・クリューガーにまつわる記録。"
+      },
+      {
+        "id": "pipe-guys-shapes",
+        "title": "Smoking Pipe Shapes Guide",
+        "publisher": "The Pipe Guys",
+        "url": "https://thepipeguys.com/smoking-pipe-shapes-guide/",
+        "checkedAt": "2026-12-29",
+        "scope": "型式別の輪郭、底の形状、素材、名称の由来。"
+      }
+    ]
+  },
+  {
+    "id": "pipe-calabash",
+    "name": "カラバッシュ",
+    "originalName": "Gourd Calabash",
+    "category": "pipe",
+    "subcategory": "ひょうたん製パイプ",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "Smokingpipesは、ひょうたんを使うこの型の起源をアフリカ南部に求めている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "calabash-origins"
+        ]
+      },
+      "history": {
+        "text": "第二次ボーア戦争（1899〜1902年）に従軍した兵士たちが、帰国時に土産として持ち帰ったと伝えられる。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "calabash-origins"
+        ]
+      },
+      "appearance": {
+        "text": "乾燥させたひょうたんの曲がりを生かし、太い側に取り外せる火皿をはめ込む。伝統的な火皿の素材はメシャム（海泡石）。火皿の下には空洞がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "tu-calabash"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "カラバッシュという名称は、ひょうたんの曲線を木材などで再現したパイプにも使われる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "tu-calabash"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "旅先の品を整理する作家。白い火皿と黄褐色のひょうたんを別々にスケッチする。",
+      "rationale": "二つの部品に同じ整理番号を振れば、ばらばらに見えた品が一組だと後の場面で示せる。",
+      "counterpoint": "記録を残さない旅人なら、色の違う二つの部品だけが荷物に残る。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "部品の絵に整理番号を記す"
+      ],
+      "props": [
+        "旅日記",
+        "荷札",
+        "色鉛筆"
+      ]
+    },
+    "tags": [
+      "ひょうたん",
+      "曲管",
+      "メシャム",
+      "瓢箪",
+      "海泡石",
+      "作家",
+      "几帳面",
+      "現代",
+      "伝統"
+    ],
+    "palette": [
+      "#DEA140",
+      "#F3E5CC",
+      "#342820"
+    ],
+    "relatedIds": [
+      "meerschaum-pipe",
+      "pipe-oom-paul",
+      "pipe-cavalier"
+    ],
+    "sources": [
+      {
+        "id": "tu-calabash",
+        "title": "Pipe Styles & Shapes",
+        "publisher": "Tobacconist University",
+        "url": "https://tobacconistuniversity.org/campus/pipe-styles-shapes/",
+        "checkedAt": "2026-12-29",
+        "scope": "伝統的なひょうたん製カラバッシュの構造と素材。"
+      },
+      {
+        "id": "calabash-origins",
+        "title": "Origins of the Calabash Pipe",
+        "publisher": "Smokingpipes Daily Reader",
+        "url": "https://www.smokingpipes.com/smokingpipesblog/single.cfm/post/origins-the-calabash-pipe",
+        "checkedAt": "2026-12-29",
+        "scope": "アフリカ南部でのひょうたんの利用と第二次ボーア戦争後の広がり。"
+      }
+    ]
+  },
+  {
+    "id": "pipe-cutty",
+    "name": "カッティ",
+    "originalName": "Cutty",
+    "category": "pipe",
+    "subcategory": "前傾したボウル",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "粘土製のクレーパイプに見られた型で、ブライヤー材のパイプにも前傾した輪郭と底の突起が見られる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pipe-guys-shapes",
+          "stanion-pipe-shapes"
+        ]
+      },
+      "appearance": {
+        "text": "卵形のボウルが吸い口とは反対側に傾く。底には短い突起（スパー）が付くことが多い。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "stanion-pipe-shapes",
+          "pipe-guys-shapes"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "川岸の出土品を整理する研究者。白い粘土片の小さな突起を図に残す。",
+      "rationale": "破片と復元図を並べて、突起がボウルの底にあったことを示す場面に使える。",
+      "counterpoint": "旅先で素描する画家なら、突起を省き、前傾した輪郭を太い線で描く。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "破片の横に目盛りを置く"
+      ],
+      "props": [
+        "実測図",
+        "標本袋",
+        "折り尺"
+      ]
+    },
+    "tags": [
+      "前傾",
+      "突起付き",
+      "クレー",
+      "粘土",
+      "カティ",
+      "研究者",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#E8D4B3",
+      "#907551",
+      "#625A50"
+    ],
+    "relatedIds": [
+      "pipe-acorn",
+      "pipe-dublin",
+      "meerschaum-pipe"
+    ],
+    "sources": [
+      {
+        "id": "stanion-pipe-shapes",
+        "title": "The Many Shapes and Styles of Tobacco Pipes",
+        "publisher": "Smokingpipes Daily Reader",
+        "url": "https://www.smokingpipes.com/smokingpipesblog/single.cfm/post/the-many-shapes-and-styles-tobacco-pipes",
+        "checkedAt": "2026-12-29",
+        "scope": "ボウルやシャンク、吸い口の形、各型式の違いと別名。"
+      },
+      {
+        "id": "pipe-guys-shapes",
+        "title": "Smoking Pipe Shapes Guide",
+        "publisher": "The Pipe Guys",
+        "url": "https://thepipeguys.com/smoking-pipe-shapes-guide/",
+        "checkedAt": "2026-12-29",
+        "scope": "型式別の輪郭、底の形状、素材、名称の由来。"
+      }
+    ]
+  },
+  {
+    "id": "pipe-cavalier",
+    "name": "キャバリエ",
+    "originalName": "Cavalier",
+    "category": "pipe",
+    "subcategory": "軸の下端に栓があるパイプ",
+    "kind": "type",
+    "brand": "該当なし",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "The Pipe Guysは、チロル地方の伝統的なパイプを原型に挙げている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "pipe-guys-shapes"
+        ]
+      },
+      "appearance": {
+        "text": "斜めの軸がボウルの底より下まで伸びる。軸の下端には取り外せる栓があり、内部にたまった水分を排出できる。ボウルと軸が枝分かれしたように見える。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pipe-guys-shapes",
+          "stanion-pipe-shapes"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "金具を修復する職人。作業台の小皿に軸の下端から外した栓を置く。",
+      "rationale": "栓の模様と斜めの軸を一緒に描けば、小さな金具がどこに収まるかを示せる。",
+      "counterpoint": "探偵の場面なら、栓だけを先に見せ、後で軸の下端が開いたパイプを登場させる。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "昭和",
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "栓を小皿に分ける"
+      ],
+      "props": [
+        "部品皿",
+        "ルーペ",
+        "柔らかい布"
+      ]
+    },
+    "tags": [
+      "栓付き",
+      "曲管",
+      "丸軸",
+      "キャヴァリエ",
+      "職人",
+      "寡黙",
+      "昭和",
+      "現代",
+      "伝統"
+    ],
+    "palette": [
+      "#A4512D",
+      "#B5A18C",
+      "#282421"
+    ],
+    "relatedIds": [
+      "pipe-oom-paul",
+      "pipe-cherrywood",
+      "peterson-system"
+    ],
+    "sources": [
+      {
+        "id": "pipe-guys-shapes",
+        "title": "Smoking Pipe Shapes Guide",
+        "publisher": "The Pipe Guys",
+        "url": "https://thepipeguys.com/smoking-pipe-shapes-guide/",
+        "checkedAt": "2026-12-29",
+        "scope": "型式別の輪郭、底の形状、素材、名称の由来。"
+      },
+      {
+        "id": "stanion-pipe-shapes",
+        "title": "The Many Shapes and Styles of Tobacco Pipes",
+        "publisher": "Smokingpipes Daily Reader",
+        "url": "https://www.smokingpipes.com/smokingpipesblog/single.cfm/post/the-many-shapes-and-styles-tobacco-pipes",
+        "checkedAt": "2026-12-29",
+        "scope": "ボウルやシャンク、吸い口の形、各型式の違いと別名。"
+      }
+    ]
+  }
+]
