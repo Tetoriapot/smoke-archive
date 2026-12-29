@@ -107,6 +107,15 @@ export function Silhouette({
             <path d="M109 53h22m-26 8h30m-26 8h22M117 112q-11 27 3 27t3-27" />
           </g>
         )}
+        {category === "knife" && (
+          <g transform="rotate(-29 120 75)">
+            <path d="M20 57h110v38H86Q42 95 20 57Z" fill="currentColor" fillOpacity=".055" />
+            <path d="M20 57q32 27 68 27h32V57m10-7h8v52h-8z" />
+            <path d="M138 59q28 3 68-2 14-2 14 16v13q0 9-10 6-38-9-72 0z" fill="currentColor" fillOpacity=".09" />
+            <circle cx="153" cy="75" r="3" />
+            <circle cx="202" cy="74" r="3" />
+          </g>
+        )}
         {category === "cigarette" && (
           <>
             <path

@@ -65,6 +65,7 @@ export const armsCategories: CategoryInfo[] = [
   { id: "shield", label: "盾", short: "盾", en: "SHIELDS", number: "05" },
   { id: "armor", label: "着用する防具", short: "防具", en: "BODY ARMOR", number: "06" },
   { id: "alarm", label: "警笛・防犯ブザー", short: "警笛・ブザー", en: "ALARMS", number: "07" },
+  { id: "knife", label: "ナイフ", short: "ナイフ", en: "KNIVES", number: "08" },
 ];
 export const categories = [...smokingCategories, ...armsCategories];
 export const factLabels: Record<FactKey, string> = {

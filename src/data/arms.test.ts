@@ -7,15 +7,17 @@ const search = (query: string, tags: string[] = []) =>
   filterItems(items, { ...initialFilters, query, tags }).map((item) => item.id);
 
 describe("illustrated firearms and personal protection", () => {
-  it("keeps both groups distinct and includes the original records", () => {
+  it("keeps firearms, protection and knives distinct and includes the original records", () => {
     const guns = items.filter((item) =>
       ["handgun", "rifle", "antique"].includes(item.category),
     );
     expect(guns).toHaveLength(40);
-    expect(items).toHaveLength(64);
-    expect(search("", ["護身具"])).toEqual(
-      items.filter((item) => !guns.includes(item)).map((item) => item.id),
+    const protection = items.filter((item) =>
+      ["japanese", "shield", "armor", "alarm"].includes(item.category),
     );
+    expect(protection).toHaveLength(24);
+    expect(items).toHaveLength(80);
+    expect(search("", ["護身具"])).toEqual(protection.map((item) => item.id));
     expect(items.map((item) => item.id)).toEqual(expect.arrayContaining([
       "colt-saa", "garand-m1", "japanese-matchlock", "jitte", "tessen",
       "wrexham-buckler", "kusari-katabira", "metropolitan-whistle",
@@ -27,8 +29,10 @@ describe("illustrated firearms and personal protection", () => {
     const rifles = search("", ["ゲーム", "実銃", "小銃"]);
     expect(handguns).toHaveLength(8);
     expect(rifles).toHaveLength(8);
-    expect(search("バイオハザード")).toEqual(handguns);
-    expect(search("Resident Evil")).toEqual(handguns);
+    const reKnives = ["re4-combat-knife", "re4-fighting-knife"];
+    expect(search("バイオハザード")).toEqual([...handguns, ...reKnives]);
+    expect(search("Resident Evil")).toEqual([...handguns, ...reKnives]);
+    expect(search("バイオハザード", ["拳銃"])).toEqual(handguns);
     expect(search("ＰＵＢＧ")).toEqual(rifles);
     for (const item of items.filter((entry) => entry.tags.includes("ゲーム"))) {
       expect(item.facts.culture.sourceIds.length, item.id).toBeGreaterThan(0);
@@ -37,8 +41,10 @@ describe("illustrated firearms and personal protection", () => {
   });
 
   it("finds game titles, aliases and model names together", () => {
-    expect(search("ばいおRE4")).toEqual(["sg-09-r", "sentinel-nine"]);
-    expect(search("バイオハザードRE：4")).toEqual(["sg-09-r", "sentinel-nine"]);
+    const re4 = ["sg-09-r", "sentinel-nine", "re4-combat-knife", "re4-fighting-knife"];
+    expect(search("ばいおRE4")).toEqual(re4);
+    expect(search("バイオハザードRE：4")).toEqual(re4);
+    expect(search("ばいおRE4", ["拳銃"])).toEqual(["sg-09-r", "sentinel-nine"]);
     expect(search("レオン センチネルナイン")).toEqual(["sentinel-nine"]);
     expect(search("RE:2 クレア")).toEqual(["sls-60"]);
     expect(search("CoD Kar98k")).toEqual(["mauser-kar98k"]);
@@ -46,8 +52,38 @@ describe("illustrated firearms and personal protection", () => {
     expect(search("メタルギア")).toEqual(["famas-f1"]);
   });
 
-  it("keeps story dates and contract years out of the year filter", () => {
-    for (const id of ["ashford-gold-luger", "fn-scar-l"]) {
+  it("finds the same 16 knives by category, reading and tag", () => {
+    const knives = filterItems(items, { ...initialFilters, category: "knife" });
+    expect(knives).toHaveLength(16);
+    expect(search("ないふ")).toEqual(knives.map((item) => item.id));
+    expect(search("", ["ナイフ"])).toEqual(search("ないふ"));
+    expect(search("サバイバルナイフ")).toHaveLength(6);
+    expect(search("折りたたみ", ["ナイフ"])).toEqual(search("折り畳み", ["ナイフ"]));
+    expect(search("", ["折りたたみ"])).toHaveLength(5);
+  });
+
+  it("matches knife names, materials, games and alternate spellings", () => {
+    expect(search("ひごのかみ")).toEqual(["higonokami"]);
+    expect(search("ＦＡＬＬＫＮＩＶＥＮ Ｆ１")).toEqual(["fallkniven-f1"]);
+    expect(search("サバイバルナイフ", ["宇宙"])).toEqual(["freedom-7-knife", "apollo-13-machete"]);
+    expect(search("バイオRE4", ["ナイフ"])).toEqual(["re4-combat-knife", "re4-fighting-knife"]);
+    expect(search("", ["折りたたみ", "真鍮"])).toEqual(["buck-110"]);
+  });
+
+  it("keeps related knife references within the category", () => {
+    const knives = items.filter((item) => item.category === "knife");
+    for (const knife of knives) {
+      expect(knife.relatedIds.length, knife.id).toBeGreaterThan(0);
+      for (const id of knife.relatedIds)
+        expect(knives.some((other) => other.id === id && id !== knife.id)).toBe(true);
+    }
+  });
+
+  it("keeps story dates, patent years and collection dates out of the year filter", () => {
+    for (const id of [
+      "ashford-gold-luger", "fn-scar-l", "higonokami", "swiss-officers-knife",
+      "apollo-13-machete", "freedom-7-knife", "puukko", "ulu",
+    ]) {
       const item = items.find((entry) => entry.id === id)!;
       expect(item.introducedYear).toBeNull();
       expect(item.dateSourceIds).toEqual([]);
@@ -69,6 +105,8 @@ describe("illustrated firearms and personal protection", () => {
       ["lee-enfield-smle", 1915], ["baker-rifle", 1800],
       ["sg-09-r", 2023], ["mauser-kar98k", 1935], ["steyr-aug", 1977],
       ["remington-m24", 1988], ["simonov-sks", 1949],
+      ["fallkniven-f1", 1995], ["morakniv-garberg", 2016], ["laguiole", 1829],
+      ["opinel-no-8", 1897], ["buck-110", 1964],
     ] as const) {
       const item = items.find((entry) => entry.id === id)!;
       expect(existsInYear(item, year - 1)).toBe(false);

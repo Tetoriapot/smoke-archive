@@ -8188,5 +8188,2055 @@
         "scope": "SKSの表記とゲーム内での分類。"
       }
     ]
+  },
+  {
+    "id": "fallkniven-f1",
+    "name": "ファルクニーベン F1",
+    "originalName": "Fällkniven F1 Pilot Survival Knife",
+    "category": "knife",
+    "subcategory": "サバイバルナイフ（固定刃）",
+    "kind": "product",
+    "brand": "Fällkniven",
+    "introducedYear": 1995,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "ki-f1-history"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ファルクニーベン社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ki-f1-history"
+        ]
+      },
+      "origin": {
+        "text": "スウェーデン。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ki-f1-history"
+        ]
+      },
+      "history": {
+        "text": "1995年にスウェーデン空軍のパイロット用として納入され、翌1996年に民間向けの販売が始まった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ki-f1-history"
+        ]
+      },
+      "appearance": {
+        "text": "柄はゴムのような感触の樹脂製で、端にはひもを通す丸い穴がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "blade-reviews-f1"
+        ]
+      },
+      "culture": {
+        "text": "『Knives Illustrated』の筆者は、スウェーデンの同社店舗で、従来の空軍用ナイフとF1を並べた展示を見たと記している。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ki-f1-history"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "退役した操縦士が、古い装備写真を見ながら展示用の年表に日付を書き足す。",
+      "rationale": "受け取った年と店頭で見かけた年を分けて記録しており、二つの年を覚えている。",
+      "counterpoint": "隣で話を聞く娘は、写真の端に写った手編みのひものほうを覚えている。",
+      "matches": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "飛行日誌",
+        "装備写真",
+        "編みひも"
+      ]
+    },
+    "tags": [
+      "サバイバルナイフ",
+      "固定刃",
+      "スウェーデン",
+      "ナイフ",
+      "航空",
+      "パイロット",
+      "サバイバル",
+      "アウトドア",
+      "ファルクニーヴェン",
+      "ファルクニーベンF1",
+      "Fallkniven",
+      "F-1"
+    ],
+    "palette": [
+      "#38342E",
+      "#74685C",
+      "#BBB1A3",
+      "#EEDCCA"
+    ],
+    "relatedIds": [
+      "morakniv-garberg",
+      "young-survival-knife"
+    ],
+    "sources": [
+      {
+        "id": "ki-f1-history",
+        "publisher": "Knives Illustrated",
+        "title": "Fällkniven A1x（History of F1 Survival Knife）",
+        "url": "https://www.knivesillustrated.com/fallkniven-a1x-strong-survival-knife/",
+        "checkedAt": "2026-12-30",
+        "scope": "スウェーデン空軍向けのF1の納入と民間向けの発売時期。"
+      },
+      {
+        "id": "blade-reviews-f1",
+        "publisher": "BladeReviews.com",
+        "title": "Fallkniven F1 Review",
+        "url": "https://bladereviews.com/fallkniven-f1-review/",
+        "checkedAt": "2026-12-30",
+        "scope": "柄の素材と形、柄の端の穴。"
+      }
+    ]
+  },
+  {
+    "id": "morakniv-garberg",
+    "name": "モーラナイフ ガーバーグ",
+    "originalName": "Morakniv Garberg",
+    "category": "knife",
+    "subcategory": "サバイバルナイフ（固定刃）",
+    "kind": "product",
+    "brand": "Morakniv",
+    "introducedYear": 2016,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "mora-garberg-2016"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "モーラナイフ社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mora-garberg-2016"
+        ]
+      },
+      "origin": {
+        "text": "スウェーデン。工場はモーラにある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mora-garberg-2016"
+        ]
+      },
+      "history": {
+        "text": "2016年、米国ラスベガスの展示会で発表された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mora-garberg-2016"
+        ]
+      },
+      "appearance": {
+        "text": "発表時のモデルは、ステンレス鋼が刃から柄の末端まで続くフルタング構造。黒い革の鞘が付属した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mora-garberg-2016",
+          "gear-garberg"
+        ]
+      },
+      "culture": {
+        "text": "野外活動を扱う『GearJunkie』は、森で過ごすための技術を指すブッシュクラフトの道具として紹介した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gear-garberg"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "野外雑誌の編集者が、同じ道具を森で撮った写真と白い机の上で撮った写真から一枚を選ぶ。",
+      "rationale": "黒い鞘の縫い目が背景に紛れるため、誌面に載せる大きさで印刷して見比べる。",
+      "counterpoint": "取材先の職人は、縫い目よりも森の地面に残る季節の跡を見てほしいと話す。",
+      "matches": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "校正紙",
+        "革の見本",
+        "取材ノート"
+      ]
+    },
+    "tags": [
+      "サバイバルナイフ",
+      "固定刃",
+      "ブッシュクラフト",
+      "ナイフ",
+      "サバイバル",
+      "アウトドア",
+      "キャンプ",
+      "スウェーデン",
+      "モーラ",
+      "ガルベルグ",
+      "フルタング",
+      "ステンレス",
+      "革鞘"
+    ],
+    "palette": [
+      "#363531",
+      "#655E55",
+      "#B6AFA4",
+      "#E8DAC3"
+    ],
+    "relatedIds": [
+      "fallkniven-f1",
+      "puukko"
+    ],
+    "sources": [
+      {
+        "id": "mora-garberg-2016",
+        "publisher": "Morakniv",
+        "title": "Morakniv launches Full tang knife",
+        "url": "https://www.mynewsdesk.com/se/morakniv/pressreleases/morakniv-launches-full-tang-knife-1295181",
+        "checkedAt": "2026-12-30",
+        "scope": "2016年の発表、モーラの工場、刃と鞘の素材。"
+      },
+      {
+        "id": "gear-garberg",
+        "publisher": "GearJunkie",
+        "title": "Morakniv Garberg ‘Ultimate Knife for Bushcraft’",
+        "url": "https://gearjunkie.com/knives/morakniv-garberg-survival-bushcraft-knife",
+        "checkedAt": "2026-12-30",
+        "scope": "刃から柄に続く鋼材と野外活動での位置付け。"
+      }
+    ]
+  },
+  {
+    "id": "collins-v44",
+    "name": "V44 サバイバルナイフ",
+    "originalName": "V 44 Survival Knife / Collins No. 18",
+    "category": "knife",
+    "subcategory": "ボウイ型サバイバルナイフ（固定刃）",
+    "kind": "type",
+    "brand": "Collins & Co.",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "オーストラリア戦争記念館の収蔵品はコリンズ社製。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-v44"
+        ]
+      },
+      "origin": {
+        "text": "収蔵品の製造国は米国。第二次世界大戦中にはオーストラリアでも生産された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-v44"
+        ]
+      },
+      "history": {
+        "text": "1934年にパナマとハワイの航空要員向けに原型が開発された。制式採用年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-v44"
+        ]
+      },
+      "appearance": {
+        "text": "幅広いボウイ型の刃に、真鍮の鍔と緑色の樹脂製の柄が付く。鞘は革製。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-v44"
+        ]
+      },
+      "culture": {
+        "text": "もともとは航空要員がパラシュートの装具に付ける密林用の非常装備に含まれていた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-v44"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "戦時中の衣装を調べる美術担当者が、白黒写真の柄を茶色で描いた後に収蔵台帳を開く。",
+      "rationale": "台帳の材質欄に緑の樹脂とあり、木目まで描いた原画の横に訂正用の色紙を貼る。",
+      "counterpoint": "小道具係は、以前の公演で使った木製模型も初演の記録として残しておく。",
+      "matches": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "衣装原画",
+        "色紙",
+        "収蔵台帳"
+      ]
+    },
+    "tags": [
+      "サバイバルナイフ",
+      "ボウイナイフ",
+      "航空",
+      "ナイフ",
+      "固定刃",
+      "サバイバル",
+      "米国",
+      "第二次世界大戦",
+      "コリンズ",
+      "V-44",
+      "Bowie",
+      "真鍮",
+      "革鞘"
+    ],
+    "palette": [
+      "#3F4635",
+      "#A78045",
+      "#D4B270",
+      "#C5B8AB"
+    ],
+    "relatedIds": [
+      "young-survival-knife",
+      "freedom-7-knife"
+    ],
+    "sources": [
+      {
+        "id": "awm-v44",
+        "publisher": "オーストラリア戦争記念館",
+        "title": "V 44 Survival Knife & Scabbard",
+        "url": "https://www.awm.gov.au/collection/C1121270",
+        "checkedAt": "2026-12-30",
+        "scope": "コリンズ社製の収蔵品、原型の開発年と航空装備としての来歴。"
+      }
+    ]
+  },
+  {
+    "id": "young-survival-knife",
+    "name": "ヤング搭乗員のサバイバルナイフ",
+    "originalName": "B. G. Young’s Survival Knife and Scabbard",
+    "category": "knife",
+    "subcategory": "搭乗員のサバイバルナイフ（固定刃）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "製造元は未確認。収蔵記録には「不明」とある。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "ベトナムのフーコック島でオーストラリア空軍の操縦士が譲り受けた品。製造国は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-young-knife"
+        ]
+      },
+      "history": {
+        "text": "1966年10月から11月ごろ、ブライアン・ジェフリー・ヤングが米海兵隊員リー・ランキンから受け取った。製造年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-young-knife"
+        ]
+      },
+      "appearance": {
+        "text": "革を使った握りの端は六角形。革の鞘の裏には黒いインクで「LEE RANKIN」と書かれている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-young-knife"
+        ]
+      },
+      "culture": {
+        "text": "オーストラリア戦争記念館は米海兵隊の「KA-BAR」型として記録している。鞘には以前の持ち主の名が残る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-young-knife"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "遺品を整理する家族が、持ち主の名と鞘の裏の署名が一致しないことに気付く。",
+      "rationale": "補給飛行の日誌と手紙の消印を照合すると、二人が同じ島にいた時期が分かる。",
+      "counterpoint": "資料を受け取った学芸員は、一人分しかない台帳の氏名欄に二人の名をどう残すか考える。",
+      "matches": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "作家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "飛行日誌",
+        "航空書簡",
+        "寄贈品の札"
+      ]
+    },
+    "tags": [
+      "サバイバルナイフ",
+      "航空",
+      "革鞘",
+      "ナイフ",
+      "固定刃",
+      "サバイバル",
+      "KA-BAR",
+      "KABAR",
+      "ケーバー",
+      "パイロット",
+      "ベトナム",
+      "オーストラリア"
+    ],
+    "palette": [
+      "#473728",
+      "#8D5B37",
+      "#A28A6C",
+      "#443C33"
+    ],
+    "relatedIds": [
+      "collins-v44",
+      "fallkniven-f1"
+    ],
+    "sources": [
+      {
+        "id": "awm-young-knife",
+        "publisher": "オーストラリア戦争記念館",
+        "title": "Survival knife and scabbard（B. G. Young）",
+        "url": "https://www.awm.gov.au/collection/C1117817",
+        "checkedAt": "2026-12-30",
+        "scope": "搭乗員が受け取った経緯、握りと鞘の特徴、型式の記録。"
+      }
+    ]
+  },
+  {
+    "id": "freedom-7-knife",
+    "name": "フリーダム7号のサバイバルナイフ",
+    "originalName": "Freedom 7 Astronaut Survival Knife",
+    "category": "knife",
+    "subcategory": "宇宙飛行士用サバイバルナイフ（固定刃）",
+    "kind": "type",
+    "brand": "Randall",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ランドール社。博物館の複製品はW・D・ランドール・ジュニアが寄贈した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nasmshepard-knife"
+        ]
+      },
+      "origin": {
+        "text": "米国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nasmshepard-knife"
+        ]
+      },
+      "history": {
+        "text": "1961年5月5日、アラン・シェパードが搭乗した宇宙船フリーダム7号に同型のナイフが積まれた。型式の初出年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nasmshepard-knife",
+          "nasa-freedom7"
+        ]
+      },
+      "appearance": {
+        "text": "収蔵されている複製品は鋼の刃に、薄い黄褐色のマイカルタ製の柄と革ひもを組み合わせている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nasmshepard-knife"
+        ]
+      },
+      "culture": {
+        "text": "実際に飛行したナイフは大西洋への着水後、ハッチが外れた際に失われた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nasmshepard-knife"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "科学館の解説員が、展示ケースの説明札に「同型の複製品」と一行加える。",
+      "rationale": "宇宙船に積まれた品と寄贈品の違いが分かるように、着水時と寄贈時の記録を並べる。",
+      "counterpoint": "見学に来た作家は、現存する展示品よりも、海に残った品の行方を題材に選ぶ。",
+      "matches": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "作家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "着水写真",
+        "寄贈状",
+        "展示ケース"
+      ]
+    },
+    "tags": [
+      "サバイバルナイフ",
+      "宇宙",
+      "米国",
+      "ナイフ",
+      "固定刃",
+      "サバイバル",
+      "NASA",
+      "シェパード",
+      "ランドール",
+      "マーキュリー",
+      "フリーダム７号"
+    ],
+    "palette": [
+      "#9D7849",
+      "#E6CC9C",
+      "#736252",
+      "#C5B7A4"
+    ],
+    "relatedIds": [
+      "apollo-13-machete",
+      "collins-v44"
+    ],
+    "sources": [
+      {
+        "id": "nasmshepard-knife",
+        "publisher": "スミソニアン国立航空宇宙博物館",
+        "title": "Knife, Astronaut Survival",
+        "url": "https://www.si.edu/object/knife-astronaut-survival%3Anasm_A19620001000",
+        "checkedAt": "2026-12-30",
+        "scope": "ランドール製の複製品の素材、オリジナルの搭載と紛失の経緯。"
+      },
+      {
+        "id": "nasa-freedom7",
+        "publisher": "NASA",
+        "title": "Mercury-Redstone 3: Freedom 7",
+        "url": "https://www.nasa.gov/mission/mercury-redstone-3-freedom-7/",
+        "checkedAt": "2026-12-30",
+        "scope": "飛行日、宇宙船と搭乗者。"
+      }
+    ]
+  },
+  {
+    "id": "apollo-13-machete",
+    "name": "アポロ13号のサバイバルマチェット",
+    "originalName": "Apollo 13 Survival Machete",
+    "category": "knife",
+    "subcategory": "大型サバイバルナイフ（マチェット）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "国立航空宇宙博物館は製造者としてB. Welson & Co.とW.R. Case & Sons Cutleryを挙げている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nasm-apollo-machete"
+        ]
+      },
+      "origin": {
+        "text": "米国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nasm-apollo-machete"
+        ]
+      },
+      "history": {
+        "text": "1979年にNASAがアポロ13号の非常装備を博物館に移管した。マチェット自体の登場年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nasm-apollo-machete"
+        ]
+      },
+      "appearance": {
+        "text": "柄はアルミニウム製。幅の広いステンレスの刃は、背の側がのこぎり状になっている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nasm-apollo-machete"
+        ]
+      },
+      "culture": {
+        "text": "宇宙船が密林地帯に緊急着陸した場合に備え、第1リュックに収められた地上用の道具。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nasm-apollo-machete"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "宇宙飛行展の企画者が、展示の最後に密林の地図と金属製のマチェットを並べる。",
+      "rationale": "帰還後に備えた荷物の中身を見せるため、リュックの番号を装備表と同じ書体で添える。",
+      "counterpoint": "図録の編集者は、飛行中の場面だけを追う構成をやめ、地上での準備から書き始める。",
+      "matches": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "作家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "装備表",
+        "地形図",
+        "番号札"
+      ]
+    },
+    "tags": [
+      "サバイバルナイフ",
+      "宇宙",
+      "マチェット",
+      "ナイフ",
+      "固定刃",
+      "サバイバル",
+      "NASA",
+      "アポロ13",
+      "アポロ",
+      "米国",
+      "マシェット",
+      "ステンレス"
+    ],
+    "palette": [
+      "#777169",
+      "#AAA39A",
+      "#E5D9C7",
+      "#8F857A"
+    ],
+    "relatedIds": [
+      "freedom-7-knife",
+      "collins-v44"
+    ],
+    "sources": [
+      {
+        "id": "nasm-apollo-machete",
+        "publisher": "スミソニアン国立航空宇宙博物館",
+        "title": "Machete, Rucksack #1, Survival Kit, Apollo 13",
+        "url": "https://postalmuseum.si.edu/object/nasm_A19790372004",
+        "checkedAt": "2026-12-30",
+        "scope": "アポロ13号の非常装備、製造元、素材と移管年。"
+      }
+    ]
+  },
+  {
+    "id": "re4-combat-knife",
+    "name": "コンバットナイフ（RE:4）",
+    "originalName": "Combat Knife (Resident Evil 4 Remake)",
+    "category": "knife",
+    "subcategory": "固定刃ナイフ（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "作中の製造元は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "レオンがラクーンシティ警察にいた時期に受け取ったという設定。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-re4-combat"
+        ]
+      },
+      "history": {
+        "text": "ラクーン事件から6年後もレオンが使っている。作中での製造年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-re4-combat",
+          "ps-re4"
+        ]
+      },
+      "appearance": {
+        "text": "細長い刃の付け根に鍔があり、握りには横向きの溝が並ぶ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-re4-combat",
+          "gamewith-re4-knives"
+        ]
+      },
+      "culture": {
+        "text": "『バイオハザード RE:4』でレオンが最初から持つナイフ。開発者によると、リメイク版ではナイフに耐久値を設けた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gamewith-re4-knives",
+          "dengeki-re4-interview"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "映画の小道具係が、新人時代と六年後の場面に同じ形の模型を二つ用意する。",
+      "rationale": "握りの溝の一つにだけ残る塗装の剥がれが、二つの時代をつなぐ目印になる。",
+      "counterpoint": "主演俳優は、長く大切にした品なら一度は修理しているはずだと提案する。",
+      "matches": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "撮影台本",
+        "連続写真",
+        "補修記録"
+      ]
+    },
+    "tags": [
+      "バイオハザード",
+      "RE:4",
+      "レオン",
+      "ナイフ",
+      "固定刃",
+      "ゲーム",
+      "作中モデル",
+      "コンバットナイフ",
+      "バイオRE4",
+      "バイオハザードRE4",
+      "バイオハザードRE:4",
+      "RE4",
+      "BIOHAZARD",
+      "Resident Evil",
+      "RPD"
+    ],
+    "palette": [
+      "#3F4235",
+      "#645B49",
+      "#353432",
+      "#B7A999"
+    ],
+    "relatedIds": [
+      "re4-fighting-knife",
+      "young-survival-knife"
+    ],
+    "sources": [
+      {
+        "id": "er-re4-combat",
+        "publisher": "Evil Resource",
+        "title": "Combat Knife (Resident Evil 4 Remake)",
+        "url": "https://www.evilresource.com/resident-evil-4-remake/weaponry/combat-knife",
+        "checkedAt": "2026-12-30",
+        "scope": "英語名、作中の外観とレオンが手にした時期。"
+      },
+      {
+        "id": "gamewith-re4-knives",
+        "publisher": "GameWith",
+        "title": "『バイオハザード RE:4』ナイフ一覧",
+        "url": "https://gamewith.jp/biohazard-re4/article/show/393259",
+        "checkedAt": "2026-12-30",
+        "scope": "日本語の名称と登場する場面。"
+      },
+      {
+        "id": "ps-re4",
+        "publisher": "PlayStation.Blog",
+        "title": "『バイオハザード RE:4』発売特集 第4回",
+        "url": "https://blog.ja.playstation.com/2023/03/24/20230324-biore4/",
+        "checkedAt": "2026-12-29",
+        "scope": "リメイク版の発売日とレオンの役割。"
+      },
+      {
+        "id": "dengeki-re4-interview",
+        "publisher": "電撃オンライン",
+        "title": "『バイオハザード RE:4』開発者インタビュー",
+        "url": "https://dengekionline.com/articles/175254/",
+        "checkedAt": "2026-12-30",
+        "scope": "原作との違いと、ナイフに耐久値を設けた理由。"
+      }
+    ]
+  },
+  {
+    "id": "re4-fighting-knife",
+    "name": "ファイティングナイフ（RE:4）",
+    "originalName": "Fighting Knife (Resident Evil 4 Remake)",
+    "category": "knife",
+    "subcategory": "固定刃ナイフ（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "作中の製造元は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "レオンと因縁のある元米陸軍所属のジャック・クラウザーにゆかりのある品。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-re4-fighting",
+          "ps-re4"
+        ]
+      },
+      "history": {
+        "text": "ゲーム内の説明では特注の一点物。製造年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-re4-fighting"
+        ]
+      },
+      "appearance": {
+        "text": "刃は幅広く、刃元から切っ先までの曲線が目立つ。柄の手前には鍔がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-re4-fighting",
+          "gamewith-re4-knives"
+        ]
+      },
+      "culture": {
+        "text": "『バイオハザード RE:4』では、クラウザーが登場するチャプター14で手に入る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-re4-fighting",
+          "gamewith-re4-knives"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "舞台を片付ける二人が、主役の箱から別の役の小道具を見つける。",
+      "rationale": "特注の模型は一本しかない。刃の曲線が衣装画に描かれたものと同じなので、元の持ち主が分かる。",
+      "counterpoint": "演出家は、持ち主が替わる場面を台詞で説明せず、終幕の立ち位置で示そうとする。",
+      "matches": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "衣装画",
+        "収納箱",
+        "舞台図"
+      ]
+    },
+    "tags": [
+      "バイオハザード",
+      "RE:4",
+      "クラウザー",
+      "ナイフ",
+      "固定刃",
+      "ゲーム",
+      "作中モデル",
+      "ファイティングナイフ",
+      "バイオRE4",
+      "バイオハザードRE4",
+      "バイオハザードRE:4",
+      "RE4",
+      "BIOHAZARD",
+      "Resident Evil"
+    ],
+    "palette": [
+      "#4F382B",
+      "#89583A",
+      "#CAA56F",
+      "#ACA49B"
+    ],
+    "relatedIds": [
+      "re4-combat-knife",
+      "collins-v44"
+    ],
+    "sources": [
+      {
+        "id": "er-re4-fighting",
+        "publisher": "Evil Resource",
+        "title": "Fighting Knife (Resident Evil 4 Remake)",
+        "url": "https://www.evilresource.com/resident-evil-4-remake/weaponry/fighting-knife",
+        "checkedAt": "2026-12-30",
+        "scope": "英語名、作中の外観、特注品という設定とクラウザーとの関係。"
+      },
+      {
+        "id": "gamewith-re4-knives",
+        "publisher": "GameWith",
+        "title": "『バイオハザード RE:4』ナイフ一覧",
+        "url": "https://gamewith.jp/biohazard-re4/article/show/393259",
+        "checkedAt": "2026-12-30",
+        "scope": "日本語の名称と登場する場面。"
+      },
+      {
+        "id": "ps-re4",
+        "publisher": "PlayStation.Blog",
+        "title": "『バイオハザード RE:4』発売特集 第4回",
+        "url": "https://blog.ja.playstation.com/2023/03/24/20230324-biore4/",
+        "checkedAt": "2026-12-29",
+        "scope": "リメイク版の発売日とレオンの役割。"
+      }
+    ]
+  },
+  {
+    "id": "opinel-no-8",
+    "name": "オピネル No.8",
+    "originalName": "Opinel N°08",
+    "category": "knife",
+    "subcategory": "折りたたみ式ポケットナイフ",
+    "kind": "product",
+    "brand": "Opinel",
+    "introducedYear": 1897,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "opinel-story"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ジョゼフ・オピネルが創業したオピネル社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "opinel-story"
+        ]
+      },
+      "origin": {
+        "text": "フランスのサヴォワ地方。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "opinel-story"
+        ]
+      },
+      "history": {
+        "text": "1897年、ジョゼフは01から12まで番号を付けた12種類のサイズをそろえた。No.8もその一つ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "opinel-story"
+        ]
+      },
+      "appearance": {
+        "text": "木の柄の先に金属の輪がある。現在の形につながる回転式の金具「ビロブロック」は1955年に考案された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "opinel-story",
+          "opinel-size"
+        ]
+      },
+      "culture": {
+        "text": "オピネル社はNo.8を代表的なサイズとし、料理や園芸などの日常の作業に使う例を挙げている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "opinel-size"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "時代劇の小道具係が、年代の異なる二つの場面で同じ番号の模型を使うか迷う。",
+      "rationale": "番号の歴史と金具の歴史を分けて調べると、古い場面に使う模型の形を絞り込める。",
+      "counterpoint": "古道具店主は、祖父が後から部品を替えたことまで書いた修理帳を見せる。",
+      "matches": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "道具箱",
+        "修理帳",
+        "白黒の家族写真"
+      ]
+    },
+    "tags": [
+      "折りたたみ",
+      "フランス",
+      "木製の柄",
+      "ナイフ",
+      "折り畳み",
+      "ポケットナイフ",
+      "フォールディングナイフ",
+      "キャンプ",
+      "アウトドア",
+      "オピネル8",
+      "No8",
+      "No.08",
+      "No.8",
+      "8番"
+    ],
+    "palette": [
+      "#BA743C",
+      "#EAB475",
+      "#72665B",
+      "#CBBEAB"
+    ],
+    "relatedIds": [
+      "laguiole",
+      "higonokami"
+    ],
+    "sources": [
+      {
+        "id": "opinel-story",
+        "publisher": "Opinel",
+        "title": "Who we are",
+        "url": "https://www.opinel.com/en-gb/the-brand/who-we-are",
+        "checkedAt": "2026-12-30",
+        "scope": "創業地、番号付きのサイズ展開と回転式の金具の歴史。"
+      },
+      {
+        "id": "opinel-size",
+        "publisher": "Opinel",
+        "title": "Choosing the size of a pocket knife",
+        "url": "https://www.opinel.com/en-int/opinel-and-me/news/choosing-the-size-pocket-knife",
+        "checkedAt": "2026-12-30",
+        "scope": "番号と大きさ、木の柄とNo.8の位置付け。"
+      }
+    ]
+  },
+  {
+    "id": "swiss-officers-knife",
+    "name": "スイス・オフィサーナイフ",
+    "originalName": "Original Swiss Officer’s and Sports Knife",
+    "category": "knife",
+    "subcategory": "折りたたみ式多機能ナイフ",
+    "kind": "type",
+    "brand": "Victorinox",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ビクトリノックスの創業者カール・エルズナーが手がけた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "victorinox-history",
+          "victorinox-125"
+        ]
+      },
+      "origin": {
+        "text": "スイス。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "victorinox-history"
+        ]
+      },
+      "history": {
+        "text": "1891年にスイス軍に納められた兵士用とは別に、士官・スポーツ用の原型は1897年に特許を取得した。発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "victorinox-history",
+          "victorinox-125"
+        ]
+      },
+      "appearance": {
+        "text": "赤い柄に複数の道具を折りたたんで収める。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "victorinox-125"
+        ]
+      },
+      "culture": {
+        "text": "スイスアーミーナイフの原型として知られる。ビクトリノックスは2022年に125周年を記念した復刻版を発表した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "victorinox-history",
+          "victorinox-125"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "旅の持ち物を描く画家が、地図と切符だけの下絵に赤い折りたたみナイフを加える。",
+      "rationale": "旅先ごとに荷物の中身は替わっても、どの絵にも同じ赤い柄を残す。",
+      "counterpoint": "絵の注文主は、途中から柄の傷が消えていることに気付き、二代目を買った日のことを語り出す。",
+      "matches": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "スケッチ帳",
+        "鉄道切符",
+        "折り畳み地図"
+      ]
+    },
+    "tags": [
+      "折りたたみ",
+      "スイス",
+      "多機能",
+      "ナイフ",
+      "折り畳み",
+      "ポケットナイフ",
+      "十徳ナイフ",
+      "アーミーナイフ",
+      "スイスアーミーナイフ",
+      "ビクトリノックス",
+      "ヴィクトリノックス",
+      "Swiss Army Knife",
+      "マルチツール"
+    ],
+    "palette": [
+      "#952E29",
+      "#CC5440",
+      "#CAB78C",
+      "#695747"
+    ],
+    "relatedIds": [
+      "opinel-no-8",
+      "buck-110"
+    ],
+    "sources": [
+      {
+        "id": "victorinox-history",
+        "publisher": "Victorinox",
+        "title": "Our History",
+        "url": "https://www.victorinox.com/en-US/All-about-Victorinox/History/cms/history/",
+        "checkedAt": "2026-12-30",
+        "scope": "1891年の兵士用、1897年の士官用の区別と美術館の収蔵。"
+      },
+      {
+        "id": "victorinox-125",
+        "publisher": "Victorinox",
+        "title": "Victorinox Celebrates a Very Special Anniversary",
+        "url": "https://www.victorinox.com/it-CH/Victorinox-celebrates-a-very-special-anniversary/press/press-sak-125-years-anniversary/",
+        "checkedAt": "2026-12-30",
+        "scope": "開発者、赤い外装と125周年の復刻。"
+      }
+    ]
+  },
+  {
+    "id": "higonokami",
+    "name": "肥後守（ひごのかみ）",
+    "originalName": "Higonokami",
+    "category": "knife",
+    "subcategory": "折りたたみ式小刀",
+    "kind": "type",
+    "brand": "肥後守",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "永尾かね駒製作所は、現在「肥後守」の商標を使える唯一の製作所と説明している。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nagao-higonokami"
+        ]
+      },
+      "origin": {
+        "text": "日本。兵庫県三木市の平田で製造が始まった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nagao-higonokami"
+        ]
+      },
+      "history": {
+        "text": "同社は、明治27年ごろに折りたためる構造が考案されたという説を紹介している。明治43年に「肥後守」の名が商標登録された。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "nagao-higonokami"
+        ]
+      },
+      "appearance": {
+        "text": "刃の根元から「チキリ」と呼ぶ小さな突起が出ている。刃先は初期の笹の葉のような形から角のある形へ変わった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nagao-higonokami"
+        ]
+      },
+      "culture": {
+        "text": "明治32年に肥後守ナイフ組合が設立された。最盛期には登録製造業者が40軒に達したという。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nagao-higonokami"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "金物店の店主が、引き出しに残っていた古い小刀を刃先の形ごとに並べる。",
+      "rationale": "祖父の帳面には屋号しか残っていないため、チキリと刃先の輪郭を実寸で写して横に貼る。",
+      "counterpoint": "仕入れ先の職人は、形が違っても同じ工房で作った品が混じっていると指摘する。",
+      "matches": {
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "仕入れ帳",
+        "薄紙",
+        "木の引き出し"
+      ]
+    },
+    "tags": [
+      "折りたたみ",
+      "日本",
+      "小刀",
+      "ナイフ",
+      "折り畳み",
+      "ひごのかみ",
+      "兵庫",
+      "三木",
+      "チキリ",
+      "肥後守ナイフ",
+      "永尾かね駒製作所",
+      "明治"
+    ],
+    "palette": [
+      "#B58A4A",
+      "#E7BD7D",
+      "#68574C",
+      "#B9AEA1"
+    ],
+    "relatedIds": [
+      "laguiole",
+      "opinel-no-8"
+    ],
+    "sources": [
+      {
+        "id": "nagao-higonokami",
+        "publisher": "永尾かね駒製作所",
+        "title": "肥後守の歴史",
+        "url": "https://www.higonokami.jp/history.html",
+        "checkedAt": "2026-12-30",
+        "scope": "三木での伝承、チキリの形、組合の設立と商標の登録。"
+      }
+    ]
+  },
+  {
+    "id": "buck-110",
+    "name": "バック 110 フォールディングハンター",
+    "originalName": "Buck 110 Folding Hunter",
+    "category": "knife",
+    "subcategory": "折りたたみ式ハンティングナイフ",
+    "kind": "product",
+    "brand": "Buck Knives",
+    "introducedYear": 1964,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "blade-buck-history"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "バック・ナイブズ社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "blade-buck-history"
+        ]
+      },
+      "origin": {
+        "text": "米国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "blade-buck-history"
+        ]
+      },
+      "history": {
+        "text": "1963年に開発され、1964年に「110 フォールディングハンター」として発売された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "blade-buck-history",
+          "blade-buck-110"
+        ]
+      },
+      "appearance": {
+        "text": "『BLADE』掲載モデルは、黒檀の柄の両端に真鍮の金具がある。刃の背は先端近くで弓なりにくぼむ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "blade-buck-110"
+        ]
+      },
+      "culture": {
+        "text": "大きな固定刃ナイフを持ち歩かずに済むよう、アル・バックが野外向けに折りたたみ式の開発を始めた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "blade-buck-110"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "山小屋の管理人が、忘れ物帳に黒い木の柄と両端の金具を描き込む。",
+      "rationale": "山小屋には同じ型の届け物が二つあり、真鍮に残る小さなへこみの位置だけが違っている。",
+      "counterpoint": "持ち主を名乗る客は、へこみのことは知らないが、もう一つを忘れた同行者の名を言い当てる。",
+      "matches": {
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "忘れ物帳",
+        "鉛筆",
+        "宿泊名簿"
+      ]
+    },
+    "tags": [
+      "折りたたみ",
+      "狩猟",
+      "米国",
+      "ナイフ",
+      "折り畳み",
+      "フォールディングナイフ",
+      "ハンティングナイフ",
+      "アウトドア",
+      "バック110",
+      "Buck110",
+      "黒檀",
+      "木製の柄",
+      "真鍮"
+    ],
+    "palette": [
+      "#39291F",
+      "#725136",
+      "#CBA45B",
+      "#E1CAAA"
+    ],
+    "relatedIds": [
+      "opinel-no-8",
+      "swiss-officers-knife"
+    ],
+    "sources": [
+      {
+        "id": "blade-buck-history",
+        "publisher": "BLADE Magazine",
+        "title": "Best Buck Knife: What Are The Company’s All-Time Classics",
+        "url": "https://blademag.com/buyers-guides/best-buck-knife",
+        "checkedAt": "2026-12-30",
+        "scope": "バック社の歩みと110の発売年。"
+      },
+      {
+        "id": "blade-buck-110",
+        "publisher": "BLADE Magazine",
+        "title": "Best Pocketknife Brands（Buck 110 Folding Hunter）",
+        "url": "https://blademag.com/featured-knives/best-pocketknife-brands",
+        "checkedAt": "2026-12-30",
+        "scope": "開発の背景と黒檀、真鍮を使ったモデルの外観。"
+      }
+    ]
+  },
+  {
+    "id": "laguiole",
+    "name": "ライヨールナイフ",
+    "originalName": "Couteau de Laguiole",
+    "category": "knife",
+    "subcategory": "折りたたみ式ポケットナイフ",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": 1829,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "musee-laguiole"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ライヨールの地元の職人たちが製造した。初期には鍛冶職人が多かった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "musee-laguiole"
+        ]
+      },
+      "origin": {
+        "text": "フランスのオーブラック地方。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "musee-laguiole"
+        ]
+      },
+      "history": {
+        "text": "ライヨール・ナイフ博物館の年表では、折りたたみ式が生まれたのは1829年。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "musee-laguiole"
+        ]
+      },
+      "appearance": {
+        "text": "刃も柄も細身で緩やかに反る。柄の背にはミツバチなどの飾りを施したものがある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "musee-laguiole"
+        ]
+      },
+      "culture": {
+        "text": "博物館によれば、初期のものには飾りがなく、ミツバチの意匠は1880年ごろに現れたとみられる。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "musee-laguiole"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "骨董市を取材する記者が、ミツバチの飾りがない一本を撮影する。",
+      "rationale": "店主が最初期の図版を開くと、飾りのない背の線がはっきり見える。",
+      "counterpoint": "同行した彫金職人は、隣に並んだ四つ葉の飾りをルーペで見比べている。",
+      "matches": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "古い図版",
+        "ルーペ",
+        "取材手帳"
+      ]
+    },
+    "tags": [
+      "折りたたみ",
+      "フランス",
+      "ミツバチ",
+      "ナイフ",
+      "折り畳み",
+      "ポケットナイフ",
+      "フォールディングナイフ",
+      "ラギオール",
+      "ライオール",
+      "ラギヨール",
+      "伝統"
+    ],
+    "palette": [
+      "#AD844F",
+      "#E5C99C",
+      "#785D3F",
+      "#C7BAAC"
+    ],
+    "relatedIds": [
+      "opinel-no-8",
+      "higonokami"
+    ],
+    "sources": [
+      {
+        "id": "musee-laguiole",
+        "publisher": "ライヨール・ナイフ博物館",
+        "title": "Musée du couteau de Laguiole",
+        "url": "https://www.musee-laguiole.com/",
+        "checkedAt": "2026-12-30",
+        "scope": "折りたたみ式の登場、地元の職人とミツバチの装飾。"
+      }
+    ]
+  },
+  {
+    "id": "puukko",
+    "name": "プーッコ",
+    "originalName": "Puukko",
+    "category": "knife",
+    "subcategory": "フィンランドの小刀（固定刃）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "フィンランド狩猟博物館の収蔵品はウーノ・アレクサンテリ・カウニスト作。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "finna-puukko"
+        ]
+      },
+      "origin": {
+        "text": "フィンランド。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "finna-puukko"
+        ]
+      },
+      "history": {
+        "text": "収蔵品の製作年代は1930年代。プーッコという型の初出年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "finna-puukko"
+        ]
+      },
+      "appearance": {
+        "text": "収蔵品は細い刃に、断面が楕円形のカバ材の柄を合わせている。柄は末端に向かって太くなる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "finna-puukko"
+        ]
+      },
+      "culture": {
+        "text": "博物館では毛皮の加工に関わる道具として、革の鞘と一緒に記録されている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "finna-puukko"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "木工職人が、家業を紹介する小冊子の表紙に古い小刀の柄を描く。",
+      "rationale": "木目が左右で違うので、親子が別々に描いた二枚を並べると、どちら側から見たかが分かる。",
+      "counterpoint": "革細工を学ぶ孫は、鞘の裏に続く縫い目も見えるように見開きの図を提案する。",
+      "matches": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "木目の見本",
+        "革鞘",
+        "冊子の下絵"
+      ]
+    },
+    "tags": [
+      "固定刃",
+      "フィンランド",
+      "木製の柄",
+      "ナイフ",
+      "プッコ",
+      "プーッコナイフ",
+      "北欧",
+      "小刀",
+      "カバ材",
+      "革鞘",
+      "伝統"
+    ],
+    "palette": [
+      "#A26F32",
+      "#E9BB7A",
+      "#7B552E",
+      "#C7BDB0"
+    ],
+    "relatedIds": [
+      "morakniv-garberg",
+      "kukri"
+    ],
+    "sources": [
+      {
+        "id": "finna-puukko",
+        "publisher": "フィンランド狩猟博物館／Finna",
+        "title": "Puukko + tuppi（MM 4778:1）",
+        "url": "https://www.finna.fi/Record/metsastysmuseo.knp-44721",
+        "checkedAt": "2026-12-30",
+        "scope": "製作者、製作年代、柄の木材と革の鞘。"
+      }
+    ]
+  },
+  {
+    "id": "kukri",
+    "name": "ククリ",
+    "originalName": "Kukri / Khukuri",
+    "category": "knife",
+    "subcategory": "内側に湾曲したナイフ（固定刃）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "英国国立陸軍博物館の収蔵品の製作者は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "ネパールのグルカと関わりの深い刃物。正確な起源は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nam-kukri"
+        ]
+      },
+      "history": {
+        "text": "収蔵品は1750年ごろから1814年ごろまでの間に作られたと推定されている。型式の登場年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nam-kukri"
+        ]
+      },
+      "appearance": {
+        "text": "刃が内側に大きく曲がる。収蔵品の刃は後世のものより細く、柄にはクルミ材を使っている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nam-kukri"
+        ]
+      },
+      "culture": {
+        "text": "英国国立陸軍博物館は、グルカを象徴する品として紹介し、日常の道具と軍用の両方に使われてきたと記している。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nam-kukri"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "博物画家が、同じ名で登録された二本の刃物を同じ縮尺で紙に写す。",
+      "rationale": "全長の数字だけでは伝わらない刃の幅と曲がり方の差を、一枚の図版で示せる。",
+      "counterpoint": "企画を担当する研究者は、輪郭よりも収蔵記録の年代に幅があることを伝えたい。",
+      "matches": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "方眼紙",
+        "木炭筆",
+        "収蔵カード"
+      ]
+    },
+    "tags": [
+      "固定刃",
+      "ネパール",
+      "グルカ",
+      "ナイフ",
+      "ククリナイフ",
+      "グルカナイフ",
+      "ククリ刀",
+      "湾曲",
+      "木製の柄",
+      "クルミ材",
+      "伝統"
+    ],
+    "palette": [
+      "#58391F",
+      "#925F37",
+      "#C4935A",
+      "#B4AAA0"
+    ],
+    "relatedIds": [
+      "puukko",
+      "ulu"
+    ],
+    "sources": [
+      {
+        "id": "nam-kukri",
+        "publisher": "英国国立陸軍博物館",
+        "title": "Kukri, 1750 (c)–1814 (c)",
+        "url": "https://collection.nam.ac.uk/detail.php?acc=1980-07-58-1",
+        "checkedAt": "2026-12-30",
+        "scope": "収蔵品の推定年代、クルミ材の柄とグルカとの関係。"
+      }
+    ]
+  },
+  {
+    "id": "ulu",
+    "name": "ウルナイフ",
+    "originalName": "Ulu / Semi-lunar Knife",
+    "category": "knife",
+    "subcategory": "半月形のナイフ（固定刃）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ウナラクリートの資料の製作者は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "北極圏西部に広く分布する。スミソニアンの収蔵品の一つは米国アラスカ州ウナラクリートのもの。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nmnh-ulu"
+        ]
+      },
+      "history": {
+        "text": "ウナラクリートの品は1880年に博物館が受け入れた。製作年と型式の初出年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nmnh-ulu"
+        ]
+      },
+      "appearance": {
+        "text": "半月形の刃の上に短い柄が付く。ノートン湾の収蔵例には鉄とセイウチの牙が使われている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nmnh-ulu",
+          "nmai-ulu"
+        ]
+      },
+      "culture": {
+        "text": "スミソニアンの解説によると、ウナラクリートの小型のウルは衣服作りに使われ、裁縫袋に収められていた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nmnh-ulu"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "仕立職人の遺品を整理する家族が、糸と針の間に半月形の小さな道具を見つける。",
+      "rationale": "残っていた裁縫袋の内側に、柄と同じ長さの擦れ跡がある。",
+      "counterpoint": "家族写真を調べていた孫は、同じ形でも大きさの違うものが台所に写っていると気付く。",
+      "matches": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "裁縫袋",
+        "糸巻き",
+        "古い家族写真"
+      ]
+    },
+    "tags": [
+      "半月形",
+      "アラスカ",
+      "裁縫",
+      "ナイフ",
+      "固定刃",
+      "ウル",
+      "uluuraq",
+      "北極圏",
+      "伝統"
+    ],
+    "palette": [
+      "#8F704D",
+      "#DDC192",
+      "#EBDCBF",
+      "#988D81"
+    ],
+    "relatedIds": [
+      "puukko",
+      "kukri"
+    ],
+    "sources": [
+      {
+        "id": "nmnh-ulu",
+        "publisher": "スミソニアン国立自然史博物館",
+        "title": "Woman’s Knife（E43866-0）",
+        "url": "https://www.si.edu/object/womans-knife%3Anmnhanthropology_8462832",
+        "checkedAt": "2026-12-30",
+        "scope": "アラスカの収蔵例、半月形の刃と衣服作りとの関係。"
+      },
+      {
+        "id": "nmai-ulu",
+        "publisher": "スミソニアン国立アメリカ・インディアン博物館",
+        "title": "Ulu knife（NMAI 224794）",
+        "url": "https://americanindian.si.edu/collections-search/object/NMAI_224794",
+        "checkedAt": "2026-12-30",
+        "scope": "ノートン湾の資料に使われたセイウチの牙と鉄。"
+      }
+    ]
   }
 ]

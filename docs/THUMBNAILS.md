@@ -1,10 +1,10 @@
 # サムネイルの作成記録
 
-2026年12月29日に、Codex内蔵の画像生成ツール（imagegen）で図版25枚を作成しました。各図版から切り出した199点と、個別に描いた拳銃16点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
+2026年12月29日と30日に、Codex内蔵の画像生成ツール（imagegen）で図版26枚を作成しました。各図版から切り出した207点と、個別に描いた拳銃16点、ナイフ8点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
 
 ## 出所と利用範囲
 
-全217点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
+全233点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
 
 生成物の権利については、[OpenAIの利用規約](https://openai.com/policies/terms-of-use/)の「Ownership of content」と[サービス契約](https://openai.com/policies/services-agreement/)の第4条を確認しました。OpenAIとの関係では、適用法が認める範囲で利用者または契約者が出力を所有します。この記録は各メーカーからの商標の使用許諾を示すものではありません。
 
@@ -166,9 +166,9 @@ Row 4 left: Extra tall burgundy packet with a single subtle gold raised medallio
 Row 4 right: A red and white Spanish soft pack with red and navy geometric top band, wide red field near bottom and bold navy serif “FORTUNA” in the white center.
 ```
 
-## 図版10・11・16〜18・23の共通部分
+## 図版10・11・16〜18・23・26の共通部分
 
-銃・護身具の64点にも、上記の「出所と利用範囲」を適用します。図版10・11・16〜18・23には次の共通部分に各図版の本文を続けたプロンプトを使いました。
+銃・護身具の80点にも、上記の「出所と利用範囲」を適用します。図版10・11・16〜18・23・26には次の共通部分に各図版の本文を続けたプロンプトを使いました。
 
 ```text
 Use case: scientific-educational
@@ -484,4 +484,26 @@ Use case: scientific-educational
 Asset type: ONE isolated individual specimen on a single wide LANDSCAPE 16:9 ivory watercolor paper background. Center the specimen at the center of the canvas with generous plain margins. No border, captions, logos, text or signature. Include a subtle short grey umber contact shadow immediately underneath.
 Style: exceptionally detailed vintage Japanese illustrated encyclopedia plates, precise fine sepia ink outlines, controlled cross hatching, naturalistic colored gouache and transparent watercolor washes, crisp edges, tactile paper grain, directional overhead left light, convincing volume, accurate materials, high legibility at small sizes. Objective, restrained and informational. No advertising, no people, no flame, no smoke, no scenery or decorative extras. All shapes and designs are original illustrative interpretations, no copying commercial logos.
 One neutral, historically informed illustration of a glo Hilo Plus heated tobacco device with TWO components lying parallel diagonally across the center of the canvas. One elongated sapphire blue charging case with a flat rounded rectangular body, soft-touch royal blue woven textile inset over the broad face, and a longitudinal recessed docking groove along one long edge; beside it a separate slimmer sapphire blue EasySwitch handheld pen with a rounded closed flat end, slender oblong dark glass unlit touchscreen set flush on its side. The pen is almost as long as the case, about half its width. Keep both items inside the central 65% of the frame. No tobacco sticks, no packaging, no third objects, no marks or labels of any kind.
+```
+
+## 固定刃ナイフのイラスト8点
+
+`fallkniven-f1`、`morakniv-garberg`、`collins-v44`、`young-survival-knife`、`freedom-7-knife`、`apollo-13-machete`、`re4-combat-knife`、`re4-fighting-knife`
+
+2026年12月30日に、航空・宇宙関連などのサバイバルナイフ6点と、作中モデル2点をSVGで個別に描きました。金属や柄の質感を描き分け、図版26の余白を使った紙地に重ねてWebPに変換しています。ゲームの画像素材は使用していません。
+
+## 図版26
+
+`opinel-no-8`、`swiss-officers-knife`、`higonokami`、`buck-110`、`laguiole`、`puukko`、`kukri`、`ulu`
+
+```text
+Museum object studies of craft, utility and pocket knives from several countries, one item ONLY per cell. All are open with tip facing left, in broad side profile and tilted very slightly so the handle extends upward to the right. The last one has a curved edge with handle above it. No hands, no sheaths or boxes, no logos, other tools, accessories, readable writing, background objects or scenes. In row-major order:
+Row 1 left: French Opinel-style No 8 outdoor folding pocket knife with pale honey beech cylindrical wood handle widening in a hooked fishtail butt. Shiny wide rotating silver collar and a gently curved silver blade with nail groove.
+Row 1 right: 1897 Swiss officer's pocket knife with classic rounded deep crimson fiber scales and four tiny brass rivets, a single narrow open bright metal blade pointing left, a small distinct corkscrew nested along the lower edge of the grip. Absolutely no emblem or writing.
+Row 2 left: Japanese Higonokami folding utility knife, slim straight satin blade, tip clipped at a blunt angle, flat very thin folded brass sheet handle, single exposed brass pivot pin, lanyard hole at butt, small curved black metal tab protruding at top near the joint.
+Row 2 right: American 1960s style folding hunter pocket knife, gently arched near-black ebony wood handle between TWO chunky polished brass bolsters, THREE small pin heads, bright wide silver concave clip point blade.
+Row 3 left: French Laguiole traditional folding knife, especially slender elegant curved yataghan-style narrow steel blade and slim polished blond cow horn handle that curves downward at heel, dotted metal pins, thin brass ends, tiny raised bee ornament above joint.
+Row 3 right: Finnish puukko craft knife with a slim short straight steel blade, a long, simple chunky oval curly birch wooden handle, visible curly brown flecks in warm pale wood, tapered towards blade, no crossguard.
+Row 4 left: Antique Nepalese kukri, slender broadening grey satin blade which bends very distinctly downward like an elbow, concave cutting edge underneath, hand turned dark brown walnut handle, flared pommel. Show a curved object, not a straight one.
+Row 4 right: Alaskan traditional ulu everyday sewing knife, upright in this one cell only, short horizontal curved pale antler handle on TOP in middle of a single polished steel half-moon blade with convex curved edge on bottom. Symmetric shape like an inverted fan. Compact silhouette, centered with ample surrounding blank space.
 ```

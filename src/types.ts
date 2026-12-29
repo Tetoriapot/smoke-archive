@@ -12,7 +12,8 @@ export type Category =
   | "japanese"
   | "shield"
   | "armor"
-  | "alarm";
+  | "alarm"
+  | "knife";
 export type CommonFactKey =
   | "manufacturer"
   | "origin"
