@@ -14,21 +14,28 @@ function renderRoute(hash: string, getItem = vi.fn(() => null)) {
 afterEach(() => vi.unstubAllGlobals());
 
 describe("archive navigation", () => {
-  it("lists both catalogs together in the main menu and on the home page", () => {
+  it("lists both catalogs together in the main menu", () => {
     const html = renderRoute("#/");
     const menu = html.match(/<nav\b[^>]*>(.*?)<\/nav>/s)?.[1] ?? "";
     expect(Array.from(menu.matchAll(/href="([^"]+)"/g), (m) => m[1])).toEqual([
       "#/", "#/catalog", "#/arms", "#/sources",
     ]);
-    const hero = html.match(/<section class="hero">(.*?)<\/section>/s)?.[1];
-    expect(hero).toContain('href="#/arms"');
-    expect(hero).toContain('href="#/catalog"');
+  });
+
+  it("starts the home page with search and hides the intro and categories", () => {
+    const html = renderRoute("#/");
+    expect(html).toMatch(/<section class="hero"[^>]* hidden/);
+    expect(html).toMatch(/<section class="category-section"[^>]* hidden/);
+    expect(html).toContain('<h1 id="collection-title">資料を探す');
+    expect(html).toContain('id="archive-search"');
+    expect(html.match(/class="card-art"/g)).toHaveLength(smokingCatalog.items.length);
   });
 
   it("keeps catalog cards and category filters separate", () => {
     for (const catalog of [smokingCatalog, armsCatalog]) {
       const html = renderRoute("#" + catalog.path);
       expect(html).toContain(`<h1>${catalog.label}</h1>`);
+      expect(html).not.toMatch(/<section class="category-section"[^>]* hidden/);
       expect(html.match(/class="category-tile /g)).toHaveLength(catalog.categories.length);
       const ids = Array.from(html.matchAll(/href="#\/item\/([^"]+)" class="card-art"/g), (m) => m[1]);
       expect(ids).toEqual(catalog.items.map((item) => item.id));

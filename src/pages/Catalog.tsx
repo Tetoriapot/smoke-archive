@@ -22,6 +22,7 @@ export function Catalog({
   catalog?: CatalogData;
 }) {
   const { items, categories } = catalog;
+  const CollectionTitle = home ? "h1" : "h2";
   const [filters, setFilters] = useState(initialFilters);
   const [sort, setSort] = useState("archive");
   const [expanded, setExpanded] = useState(false);
@@ -54,7 +55,7 @@ export function Catalog({
   return (
     <>
       {home ? (
-        <section className="hero">
+        <section className="hero" hidden>
           <div className="hero-copy">
             <p className="eyebrow">
               <span className="tiny-line" /> A REFERENCE FOR STORYTELLERS
@@ -95,7 +96,7 @@ export function Catalog({
           description={catalog.description}
         />
       )}
-      <section className="category-section" aria-label="カテゴリー">
+      <section className="category-section" aria-label="カテゴリー" hidden={home}>
         <div className="section-label">
           <span>{home ? catalog.label : "BROWSE BY CATEGORY"}</span>
           <button onClick={() => setFilters({ ...filters, category: "all" })}>
@@ -134,12 +135,12 @@ export function Catalog({
         <div className="section-title">
           <div>
             <span className="eyebrow">EXPLORE THE ARCHIVE</span>
-            <h2 id="collection-title">
+            <CollectionTitle id="collection-title">
               資料を探す{" "}
               <span>
                 {filtered.length} <small>件</small>
               </span>
-            </h2>
+            </CollectionTitle>
           </div>
           <button
             className="text-button"
@@ -305,7 +306,7 @@ export function Catalog({
           </div>
         ) : (
           <Empty title="条件に一致する資料がありません">
-            <p>カテゴリーや検索条件を変更してください。</p>
+            <p>{home ? "検索条件を変更してください。" : "カテゴリーや検索条件を変更してください。"}</p>
             <button
               className="secondary-button"
               onClick={() => setFilters(initialFilters)}
