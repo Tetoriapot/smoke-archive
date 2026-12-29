@@ -10238,5 +10238,2261 @@
         "scope": "ノートン湾の資料に使われたセイウチの牙と鉄。"
       }
     ]
+  },
+  {
+    "id": "re4-kitchen-knife",
+    "name": "キッチンナイフ（RE:4）",
+    "originalName": "Kitchen Knife (Resident Evil 4 Remake)",
+    "category": "knife",
+    "subcategory": "調理用ナイフ（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "作中の製造元は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "レオンが向かったヨーロッパの村では、農場の納屋にも置かれている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-re4-kitchen",
+          "ps-re4"
+        ]
+      },
+      "history": {
+        "text": "本編の舞台はラクーン事件の6年後。レオンは行方不明になった大統領令嬢を捜して村を訪れる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ps-re4"
+        ]
+      },
+      "appearance": {
+        "text": "調理用の包丁。刃先が欠けやすいと説明されている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-re4-kitchen"
+        ]
+      },
+      "culture": {
+        "text": "『バイオハザード RE:4』の本編とエイダ編の両方に登場する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gamewith-re4-knives",
+          "gw-re4-ada"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "料理人が、閉店した食堂の包丁を納屋で見つける。",
+      "rationale": "柄の小さな焼き印が、古い献立帳の表紙にある店の印と一致する。",
+      "counterpoint": "元の店主は、同じ印を付けた道具を近所にも配ったと話す。",
+      "matches": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "献立帳",
+        "木箱",
+        "焼き印"
+      ]
+    },
+    "tags": [
+      "バイオハザード",
+      "RE:4",
+      "包丁",
+      "ナイフ",
+      "ゲーム",
+      "作中モデル",
+      "バイオRE4",
+      "バイオハザードRE4",
+      "バイオハザードRE:4",
+      "RE4",
+      "BIOHAZARD",
+      "Resident Evil",
+      "キッチンナイフ",
+      "調理器具",
+      "農場"
+    ],
+    "palette": [
+      "#81604A",
+      "#BCA896",
+      "#5F4634",
+      "#D4C4B3"
+    ],
+    "relatedIds": [
+      "re4-boot-knife",
+      "re4-combat-knife"
+    ],
+    "sources": [
+      {
+        "id": "er-re4-kitchen",
+        "publisher": "Evil Resource",
+        "title": "Kitchen Knife (Resident Evil 4 Remake)",
+        "url": "https://www.evilresource.com/resident-evil-4-remake/weaponry/kitchen-knife",
+        "checkedAt": "2026-12-30",
+        "scope": "調理用という設定、刃の状態、農場での登場場所。"
+      },
+      {
+        "id": "gamewith-re4-knives",
+        "publisher": "GameWith",
+        "title": "『バイオハザード RE:4』ナイフ一覧",
+        "url": "https://gamewith.jp/biohazard-re4/article/show/393259",
+        "checkedAt": "2026-12-30",
+        "scope": "日本語の名称と登場する場面。"
+      },
+      {
+        "id": "ps-re4",
+        "publisher": "PlayStation.Blog",
+        "title": "『バイオハザード RE:4』発売特集 第4回",
+        "url": "https://blog.ja.playstation.com/2023/03/24/20230324-biore4/",
+        "checkedAt": "2026-12-29",
+        "scope": "リメイク版の発売日とレオンの役割。"
+      },
+      {
+        "id": "gw-re4-ada",
+        "publisher": "GameWith",
+        "title": "『バイオハザード RE:4』エイダ編の武器一覧と入手方法",
+        "url": "https://gamewith.jp/biohazard-re4/article/show/419145",
+        "checkedAt": "2026-12-30",
+        "scope": "エイダ編のナイフの名称と入手時期。"
+      }
+    ]
+  },
+  {
+    "id": "re4-boot-knife",
+    "name": "ショートナイフ（RE:4）",
+    "originalName": "Boot Knife (Resident Evil 4 Remake)",
+    "category": "knife",
+    "subcategory": "狩猟用ナイフ（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "作中の製造元は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "狩猟用の量産品。古城の入口にある礼拝堂にも登場する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-re4-boot"
+        ]
+      },
+      "history": {
+        "text": "本編ではチャプター7から登場する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gamewith-re4-knives"
+        ]
+      },
+      "appearance": {
+        "text": "価格を抑えた普及品で、耐久性は低いという設定。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-re4-boot"
+        ]
+      },
+      "culture": {
+        "text": "『バイオハザード RE:4』では本編とエイダ編に登場する。日本語名は「ショートナイフ」、英語名は「Boot Knife」。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-re4-boot",
+          "gamewith-re4-knives",
+          "gw-re4-ada"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "翻訳家が、同じ小道具に二つの名前が付いた台本を受け取る。",
+      "rationale": "場面番号と小道具の写真を照合すると、呼び名だけが違っている。",
+      "counterpoint": "演出家は、登場人物が育った地域の違いを示すため、両方の呼び名を残す。",
+      "matches": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "対訳台本",
+        "場面写真",
+        "用語集"
+      ]
+    },
+    "tags": [
+      "バイオハザード",
+      "RE:4",
+      "狩猟",
+      "ナイフ",
+      "ゲーム",
+      "作中モデル",
+      "バイオRE4",
+      "バイオハザードRE4",
+      "バイオハザードRE:4",
+      "RE4",
+      "BIOHAZARD",
+      "Resident Evil",
+      "ショートナイフ",
+      "ブーツナイフ",
+      "古城"
+    ],
+    "palette": [
+      "#544941",
+      "#A69887",
+      "#645954",
+      "#E4D6BB"
+    ],
+    "relatedIds": [
+      "re4-kitchen-knife",
+      "re4-tactical-knife"
+    ],
+    "sources": [
+      {
+        "id": "er-re4-boot",
+        "publisher": "Evil Resource",
+        "title": "Boot Knife (Resident Evil 4 Remake)",
+        "url": "https://www.evilresource.com/resident-evil-4-remake/weaponry/boot-knife",
+        "checkedAt": "2026-12-30",
+        "scope": "英語名と量産品としての位置づけ。"
+      },
+      {
+        "id": "gamewith-re4-knives",
+        "publisher": "GameWith",
+        "title": "『バイオハザード RE:4』ナイフ一覧",
+        "url": "https://gamewith.jp/biohazard-re4/article/show/393259",
+        "checkedAt": "2026-12-30",
+        "scope": "日本語の名称と登場する場面。"
+      },
+      {
+        "id": "gw-re4-ada",
+        "publisher": "GameWith",
+        "title": "『バイオハザード RE:4』エイダ編の武器一覧と入手方法",
+        "url": "https://gamewith.jp/biohazard-re4/article/show/419145",
+        "checkedAt": "2026-12-30",
+        "scope": "エイダ編のナイフの名称と入手時期。"
+      }
+    ]
+  },
+  {
+    "id": "re4-primal-knife",
+    "name": "プライマルナイフ（RE:4）",
+    "originalName": "Primal Knife (Resident Evil 4 Remake)",
+    "category": "knife",
+    "subcategory": "特典ナイフ（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "作中の製造元は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "本編の各地にある「貴族人形」にまつわる特典。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gamewith-re4-knives"
+        ]
+      },
+      "history": {
+        "text": "2023年発売のリメイク版では、貴族人形をすべて壊すと特典の一覧から選べる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gamewith-re4-knives",
+          "ps-re4"
+        ]
+      },
+      "appearance": {
+        "text": "限定仕様では耐久値が減らなくなる。刃や柄の材質は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-re4-primal",
+          "gamewith-re4-knives"
+        ]
+      },
+      "culture": {
+        "text": "『バイオハザード RE:4』では、レオンの初期装備のコンバットナイフとは別の品として収録されている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gamewith-re4-knives"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "人形師が、展覧会の記念品を受け取りに来た客の招待状を確かめる。",
+      "rationale": "招待状の縁には、巡回展の各会場で押した人形のスタンプがそろっている。",
+      "counterpoint": "客が大事にしているのは記念品よりも、会場ごとに違う人形の表情だ。",
+      "matches": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "招待状",
+        "記念印",
+        "人形の原画"
+      ]
+    },
+    "tags": [
+      "バイオハザード",
+      "RE:4",
+      "貴族人形",
+      "ナイフ",
+      "ゲーム",
+      "作中モデル",
+      "バイオRE4",
+      "バイオハザードRE4",
+      "バイオハザードRE:4",
+      "RE4",
+      "BIOHAZARD",
+      "Resident Evil",
+      "プライマルナイフ",
+      "特典"
+    ],
+    "palette": [
+      "#754833",
+      "#B49872",
+      "#8D8177",
+      "#423528"
+    ],
+    "relatedIds": [
+      "re4-elite-knife",
+      "re4-fighting-knife"
+    ],
+    "sources": [
+      {
+        "id": "er-re4-primal",
+        "publisher": "Evil Resource",
+        "title": "Primal Knife (Resident Evil 4 Remake)",
+        "url": "https://www.evilresource.com/resident-evil-4-remake/weaponry/primal-knife",
+        "checkedAt": "2026-12-30",
+        "scope": "英語名とゲーム内の説明。"
+      },
+      {
+        "id": "gamewith-re4-knives",
+        "publisher": "GameWith",
+        "title": "『バイオハザード RE:4』ナイフ一覧",
+        "url": "https://gamewith.jp/biohazard-re4/article/show/393259",
+        "checkedAt": "2026-12-30",
+        "scope": "日本語の名称と登場する場面。"
+      },
+      {
+        "id": "ps-re4",
+        "publisher": "PlayStation.Blog",
+        "title": "『バイオハザード RE:4』発売特集 第4回",
+        "url": "https://blog.ja.playstation.com/2023/03/24/20230324-biore4/",
+        "checkedAt": "2026-12-29",
+        "scope": "リメイク版の発売日とレオンの役割。"
+      }
+    ]
+  },
+  {
+    "id": "re4-tactical-knife",
+    "name": "タクティカルナイフ（RE:4）",
+    "originalName": "Tactical Knife (Resident Evil 4 Remake – Separate Ways)",
+    "category": "knife",
+    "subcategory": "エイダの初期装備（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "作中の製造元は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "追加エピソードの主人公、エイダ・ウォンが最初から持っている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gw-re4-ada",
+          "gw-watch-re4-sw"
+        ]
+      },
+      "history": {
+        "text": "過去の任務で何度も持ち主の命を救ってきたという設定。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-re4-tactical"
+        ]
+      },
+      "appearance": {
+        "text": "エージェント用のナイフ。刃や柄の材質は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-re4-tactical"
+        ]
+      },
+      "culture": {
+        "text": "『バイオハザード RE:4』の追加コンテンツ『セパレート ウェイズ』に登場する。2023年9月にエイダの登場シーンが公開された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gw-re4-ada",
+          "gw-watch-re4-sw"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "衣装係が、主演俳優の交代後も前作の小道具を一つだけ引き継ぐ。",
+      "rationale": "柄に残る赤い塗装が、前作のポスターにも写っている。",
+      "counterpoint": "新しい主演俳優は、自分が演じる役の持ち物には同じ色の手帳も加えたいと申し出る。",
+      "matches": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "衣装写真",
+        "ポスター",
+        "赤い手帳"
+      ]
+    },
+    "tags": [
+      "バイオハザード",
+      "RE:4",
+      "エイダ",
+      "ナイフ",
+      "ゲーム",
+      "作中モデル",
+      "バイオRE4",
+      "バイオハザードRE4",
+      "バイオハザードRE:4",
+      "RE4",
+      "BIOHAZARD",
+      "Resident Evil",
+      "タクティカルナイフ",
+      "エイダ・ウォン",
+      "エイダ編",
+      "セパレートウェイズ",
+      "セパレート ウェイズ",
+      "Ada Wong"
+    ],
+    "palette": [
+      "#423D3B",
+      "#8E4840",
+      "#60574D",
+      "#CABCA6"
+    ],
+    "relatedIds": [
+      "re4-elite-knife",
+      "re4-combat-knife"
+    ],
+    "sources": [
+      {
+        "id": "er-re4-tactical",
+        "publisher": "Evil Resource",
+        "title": "Tactical Knife (Resident Evil 4 Remake – Separate Ways)",
+        "url": "https://www.evilresource.com/resident-evil-4-remake/separate-ways/weaponry/tactical-knife",
+        "checkedAt": "2026-12-30",
+        "scope": "英語名と任務にまつわる来歴。"
+      },
+      {
+        "id": "gw-re4-ada",
+        "publisher": "GameWith",
+        "title": "『バイオハザード RE:4』エイダ編の武器一覧と入手方法",
+        "url": "https://gamewith.jp/biohazard-re4/article/show/419145",
+        "checkedAt": "2026-12-30",
+        "scope": "エイダ編のナイフの名称と入手時期。"
+      },
+      {
+        "id": "gw-watch-re4-sw",
+        "publisher": "GAME Watch",
+        "title": "「バイオRE:4」DLC「セパレート ウェイズ」プレイ映像が公開",
+        "url": "https://game.watch.impress.co.jp/docs/kikaku/1532098.html",
+        "checkedAt": "2026-12-30",
+        "scope": "エイダ編の配信時期と本編との関係。"
+      }
+    ]
+  },
+  {
+    "id": "re4-elite-knife",
+    "name": "エリートナイフ（RE:4）",
+    "originalName": "Elite Knife (Resident Evil 4 Remake – Separate Ways)",
+    "category": "knife",
+    "subcategory": "エイダ編の特典ナイフ（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "作中の製造元は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "エイダ編で武器商人からの依頼をすべて終えると、特典として選べる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gw-re4-ada"
+        ]
+      },
+      "history": {
+        "text": "エイダ編は、原作『バイオハザード4』の「the another order」をもとにした追加エピソード。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gw-watch-re4-sw"
+        ]
+      },
+      "appearance": {
+        "text": "鋭い刃を持ち、壊れないという設定のナイフ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-re4-elite"
+        ]
+      },
+      "culture": {
+        "text": "『バイオハザード RE:4』の『セパレート ウェイズ』に登場する。初期装備のタクティカルナイフとは入手時期が異なる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gw-re4-ada",
+          "gw-watch-re4-sw"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "商会の帳簿係が、最後の依頼を終えた配達人に記念品の箱を差し出す。",
+      "rationale": "箱の留め金には、依頼状を封じていた商会の紋章がある。",
+      "counterpoint": "配達人は共同で仕事を終えた仲間の名も受領書に書き足す。",
+      "matches": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "依頼状",
+        "封蝋",
+        "受領書"
+      ]
+    },
+    "tags": [
+      "バイオハザード",
+      "RE:4",
+      "エイダ",
+      "ナイフ",
+      "ゲーム",
+      "作中モデル",
+      "バイオRE4",
+      "バイオハザードRE4",
+      "バイオハザードRE:4",
+      "RE4",
+      "BIOHAZARD",
+      "Resident Evil",
+      "エリートナイフ",
+      "特典",
+      "エイダ編",
+      "武器商人",
+      "セパレートウェイズ",
+      "セパレート ウェイズ"
+    ],
+    "palette": [
+      "#AC864C",
+      "#463A32",
+      "#C4B399",
+      "#846640"
+    ],
+    "relatedIds": [
+      "re4-tactical-knife",
+      "re4-primal-knife"
+    ],
+    "sources": [
+      {
+        "id": "er-re4-elite",
+        "publisher": "Evil Resource",
+        "title": "Elite Knife (Resident Evil 4 Remake – Separate Ways)",
+        "url": "https://www.evilresource.com/resident-evil-4-remake/separate-ways/weaponry/elite-knife",
+        "checkedAt": "2026-12-30",
+        "scope": "英語名と耐久性の設定。"
+      },
+      {
+        "id": "gw-re4-ada",
+        "publisher": "GameWith",
+        "title": "『バイオハザード RE:4』エイダ編の武器一覧と入手方法",
+        "url": "https://gamewith.jp/biohazard-re4/article/show/419145",
+        "checkedAt": "2026-12-30",
+        "scope": "エイダ編のナイフの名称と入手時期。"
+      },
+      {
+        "id": "gw-watch-re4-sw",
+        "publisher": "GAME Watch",
+        "title": "「バイオRE:4」DLC「セパレート ウェイズ」プレイ映像が公開",
+        "url": "https://game.watch.impress.co.jp/docs/kikaku/1532098.html",
+        "checkedAt": "2026-12-30",
+        "scope": "エイダ編の配信時期と本編との関係。"
+      }
+    ]
+  },
+  {
+    "id": "re7-pocket-knife",
+    "name": "折りたたみナイフ（バイオ7）",
+    "originalName": "Knife (Resident Evil 7 biohazard)",
+    "category": "knife",
+    "subcategory": "小型折りたたみナイフ（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "作中の製造元は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "ベイカー邸の本館で保安官補佐から渡される。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-re7-knife",
+          "kamigame-re7"
+        ]
+      },
+      "history": {
+        "text": "イーサンは3年前から行方の分からない妻ミアを捜して、ベイカー一家が暮らす邸にたどり着く。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ps-re7-review"
+        ]
+      },
+      "appearance": {
+        "text": "刃を柄に収められる小型の折りたたみ式。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-re7-knife",
+          "kamigame-re7"
+        ]
+      },
+      "culture": {
+        "text": "『バイオハザード7 レジデント イービル』では、廊下の窓越しに保安官補佐がイーサンに手渡す。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-re7-knife",
+          "ps-re7-review"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "探偵が、古い屋敷の窓越しに受け取った品を持ち物の一覧に加える。",
+      "rationale": "一覧には品名のほか、渡した人の所属と時刻も書き込んである。",
+      "counterpoint": "同行者は相手の顔を覚えているが、制服の記章には覚えがない。",
+      "matches": {
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "作家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "方眼手帳",
+        "腕時計",
+        "屋敷の見取り図"
+      ]
+    },
+    "tags": [
+      "バイオハザード",
+      "バイオ7",
+      "イーサン",
+      "ナイフ",
+      "ゲーム",
+      "作中モデル",
+      "BIOHAZARD",
+      "Resident Evil",
+      "バイオハザード7",
+      "RE7",
+      "レジデントイービル",
+      "折りたたみ",
+      "折り畳み",
+      "保安官補佐",
+      "ベイカー邸",
+      "ポケットナイフ",
+      "Pocket Knife"
+    ],
+    "palette": [
+      "#655D54",
+      "#C2B6A6",
+      "#453A32",
+      "#A6895D"
+    ],
+    "relatedIds": [
+      "buck-110",
+      "csgo-butterfly-knife"
+    ],
+    "sources": [
+      {
+        "id": "er-re7-knife",
+        "publisher": "Evil Resource",
+        "title": "Knife (Resident Evil 7 Biohazard)",
+        "url": "https://www.evilresource.com/resident-evil-7/weaponry/knife",
+        "checkedAt": "2026-12-30",
+        "scope": "折りたたみ式のナイフを窓越しに受け取る場面。"
+      },
+      {
+        "id": "kamigame-re7",
+        "publisher": "神ゲー攻略",
+        "title": "『バイオハザード7』武器一覧",
+        "url": "https://kamigame.jp/%E3%83%90%E3%82%A4%E3%82%AA7/%E6%AD%A6%E5%99%A8/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "受け渡す人物とナイフの形状。"
+      },
+      {
+        "id": "ps-re7-review",
+        "publisher": "PlayStation.Blog",
+        "title": "数々の挑戦から新たな領域を開拓した『バイオハザード7 レジデント イービル』",
+        "url": "https://blog.ja.playstation.com/2017/12/01/20171201-yaruima-biohazard7/",
+        "checkedAt": "2026-12-30",
+        "scope": "主人公がベイカー家の邸を訪れた経緯。"
+      }
+    ]
+  },
+  {
+    "id": "village-karambit",
+    "name": "カランビットナイフ（ヴィレッジ）",
+    "originalName": "Karambit Knife (Resident Evil Village)",
+    "category": "knife",
+    "subcategory": "湾曲したナイフ（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "作中の製造元は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "クリス・レッドフィールドの装備。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gameline-village-knives",
+          "ps-village-2021"
+        ]
+      },
+      "history": {
+        "text": "2021年発売の『ヴィレッジ』は、前作『バイオハザード7』から数年後を描く。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ps-village-2021"
+        ]
+      },
+      "appearance": {
+        "text": "短く弧を描いた刃に特徴がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-village-karambit",
+          "gameline-village-knives"
+        ]
+      },
+      "culture": {
+        "text": "『バイオハザード ヴィレッジ』では、クリスが使うナイフとして登場する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gameline-village-knives",
+          "ps-village-2021"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "画家が、人物を描かずに持ち物だけで依頼主の肖像画を仕上げる。",
+      "rationale": "湾曲した刃と、依頼主が長年使ってきた方位磁針を隣り合わせに描く。",
+      "counterpoint": "家族が持ち主を言い当てる決め手になったのは、絵の端に描いた古い眼鏡だった。",
+      "matches": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "aesthetic": [
+          "前衛"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "画帳",
+        "方位磁針",
+        "眼鏡"
+      ]
+    },
+    "tags": [
+      "バイオハザード",
+      "カランビット",
+      "クリス",
+      "ナイフ",
+      "ゲーム",
+      "作中モデル",
+      "BIOHAZARD",
+      "Resident Evil",
+      "ヴィレッジ",
+      "バイオ8",
+      "バイオハザード8",
+      "RE8",
+      "バイオヴィレッジ",
+      "バイオハザードヴィレッジ",
+      "Village",
+      "カランビットナイフ",
+      "クリス・レッドフィールド",
+      "湾曲"
+    ],
+    "palette": [
+      "#403934",
+      "#6D6258",
+      "#AFA08D",
+      "#262320"
+    ],
+    "relatedIds": [
+      "village-dagger-of-deaths-flowers",
+      "re4-tactical-knife"
+    ],
+    "sources": [
+      {
+        "id": "er-village-karambit",
+        "publisher": "Evil Resource",
+        "title": "Karambit Knife (Resident Evil Village)",
+        "url": "https://www.evilresource.com/resident-evil-village/weaponry/karambit-knife",
+        "checkedAt": "2026-12-30",
+        "scope": "英語名と湾曲した刃の形。"
+      },
+      {
+        "id": "gameline-village-knives",
+        "publisher": "ゲームライン",
+        "title": "『バイオハザード ヴィレッジ』近接武器",
+        "url": "https://gameline.jp/biohazard-village/weapons/melee-weapons/",
+        "checkedAt": "2026-12-30",
+        "scope": "カランビットナイフの持ち主と外形。"
+      },
+      {
+        "id": "ps-village-2021",
+        "publisher": "PlayStation.Blog",
+        "title": "『バイオハザード ヴィレッジ』など今週発売の新作ゲームをチェック！",
+        "url": "https://blog.ja.playstation.com/2021/05/07/20210507-new-soft/",
+        "checkedAt": "2026-12-30",
+        "scope": "作品の発売時期とクリスの登場。"
+      }
+    ]
+  },
+  {
+    "id": "requiem-hunting-knife",
+    "name": "ハンティングナイフ（レクイエム）",
+    "originalName": "Hunting Knife (Resident Evil Requiem)",
+    "category": "knife",
+    "subcategory": "狩猟用ナイフ（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "作中の製造元は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "療養所1階の隔離病棟にある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-requiem-hunting"
+        ]
+      },
+      "history": {
+        "text": "2026年発売の本作では、物語の序盤でグレースが療養所を探索する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "watch-requiem-review",
+          "ps-requiem"
+        ]
+      },
+      "appearance": {
+        "text": "長く使い込まれた跡があるナイフ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-requiem-hunting"
+        ]
+      },
+      "culture": {
+        "text": "『バイオハザード レクイエム』でグレースが使う近接武器の一つ。クラフトナイフとは別の品。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gw-requiem-melee"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "施設の備品を調べる職員が、新品ばかりの棚に一つだけ古い私物を見つける。",
+      "rationale": "使い込んだ柄には、備品に共通する管理番号が見当たらない。",
+      "counterpoint": "前任者の写真には、改装前の受付に同じ品が展示されていた様子が写っている。",
+      "matches": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "探偵"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "備品台帳",
+        "番号札",
+        "改装前の写真"
+      ]
+    },
+    "tags": [
+      "バイオハザード",
+      "レクイエム",
+      "グレース",
+      "ナイフ",
+      "ゲーム",
+      "作中モデル",
+      "BIOHAZARD",
+      "Resident Evil",
+      "バイオ9",
+      "バイオハザード9",
+      "RE9",
+      "バイオレクイエム",
+      "バイオハザードレクイエム",
+      "Requiem",
+      "療養所",
+      "ハンティングナイフ",
+      "狩猟",
+      "隔離病棟"
+    ],
+    "palette": [
+      "#655C41",
+      "#886B47",
+      "#B6AB9B",
+      "#3D392B"
+    ],
+    "relatedIds": [
+      "requiem-makeshift-knife",
+      "re4-boot-knife"
+    ],
+    "sources": [
+      {
+        "id": "er-requiem-hunting",
+        "publisher": "Evil Resource",
+        "title": "Hunting Knife (Resident Evil Requiem)",
+        "url": "https://www.evilresource.com/resident-evil-requiem/weaponry/hunting-knife",
+        "checkedAt": "2026-12-30",
+        "scope": "使い込まれた外観と療養所内での所在。"
+      },
+      {
+        "id": "gw-requiem-melee",
+        "publisher": "GameWith",
+        "title": "『バイオハザード レクイエム』近接武器（ナイフ・斧）一覧",
+        "url": "https://gamewith.jp/biohazard-requiem/546510",
+        "checkedAt": "2026-12-30",
+        "scope": "グレースが使うナイフの日本語名と分類。"
+      },
+      {
+        "id": "watch-requiem-review",
+        "publisher": "GAME Watch",
+        "title": "「バイオハザード レクイエム」レビュー",
+        "url": "https://game.watch.impress.co.jp/docs/review/rev1/2088474.html",
+        "checkedAt": "2026-12-30",
+        "scope": "グレースの人物像と序盤の舞台。"
+      },
+      {
+        "id": "ps-requiem",
+        "publisher": "PlayStation.Blog",
+        "title": "『バイオハザード レクイエム』発売前特集",
+        "url": "https://blog.ja.playstation.com/2026/02/26/20260226-requiem/comment-page-1/",
+        "checkedAt": "2026-12-29",
+        "scope": "作品の発売年と主人公の交代。"
+      }
+    ]
+  },
+  {
+    "id": "requiem-makeshift-knife",
+    "name": "クラフトナイフ（レクイエム）",
+    "originalName": "Makeshift Knife (Resident Evil Requiem)",
+    "category": "knife",
+    "subcategory": "手製ナイフ（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "作中の製作者は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "療養所1階の西廊下にも置かれている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-requiem-makeshift"
+        ]
+      },
+      "history": {
+        "text": "2026年発売の本作ではグレースとレオンが主人公を務める。療養所はグレース編の序盤の舞台。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "watch-requiem-review",
+          "ps-requiem"
+        ]
+      },
+      "appearance": {
+        "text": "手製のナイフで、仕上げに粗さが残る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-requiem-makeshift"
+        ]
+      },
+      "culture": {
+        "text": "『バイオハザード レクイエム』でグレースが使う。英語名は「Makeshift Knife」で、「Makeshift」は「間に合わせの」を意味する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-requiem-makeshift",
+          "gw-requiem-melee"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "作家が、避難生活を描いた原稿の持ち物欄に手製の道具を一つ加える。",
+      "rationale": "不ぞろいな巻き布が写った写真を添え、当時の物資の乏しさを示す。",
+      "counterpoint": "写真の持ち主は、巻き布が故郷の祭りで配られた手ぬぐいだったと教える。",
+      "matches": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "取材ノート",
+        "手ぬぐい",
+        "記録写真"
+      ]
+    },
+    "tags": [
+      "バイオハザード",
+      "レクイエム",
+      "グレース",
+      "ナイフ",
+      "ゲーム",
+      "作中モデル",
+      "BIOHAZARD",
+      "Resident Evil",
+      "バイオ9",
+      "バイオハザード9",
+      "RE9",
+      "バイオレクイエム",
+      "バイオハザードレクイエム",
+      "Requiem",
+      "療養所",
+      "クラフトナイフ",
+      "手製",
+      "西廊下"
+    ],
+    "palette": [
+      "#68503A",
+      "#C4A781",
+      "#906C4A",
+      "#9A8A7A"
+    ],
+    "relatedIds": [
+      "requiem-hunting-knife",
+      "re4-kitchen-knife"
+    ],
+    "sources": [
+      {
+        "id": "er-requiem-makeshift",
+        "publisher": "Evil Resource",
+        "title": "Makeshift Knife (Resident Evil Requiem)",
+        "url": "https://www.evilresource.com/resident-evil-requiem/weaponry/makeshift-knife",
+        "checkedAt": "2026-12-30",
+        "scope": "英語名と手製のナイフの外観。"
+      },
+      {
+        "id": "gw-requiem-melee",
+        "publisher": "GameWith",
+        "title": "『バイオハザード レクイエム』近接武器（ナイフ・斧）一覧",
+        "url": "https://gamewith.jp/biohazard-requiem/546510",
+        "checkedAt": "2026-12-30",
+        "scope": "グレースが使うナイフの日本語名と分類。"
+      },
+      {
+        "id": "watch-requiem-review",
+        "publisher": "GAME Watch",
+        "title": "「バイオハザード レクイエム」レビュー",
+        "url": "https://game.watch.impress.co.jp/docs/review/rev1/2088474.html",
+        "checkedAt": "2026-12-30",
+        "scope": "グレースの人物像と序盤の舞台。"
+      },
+      {
+        "id": "ps-requiem",
+        "publisher": "PlayStation.Blog",
+        "title": "『バイオハザード レクイエム』発売前特集",
+        "url": "https://blog.ja.playstation.com/2026/02/26/20260226-requiem/comment-page-1/",
+        "checkedAt": "2026-12-29",
+        "scope": "作品の発売年と主人公の交代。"
+      }
+    ]
+  },
+  {
+    "id": "village-dagger-of-deaths-flowers",
+    "name": "死花の短剣（ヴィレッジ）",
+    "originalName": "Dagger of Death's Flowers (Resident Evil Village)",
+    "category": "knife",
+    "subcategory": "伝承に登場する短剣（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "城のかつての当主が作らせたと伝わる。製作者の名は未確認。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "pu-village-rumors"
+        ]
+      },
+      "origin": {
+        "text": "ドミトレスク城で読める文書「短剣の噂」に名が残る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pu-village-rumors",
+          "gameline-village-castle"
+        ]
+      },
+      "history": {
+        "text": "文書の書き手は、中世に作られた品だという噂を記している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "pu-village-rumors",
+          "er-village-rumors"
+        ]
+      },
+      "appearance": {
+        "text": "各地から集めた毒を刀身に塗ったという伝承がある。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "pu-village-rumors",
+          "er-village-rumors"
+        ]
+      },
+      "culture": {
+        "text": "『バイオハザード ヴィレッジ』の作中資料で「死花の短剣」と呼ばれる。記録の時点では所在が分からなくなっている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pu-village-rumors",
+          "er-village-rumors",
+          "gameline-village-castle",
+          "ps-village-2021"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "古文書の調査員が、目録の品名と城に伝わる通称を別々の欄に書き写す。",
+      "rationale": "同じ短剣を指す二つの記述で、花の名前だけが異なる。",
+      "counterpoint": "地元の庭師は、どちらも同じ花を指す古い方言だと説明する。",
+      "matches": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "城の目録",
+        "植物図譜",
+        "書き込みのある写本"
+      ]
+    },
+    "tags": [
+      "バイオハザード",
+      "死花の短剣",
+      "短剣",
+      "ナイフ",
+      "ゲーム",
+      "作中モデル",
+      "BIOHAZARD",
+      "Resident Evil",
+      "ヴィレッジ",
+      "バイオ8",
+      "バイオハザード8",
+      "RE8",
+      "バイオヴィレッジ",
+      "バイオハザードヴィレッジ",
+      "Village",
+      "ドミトレスク城",
+      "短剣の噂",
+      "伝承",
+      "Dagger of Dead Flowers"
+    ],
+    "palette": [
+      "#A27A40",
+      "#DCC08B",
+      "#445E5B",
+      "#E1D0B9"
+    ],
+    "relatedIds": [
+      "village-karambit",
+      "elden-black-knife"
+    ],
+    "sources": [
+      {
+        "id": "pu-village-rumors",
+        "publisher": "Project Umbrella",
+        "title": "Rumors of a Dagger",
+        "url": "https://www.projectumbrella.net/rumors-of-a-dagger.html",
+        "checkedAt": "2026-12-30",
+        "scope": "作中の文書に記された短剣の日本語名と伝承。"
+      },
+      {
+        "id": "er-village-rumors",
+        "publisher": "Evil Resource",
+        "title": "Rumors of a Dagger (Resident Evil Village)",
+        "url": "https://www.evilresource.com/resident-evil-village/files/rumors-of-a-dagger",
+        "checkedAt": "2026-12-30",
+        "scope": "城に伝わる短剣の噂と英語名。"
+      },
+      {
+        "id": "gameline-village-castle",
+        "publisher": "ゲームライン",
+        "title": "『バイオハザード ヴィレッジ』城 ②",
+        "url": "https://gameline.jp/biohazard-village/story/castle/2-2/",
+        "checkedAt": "2026-12-30",
+        "scope": "作中の文書「短剣の噂」の所在。"
+      },
+      {
+        "id": "ps-village-2021",
+        "publisher": "PlayStation.Blog",
+        "title": "『バイオハザード ヴィレッジ』など今週発売の新作ゲームをチェック！",
+        "url": "https://blog.ja.playstation.com/2021/05/07/20210507-new-soft/",
+        "checkedAt": "2026-12-30",
+        "scope": "作品の発売時期とクリスの登場。"
+      }
+    ]
+  },
+  {
+    "id": "elden-black-knife",
+    "name": "黒き刃（ELDEN RING）",
+    "originalName": "Black Knife (Elden Ring)",
+    "category": "knife",
+    "subcategory": "刺客の短剣（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "作中の製作者は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "エルデンリングが砕けて争いが起きた「狭間の地」が物語の舞台。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ps-elden-begin"
+        ]
+      },
+      "history": {
+        "text": "作中の説明によると、盗まれた死のルーンの力を儀式で刃に宿したという。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "am-elden-black"
+        ]
+      },
+      "appearance": {
+        "text": "刀身に独特のねじれがある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "am-elden-black"
+        ]
+      },
+      "culture": {
+        "text": "『ELDEN RING』で黄金のゴッドウィンの命を奪った刺客たちが携えていた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "am-elden-black"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "版画家が、古い年代記に登場する短剣を紋章の図案に描き直す。",
+      "rationale": "ねじれた刃を白黒の帯に置き換えると、小さな蔵書票でも形が分かる。",
+      "counterpoint": "依頼人は、家の歴史に残る事件を連想させるとして、紋章から刃の部分を外すよう求める。",
+      "matches": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "年代記",
+        "蔵書票",
+        "試し刷り"
+      ]
+    },
+    "tags": [
+      "エルデンリング",
+      "黒き刃",
+      "短剣",
+      "ナイフ",
+      "ゲーム",
+      "作中モデル",
+      "ELDEN RING",
+      "ELDENRING",
+      "死のルーン",
+      "ゴッドウィン",
+      "狭間の地",
+      "刺客"
+    ],
+    "palette": [
+      "#393436",
+      "#786351",
+      "#59402F",
+      "#988F88"
+    ],
+    "relatedIds": [
+      "elden-reduvia",
+      "village-dagger-of-deaths-flowers"
+    ],
+    "sources": [
+      {
+        "id": "am-elden-black",
+        "publisher": "AppMedia",
+        "title": "『エルデンリング』黒き刃の性能と入手方法",
+        "url": "https://appmedia.jp/eldenring/75244836",
+        "checkedAt": "2026-12-30",
+        "scope": "刃の形、持ち主と死のルーンの由来。"
+      },
+      {
+        "id": "ps-elden-begin",
+        "publisher": "PlayStation.Blog",
+        "title": "これからはじめる『ELDEN RING』",
+        "url": "https://blog.ja.playstation.com/?p=253286",
+        "checkedAt": "2026-12-30",
+        "scope": "作品の発売時期と舞台となる狭間の地。"
+      }
+    ]
+  },
+  {
+    "id": "elden-reduvia",
+    "name": "レドゥビア（ELDEN RING）",
+    "originalName": "Reduvia (Elden Ring)",
+    "category": "knife",
+    "subcategory": "貴族の短剣（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "作中の製作者は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "血の君主に仕える貴族が持つとされる短剣。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "wiki-elden-reduvia"
+        ]
+      },
+      "history": {
+        "text": "『ELDEN RING』は2022年2月発売。物語の舞台は「狭間の地」。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ps-elden-begin"
+        ]
+      },
+      "appearance": {
+        "text": "刃はねじれており、縁に細かな起伏が連なる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "wiki-elden-reduvia"
+        ]
+      },
+      "culture": {
+        "text": "『ELDEN RING』のリムグレイブに現れる「血の指、ネリウス」にまつわる短剣。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "wiki-elden-reduvia"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "宝飾職人が、貴族の肖像画に描かれた赤い短剣の装飾を調べる。",
+      "rationale": "縁の凹凸は、同じ家に伝わる首飾りの石の並びとよく似ている。",
+      "counterpoint": "絵の修復師は、赤い部分だけ後の時代に描き足された可能性を指摘する。",
+      "matches": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "肖像画",
+        "首飾り",
+        "拡大鏡"
+      ]
+    },
+    "tags": [
+      "エルデンリング",
+      "レドゥビア",
+      "短剣",
+      "ナイフ",
+      "ゲーム",
+      "作中モデル",
+      "ELDEN RING",
+      "ELDENRING",
+      "ネリウス",
+      "血の指",
+      "リムグレイブ",
+      "狭間の地"
+    ],
+    "palette": [
+      "#98382B",
+      "#C86F4C",
+      "#997044",
+      "#5C4431"
+    ],
+    "relatedIds": [
+      "elden-black-knife",
+      "village-dagger-of-deaths-flowers"
+    ],
+    "sources": [
+      {
+        "id": "wiki-elden-reduvia",
+        "publisher": "エルデンリング 攻略wiki",
+        "title": "レドゥビア",
+        "url": "https://eldenring.games-wiki.net/%E6%AD%A6%E5%99%A8%2F%E7%9F%AD%E5%89%A3%2F%E3%83%AC%E3%83%89%E3%82%A5%E3%83%93%E3%82%A2",
+        "checkedAt": "2026-12-30",
+        "scope": "短剣の外形、貴族との関係とネリウスの登場場所。"
+      },
+      {
+        "id": "ps-elden-begin",
+        "publisher": "PlayStation.Blog",
+        "title": "これからはじめる『ELDEN RING』",
+        "url": "https://blog.ja.playstation.com/?p=253286",
+        "checkedAt": "2026-12-30",
+        "scope": "作品の発売時期と舞台となる狭間の地。"
+      }
+    ]
+  },
+  {
+    "id": "botw-eightfold-blade",
+    "name": "残心の小刀（ブレス オブ ザ ワイルド）",
+    "originalName": "Eightfold Blade (Breath of the Wild)",
+    "category": "knife",
+    "subcategory": "片刃の小刀（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "作中の製作者は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "シーカー族に伝わる剣。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gw-botw-eightfold",
+          "zw-eightfold"
+        ]
+      },
+      "history": {
+        "text": "古代の技術で鍛えたという言い伝えがある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "zw-eightfold"
+        ]
+      },
+      "appearance": {
+        "text": "細身の刀身に片側だけ刃が付いている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gw-botw-eightfold",
+          "zw-eightfold"
+        ]
+      },
+      "culture": {
+        "text": "2017年発売の『ゼルダの伝説 ブレス オブ ザ ワイルド』に登場する。作中での分類は片手剣。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gw-botw-eightfold",
+          "nintendo-botw"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "旅の記録をまとめる作家が、小刀の項目に村で聞いた呼び名を書き添える。",
+      "rationale": "絵巻に残る細身の刀と、村の名簿にある職人の家紋を並べて紹介する。",
+      "counterpoint": "村を出た職人の子孫は、同じ名を祭りの舞に使うと語る。",
+      "matches": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "和装"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "旅日記",
+        "絵巻",
+        "家紋帳"
+      ]
+    },
+    "tags": [
+      "ゼルダの伝説",
+      "残心の小刀",
+      "シーカー族",
+      "ナイフ",
+      "ゲーム",
+      "作中モデル",
+      "小刀",
+      "片手剣",
+      "ブレワイ",
+      "BotW",
+      "ブレスオブザワイルド",
+      "ブレス オブ ザ ワイルド",
+      "Zelda"
+    ],
+    "palette": [
+      "#323A4C",
+      "#AD844B",
+      "#D6C4A4",
+      "#81402C"
+    ],
+    "relatedIds": [
+      "higonokami",
+      "mhw-hunters-knife-iii"
+    ],
+    "sources": [
+      {
+        "id": "gw-botw-eightfold",
+        "publisher": "GameWith",
+        "title": "『ブレスオブザワイルド』残心の小刀の入手方法と性能",
+        "url": "https://gamewith.jp/zeldabotw/article/show/262325",
+        "checkedAt": "2026-12-30",
+        "scope": "日本語名と作中の説明、装備の分類。"
+      },
+      {
+        "id": "zw-eightfold",
+        "publisher": "Zelda Wiki",
+        "title": "Eightfold Blade",
+        "url": "https://zeldawiki.wiki/wiki/Eightfold_Blade",
+        "checkedAt": "2026-12-30",
+        "scope": "英語名とシーカー族の伝承、刀身の形。"
+      },
+      {
+        "id": "nintendo-botw",
+        "publisher": "任天堂",
+        "title": "ゼルダの伝説 ブレス オブ ザ ワイルド 商品情報",
+        "url": "https://www.nintendo.com/jp/zelda/botw/products.html",
+        "checkedAt": "2026-12-30",
+        "scope": "作品の発売日と対応機種。"
+      }
+    ]
+  },
+  {
+    "id": "mhw-hunters-knife-iii",
+    "name": "ハンターナイフⅢ（MHW）",
+    "originalName": "Hunter's Knife III (Monster Hunter: World)",
+    "category": "knife",
+    "subcategory": "片手剣（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "作中の製造元は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "物語の舞台は、ギルドが調査団を派遣した新大陸。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ps-mhw-survey"
+        ]
+      },
+      "history": {
+        "text": "ハンターナイフⅠ、Ⅱから続く系統の3段階目。次の段階にはスティールナイフⅠがある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gw-mhw-hunter",
+          "kiranico-mhw-hunter"
+        ]
+      },
+      "appearance": {
+        "text": "作中では片手剣に分類され、素材欄には鉄鉱石が並ぶ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gw-mhw-hunter",
+          "kiranico-mhw-hunter"
+        ]
+      },
+      "culture": {
+        "text": "『モンスターハンター：ワールド』に登場する。ハンターたちは、古龍が海を渡る「古龍渡り」の調査に参加する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gw-mhw-hunter",
+          "ps-mhw-survey"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "調査隊の記録係が、同じ名前の装備を三つの時期に分けて記帳する。",
+      "rationale": "名前の末尾にあるローマ数字を手掛かりに、遠征の途中で装備が変わった日を特定する。",
+      "counterpoint": "隊長の日誌には、装備を更新した日のことより、旧品を引き取った新人の名前が大きく記されている。",
+      "matches": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "装備台帳",
+        "遠征日誌",
+        "荷札"
+      ]
+    },
+    "tags": [
+      "モンスターハンター",
+      "MHW",
+      "ハンターナイフ",
+      "ナイフ",
+      "ゲーム",
+      "作中モデル",
+      "モンハン",
+      "モンハンワールド",
+      "モンスターハンターワールド",
+      "モンスターハンター：ワールド",
+      "片手剣",
+      "ハンターナイフ3",
+      "MHWorld",
+      "新大陸"
+    ],
+    "palette": [
+      "#736354",
+      "#9E8B71",
+      "#824B31",
+      "#453C32"
+    ],
+    "relatedIds": [
+      "botw-eightfold-blade",
+      "re4-boot-knife"
+    ],
+    "sources": [
+      {
+        "id": "gw-mhw-hunter",
+        "publisher": "GameWith",
+        "title": "『MHWアイスボーン』ハンターナイフⅢの評価と必要素材",
+        "url": "https://gamewith.jp/mhw/91534",
+        "checkedAt": "2026-12-30",
+        "scope": "片手剣の分類とハンターナイフの系統。"
+      },
+      {
+        "id": "kiranico-mhw-hunter",
+        "publisher": "Kiranico",
+        "title": "Hunter's Knife III – MH:World",
+        "url": "https://mhworld.kiranico.com/index.php/en/weapons/JyiEiA/hunters-knife-iii",
+        "checkedAt": "2026-12-30",
+        "scope": "英語名と同じ系統の片手剣。"
+      },
+      {
+        "id": "ps-mhw-survey",
+        "publisher": "PlayStation.Blog",
+        "title": "『モンスターハンター：ワールド』情報を総ざらい!!",
+        "url": "https://blog.ja.playstation.com/2017/10/12/20171012-mhw/",
+        "checkedAt": "2026-12-30",
+        "scope": "新大陸古龍調査団の目的と舞台。"
+      }
+    ]
+  },
+  {
+    "id": "valorant-blade-storm",
+    "name": "ブレードストームのナイフ（VALORANT）",
+    "originalName": "Blade Storm (Jett, VALORANT)",
+    "category": "knife",
+    "subcategory": "アビリティで現れるナイフ（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "作中の製造元は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "韓国出身のエージェント、ジェットのアビリティ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "riot-jett"
+        ]
+      },
+      "history": {
+        "text": "パッチ3.07では、練習用の標的を相手にしたときのナイフの補充条件が変わった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "riot-valorant-307"
+        ]
+      },
+      "appearance": {
+        "text": "発動時には5本のナイフがそろう。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gw-valorant-jett"
+        ]
+      },
+      "culture": {
+        "text": "『VALORANT』でジェットが能力を発動すると現れる。「ブレードストーム」はこの能力の名称。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "riot-valorant-307",
+          "gw-valorant-jett"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "舞台の照明担当が、五つの光で出演者の登場を知らせる演出を考える。",
+      "rationale": "舞台袖からは一本ずつに見える光が、客席からは扇形に広がって見える。",
+      "counterpoint": "演出家は最終幕だけ光を一つ消し、休演した団員の場所を空ける。",
+      "matches": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "前衛"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "照明図",
+        "色見本",
+        "座席表"
+      ]
+    },
+    "tags": [
+      "VALORANT",
+      "ジェット",
+      "ブレードストーム",
+      "ナイフ",
+      "ゲーム",
+      "作中モデル",
+      "ヴァロラント",
+      "ヴァロ",
+      "Jett",
+      "アビリティ",
+      "ブレードストームのナイフ"
+    ],
+    "palette": [
+      "#4A8993",
+      "#374253",
+      "#D2C7B5",
+      "#B38B53"
+    ],
+    "relatedIds": [
+      "re4-tactical-knife",
+      "csgo-butterfly-knife"
+    ],
+    "sources": [
+      {
+        "id": "riot-valorant-307",
+        "publisher": "Riot Games",
+        "title": "VALORANT パッチノート 3.07",
+        "url": "https://playvalorant.com/ja-jp/news/game-updates/valorant-patch-notes-3-07/",
+        "checkedAt": "2026-12-30",
+        "scope": "ジェットのナイフに関する練習時の仕様変更。"
+      },
+      {
+        "id": "riot-jett",
+        "publisher": "Riot Games",
+        "title": "ジェット",
+        "url": "https://playvalorant.com/ja-jp/agents/jett/",
+        "checkedAt": "2026-12-30",
+        "scope": "ジェットの出身地とアビリティ。"
+      },
+      {
+        "id": "gw-valorant-jett",
+        "publisher": "GameWith",
+        "title": "『VALORANT』ジェットの使い方とおすすめマップ",
+        "url": "https://gamewith.jp/valorant/article/show/377772",
+        "checkedAt": "2026-12-30",
+        "scope": "ブレードストームのナイフの本数。"
+      }
+    ]
+  },
+  {
+    "id": "csgo-butterfly-knife",
+    "name": "バタフライナイフ（CS:GO）",
+    "originalName": "Butterfly Knife (Counter-Strike: Global Offensive)",
+    "category": "knife",
+    "subcategory": "折りたたみナイフ（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": 2014,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "valve-csgo-breakout"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "作中の製造元は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "名称の由来となった実物は、フィリピン発祥の折りたたみナイフ「バリソン」。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "wiki-balisong"
+        ]
+      },
+      "history": {
+        "text": "2014年7月の「Operation Breakout」で新たに登場した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "valve-csgo-breakout"
+        ]
+      },
+      "appearance": {
+        "text": "実物のバリソンは柄が二つに分かれ、折りたたむとその間に刃が収まる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "wiki-balisong"
+        ]
+      },
+      "culture": {
+        "text": "『Counter-Strike: Global Offensive』の公式告知では、追加されたケースの新しい収録品として紹介された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "valve-csgo-breakout"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "ゲーム雑誌の編集者が、古い特集に掲載した品の初出を調べる。",
+      "rationale": "二つに分かれた柄の絵が、更新当時の切り抜きと後年の読者投稿の両方にある。",
+      "counterpoint": "投稿者は公開日を忘れていたが、友人と初めてその絵を見た日は覚えていた。",
+      "matches": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "作家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "雑誌の切り抜き",
+        "投稿はがき",
+        "公開日一覧"
+      ]
+    },
+    "tags": [
+      "CS:GO",
+      "バタフライナイフ",
+      "折りたたみ",
+      "ナイフ",
+      "ゲーム",
+      "作中モデル",
+      "折り畳み",
+      "バリソン",
+      "Balisong",
+      "CSGO",
+      "カウンターストライク",
+      "Counter-Strike",
+      "Operation Breakout"
+    ],
+    "palette": [
+      "#56493F",
+      "#B2855E",
+      "#AEA092",
+      "#393530"
+    ],
+    "relatedIds": [
+      "re7-pocket-knife",
+      "buck-110"
+    ],
+    "sources": [
+      {
+        "id": "valve-csgo-breakout",
+        "publisher": "Valve",
+        "title": "Counter-Strike: Global Offensive – Operation Breakout",
+        "url": "https://blog.counter-strike.net/2014/07/9804/",
+        "checkedAt": "2026-12-30",
+        "scope": "バタフライナイフが登場した更新と発表日。"
+      },
+      {
+        "id": "wiki-balisong",
+        "publisher": "Wikipedia",
+        "title": "Butterfly knife",
+        "url": "https://en.wikipedia.org/wiki/Butterfly_knife",
+        "checkedAt": "2026-12-30",
+        "scope": "バリソンという別名と、実物の折りたたみナイフの構造。"
+      }
+    ]
   }
 ]

@@ -1,10 +1,10 @@
 # サムネイルの作成記録
 
-2026年12月29日と30日に、Codex内蔵の画像生成ツール（imagegen）で図版28枚を作成しました。各図版から切り出した223点と、個別に描いた拳銃16点、ナイフ8点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
+2026年12月29日と30日に、Codex内蔵の画像生成ツール（imagegen）で図版29枚を作成しました。各図版から切り出した231点と、個別に描いた拳銃16点、ナイフ16点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
 
 ## 出所と利用範囲
 
-全249点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
+全265点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
 
 生成物の権利については、[OpenAIの利用規約](https://openai.com/policies/terms-of-use/)の「Ownership of content」と[サービス契約](https://openai.com/policies/services-agreement/)の第4条を確認しました。OpenAIとの関係では、適用法が認める範囲で利用者または契約者が出力を所有します。この記録は各メーカーからの商標の使用許諾を示すものではありません。
 
@@ -166,9 +166,9 @@ Row 4 left: Extra tall burgundy packet with a single subtle gold raised medallio
 Row 4 right: A red and white Spanish soft pack with red and navy geometric top band, wide red field near bottom and bold navy serif “FORTUNA” in the white center.
 ```
 
-## 図版10・11・16〜18・23・26の共通部分
+## 図版10・11・16〜18・23・26・29の共通部分
 
-銃・護身具の80点にも、上記の「出所と利用範囲」を適用します。図版10・11・16〜18・23・26には次の共通部分に各図版の本文を続けたプロンプトを使いました。
+銃・護身具の96点にも、上記の「出所と利用範囲」を適用します。図版10・11・16〜18・23・26・29には次の共通部分に各図版の本文を続けたプロンプトを使いました。
 
 ```text
 Use case: scientific-educational
@@ -541,3 +541,27 @@ Row 4 right: A russet brown traditional folded paper packet with a circular crea
 ```
 
 図版28の包装は創作用のイメージです。福寿草、白梅、さつき、あやめ、はぎ、なでしこは[『煙草専売史』第2巻](https://upload.wikimedia.org/wikipedia/commons/2/2c/NDL954642_%E7%85%99%E8%8D%89%E5%B0%82%E5%A3%B2%E5%8F%B2_%E7%AC%AC%EF%BC%92%E5%B7%BB_part4.pdf#page=75)に記された図柄や配色を参考にしました。もみぢと秦野天狗刻烟草は銘柄名から図柄を考えました。
+
+## 個別に作図したゲームのナイフ8点
+
+`re4-kitchen-knife`、`re4-boot-knife`、`re4-primal-knife`、`re4-tactical-knife`、`re4-elite-knife`、`re7-pocket-knife`、`village-karambit`、`requiem-hunting-knife`
+
+『バイオハザード』シリーズの8点は、2026年12月30日に個別に描いたSVGが原図です。刃の輪郭や柄の質感、留め具を描き分け、図版29の余白から取った紙地に重ねました。作中の画像素材は使用していません。
+
+## 図版29
+
+`requiem-makeshift-knife`、`village-dagger-of-deaths-flowers`、`elden-black-knife`、`elden-reduvia`、`botw-eightfold-blade`、`mhw-hunters-knife-iii`、`valorant-blade-storm`、`csgo-butterfly-knife`
+
+```text
+Eight unrelated original theatrical prop studies for a museum index of fantasy illustration and costume. They are independent watercolour illustrations, not game assets. A single separate complete horizontal side view centered in each invisible cell, with ample blank space on all sides. All oriented left to right: tip to the left and handle extends to the right, angled a little upward. No replicas of existing game assets, no logos, no text, human figures, hands, extra parts, boxes or sheaths. Detailed naturalistic watercolor drawings with delicate dark sepia linework. Make these silhouettes and color palettes strikingly varied, following the grid exactly:
+Row 1 left: modest old rustic craft knife with a short, weathered, irregular dull grey blade with uneven patina and plain dark aged handle wrapped in beige fabric. Simple utilitarian look.
+Row 1 right: ornate fairytale dagger, a straight tapering silver blade with soft teal decorative vines, antique gold crossguard of leaves and ivory flower petals, sculpted bronze handle with dark blue-green jewel. Tiny jewel at pommel.
+Row 2 left: mythical twisted black dagger. Slender unusually warped asymmetric double wave blade of obsidian charcoal gray with highlights in silver, an organic knot for the guard, dark wood handle with fine copper vines and curling tendrils.
+Row 2 right: fantasy ceremonial dagger with a dramatically curved, wavy serrated leaf blade made from solid glossy red garnet crystal, several stepped scalloped edges, antiqued brass handle intertwined like tree roots. Red stone, no liquid, no gore.
+Row 3 left: traditional Japanese short straight sword with single-edged satin silver blade, angular blunt transition near the tip, small dark circular guard, dark navy blue cord-wrapped handle with ivory diamonds and red and gold ornament accents.
+Row 3 right: exaggerated oversized fantasy adventurer's short sword. Wide tapered iron blade from brushed steel with a single wide dark gray bevel, stepped heavy squared iron guard with brass rivets and short firm cylindrical brown leather grip. Blade twice as wide as handle. No shield.
+Row 4 left: single slim magical futuristic floating knife with elegant angular white silver triangular blade, bright cyan blue geometric accent facets, very short dark blue handle and narrow circular turquoise ring at its far right end.
+Row 4 right: vintage butterfly folding knife, opened. One gently curved bright satin blade and two long parallel gunmetal folding handle strips side by side with several oval cut-outs and a few warm brown wooden inlays. Two pivots, all parts joined in one object.
+```
+
+「死花の短剣」の花飾りや「レドゥビア」の赤い結晶などは、資料を見分けるために加えた創作上の意匠です。「ブレードストーム」は発動時の5本のうち、1本を描いています。
