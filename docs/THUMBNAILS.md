@@ -1,10 +1,10 @@
 # サムネイルの作成記録
 
-2026年12月29日と30日に、Codex内蔵の画像生成ツール（imagegen）で図版33枚を作成しました。各図版から切り出した259点と、個別に描いた拳銃20点、小銃4点、ナイフ16点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
+2026年12月29日と30日に、Codex内蔵の画像生成ツール（imagegen）で図版34枚を作成しました。各図版から切り出した267点と、個別に描いた古式銃4点、拳銃20点、小銃8点、ナイフ16点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
 
 ## 出所と利用範囲
 
-全301点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
+全317点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
 
 生成物の権利については、[OpenAIの利用規約](https://openai.com/policies/terms-of-use/)の「Ownership of content」と[サービス契約](https://openai.com/policies/services-agreement/)の第4条を確認しました。OpenAIとの関係では、適用法が認める範囲で利用者または契約者が出力を所有します。この記録は各メーカーからの商標の使用許諾を示すものではありません。
 
@@ -166,9 +166,9 @@ Row 4 left: Extra tall burgundy packet with a single subtle gold raised medallio
 Row 4 right: A red and white Spanish soft pack with red and navy geometric top band, wide red field near bottom and bold navy serif “FORTUNA” in the white center.
 ```
 
-## 図版10・11・16〜18・23・26・29・30の共通部分
+## 図版10・11・16〜18・23・26・29・30・34の共通部分
 
-銃・護身具の112点にも、上記の「出所と利用範囲」を適用します。図版10・11・16〜18・23・26・29・30には次の共通部分に各図版の本文を続けたプロンプトを使いました。
+銃・護身具の128点にも、上記の「出所と利用範囲」を適用します。図版10・11・16〜18・23・26・29・30・34には次の共通部分に各図版の本文を続けたプロンプトを使いました。
 
 ```text
 Use case: scientific-educational
@@ -637,3 +637,25 @@ Row 2 right: Turquoise and cool grey tobacco packet with an engraving of two min
 ```
 
 手巻きタバコの図は創作用のイメージです。容器や刻んだ葉の形を見分けられるように、帆船や果物などの図柄を加えました。出典で確認できた包装の特徴は各資料の外観欄に記載しています。
+
+## 図版34
+
+`ross-mk-iii`、`carcano-m1891`、`tokarev-svt40`、`lithgow-l1a1`、`meiji-type-26`、`nambu-type-94`、`steyr-m1912`、`remington-new-army`
+
+```text
+Historical collection study plate, eight individual period artifacts for a museum catalogue. Watercolour and fine sepia ink, details of worn metal and wood grain. All are separate standalone full exterior side views, one item per cell. A little inclination, the left end a bit lower, barrels facing left. Keep a generous clear paper margin all around each of the eight objects. Only a short very light brown shadow.
+Row 1 left: WW1 Canadian Ross Mark III straight-pull service rifle, full length deep reddish brown wooden stock extending almost to front, angular metal receiver, small protrusion underneath, slim brown leather sling hanging below the wood.
+Row 1 right: Italian WW1 Carcano long rifle model 1891 with pale honey brown walnut stock and a distinct small rectangular dark box just in front of the trigger guard, simple long narrow shape with short exposed muzzle.
+Row 2 left: Soviet 1943 Tokarev SVT-40 historical example with reddish full-length wooden stock, perforated metal upper handguard and short protruding angled dark metal box under the middle.
+Row 2 right: Vietnam era Australian L1A1 SLR variant of FN FAL, wood on the butt, on the separately protruding pistol grip and on the short front handguard. Dark metal receiver and a deep descending box magazine, long narrow exposed barrel.
+Row 3 left: 1890s Japanese Meiji Type 26 revolver with dark blued steel and chequered brown wooden handle with rounded edges, little metal ring on handle base. Right profile of the complete handgun with no extras.
+Row 3 right: WW2 Japanese Nambu Type 94 pistol, dark charcoal metal, compact rounded short exposed muzzle, large bulged rear of the frame, a very distinctive small black checkered handle.
+Row 4 left: WW1 Austrian Steyr Hahn M1912 service pistol, a long slender blued steel upper part, visible hammer, angled checkered walnut grip panels, old patina.
+Row 4 right: US civil war Remington New Model Army 1863 percussion revolver, long octagonal blued grey barrel, cylinder enclosed by a continuous steel top strap, high curved hammer, brass trigger guard and warm reddish-brown flared walnut grip. No accessories. Each illustration depicts a single historic museum object.
+```
+
+## 個別に作図した古式銃4点と小銃4点
+
+`rajput-toradar`、`saxon-wheellock`、`british-blunderbuss`、`terry-carbine`、`dreyse-m1841`、`chassepot-m1866`、`sharps-m1859`、`henry-m1860`
+
+2026年12月30日に、古式銃4点と小銃4点をSVGで個別に描きました。ザクセン選帝侯の護衛用拳銃は球形の柄頭、ブランダーバスはラッパ状の銃口、ヘンリー銃は真鍮製の機関部が見分けられるようにしています。図版34の余白から取った紙地に重ねました。図は各型のイメージです。特定の収蔵品の刻印や装飾を正確に再現したものではありません。
