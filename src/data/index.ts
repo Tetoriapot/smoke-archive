@@ -9,6 +9,7 @@ import shisha from "./shisha.json";
 import vape from "./vape.json";
 import heated from "./heated.json";
 import kiseru from "./kiseru.json";
+import rollingTobacco from "./rolling-tobacco.json";
 import arms from "./arms.json";
 import gestureData from "./gestures.json";
 import gestureSourceData from "./gesture-sources.json";
@@ -27,6 +28,7 @@ const smokingItems = [
   ...vape,
   ...heated,
   ...kiseru,
+  ...rollingTobacco,
 ] as Item[];
 export const smokingCatalog = {
   path: "/catalog",

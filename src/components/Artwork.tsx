@@ -192,6 +192,14 @@ export function Silhouette({
             <path d="M160 45V23h9v22M157 66h15M160 101h9" />
           </>
         )}
+        {category === "ryo" && (
+          <g transform="rotate(-7 120 78)">
+            <rect x="39" y="29" width="132" height="85" rx="9" fill="currentColor" fillOpacity=".06" />
+            <path d="M39 39v22q0 11 12 11h108q12 0 12-11V39M45 81v21q0 6 7 6h89" />
+            <path d="M91 60q2-21 30-21-5 24-30 21Zm-4 4 25-18" />
+            <path d="M141 122h65v-16h-65q-8 8 0 16Zm6-6q6-7 13-4t13 0m-7 6 9-3m-32-14q6-4 11-2t10-1m12 3 11-3m5 14h9m-9 5h9" />
+          </g>
+        )}
         {category === "kiseru" && (
           <>
             <path

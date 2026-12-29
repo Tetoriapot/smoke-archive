@@ -6,6 +6,7 @@ export type Category =
   | "vape"
   | "heated"
   | "kiseru"
+  | "ryo"
   | "handgun"
   | "rifle"
   | "antique"

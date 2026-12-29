@@ -1,0 +1,3519 @@
+[
+  {
+    "id": "ryo-golden-virginia-yellow",
+    "name": "ゴールデンバージニア・イエロー",
+    "originalName": "Golden Virginia Yellow",
+    "category": "ryo",
+    "subcategory": "手巻き用の葉・イエロー",
+    "kind": "product",
+    "brand": "ゴールデンバージニア",
+    "introducedYear": 2009,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "ryo-imperial-brands"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "インペリアル・ブランズの銘柄。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-imperial-brands"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "イエローは2009年に登場した。メーカーがブランドの起源として挙げる1877年は、イエローの発売年とは異なる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-imperial-brands"
+        ]
+      },
+      "appearance": {
+        "text": "ゴールデンバージニアのパウチには、2018年に再封用の留め具「Click and Close Max」が導入された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-imperial-brands"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "英国とアイルランドに加え、イタリアとギリシャにも展開したブランド。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-imperial-brands"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "2008年の日付が入った写真に、翌年登場のイエローが写っている。探偵は写真の裏の書き込みを調べる。",
+      "rationale": "日付を疑う根拠は袋の色だけにせず、製品名も読める構図にする。",
+      "counterpoint": "旅人が写真の裏に書き込んだ日付は、長い旅に出発した日だった。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "印画紙を裏返す"
+      ],
+      "props": [
+        "印画紙",
+        "卓上カレンダー",
+        "ルーペ"
+      ]
+    },
+    "tags": [
+      "英国",
+      "パウチ",
+      "黄色",
+      "ゴールデンヴァージニア",
+      "ゴールデン・バージニア",
+      "GoldenVirginia",
+      "GVイエロー",
+      "GVYellow",
+      "手巻き",
+      "手巻きタバコ",
+      "手巻き煙草",
+      "手巻たばこ",
+      "手巻煙草",
+      "てまきたばこ",
+      "シャグ",
+      "RYO",
+      "Shag",
+      "Roll Your Own",
+      "Roll-Your-Own",
+      "手巻き用",
+      "ファインカット",
+      "探偵",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#DC982C",
+      "#385A42",
+      "#85401B"
+    ],
+    "relatedIds": [
+      "ryo-drum-halfzware",
+      "ryo-amber-leaf",
+      "ryo-old-holborn"
+    ],
+    "sources": [
+      {
+        "id": "ryo-imperial-brands",
+        "title": "Our brands – Golden Virginia",
+        "publisher": "Imperial Brands",
+        "url": "https://www.imperialbrandsplc.com/our-brands",
+        "checkedAt": "2026-12-30",
+        "scope": "ゴールデンバージニアの沿革、イエローの登場年とシリーズの包装変更。"
+      }
+    ]
+  },
+  {
+    "id": "ryo-drum-halfzware",
+    "name": "ドラム・ハーフスワレ",
+    "originalName": "Drum Excellent Halfzware Shag",
+    "category": "ryo",
+    "subcategory": "手巻き用の葉・ハーフスワレ",
+    "kind": "product",
+    "brand": "ドラム",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "英国のサイエンス・ミュージアム・グループの収蔵品は、インペリアル・タバコがダウエ・エグバーツ向けに製造したもの。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-drum-packet"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "ドラムのブランドは1952年に登場。収蔵番号2000-42の製品は、1999年頃にオランダのロッテルダムで製造された。この製品の発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-drum-packet",
+          "ryo-drum-history"
+        ]
+      },
+      "appearance": {
+        "text": "収蔵品は袋の外側をフィルムで密封している。英国向けの資料にはハーフスワレの容量として12.5g、25g、50gの記載がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-drum-packet",
+          "ryo-drum-history"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "英国公正取引庁はドラムを手巻きタバコの銘柄として挙げている。当時の広告資料はハーフスワレの成り立ちを、明るい色のバージニア葉と暗い色のケンタッキー葉の組み合わせから説明している。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-oft-brands",
+          "ryo-drum-history"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "博物館の研究者が、封を切っていないドラムの袋を撮影台に置く。",
+      "rationale": "フィルムに照明が映り込むため、袋を動かさずに光の角度を変える所作が描ける。",
+      "counterpoint": "模写を担当する画家は、フィルムのしわまで白い線で描き込む。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "照明を少しずつ横へずらす"
+      ],
+      "props": [
+        "撮影台",
+        "収蔵票",
+        "白い手袋"
+      ]
+    },
+    "tags": [
+      "オランダ",
+      "外装フィルム",
+      "収蔵品",
+      "英国",
+      "ロッテルダム",
+      "ハーフツワレ",
+      "ハーフズワレ",
+      "DrumHalfzware",
+      "ダウエエグバーツ",
+      "手巻き",
+      "手巻きタバコ",
+      "手巻き煙草",
+      "手巻たばこ",
+      "手巻煙草",
+      "てまきたばこ",
+      "シャグ",
+      "RYO",
+      "Shag",
+      "Roll Your Own",
+      "Roll-Your-Own",
+      "手巻き用",
+      "ファインカット",
+      "研究者",
+      "几帳面",
+      "現代",
+      "実用",
+      "ハーフスワール",
+      "ハーフスワールシャグ",
+      "ドラムハーフスワレ",
+      "バージニア",
+      "ケンタッキー"
+    ],
+    "palette": [
+      "#303C5A",
+      "#903C36",
+      "#BBA47F"
+    ],
+    "relatedIds": [
+      "ryo-old-holborn",
+      "ryo-golden-virginia-yellow",
+      "ryo-amber-leaf"
+    ],
+    "sources": [
+      {
+        "id": "ryo-drum-packet",
+        "title": "Packet of Douwe Egberts ‘Drum’ Excellent Halfzware Shag tobacco for hand rolling",
+        "publisher": "Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co508118/packet-of-douwe-egberts-drum-excellent-halfzware-shag-tobacco-for-hand-rolling-tobacco",
+        "checkedAt": "2026-12-30",
+        "scope": "収蔵番号2000-42の製造元、製造地と年代、外装。"
+      },
+      {
+        "id": "ryo-oft-brands",
+        "title": "Tobacco – Decision of the Office of Fair Trading（第4.15項）",
+        "publisher": "英国公正取引庁（OFT）",
+        "url": "https://assets.publishing.service.gov.uk/media/555de4b7e5274a7084000154/tobacco.pdf",
+        "checkedAt": "2026-12-30",
+        "scope": "第4.15項に記載された英国の手巻きタバコ銘柄と当時の事業者。"
+      },
+      {
+        "id": "ryo-drum-history",
+        "title": "Drum Advertising Brief – Drum Brand History",
+        "publisher": "TobaccoPapers.com（所蔵資料）",
+        "url": "https://www.tobaccopapers.com/PDFs/0500-0599/0593.pdf#page=1",
+        "checkedAt": "2026-12-30",
+        "scope": "ドラムのブランドが登場した時期と、ハーフスワレの配合、英国導入時の容量。"
+      }
+    ]
+  },
+  {
+    "id": "ryo-amber-leaf",
+    "name": "アンバーリーフ",
+    "originalName": "Amber Leaf",
+    "category": "ryo",
+    "subcategory": "英国の手巻きタバコ銘柄",
+    "kind": "brand",
+    "brand": "アンバーリーフ",
+    "introducedYear": 1991,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "ryo-amber-history"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "英国公正取引庁の記録ではギャラハーの銘柄。英国の団体ASHは2017年の記事で、製造元をJTインターナショナル（JTI）と記している。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-oft-brands",
+          "ryo-amber-leaf"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "アンバーリーフは1991年に発売された。2017年5月には、英国の包装変更を解説するASHの記事に旧包装が掲載された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-amber-leaf",
+          "ryo-amber-history"
+        ]
+      },
+      "appearance": {
+        "text": "ASHが紹介した旧包装は12.5g入りで、緑の背景に葉を描いている。2021年の業界紙にはオリジナルの袋入りと箱入りの両方が載っている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-amber-leaf",
+          "ryo-amber-history"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "英国の業界紙はバージニア葉のブレンドとして紹介している。",
+        "sourceIds": [
+          "ryo-amber-history"
+        ],
+        "confidence": "confirmed"
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "英国の古い雑誌を調べる編集者が、緑の包装に描かれた葉を頼りに写真の掲載号を探す。",
+      "rationale": "旧包装の緑地と葉の図柄を誌面の写真と見比べる場面に使える。",
+      "counterpoint": "装丁家は背景の緑より、同じ紙面に何度も出てくる小さな箱の形に目を留める。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "雑誌の端に細い紙を挟む"
+      ],
+      "props": [
+        "バックナンバー",
+        "索引カード",
+        "色見本"
+      ]
+    },
+    "tags": [
+      "英国",
+      "旧包装",
+      "葉の図柄",
+      "アンバー・リーフ",
+      "AmberLeaf",
+      "12.5g",
+      "手巻き",
+      "手巻きタバコ",
+      "手巻き煙草",
+      "手巻たばこ",
+      "手巻煙草",
+      "てまきたばこ",
+      "シャグ",
+      "RYO",
+      "Shag",
+      "Roll Your Own",
+      "Roll-Your-Own",
+      "手巻き用",
+      "ファインカット",
+      "会社員",
+      "内向的",
+      "現代",
+      "洗練",
+      "パウチ",
+      "箱入り",
+      "バージニア"
+    ],
+    "palette": [
+      "#425335",
+      "#C99034",
+      "#D5BB79"
+    ],
+    "relatedIds": [
+      "ryo-old-holborn",
+      "ryo-golden-virginia-yellow",
+      "ryo-drum-halfzware"
+    ],
+    "sources": [
+      {
+        "id": "ryo-oft-brands",
+        "title": "Tobacco – Decision of the Office of Fair Trading（第4.15項）",
+        "publisher": "英国公正取引庁（OFT）",
+        "url": "https://assets.publishing.service.gov.uk/media/555de4b7e5274a7084000154/tobacco.pdf",
+        "checkedAt": "2026-12-30",
+        "scope": "第4.15項に記載された英国の手巻きタバコ銘柄と当時の事業者。"
+      },
+      {
+        "id": "ryo-amber-leaf",
+        "title": "Standardised “plain” packaging for hand rolling tobacco",
+        "publisher": "Action on Smoking and Health（英国）",
+        "url": "https://ash.org.uk/media-centre/news/blog/standardised-plain-packaging-for-hand-rolling-tobacco",
+        "checkedAt": "2026-12-30",
+        "scope": "2017年に紹介された12.5g入り旧包装の図柄と製造元。"
+      },
+      {
+        "id": "ryo-amber-history",
+        "title": "Amber Leaf celebrates 30th birthday（2021年3月30日）",
+        "publisher": "Scottish Local Retailer",
+        "url": "https://www.slrmag.co.uk/amber-leaf-30/",
+        "checkedAt": "2026-12-30",
+        "scope": "アンバーリーフの発売年、葉の種類と2021年当時の包装形態。"
+      }
+    ]
+  },
+  {
+    "id": "ryo-old-holborn",
+    "name": "オールドホルボーン",
+    "originalName": "Old Holborn",
+    "category": "ryo",
+    "subcategory": "英国の手巻きタバコ銘柄",
+    "kind": "brand",
+    "brand": "オールドホルボーン",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "英国公正取引庁の資料ではギャラハーの手巻きタバコ銘柄。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-oft-brands"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "1998年1月に、包装のデザインに関する調査報告書がギャラハー向けにまとめられた。発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-old-holborn"
+        ]
+      },
+      "appearance": {
+        "text": "報告書によると、調査の約10年前に茶色を基調とした包装から青とオレンジの配色に変わった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-old-holborn"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "古い舞台の再演を任された美術家が、茶色と青の二つの袋を稽古場に持ち込む。",
+      "rationale": "物語の時代と包装が切り替わった時期を照らし合わせる場面に使える。",
+      "counterpoint": "作家はどちらの袋だったかで証言が食い違う場面を台本に加える。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "clothing": [
+          "和装"
+        ]
+      },
+      "gestures": [
+        "二つの袋を舞台の照明にかざす"
+      ],
+      "props": [
+        "稽古台本",
+        "小道具箱",
+        "舞台写真"
+      ]
+    },
+    "tags": [
+      "英国",
+      "旧包装",
+      "パウチ",
+      "オールド・ホルボーン",
+      "オールドホルボン",
+      "OldHolborn",
+      "手巻き",
+      "手巻きタバコ",
+      "手巻き煙草",
+      "手巻たばこ",
+      "手巻煙草",
+      "てまきたばこ",
+      "シャグ",
+      "RYO",
+      "Shag",
+      "Roll Your Own",
+      "Roll-Your-Own",
+      "手巻き用",
+      "ファインカット",
+      "芸術家",
+      "大胆",
+      "現代",
+      "伝統"
+    ],
+    "palette": [
+      "#243750",
+      "#C7652B",
+      "#9E805F"
+    ],
+    "relatedIds": [
+      "ryo-amber-leaf",
+      "ryo-drum-halfzware",
+      "ryo-golden-virginia-yellow"
+    ],
+    "sources": [
+      {
+        "id": "ryo-oft-brands",
+        "title": "Tobacco – Decision of the Office of Fair Trading（第4.15項）",
+        "publisher": "英国公正取引庁（OFT）",
+        "url": "https://assets.publishing.service.gov.uk/media/555de4b7e5274a7084000154/tobacco.pdf",
+        "checkedAt": "2026-12-30",
+        "scope": "第4.15項に記載された英国の手巻きタバコ銘柄と当時の事業者。"
+      },
+      {
+        "id": "ryo-old-holborn",
+        "title": "Qualitative Research into New Pack Designs for Old Holborn（1998年）",
+        "publisher": "Colquhoun Associates",
+        "url": "https://www.tobaccopapers.com/PDFs/0300-0399/0356.pdf#page=2",
+        "checkedAt": "2026-12-30",
+        "scope": "1998年の調査報告書に記された旧包装の色と変更の経緯。"
+      }
+    ]
+  },
+  {
+    "id": "ryo-pueblo-natural",
+    "name": "プエブロナチュラル シャグ",
+    "originalName": "Pueblo Natural Shag",
+    "category": "ryo",
+    "subcategory": "手巻き用の葉・プエブロ",
+    "kind": "product",
+    "brand": "プエブロ",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "Pöschl Tabakは2006年に手巻き用のPUEBLOブランドを導入した。この製品の発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-pueblo-timeline"
+        ]
+      },
+      "appearance": {
+        "text": "財務省の品目表ではドイツ製。30g入りのパウチと100g入りの円筒形容器がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-pueblo-japan"
+        ]
+      },
+      "aroma": {
+        "text": "記事では、葉そのものの風味が強く出ると紹介されている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "ryo-shag-range"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "輸入元が紹介するシリーズ共通の包装モチーフは精霊ココペリ。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "ryo-shag-range"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "旅の荷物を描く挿絵画家が、砂色のパウチを折り畳んだ地図の隣に置く。",
+      "rationale": "地図の折り目と袋の柔らかいしわを描き分ければ、似た色の小道具を区別できる。",
+      "counterpoint": "几帳面な会社員は袋と地図が重ならないように机の両端へよける。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "質素"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "鉛筆の腹でしわに影を付ける"
+      ],
+      "props": [
+        "鉛筆",
+        "地図",
+        "スケッチ帳"
+      ]
+    },
+    "tags": [
+      "円筒形",
+      "パウチ",
+      "ドイツ",
+      "スタンダード",
+      "30g",
+      "プエブロシャグ",
+      "プエブロ",
+      "プエブロ・ナチュラルシャグ",
+      "100g",
+      "缶",
+      "手巻き",
+      "手巻きタバコ",
+      "手巻き煙草",
+      "手巻たばこ",
+      "手巻煙草",
+      "てまきたばこ",
+      "シャグ",
+      "RYO",
+      "Shag",
+      "Roll Your Own",
+      "Roll-Your-Own",
+      "手巻き用",
+      "ファインカット",
+      "芸術家",
+      "内向的",
+      "現代",
+      "伝統",
+      "プエブロナチュラルシャグ"
+    ],
+    "palette": [
+      "#CEAB7F",
+      "#44797B",
+      "#964B34"
+    ],
+    "relatedIds": [
+      "ryo-pueblo-blue",
+      "ryo-pueblo-orange",
+      "ryo-pueblo-pink"
+    ],
+    "sources": [
+      {
+        "id": "ryo-pueblo-timeline",
+        "title": "Pöschl Tobacco Group – PUEBLO Feinschnitt",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/unternehmen/poeschl-tobacco-group/",
+        "checkedAt": "2026-12-30",
+        "scope": "手巻き用ブランドPUEBLOの導入年。個別製品の発売年とは区別する。"
+      },
+      {
+        "id": "ryo-pueblo-japan",
+        "title": "製造たばこ小売定価の変更認可（2024年8月30日）",
+        "publisher": "財務省",
+        "url": "https://www.mof.go.jp/policy/tab_salt/topics/20240830_kouriteikahenkou_2.pdf#page=1",
+        "checkedAt": "2026-12-30",
+        "scope": "プエブロナチュラルの製造国、品目名と容器の区分。"
+      },
+      {
+        "id": "ryo-shag-range",
+        "title": "プエブロナチュラルシャグの紹介記事（転載）",
+        "publisher": "インターコンチネンタル商事",
+        "url": "https://www.intercontinental.co.jp/ja/news/pbs2024",
+        "checkedAt": "2026-12-30",
+        "scope": "シャグの意味とプエブロ4銘柄の包装、葉の種類、記事執筆者による香味の説明。"
+      }
+    ]
+  },
+  {
+    "id": "ryo-pueblo-blue",
+    "name": "プエブロナチュラル シャグ ブルー",
+    "originalName": "Pueblo Natural Shag Blue",
+    "category": "ryo",
+    "subcategory": "手巻き用の葉・プエブロ",
+    "kind": "product",
+    "brand": "プエブロ",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "Pöschl Tabakの手巻き用製品一覧にもブルーの記載がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-pueblo-range"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "Pöschl Tabakは2006年に手巻き用のPUEBLOブランドを導入した。この製品の発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-pueblo-timeline"
+        ]
+      },
+      "appearance": {
+        "text": "財務省の品目表ではドイツ製。30g入りのパウチと100g入りの円筒形容器がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-pueblo-japan"
+        ]
+      },
+      "aroma": {
+        "text": "記事では、風味が軽く後味がすっきりしていると評されている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "ryo-shag-range"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "輸入元が紹介するシリーズ共通の包装モチーフは精霊ココペリ。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "ryo-shag-range"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "古道具店の主人が、棚に残った青い丸缶から昔の領収書を見つける。",
+      "rationale": "100g入りの円筒形容器を、持ち主が書類入れに転用した設定。ふたを外すと丸まった紙の端がのぞく。",
+      "counterpoint": "探偵が持参したのは同じ名前の平たいパウチで、写真からは中身の量が読み取れない。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "丸まった紙を机に広げる"
+      ],
+      "props": [
+        "領収書",
+        "丸缶",
+        "棚札"
+      ]
+    },
+    "tags": [
+      "円筒形",
+      "パウチ",
+      "ドイツ",
+      "青",
+      "ブルー",
+      "30g",
+      "プエブロシャグブルー",
+      "プエブロブルー",
+      "プエブロ・ナチュラルシャグ",
+      "100g",
+      "缶",
+      "手巻き",
+      "手巻きタバコ",
+      "手巻き煙草",
+      "手巻たばこ",
+      "手巻煙草",
+      "てまきたばこ",
+      "シャグ",
+      "RYO",
+      "Shag",
+      "Roll Your Own",
+      "Roll-Your-Own",
+      "手巻き用",
+      "ファインカット",
+      "経営者",
+      "寡黙",
+      "現代",
+      "実用",
+      "プエブロナチュラルシャグブルー"
+    ],
+    "palette": [
+      "#344974",
+      "#A8BDC2",
+      "#938066"
+    ],
+    "relatedIds": [
+      "ryo-pueblo-natural",
+      "ryo-pueblo-orange",
+      "ryo-pueblo-pink"
+    ],
+    "sources": [
+      {
+        "id": "ryo-pueblo-timeline",
+        "title": "Pöschl Tobacco Group – PUEBLO Feinschnitt",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/unternehmen/poeschl-tobacco-group/",
+        "checkedAt": "2026-12-30",
+        "scope": "手巻き用ブランドPUEBLOの導入年。個別製品の発売年とは区別する。"
+      },
+      {
+        "id": "ryo-pueblo-japan",
+        "title": "製造たばこ小売定価の変更認可（2024年8月30日）",
+        "publisher": "財務省",
+        "url": "https://www.mof.go.jp/policy/tab_salt/topics/20240830_kouriteikahenkou_2.pdf#page=1",
+        "checkedAt": "2026-12-30",
+        "scope": "プエブロナチュラルの製造国、品目名と容器の区分。"
+      },
+      {
+        "id": "ryo-shag-range",
+        "title": "プエブロナチュラルシャグの紹介記事（転載）",
+        "publisher": "インターコンチネンタル商事",
+        "url": "https://www.intercontinental.co.jp/ja/news/pbs2024",
+        "checkedAt": "2026-12-30",
+        "scope": "シャグの意味とプエブロ4銘柄の包装、葉の種類、記事執筆者による香味の説明。"
+      },
+      {
+        "id": "ryo-pueblo-range",
+        "title": "Produkte – Feinschnitt",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/produkte/",
+        "checkedAt": "2026-12-30",
+        "scope": "ドイツの手巻き用ブルーとピンクの包装。"
+      }
+    ]
+  },
+  {
+    "id": "ryo-pueblo-orange",
+    "name": "プエブロナチュラル シャグ オレンジ",
+    "originalName": "Pueblo Natural Shag Orange",
+    "category": "ryo",
+    "subcategory": "手巻き用の葉・プエブロ",
+    "kind": "product",
+    "brand": "プエブロ",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "Pöschl Tabakは2006年に手巻き用のPUEBLOブランドを導入した。この製品の発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-pueblo-timeline"
+        ]
+      },
+      "appearance": {
+        "text": "財務省の品目表ではドイツ製。30g入りのパウチとして記載されている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-pueblo-japan"
+        ]
+      },
+      "aroma": {
+        "text": "記事ではジャワ葉とバーレー葉の配合で、風味が強めとされる。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "ryo-shag-range"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "輸入元が紹介するシリーズ共通の包装モチーフは精霊ココペリ。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "ryo-shag-range"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "翻訳者が、「オレンジ」を果物の欄に入れた原稿を読み直す。",
+      "rationale": "色を表す製品名と、ジャワ葉やバーレー葉を説明する本文を別々に書き留める。",
+      "counterpoint": "絵師は音の響きから考えた果物の絵を取り下げ、山の向こうの日の出を描く。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "原稿の品名を二重線で囲む"
+      ],
+      "props": [
+        "校正紙",
+        "用語集",
+        "色鉛筆"
+      ]
+    },
+    "tags": [
+      "ジャワ",
+      "バーレー",
+      "ドイツ",
+      "パウチ",
+      "オレンジ",
+      "30g",
+      "プエブロシャグオレンジ",
+      "プエブロオレンジ",
+      "プエブロ・ナチュラルシャグ",
+      "手巻き",
+      "手巻きタバコ",
+      "手巻き煙草",
+      "手巻たばこ",
+      "手巻煙草",
+      "てまきたばこ",
+      "シャグ",
+      "RYO",
+      "Shag",
+      "Roll Your Own",
+      "Roll-Your-Own",
+      "手巻き用",
+      "ファインカット",
+      "作家",
+      "几帳面",
+      "現代",
+      "実用",
+      "プエブロナチュラルシャグオレンジ"
+    ],
+    "palette": [
+      "#B75F2E",
+      "#D79B4A",
+      "#806444"
+    ],
+    "relatedIds": [
+      "ryo-pueblo-pink",
+      "ryo-pueblo-blue",
+      "ryo-pueblo-natural"
+    ],
+    "sources": [
+      {
+        "id": "ryo-pueblo-timeline",
+        "title": "Pöschl Tobacco Group – PUEBLO Feinschnitt",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/unternehmen/poeschl-tobacco-group/",
+        "checkedAt": "2026-12-30",
+        "scope": "手巻き用ブランドPUEBLOの導入年。個別製品の発売年とは区別する。"
+      },
+      {
+        "id": "ryo-pueblo-japan",
+        "title": "製造たばこ小売定価の変更認可（2024年8月30日）",
+        "publisher": "財務省",
+        "url": "https://www.mof.go.jp/policy/tab_salt/topics/20240830_kouriteikahenkou_2.pdf#page=1",
+        "checkedAt": "2026-12-30",
+        "scope": "プエブロナチュラルの製造国、品目名と容器の区分。"
+      },
+      {
+        "id": "ryo-shag-range",
+        "title": "プエブロナチュラルシャグの紹介記事（転載）",
+        "publisher": "インターコンチネンタル商事",
+        "url": "https://www.intercontinental.co.jp/ja/news/pbs2024",
+        "checkedAt": "2026-12-30",
+        "scope": "シャグの意味とプエブロ4銘柄の包装、葉の種類、記事執筆者による香味の説明。"
+      }
+    ]
+  },
+  {
+    "id": "ryo-pueblo-pink",
+    "name": "プエブロナチュラル シャグ ピンク",
+    "originalName": "Pueblo Natural Shag Pink",
+    "category": "ryo",
+    "subcategory": "手巻き用の葉・プエブロ",
+    "kind": "product",
+    "brand": "プエブロ",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "Pöschl Tabakの手巻き用製品一覧にもピンクの記載がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-pueblo-range"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "Pöschl Tabakは2006年に手巻き用のPUEBLOブランドを導入した。この製品の発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-pueblo-timeline"
+        ]
+      },
+      "appearance": {
+        "text": "財務省の品目表ではドイツ製。30g入りのパウチとして記載されている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-pueblo-japan"
+        ]
+      },
+      "aroma": {
+        "text": "記事ではバージニア葉を主に使い、香ばしさがあると説明している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "ryo-shag-range"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "輸入元が紹介するシリーズ共通の包装モチーフは精霊ココペリ。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "ryo-shag-range"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "印刷職人が、ピンクの袋と色あせた見本を並べる。",
+      "rationale": "同じ袋を照明の下と窓辺で見比べる場面なら、印刷の色を確かめる仕事ぶりが伝わる。",
+      "counterpoint": "旅人は色を覚えておらず、折り返しの傷だけで自分の袋を見分ける。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "色見本の端を袋に合わせる"
+      ],
+      "props": [
+        "色見本",
+        "卓上灯",
+        "印刷用紙"
+      ]
+    },
+    "tags": [
+      "バージニア",
+      "ドイツ",
+      "パウチ",
+      "ピンク",
+      "30g",
+      "プエブロシャグピンク",
+      "プエブロピンク",
+      "プエブロ・ナチュラルシャグ",
+      "手巻き",
+      "手巻きタバコ",
+      "手巻き煙草",
+      "手巻たばこ",
+      "手巻煙草",
+      "てまきたばこ",
+      "シャグ",
+      "RYO",
+      "Shag",
+      "Roll Your Own",
+      "Roll-Your-Own",
+      "手巻き用",
+      "ファインカット",
+      "職人",
+      "几帳面",
+      "現代",
+      "洗練",
+      "プエブロナチュラルシャグピンク"
+    ],
+    "palette": [
+      "#C87768",
+      "#884032",
+      "#E0B384"
+    ],
+    "relatedIds": [
+      "ryo-pueblo-orange",
+      "ryo-pueblo-natural",
+      "ryo-pueblo-blue"
+    ],
+    "sources": [
+      {
+        "id": "ryo-pueblo-timeline",
+        "title": "Pöschl Tobacco Group – PUEBLO Feinschnitt",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/unternehmen/poeschl-tobacco-group/",
+        "checkedAt": "2026-12-30",
+        "scope": "手巻き用ブランドPUEBLOの導入年。個別製品の発売年とは区別する。"
+      },
+      {
+        "id": "ryo-pueblo-japan",
+        "title": "製造たばこ小売定価の変更認可（2024年8月30日）",
+        "publisher": "財務省",
+        "url": "https://www.mof.go.jp/policy/tab_salt/topics/20240830_kouriteikahenkou_2.pdf#page=1",
+        "checkedAt": "2026-12-30",
+        "scope": "プエブロナチュラルの製造国、品目名と容器の区分。"
+      },
+      {
+        "id": "ryo-shag-range",
+        "title": "プエブロナチュラルシャグの紹介記事（転載）",
+        "publisher": "インターコンチネンタル商事",
+        "url": "https://www.intercontinental.co.jp/ja/news/pbs2024",
+        "checkedAt": "2026-12-30",
+        "scope": "シャグの意味とプエブロ4銘柄の包装、葉の種類、記事執筆者による香味の説明。"
+      },
+      {
+        "id": "ryo-pueblo-range",
+        "title": "Produkte – Feinschnitt",
+        "publisher": "Pöschl Tabak",
+        "url": "https://www.poeschl-tobacco.com/produkte/",
+        "checkedAt": "2026-12-30",
+        "scope": "ドイツの手巻き用ブルーとピンクの包装。"
+      }
+    ]
+  },
+  {
+    "id": "ryo-ark-virginia-gold",
+    "name": "アークローヤル・バージニアゴールド・シャグ",
+    "originalName": "Ark Royal Virginia Gold Shag",
+    "category": "ryo",
+    "subcategory": "手巻き用の葉・アークローヤル",
+    "kind": "product",
+    "brand": "アークローヤル",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "2022年5月の財務省の品目表に「アークローヤル・バージニアゴールド・シャグ」として掲載された。発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-ark-japan"
+        ]
+      },
+      "appearance": {
+        "text": "ウルグアイ製。財務省の資料には30g入りのパウチと記載されている。実際の図柄は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-ark-japan"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "財務省の品目表での区分は「パイプたばこ」。シャグは手巻き用に細く刻んだ葉を指す。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-ark-japan",
+          "ryo-shag-range"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "舞台の小道具係が、船長役の机に置くパウチの金色をつや消しにする。",
+      "rationale": "帆船の図は創作した意匠。金色の面に照明が反射して絵が消えないよう、試し刷りを比べる場面に使える。",
+      "counterpoint": "演出家は客席から帆船の輪郭が見えなくても、金色の反射で机に視線を集めたいと考える。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "試し刷りを斜めに傾ける"
+      ],
+      "props": [
+        "試し刷り",
+        "舞台模型",
+        "道具帳"
+      ]
+    },
+    "tags": [
+      "ウルグアイ",
+      "パウチ",
+      "30g",
+      "アークロイヤル",
+      "アークローヤルバージニアゴールド",
+      "アークロイヤルバージニアゴールド",
+      "ArkRoyal",
+      "ゴールド",
+      "バージニア",
+      "ヴァージニアゴールド",
+      "手巻き",
+      "手巻きタバコ",
+      "手巻き煙草",
+      "手巻たばこ",
+      "手巻煙草",
+      "てまきたばこ",
+      "シャグ",
+      "RYO",
+      "Shag",
+      "Roll Your Own",
+      "Roll-Your-Own",
+      "手巻き用",
+      "ファインカット",
+      "職人",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#C89136",
+      "#734522",
+      "#EBC36C"
+    ],
+    "relatedIds": [
+      "ryo-ark-turkish-blend",
+      "ryo-ark-latakia",
+      "ryo-ark-ice-menthol"
+    ],
+    "sources": [
+      {
+        "id": "ryo-ark-japan",
+        "title": "製造たばこ小売定価の認可（2022年5月12日）",
+        "publisher": "財務省",
+        "url": "https://www.mof.go.jp/policy/tab_salt/topics/20220512_kouriteika.pdf#page=2",
+        "checkedAt": "2026-12-30",
+        "scope": "アークローヤルのシャグ各種の品目名、製造国と包装。"
+      },
+      {
+        "id": "ryo-shag-range",
+        "title": "プエブロナチュラルシャグの紹介記事（転載）",
+        "publisher": "インターコンチネンタル商事",
+        "url": "https://www.intercontinental.co.jp/ja/news/pbs2024",
+        "checkedAt": "2026-12-30",
+        "scope": "シャグの意味とプエブロ4銘柄の包装、葉の種類、記事執筆者による香味の説明。"
+      }
+    ]
+  },
+  {
+    "id": "ryo-ark-turkish-blend",
+    "name": "アークローヤル・ターキッシュブレンド・シャグ",
+    "originalName": "Ark Royal Turkish Blend Shag",
+    "category": "ryo",
+    "subcategory": "手巻き用の葉・アークローヤル",
+    "kind": "product",
+    "brand": "アークローヤル",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "2022年5月の財務省の品目表に「アークローヤル・ターキッシュブレンド・シャグ」として掲載された。発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-ark-japan"
+        ]
+      },
+      "appearance": {
+        "text": "ウルグアイ製。財務省の資料には30g入りのパウチと記載されている。実際の図柄は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-ark-japan"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "財務省の品目表での区分は「パイプたばこ」。シャグは手巻き用に細く刻んだ葉を指す。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-ark-japan",
+          "ryo-shag-range"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "港の倉庫を調べる探偵が、「ターキッシュ」と書かれた荷札と製造国の記録を見比べる。",
+      "rationale": "製品名から想像した土地と、資料に記されたウルグアイとの違いを手がかりにする。",
+      "counterpoint": "荷物を扱う会社員は地名に気を取られず、先に荷札の番号を控える。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "荷札を明細書の横に置く"
+      ],
+      "props": [
+        "荷札",
+        "明細書",
+        "世界地図"
+      ]
+    },
+    "tags": [
+      "ウルグアイ",
+      "パウチ",
+      "30g",
+      "アークロイヤル",
+      "アークローヤルターキッシュブレンド",
+      "アークロイヤルターキッシュブレンド",
+      "ArkRoyal",
+      "ターキッシュ",
+      "手巻き",
+      "手巻きタバコ",
+      "手巻き煙草",
+      "手巻たばこ",
+      "手巻煙草",
+      "てまきたばこ",
+      "シャグ",
+      "RYO",
+      "Shag",
+      "Roll Your Own",
+      "Roll-Your-Own",
+      "手巻き用",
+      "ファインカット",
+      "探偵",
+      "寡黙",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#8F3931",
+      "#C58D63",
+      "#E4C6A3"
+    ],
+    "relatedIds": [
+      "ryo-ark-virginia-gold",
+      "ryo-ark-latakia",
+      "ryo-ark-ice-menthol"
+    ],
+    "sources": [
+      {
+        "id": "ryo-ark-japan",
+        "title": "製造たばこ小売定価の認可（2022年5月12日）",
+        "publisher": "財務省",
+        "url": "https://www.mof.go.jp/policy/tab_salt/topics/20220512_kouriteika.pdf#page=2",
+        "checkedAt": "2026-12-30",
+        "scope": "アークローヤルのシャグ各種の品目名、製造国と包装。"
+      },
+      {
+        "id": "ryo-shag-range",
+        "title": "プエブロナチュラルシャグの紹介記事（転載）",
+        "publisher": "インターコンチネンタル商事",
+        "url": "https://www.intercontinental.co.jp/ja/news/pbs2024",
+        "checkedAt": "2026-12-30",
+        "scope": "シャグの意味とプエブロ4銘柄の包装、葉の種類、記事執筆者による香味の説明。"
+      }
+    ]
+  },
+  {
+    "id": "ryo-ark-latakia",
+    "name": "アークローヤル・ラタキア・シャグ",
+    "originalName": "Ark Royal Latakia Shag",
+    "category": "ryo",
+    "subcategory": "手巻き用の葉・アークローヤル",
+    "kind": "product",
+    "brand": "アークローヤル",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "2022年5月の財務省の品目表に「アークローヤル・ラタキア・シャグ」として掲載された。発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-ark-japan"
+        ]
+      },
+      "appearance": {
+        "text": "ウルグアイ製。財務省の資料には30g入りのパウチと記載されている。実際の図柄は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-ark-japan"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "財務省の品目表での区分は「パイプたばこ」。シャグは手巻き用に細く刻んだ葉を指す。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-ark-japan",
+          "ryo-shag-range"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "船具を修理する職人の仕事机。鉛色の袋に、使い込んだ真鍮の金具が一つ載っている。",
+      "rationale": "袋に描いた錨は創作用の図柄。実物の金具と絵の中の金属を隣り合わせにできる。",
+      "counterpoint": "画家は錨を描き込まず、袋の折り目に沿ってついた金属粉の跡を描く。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "質素"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "小さな金具を指で裏返す"
+      ],
+      "props": [
+        "真鍮の金具",
+        "帆布",
+        "木箱"
+      ]
+    },
+    "tags": [
+      "ウルグアイ",
+      "パウチ",
+      "30g",
+      "アークロイヤル",
+      "アークローヤルラタキア",
+      "アークロイヤルラタキア",
+      "ArkRoyal",
+      "ラタキア",
+      "手巻き",
+      "手巻きタバコ",
+      "手巻き煙草",
+      "手巻たばこ",
+      "手巻煙草",
+      "てまきたばこ",
+      "シャグ",
+      "RYO",
+      "Shag",
+      "Roll Your Own",
+      "Roll-Your-Own",
+      "手巻き用",
+      "ファインカット",
+      "職人",
+      "寡黙",
+      "現代",
+      "伝統"
+    ],
+    "palette": [
+      "#45413E",
+      "#B38C52",
+      "#7A7067"
+    ],
+    "relatedIds": [
+      "ryo-ark-virginia-gold",
+      "ryo-ark-turkish-blend",
+      "ryo-ark-ice-menthol"
+    ],
+    "sources": [
+      {
+        "id": "ryo-ark-japan",
+        "title": "製造たばこ小売定価の認可（2022年5月12日）",
+        "publisher": "財務省",
+        "url": "https://www.mof.go.jp/policy/tab_salt/topics/20220512_kouriteika.pdf#page=2",
+        "checkedAt": "2026-12-30",
+        "scope": "アークローヤルのシャグ各種の品目名、製造国と包装。"
+      },
+      {
+        "id": "ryo-shag-range",
+        "title": "プエブロナチュラルシャグの紹介記事（転載）",
+        "publisher": "インターコンチネンタル商事",
+        "url": "https://www.intercontinental.co.jp/ja/news/pbs2024",
+        "checkedAt": "2026-12-30",
+        "scope": "シャグの意味とプエブロ4銘柄の包装、葉の種類、記事執筆者による香味の説明。"
+      }
+    ]
+  },
+  {
+    "id": "ryo-ark-ice-menthol",
+    "name": "アークローヤル・アイスメンソール・シャグ",
+    "originalName": "Ark Royal Ice Menthol Shag",
+    "category": "ryo",
+    "subcategory": "手巻き用の葉・アークローヤル",
+    "kind": "product",
+    "brand": "アークローヤル",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "2022年5月の財務省の品目表に「アークローヤル・アイスメンソール・シャグ」として掲載された。発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-ark-japan"
+        ]
+      },
+      "appearance": {
+        "text": "ウルグアイ製。財務省の資料には30g入りのパウチと記載されている。実際の図柄は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-ark-japan"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "財務省の品目表での区分は「パイプたばこ」。シャグは手巻き用に細く刻んだ葉を指す。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-ark-japan",
+          "ryo-shag-range"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "長距離の船旅を記録する旅行作家。水色の袋を古い海図の上に置いて机の写真を撮る。",
+      "rationale": "創作用に描いた方位図と海図の北をそろえる動作で、写真の構図にこだわる人物を描ける。",
+      "counterpoint": "同室の会社員は、海図の折り目が戻らないように袋を端に移す。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "海図を回して向きをそろえる"
+      ],
+      "props": [
+        "海図",
+        "カメラ",
+        "旅程表"
+      ]
+    },
+    "tags": [
+      "ウルグアイ",
+      "パウチ",
+      "30g",
+      "アークロイヤル",
+      "アークローヤルアイスメンソール",
+      "アークロイヤルアイスメンソール",
+      "ArkRoyal",
+      "メンソール",
+      "メントール",
+      "アイスメンソール",
+      "アイスメントール",
+      "手巻き",
+      "手巻きタバコ",
+      "手巻き煙草",
+      "手巻たばこ",
+      "手巻煙草",
+      "てまきたばこ",
+      "シャグ",
+      "RYO",
+      "Shag",
+      "Roll Your Own",
+      "Roll-Your-Own",
+      "手巻き用",
+      "ファインカット",
+      "作家",
+      "几帳面",
+      "現代",
+      "洗練"
+    ],
+    "palette": [
+      "#A6C5C7",
+      "#36637D",
+      "#D6D0B8"
+    ],
+    "relatedIds": [
+      "ryo-ark-latakia",
+      "ryo-ark-turkish-blend",
+      "ryo-choice-cool-mint"
+    ],
+    "sources": [
+      {
+        "id": "ryo-ark-japan",
+        "title": "製造たばこ小売定価の認可（2022年5月12日）",
+        "publisher": "財務省",
+        "url": "https://www.mof.go.jp/policy/tab_salt/topics/20220512_kouriteika.pdf#page=2",
+        "checkedAt": "2026-12-30",
+        "scope": "アークローヤルのシャグ各種の品目名、製造国と包装。"
+      },
+      {
+        "id": "ryo-shag-range",
+        "title": "プエブロナチュラルシャグの紹介記事（転載）",
+        "publisher": "インターコンチネンタル商事",
+        "url": "https://www.intercontinental.co.jp/ja/news/pbs2024",
+        "checkedAt": "2026-12-30",
+        "scope": "シャグの意味とプエブロ4銘柄の包装、葉の種類、記事執筆者による香味の説明。"
+      }
+    ]
+  },
+  {
+    "id": "ryo-amsterdamer-original",
+    "name": "アムステルダマー・オリジナル",
+    "originalName": "Amsterdamer Original",
+    "category": "ryo",
+    "subcategory": "手巻き用の葉・ブレンド",
+    "kind": "product",
+    "brand": "アムステルダマー",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "マックバレンの手巻き用製品。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-amsterdamer"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "appearance": {
+        "text": "バージニア葉を主体に、バーレー葉とオリエント葉を配合。シルクカットと呼ばれる細い刻み。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-amsterdamer"
+        ]
+      },
+      "aroma": {
+        "text": "メーカーは、バージニア葉の甘みとオリエント葉のスパイスを思わせる風味を挙げている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "ryo-amsterdamer"
+        ]
+      },
+      "culture": {
+        "text": "メーカーは同じ製品にOriginalとAromatiqueの二つの名称を併記している。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-amsterdamer"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "運河沿いの建物を描く画家が、同じ街並みを手のひらほどの大きさに描き直す。",
+      "rationale": "アムステルダマーの名から考えた図柄。袋の折り返しに収まるよう、屋根の形を選んで残す過程を描く。",
+      "counterpoint": "資料を整理する研究者は、絵よりも製品の二つの呼び名に注目する。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "細い筆で屋根の輪郭をなぞる"
+      ],
+      "props": [
+        "下絵",
+        "細筆",
+        "青いインク"
+      ]
+    },
+    "tags": [
+      "バージニア",
+      "バーレー",
+      "オリエント",
+      "アムステルダマーオリジナル",
+      "アロマティック",
+      "AmsterdamerAromatique",
+      "Aromatique",
+      "シルクカット",
+      "マックバレン",
+      "マック・バレン",
+      "マクバレン",
+      "MacBaren",
+      "手巻き",
+      "手巻きタバコ",
+      "手巻き煙草",
+      "手巻たばこ",
+      "手巻煙草",
+      "てまきたばこ",
+      "シャグ",
+      "RYO",
+      "Shag",
+      "Roll Your Own",
+      "Roll-Your-Own",
+      "手巻き用",
+      "ファインカット",
+      "芸術家",
+      "内向的",
+      "現代",
+      "伝統",
+      "Mac Baren",
+      "Mac-Baren",
+      "マック バレン",
+      "オリエンタル"
+    ],
+    "palette": [
+      "#2C4C78",
+      "#E4CAA0",
+      "#946E46"
+    ],
+    "relatedIds": [
+      "ryo-django-aromatique",
+      "ryo-for-people-organic",
+      "ryo-choice-original"
+    ],
+    "sources": [
+      {
+        "id": "ryo-amsterdamer",
+        "title": "Amsterdamer Original",
+        "publisher": "Mac Baren Tobacco Company",
+        "url": "https://mac-baren.com/product/amsterdamer-ryo-original/",
+        "checkedAt": "2026-12-30",
+        "scope": "手巻き用の製品名と別名、配合する葉、刻み方。"
+      }
+    ]
+  },
+  {
+    "id": "ryo-django-aromatique",
+    "name": "ジャンゴ・アロマティック",
+    "originalName": "Django Aromatique",
+    "category": "ryo",
+    "subcategory": "手巻き用の葉・ブレンド",
+    "kind": "product",
+    "brand": "ジャンゴ",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "マックバレンの手巻き用製品。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-django"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "appearance": {
+        "text": "バージニア、バーレー、オリエント、ケンタッキーの4種類の葉を配合。シルクカットと呼ばれる細い刻み。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-django"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "マックバレンはAromatiqueとOriginalを同じブレンドの名称として記載している。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-django"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "楽器修理店の主人が、持ち主の分からないギターケースから赤茶の袋を取り出す。",
+      "rationale": "ギターの絵は創作した図柄。袋とケースの中の楽器で弦の本数が違うと気づく場面に使える。",
+      "counterpoint": "持ち主を探す探偵は、絵よりも袋の裏の走り書きを手がかりにする。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "ケースの内ポケットを開く"
+      ],
+      "props": [
+        "楽器ケース",
+        "修理票",
+        "替え弦"
+      ]
+    },
+    "tags": [
+      "ケンタッキー",
+      "バージニア",
+      "バーレー",
+      "オリエント",
+      "ジャンゴオリジナル",
+      "ジャンゴアロマティック",
+      "ジャンゴ・オリジナル",
+      "Original",
+      "シルクカット",
+      "マックバレン",
+      "マック・バレン",
+      "マクバレン",
+      "MacBaren",
+      "手巻き",
+      "手巻きタバコ",
+      "手巻き煙草",
+      "手巻たばこ",
+      "手巻煙草",
+      "てまきたばこ",
+      "シャグ",
+      "RYO",
+      "Shag",
+      "Roll Your Own",
+      "Roll-Your-Own",
+      "手巻き用",
+      "ファインカット",
+      "経営者",
+      "社交的",
+      "現代",
+      "伝統",
+      "Mac Baren",
+      "Mac-Baren",
+      "マック バレン",
+      "オリエンタル"
+    ],
+    "palette": [
+      "#873E2E",
+      "#D2A677",
+      "#522E21"
+    ],
+    "relatedIds": [
+      "ryo-amsterdamer-original",
+      "ryo-choice-original",
+      "ryo-for-people-organic"
+    ],
+    "sources": [
+      {
+        "id": "ryo-django",
+        "title": "Django Aromatique",
+        "publisher": "Mac Baren Tobacco Company",
+        "url": "https://mac-baren.com/product/django-aromatique/",
+        "checkedAt": "2026-12-30",
+        "scope": "手巻き用の製品名と別名、配合する葉、刻み方。"
+      }
+    ]
+  },
+  {
+    "id": "ryo-for-people-organic",
+    "name": "フォーピープル・オーガニック",
+    "originalName": "For People (#No Name) Organic",
+    "category": "ryo",
+    "subcategory": "手巻き用の葉・バージニア",
+    "kind": "product",
+    "brand": "フォーピープル",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "マックバレンの手巻き用製品。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-for-people"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "appearance": {
+        "text": "中南米で有機栽培したバージニア葉を使用。シルクカットと呼ばれる細い刻み。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-for-people"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "製品名には「#No Name」が添えられ、紹介文ではOrganicとAuthenticを併記している。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-for-people"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "収蔵品の台帳を整理している研究者が、銘柄の欄に「#No Name」と書かれた古いカードを見つける。",
+      "rationale": "名前が欠けているのか、そう書かれた製品なのかを、英語の資料で確かめる場面を描ける。",
+      "counterpoint": "同僚の画家は、袋を写した挿絵を手がかりに目的のカードを見つける。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "カードの端に小さく別名を書く"
+      ],
+      "props": [
+        "資料カード",
+        "台帳",
+        "鉛筆"
+      ]
+    },
+    "tags": [
+      "バージニア",
+      "中南米",
+      "オーガニック",
+      "フォー・ピープル",
+      "ノーネーム",
+      "オーセンティック",
+      "NoName",
+      "ForPeople",
+      "Authentic",
+      "シルクカット",
+      "マックバレン",
+      "マック・バレン",
+      "マクバレン",
+      "MacBaren",
+      "手巻き",
+      "手巻きタバコ",
+      "手巻き煙草",
+      "手巻たばこ",
+      "手巻煙草",
+      "てまきたばこ",
+      "シャグ",
+      "RYO",
+      "Shag",
+      "Roll Your Own",
+      "Roll-Your-Own",
+      "手巻き用",
+      "ファインカット",
+      "研究者",
+      "几帳面",
+      "現代",
+      "実用",
+      "Mac Baren",
+      "Mac-Baren",
+      "マック バレン",
+      "バージニア葉"
+    ],
+    "palette": [
+      "#767537",
+      "#EAD5AA",
+      "#594932"
+    ],
+    "relatedIds": [
+      "ryo-amsterdamer-original",
+      "ryo-django-aromatique",
+      "ryo-pueblo-pink"
+    ],
+    "sources": [
+      {
+        "id": "ryo-for-people",
+        "title": "For People (#No Name) Organic",
+        "publisher": "Mac Baren Tobacco Company",
+        "url": "https://mac-baren.com/product/for-people-no-name-organic/",
+        "checkedAt": "2026-12-30",
+        "scope": "手巻き用の製品名と別名、配合する葉、刻み方。"
+      }
+    ]
+  },
+  {
+    "id": "ryo-choice-original",
+    "name": "チョイス・オリジナル",
+    "originalName": "#01 Original Choice",
+    "category": "ryo",
+    "subcategory": "手巻き用の葉・チョイス",
+    "kind": "product",
+    "brand": "チョイス",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "マックバレンの手巻き用製品。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-choice-original"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "appearance": {
+        "text": "バージニア、バーレー、オリエントの3種類の葉を配合。シルクカットと呼ばれる細い刻み。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-choice-original"
+        ]
+      },
+      "aroma": {
+        "text": "メーカーはバニラとキャラメルの香りを挙げている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "ryo-choice-original"
+        ]
+      },
+      "culture": {
+        "text": "マックバレンの手巻き用チョイス一覧に載る製品番号は「#01」。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-choice-index"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "作家が、二つの袋に共通する「オリジナル」という一語だけをメモに残す。",
+      "rationale": "銘柄を特定し直すときに、チョイスの製品番号「#01」を手がかりにできる。",
+      "counterpoint": "几帳面な会社員は、番号より先にブランド名と香りの説明を別々の欄に記入する。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "質素"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "書きかけのメモに番号を足す"
+      ],
+      "props": [
+        "取材ノート",
+        "付箋",
+        "紙袋"
+      ]
+    },
+    "tags": [
+      "#01",
+      "バニラ",
+      "キャラメル",
+      "チョイスオリジナル",
+      "オリジナルチョイス",
+      "OriginalChoice",
+      "バージニア",
+      "バーレー",
+      "オリエント",
+      "シルクカット",
+      "マックバレン",
+      "マック・バレン",
+      "マクバレン",
+      "MacBaren",
+      "手巻き",
+      "手巻きタバコ",
+      "手巻き煙草",
+      "手巻たばこ",
+      "手巻煙草",
+      "てまきたばこ",
+      "シャグ",
+      "RYO",
+      "Shag",
+      "Roll Your Own",
+      "Roll-Your-Own",
+      "手巻き用",
+      "ファインカット",
+      "作家",
+      "大胆",
+      "現代",
+      "実用",
+      "Mac Baren",
+      "Mac-Baren",
+      "マック バレン",
+      "オリエンタル"
+    ],
+    "palette": [
+      "#E9CD9B",
+      "#AC7340",
+      "#553221"
+    ],
+    "relatedIds": [
+      "ryo-choice-cafe",
+      "ryo-choice-cherry",
+      "ryo-amsterdamer-original"
+    ],
+    "sources": [
+      {
+        "id": "ryo-choice-original",
+        "title": "#01 Original Choice",
+        "publisher": "Mac Baren Tobacco Company",
+        "url": "https://mac-baren.com/product/original-choice-2/",
+        "checkedAt": "2026-12-30",
+        "scope": "手巻き用製品の番号、ブレンドと刻み方、メーカーによる香りの説明。"
+      },
+      {
+        "id": "ryo-choice-index",
+        "title": "Choice Rolling Tobacco",
+        "publisher": "Mac Baren Tobacco Company",
+        "url": "https://mac-baren.com/choice-ryo/",
+        "checkedAt": "2026-12-30",
+        "scope": "手巻き用チョイスの製品番号と英語名。"
+      }
+    ]
+  },
+  {
+    "id": "ryo-choice-cherry",
+    "name": "チョイス・チェリー",
+    "originalName": "#03 Cherry Choice",
+    "category": "ryo",
+    "subcategory": "手巻き用の葉・チョイス",
+    "kind": "product",
+    "brand": "チョイス",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "マックバレンの手巻き用製品。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-choice-cherry"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "appearance": {
+        "text": "バージニア、バーレー、オリエントの3種類の葉を配合。シルクカットと呼ばれる細い刻み。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-choice-cherry"
+        ]
+      },
+      "aroma": {
+        "text": "メーカーはサクランボの香りを挙げている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "ryo-choice-cherry"
+        ]
+      },
+      "culture": {
+        "text": "マックバレンの手巻き用チョイス一覧に載る製品番号は「#03」。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-choice-index"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "古い映画の衣装を調べる研究者が、赤い袋の映る場面を一コマずつ送る。",
+      "rationale": "鮮明な写真で製品番号「#03」を読めたときに、袋の色だけで立てた仮説を検証できる。",
+      "counterpoint": "衣装係はポケットの形を再現するため、袋の厚みと折り目を測る。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "静止画の隅を拡大する"
+      ],
+      "props": [
+        "衣装写真",
+        "拡大鏡",
+        "映画の台本"
+      ]
+    },
+    "tags": [
+      "#03",
+      "チェリー",
+      "サクランボ",
+      "果実",
+      "チョイスチェリー",
+      "チェリーチョイス",
+      "CherryChoice",
+      "バージニア",
+      "バーレー",
+      "オリエント",
+      "シルクカット",
+      "マックバレン",
+      "マック・バレン",
+      "マクバレン",
+      "MacBaren",
+      "手巻き",
+      "手巻きタバコ",
+      "手巻き煙草",
+      "手巻たばこ",
+      "手巻煙草",
+      "てまきたばこ",
+      "シャグ",
+      "RYO",
+      "Shag",
+      "Roll Your Own",
+      "Roll-Your-Own",
+      "手巻き用",
+      "ファインカット",
+      "研究者",
+      "内向的",
+      "現代",
+      "伝統",
+      "Mac Baren",
+      "Mac-Baren",
+      "マック バレン",
+      "オリエンタル"
+    ],
+    "palette": [
+      "#913930",
+      "#E6B583",
+      "#582921"
+    ],
+    "relatedIds": [
+      "ryo-choice-apple",
+      "ryo-choice-original",
+      "ryo-choice-cafe"
+    ],
+    "sources": [
+      {
+        "id": "ryo-choice-cherry",
+        "title": "#03 Cherry Choice",
+        "publisher": "Mac Baren Tobacco Company",
+        "url": "https://mac-baren.com/product/cherry-choice-2/",
+        "checkedAt": "2026-12-30",
+        "scope": "手巻き用製品の番号、ブレンドと刻み方、メーカーによる香りの説明。"
+      },
+      {
+        "id": "ryo-choice-index",
+        "title": "Choice Rolling Tobacco",
+        "publisher": "Mac Baren Tobacco Company",
+        "url": "https://mac-baren.com/choice-ryo/",
+        "checkedAt": "2026-12-30",
+        "scope": "手巻き用チョイスの製品番号と英語名。"
+      }
+    ]
+  },
+  {
+    "id": "ryo-choice-cafe",
+    "name": "チョイス・カフェ",
+    "originalName": "#09 Café Choice",
+    "category": "ryo",
+    "subcategory": "手巻き用の葉・チョイス",
+    "kind": "product",
+    "brand": "チョイス",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "マックバレンの手巻き用製品。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-choice-cafe"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "appearance": {
+        "text": "バージニア、バーレー、オリエントの3種類の葉を配合。シルクカットと呼ばれる細い刻み。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-choice-cafe"
+        ]
+      },
+      "aroma": {
+        "text": "メーカーはコーヒーの香りを挙げている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "ryo-choice-cafe"
+        ]
+      },
+      "culture": {
+        "text": "マックバレンの手巻き用チョイス一覧に載る製品番号は「#09」。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-choice-index"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "喫茶店の閉店後、店主が忘れ物の袋をコーヒー豆の引き出しから見つける。",
+      "rationale": "創作用の図にはコーヒーミルを描いた。店の備品だと勘違いした理由を絵で伝えられる。",
+      "counterpoint": "毎日豆を扱う職人は、袋の大きさだけで店の品と違うことに気づく。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "忘れ物に日付の札を結ぶ"
+      ],
+      "props": [
+        "忘れ物台帳",
+        "ミル",
+        "日付印"
+      ]
+    },
+    "tags": [
+      "#09",
+      "コーヒー",
+      "珈琲",
+      "Cafe",
+      "チョイスカフェ",
+      "カフェチョイス",
+      "CaféChoice",
+      "バージニア",
+      "バーレー",
+      "オリエント",
+      "シルクカット",
+      "マックバレン",
+      "マック・バレン",
+      "マクバレン",
+      "MacBaren",
+      "手巻き",
+      "手巻きタバコ",
+      "手巻き煙草",
+      "手巻たばこ",
+      "手巻煙草",
+      "てまきたばこ",
+      "シャグ",
+      "RYO",
+      "Shag",
+      "Roll Your Own",
+      "Roll-Your-Own",
+      "手巻き用",
+      "ファインカット",
+      "経営者",
+      "社交的",
+      "現代",
+      "伝統",
+      "Mac Baren",
+      "Mac-Baren",
+      "マック バレン",
+      "オリエンタル"
+    ],
+    "palette": [
+      "#704532",
+      "#E2CCA1",
+      "#472C20"
+    ],
+    "relatedIds": [
+      "ryo-choice-original",
+      "ryo-choice-cherry",
+      "ryo-choice-cool-mint"
+    ],
+    "sources": [
+      {
+        "id": "ryo-choice-cafe",
+        "title": "#09 Café Choice",
+        "publisher": "Mac Baren Tobacco Company",
+        "url": "https://mac-baren.com/product/cafe-choice/",
+        "checkedAt": "2026-12-30",
+        "scope": "手巻き用製品の番号、ブレンドと刻み方、メーカーによる香りの説明。"
+      },
+      {
+        "id": "ryo-choice-index",
+        "title": "Choice Rolling Tobacco",
+        "publisher": "Mac Baren Tobacco Company",
+        "url": "https://mac-baren.com/choice-ryo/",
+        "checkedAt": "2026-12-30",
+        "scope": "手巻き用チョイスの製品番号と英語名。"
+      }
+    ]
+  },
+  {
+    "id": "ryo-choice-apple",
+    "name": "チョイス・アップル",
+    "originalName": "#12 Apple Choice",
+    "category": "ryo",
+    "subcategory": "手巻き用の葉・チョイス",
+    "kind": "product",
+    "brand": "チョイス",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "マックバレンの手巻き用製品。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-choice-apple"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "appearance": {
+        "text": "バージニア、バーレー、オリエントの3種類の葉を配合。シルクカットと呼ばれる細い刻み。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-choice-apple"
+        ]
+      },
+      "aroma": {
+        "text": "メーカーはリンゴの香りを挙げている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "ryo-choice-apple"
+        ]
+      },
+      "culture": {
+        "text": "マックバレンの手巻き用チョイス一覧に載る製品番号は「#12」。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-choice-index"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "舞台美術家が、緑の袋を二つ並べ、客席からリンゴとミントの図柄を見分けられるか確かめる。",
+      "rationale": "リンゴの丸みとミントの細い葉先を描き分ける。色が分かりにくい照明でも輪郭が残る。",
+      "counterpoint": "台本を管理する社員は絵を見ずに、製品番号「#12」で小道具を指定する。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "前衛"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "客席の最後列から舞台を振り返る"
+      ],
+      "props": [
+        "小道具表",
+        "舞台照明",
+        "色見本"
+      ]
+    },
+    "tags": [
+      "#12",
+      "リンゴ",
+      "林檎",
+      "果実",
+      "チョイスアップル",
+      "アップルチョイス",
+      "AppleChoice",
+      "バージニア",
+      "バーレー",
+      "オリエント",
+      "シルクカット",
+      "マックバレン",
+      "マック・バレン",
+      "マクバレン",
+      "MacBaren",
+      "手巻き",
+      "手巻きタバコ",
+      "手巻き煙草",
+      "手巻たばこ",
+      "手巻煙草",
+      "てまきたばこ",
+      "シャグ",
+      "RYO",
+      "Shag",
+      "Roll Your Own",
+      "Roll-Your-Own",
+      "手巻き用",
+      "ファインカット",
+      "芸術家",
+      "大胆",
+      "現代",
+      "前衛",
+      "Mac Baren",
+      "Mac-Baren",
+      "マック バレン",
+      "オリエンタル"
+    ],
+    "palette": [
+      "#A29642",
+      "#594D25",
+      "#E3D086"
+    ],
+    "relatedIds": [
+      "ryo-choice-cherry",
+      "ryo-choice-cool-mint",
+      "ryo-choice-cafe"
+    ],
+    "sources": [
+      {
+        "id": "ryo-choice-apple",
+        "title": "#12 Apple Choice",
+        "publisher": "Mac Baren Tobacco Company",
+        "url": "https://mac-baren.com/product/apple-choice/",
+        "checkedAt": "2026-12-30",
+        "scope": "手巻き用製品の番号、ブレンドと刻み方、メーカーによる香りの説明。"
+      },
+      {
+        "id": "ryo-choice-index",
+        "title": "Choice Rolling Tobacco",
+        "publisher": "Mac Baren Tobacco Company",
+        "url": "https://mac-baren.com/choice-ryo/",
+        "checkedAt": "2026-12-30",
+        "scope": "手巻き用チョイスの製品番号と英語名。"
+      }
+    ]
+  },
+  {
+    "id": "ryo-choice-cool-mint",
+    "name": "チョイス・クールミント",
+    "originalName": "#15 Cool Mint Choice",
+    "category": "ryo",
+    "subcategory": "手巻き用の葉・チョイス",
+    "kind": "product",
+    "brand": "チョイス",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "マックバレンの手巻き用製品。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-choice-cool-mint"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "appearance": {
+        "text": "バージニア、バーレー、オリエントの3種類の葉を配合。シルクカットと呼ばれる細い刻み。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-choice-cool-mint"
+        ]
+      },
+      "aroma": {
+        "text": "メーカーはミントの香りを挙げている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "ryo-choice-cool-mint"
+        ]
+      },
+      "culture": {
+        "text": "マックバレンの手巻き用チョイス一覧に載る製品番号は「#15」。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ryo-choice-index"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "植物画を描く職人が、試作した袋のミントの葉を版に彫り直す。",
+      "rationale": "創作用の図では、葉の縁のぎざぎざが銀色の地に埋もれないように線の太さを変える。",
+      "counterpoint": "旅人は図柄を覚えておらず、袋に写り込んだ窓枠から写真を撮った場所を思い出す。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "刷り上がった紙を窓辺で確かめる"
+      ],
+      "props": [
+        "試し刷り",
+        "植物図鑑",
+        "版木"
+      ]
+    },
+    "tags": [
+      "#15",
+      "ミント",
+      "ハッカ",
+      "CoolMint",
+      "チョイスクールミント",
+      "クールミントチョイス",
+      "CoolMintChoice",
+      "バージニア",
+      "バーレー",
+      "オリエント",
+      "シルクカット",
+      "マックバレン",
+      "マック・バレン",
+      "マクバレン",
+      "MacBaren",
+      "手巻き",
+      "手巻きタバコ",
+      "手巻き煙草",
+      "手巻たばこ",
+      "手巻煙草",
+      "てまきたばこ",
+      "シャグ",
+      "RYO",
+      "Shag",
+      "Roll Your Own",
+      "Roll-Your-Own",
+      "手巻き用",
+      "ファインカット",
+      "職人",
+      "几帳面",
+      "現代",
+      "洗練",
+      "Mac Baren",
+      "Mac-Baren",
+      "マック バレン",
+      "オリエンタル"
+    ],
+    "palette": [
+      "#499991",
+      "#235E60",
+      "#C6BFB2"
+    ],
+    "relatedIds": [
+      "ryo-choice-apple",
+      "ryo-choice-cafe",
+      "ryo-ark-ice-menthol"
+    ],
+    "sources": [
+      {
+        "id": "ryo-choice-cool-mint",
+        "title": "#15 Cool Mint Choice",
+        "publisher": "Mac Baren Tobacco Company",
+        "url": "https://mac-baren.com/product/cool-mint-choice/",
+        "checkedAt": "2026-12-30",
+        "scope": "手巻き用製品の番号、ブレンドと刻み方、メーカーによる香りの説明。"
+      },
+      {
+        "id": "ryo-choice-index",
+        "title": "Choice Rolling Tobacco",
+        "publisher": "Mac Baren Tobacco Company",
+        "url": "https://mac-baren.com/choice-ryo/",
+        "checkedAt": "2026-12-30",
+        "scope": "手巻き用チョイスの製品番号と英語名。"
+      }
+    ]
+  }
+]

@@ -1,16 +1,16 @@
 # サムネイルの作成記録
 
-2026年12月29日と30日に、Codex内蔵の画像生成ツール（imagegen）で図版30枚を作成しました。各図版から切り出した239点と、個別に描いた拳銃20点、小銃4点、ナイフ16点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
+2026年12月29日と30日に、Codex内蔵の画像生成ツール（imagegen）で図版33枚を作成しました。各図版から切り出した259点と、個別に描いた拳銃20点、小銃4点、ナイフ16点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
 
 ## 出所と利用範囲
 
-全281点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
+全301点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
 
 生成物の権利については、[OpenAIの利用規約](https://openai.com/policies/terms-of-use/)の「Ownership of content」と[サービス契約](https://openai.com/policies/services-agreement/)の第4条を確認しました。OpenAIとの関係では、適用法が認める範囲で利用者または契約者が出力を所有します。この記録は各メーカーからの商標の使用許諾を示すものではありません。
 
 アプリでは同梱の画像を読み込みます。実行時に画像生成サービスへの通信は発生しません。資料JSONや設定帳の保存形式は変わりません。
 
-## 図版1〜9・12〜15・19〜22・24・25・27・28の生成プロンプトの共通部分
+## 図版1〜9・12〜15・19〜22・24・25・27・28・31・32の生成プロンプトの共通部分
 
 各図版のプロンプトは、共通部分の後に図版ごとの本文を続けたものです。資料IDは図版の左上から、各行の左、右の順に並べています。
 
@@ -587,3 +587,53 @@ Row 4 right: First World War German Gewehr 98 infantry rifle, pale figured walnu
 `martini-henry`、`mosin-1891-30-pu`、`m1-carbine`、`us-m14`、`colt-army-1860`、`nagant-m1895`、`tokarev-tt33`、`walther-p38`
 
 2026年12月30日に、小銃4点と拳銃4点をSVGで個別に描きました。木部の形、金属の仕上げ、握りの模様などを描き分け、図版30の余白から取った紙地に重ねています。各図は型式を示すイメージです。例えばモシン・ナガンの図には照準器を描き、解説には実際の収蔵品で照準器が失われていることを記しました。
+
+## 図版31
+
+`ryo-golden-virginia-yellow`、`ryo-drum-halfzware`、`ryo-amber-leaf`、`ryo-old-holborn`、`ryo-pueblo-natural`、`ryo-pueblo-blue`、`ryo-pueblo-orange`、`ryo-pueblo-pink`
+
+```text
+A museum study of different European modern and historical rolling tobacco containers and their leaf texture. A low, wide, soft flexible horizontal rectangular tobacco pouch, in a 3/4 front view with the full front flap, delicate rounded corners, creases and sealed edges visible unless otherwise specified, lying on the surface. In EVERY cell place one small loose tuft of very thin curled strands of finely shredded brown tobacco right beside its own packet on its right. Both must fit with ample margin. Each decorative engraving is printed onto the packaging and very understated. No lettering, writing, labels, logos, numbers, brand marks, smoking devices, flames, smoke, hands or people. No actual fruit or accessories, no elements outside the packet except the cut leaf. No promotional look. Contemporary artistic references for an archive, not copies of real labels.
+Row 1 left: A low deep yellow ochre pouch with a close flap and slim dark green stripe, a delicate golden botanical leaf etching on the flap. Pale honey cut leaf.
+Row 1 right: Dark indigo blue softly slumped packet with transparent crinkled plastic overwrap, edged in aged silver and a single fine maroon stripe, a tiny antique snare drum engraving. Dark brown shredded strands.
+Row 2 left: A compact upright flip-lid box in forest green, pale corner trim and a large solitary amber leaf etching. Fine tawny leaf on the right.
+Row 2 right: An old British navy blue folded pouch with burnt orange broad band across the flap, small London street scene engraved in the blue area. Dark shag.
+Row 3 left: A light sand buff horizontal pouch with small teal and rust geometric stepped stripes near the base and an engraving of distant flat top mesas. A little soft tobacco to the right.
+Row 3 right: A pale powder BLUE squat cylindrical cardboard drum with deep blue press-on lid closed, a fine-line desert mountain drawing in navy blue, small stepped line borders near base. Wisp of golden shredded leaf on right.
+Row 4 left: A burnt orange folded tobacco pouch, fine geometric sand and turquoise trim, an understated engraved desert sun radiating above a ridge, tuft of tobacco at right.
+Row 4 right: A dusty salmon rose folded pouch with muted deep burgundy top flap, a delicate engraving of desert bluffs and a cactus, buff geometric piping, pale fine cut tobacco at right.
+```
+
+## 図版32
+
+`ryo-ark-virginia-gold`、`ryo-ark-turkish-blend`、`ryo-ark-latakia`、`ryo-ark-ice-menthol`、`ryo-amsterdamer-original`、`ryo-django-aromatique`、`ryo-for-people-organic`、`ryo-choice-original`
+
+```text
+A museum study of different European modern and historical rolling tobacco containers and their leaf texture. A low, wide, soft flexible horizontal rectangular tobacco pouch, in a 3/4 front view with the full front flap, delicate rounded corners, creases and sealed edges visible unless otherwise specified, lying on the surface. In EVERY cell place one small loose tuft of very thin curled strands of finely shredded brown tobacco right beside its own packet on its right. Both must fit with ample margin. Each decorative engraving is printed onto the packaging and very understated. No lettering, writing, labels, logos, numbers, brand marks, smoking devices, flames, smoke, hands or people. No actual fruit or accessories, no elements outside the packet except the cut leaf. No promotional look. Contemporary artistic references for an archive, not copies of real labels.
+Row 1 left: Ochre gold foil pouch, a sepia engraving of a triple masted sailing ship on the sea framed by two slim dark brown horizontal rules, fine golden strands.
+Row 1 right: Aged copper and deep crimson packet with an ornamental cream border on its flap and a black engraving of lateen-sail boats and distant domes, mid-brown shag.
+Row 2 left: Smoky black and gunmetal grey tobacco pouch with a weathered engraving of an old ship's anchor and coil of rope on the flap, narrow brass edging. Dark brown leaf.
+Row 2 right: An ice-blue metallic silver pouch with dark turquoise compass rose map print and wave border. A small tuft of fine brown shag.
+Row 3 left: Royal blue aged paper pouch with an ivory flap, a soft blue period engraving of Amsterdam gabled canal houses reflected in water, golden brown tobacco.
+Row 3 right: Wide reddish umber and parchment packet with a rich dark maroon engraved old-fashioned six string guitar on the flap, fine black string lines, brown tobacco.
+Row 4 left: Moss green kraft paper pouch with a simple botanical sketch of a leafy green tobacco plant on a vertical off-white paper band. Short wisps of golden brown shag.
+Row 4 right: Warm cream packet with a small engraved caramel-brown rectangle depicting a vanilla flower with dark vanilla pods, a tan corner stripe. Fine warm brown tobacco.
+```
+
+## 図版33
+
+`ryo-choice-cherry`、`ryo-choice-cafe`、`ryo-choice-apple`、`ryo-choice-cool-mint`
+
+```text
+Use case: scientific-educational
+Asset type: a single 2-column × 2-row atlas of 4 object illustrations for an adult cultural history museum index.
+Create a high resolution LANDSCAPE sheet, 3:2 aspect ratio. Exact rectilinear grid, TWO columns, TWO rows, equal landscape cells. Every subject completely isolated at the center of its own cell, with generous breathing room on all sides for slicing. No overlaps. Centers at 25% and 75% of image width, 25%, 75% of height. No visible dividers or frames, no caption, no numbers, no writing outside objects, no signature. Single uninterrupted pale warm ivory watercolor paper ground all across the sheet. No horizon. Each depicted specimen occupies about 76% of its cell height or 74% of cell width, whichever fits, shown in full. Include a subtle short grey umber contact shadow immediately underneath.
+Style: exceptionally detailed vintage Japanese illustrated encyclopedia plates, precise fine sepia ink outlines, controlled cross hatching, naturalistic colored gouache and transparent watercolor washes, crisp edges, tactile paper grain, directional overhead left light, convincing volume, accurate materials, high legibility at small sizes. Objective, restrained and informational. No advertising, no people, no flame, no smoke, no scenery or decorative extras. All shapes and designs are original illustrative interpretations, no copying commercial logos.
+A museum study of different European modern and historical rolling tobacco containers and their leaf texture. A low, wide, soft flexible horizontal rectangular tobacco pouch, in a 3/4 front view with the full front flap, delicate rounded corners, creases and sealed edges visible unless otherwise specified, lying on the surface. In EVERY cell place one small loose tuft of very thin curled strands of finely shredded brown tobacco right beside its own packet on its right. Both must fit with ample margin. Each decorative engraving is printed onto the packaging and very understated. No lettering, writing, labels, logos, numbers, brand marks, smoking devices, flames, smoke, hands or people. No actual fruit or accessories, no elements outside the packet except the cut leaf. No promotional look. Contemporary artistic references for an archive, not copies of real labels.
+Row 1 left: A muted crimson tobacco pouch, pale ochre fold and a tiny black engraving of two cherries on the flap, fine tobacco strands to the right.
+Row 1 right: Coffee brown tobacco pouch with an ivory top flap, a small central engraving of an antique coffee grinder and coffee beans, shag at right.
+Row 2 left: Olive yellow-green tobacco pouch illustrated with a restrained vintage botanical etching of an apple on a small twig in dark green ink. Fine warm brown shag at right.
+Row 2 right: Turquoise and cool grey tobacco packet with an engraving of two mint leaves on its flap in dark teal, silver trim, brown shag on the right.
+```
+
+手巻きタバコの図は創作用のイメージです。容器や刻んだ葉の形を見分けられるように、帆船や果物などの図柄を加えました。出典で確認できた包装の特徴は各資料の外観欄に記載しています。
