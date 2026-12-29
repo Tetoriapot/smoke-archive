@@ -12494,5 +12494,2287 @@
         "scope": "バリソンという別名と、実物の折りたたみナイフの構造。"
       }
     ]
+  },
+  {
+    "id": "enfield-p1853",
+    "name": "エンフィールド銃（1853年型）",
+    "originalName": "Pattern 1853 Enfield Rifle Musket",
+    "category": "antique",
+    "subcategory": "前装式ライフル銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": 1853,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "nam-pattern-1853"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "1854年製の収蔵品には「Enfield」の銘と王冠の印がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-p1853"
+        ]
+      },
+      "origin": {
+        "text": "英国。オーストラリア戦争記念館の収蔵品はイングランド製。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nam-pattern-1853",
+          "awm-p1853"
+        ]
+      },
+      "history": {
+        "text": "英国軍は1853年からこの型を使い、クリミア戦争にも配備した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nam-pattern-1853"
+        ]
+      },
+      "appearance": {
+        "text": "長い銃身を三つの帯金が留めている。タスマニアで使われた個体には「MU29」の刻印が残る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-p1853"
+        ]
+      },
+      "culture": {
+        "text": "幕末の日本にもエンフィールド銃が渡り、戊辰戦争では両軍が使用した。上田市立博物館の一丁には上田藩士を示す「忠」を図案化した印がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ueda-western-guns"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "郷土史を調べる教師が、古い拓本の模様を「忠」の一字と読み解く。",
+      "rationale": "同じ印が残る藩の備品と並べると、外国製の銃が地元で管理されていたことが分かる。",
+      "counterpoint": "教え子は文字の由来より、同じ印を何度も練習した下書きに興味を持つ。",
+      "matches": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "江戸"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "和装"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "拓本",
+        "藩の備品帳",
+        "習字の手本"
+      ]
+    },
+    "tags": [
+      "幕末",
+      "戊辰戦争",
+      "英国",
+      "古式銃",
+      "歴史的な銃",
+      "実銃",
+      "19世紀",
+      "エンフィールド",
+      "P1853",
+      "前装式",
+      "上田藩",
+      "クリミア戦争"
+    ],
+    "palette": [
+      "#93542D",
+      "#C49C60",
+      "#574C43",
+      "#D2B183"
+    ],
+    "relatedIds": [
+      "snider-enfield",
+      "dutch-geweer"
+    ],
+    "sources": [
+      {
+        "id": "nam-pattern-1853",
+        "publisher": "英国国立陸軍博物館",
+        "title": "Pattern 1853 Enfield rifle musket",
+        "url": "https://collection.nam.ac.uk/detail.php?acc=1997-08-58-1",
+        "checkedAt": "2026-12-30",
+        "scope": "英国での使用時期とクリミア戦争への配備。"
+      },
+      {
+        "id": "awm-p1853",
+        "publisher": "オーストラリア戦争記念館",
+        "title": "Pattern 1853 Enfield Rifle, 1st Model",
+        "url": "https://www.awm.gov.au/collection/C236349",
+        "checkedAt": "2026-12-30",
+        "scope": "1854年製の収蔵品の帯金、刻印とタスマニアでの使用記録。"
+      },
+      {
+        "id": "ueda-western-guns",
+        "publisher": "上田市立博物館",
+        "title": "上田藩の洋式小銃類",
+        "url": "https://museum.umic.jp/hakubutsukan/collection/item/0086.html",
+        "checkedAt": "2026-12-30",
+        "scope": "戊辰戦争でのエンフィールド銃の使用と上田藩の刻印。"
+      }
+    ]
+  },
+  {
+    "id": "snider-enfield",
+    "name": "スナイドル銃",
+    "originalName": "Snider-Enfield Rifle",
+    "category": "antique",
+    "subcategory": "後装式小銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": 1866,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "nam-snider"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "オーストラリア戦争記念館の収蔵品には、エンフィールドの銘とBSA社製の部品が残る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-snider"
+        ]
+      },
+      "origin": {
+        "text": "英国、イングランド。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-snider"
+        ]
+      },
+      "history": {
+        "text": "英国陸軍が1866年に導入。1853年型エンフィールド銃をもとにした後装式の小銃で、1871年からマルティニ・ヘンリー銃に交代した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nam-snider"
+        ]
+      },
+      "appearance": {
+        "text": "収蔵品の銃床には円形の印と、ひし形の中に「DC」と記した印がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-snider"
+        ]
+      },
+      "culture": {
+        "text": "オーストラリアの植民地で広く使われた。日本では会津新選組記念館が戊辰戦争で使われた洋式銃の一つとして紹介している。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-snider",
+          "aizu-boshin"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "古道具店の主人が、同じ銃を描いた二枚の鑑定書を見比べる。",
+      "rationale": "銘の年号は古いのに型式名が新しい。改修の記録が二つの年代を結び付ける。",
+      "counterpoint": "買い手が探していたのは、鑑定書の端にある祖父の署名だった。",
+      "matches": {
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "大正・明治"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "和装"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "探偵"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "鑑定書",
+        "拡大鏡",
+        "古い封筒"
+      ]
+    },
+    "tags": [
+      "幕末",
+      "戊辰戦争",
+      "英国",
+      "古式銃",
+      "歴史的な銃",
+      "実銃",
+      "19世紀",
+      "スナイドル",
+      "スナイダー銃",
+      "スナイドル・エンフィールド",
+      "後装式",
+      "明治",
+      "会津"
+    ],
+    "palette": [
+      "#674330",
+      "#413D37",
+      "#A08768",
+      "#C8A452"
+    ],
+    "relatedIds": [
+      "enfield-p1853",
+      "martini-henry"
+    ],
+    "sources": [
+      {
+        "id": "nam-snider",
+        "publisher": "英国国立陸軍博物館",
+        "title": "Snider-Enfield Mk II .577 inch rifle, 1867 (c)",
+        "url": "https://collection.nam.ac.uk/detail.php?acc=1993-06-172-1",
+        "checkedAt": "2026-12-30",
+        "scope": "英国での導入年、元の型式と後継銃。"
+      },
+      {
+        "id": "awm-snider",
+        "publisher": "オーストラリア戦争記念館",
+        "title": "Snider-Enfield Mk II Long Rifle",
+        "url": "https://www.awm.gov.au/collection/C245389",
+        "checkedAt": "2026-12-30",
+        "scope": "英国製の収蔵品の製造者を示す刻印とオーストラリアでの配備。"
+      },
+      {
+        "id": "aizu-boshin",
+        "publisher": "会津新選組記念館",
+        "title": "会津新選組記念館の収蔵資料",
+        "url": "https://aizushinsengumi.jimdofree.com/%E4%BC%9A%E6%B4%A5%E6%96%B0%E9%81%B8%E7%B5%84%E8%A8%98%E5%BF%B5%E9%A4%A8/",
+        "checkedAt": "2026-12-30",
+        "scope": "戊辰戦争で使われた洋式銃の種類と展示。"
+      }
+    ]
+  },
+  {
+    "id": "spencer-carbine",
+    "name": "スペンサー騎銃（1860年型）",
+    "originalName": "Spencer Model 1860 Carbine",
+    "category": "antique",
+    "subcategory": "レバー式連発騎銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": 1863,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "ar-spencer-carbine"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "クリストファー・スペンサーが考案。米国のスペンサー・リピーティング・ライフル社などが同系統の銃を製造した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "loc-spencer"
+        ]
+      },
+      "origin": {
+        "text": "米国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nps-shenandoah-arms",
+          "loc-spencer"
+        ]
+      },
+      "history": {
+        "text": "1860年型の騎銃が最初に納入されたのは1863年10月3日。南北戦争では主に北軍の騎兵が使用した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-spencer-carbine",
+          "nps-shenandoah-arms"
+        ]
+      },
+      "appearance": {
+        "text": "クルミ材の銃床に帯金が一つあり、引き金を囲む金具が大きな輪を描く。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nps-shenandoah-arms"
+        ]
+      },
+      "culture": {
+        "text": "戊辰戦争でもスペンサー銃が使われた。名古屋刀剣博物館は、大河ドラマ『八重の桜』での描写を紹介し、新島八重本人がスペンサー銃を使ったかどうかは不明としている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "meihaku-spencer",
+          "aizu-boshin"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "脚本家が、会津の戦いを描く台本の銃名に出典を書き添える。",
+      "rationale": "撮影用の小道具を指定する欄と、史料にある呼び名を別にする。",
+      "counterpoint": "出演者は、持ち主の兄が手紙に書いた短い呼び名を台詞に使う。",
+      "matches": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "撮影台本",
+        "史料の写し",
+        "兄の手紙"
+      ]
+    },
+    "tags": [
+      "南北戦争",
+      "戊辰戦争",
+      "米国",
+      "古式銃",
+      "歴史的な銃",
+      "実銃",
+      "19世紀",
+      "スペンサー銃",
+      "スペンサー七連発銃",
+      "スペンサー騎兵銃",
+      "M1860",
+      "幕末",
+      "会津",
+      "新島八重",
+      "八重の桜",
+      "騎兵",
+      "スペンサー連発銃"
+    ],
+    "palette": [
+      "#855034",
+      "#4C382C",
+      "#826F5D",
+      "#B38C64"
+    ],
+    "relatedIds": [
+      "colt-army-1860",
+      "enfield-p1853"
+    ],
+    "sources": [
+      {
+        "id": "ar-spencer-carbine",
+        "publisher": "American Rifleman",
+        "title": "Civil War Spencer Rifles & Carbines",
+        "url": "https://www.americanrifleman.org/content/civil-war-spencer-rifles-carbines",
+        "checkedAt": "2026-12-30",
+        "scope": "1860年型騎銃の初納入日、歩兵銃との区別。"
+      },
+      {
+        "id": "nps-shenandoah-arms",
+        "publisher": "米国国立公園局",
+        "title": "Civil War Weapons in the Shenandoah Valley",
+        "url": "https://www.nps.gov/articles/000/civil-war-weapons-in-the-shenandoah-valley.htm",
+        "checkedAt": "2026-12-30",
+        "scope": "南北戦争期の騎兵の装備、スペンサー騎銃とコルトの回転式拳銃。"
+      },
+      {
+        "id": "loc-spencer",
+        "publisher": "米国議会図書館",
+        "title": "American Firearms and Their Makers – Spencer, Stevens, Whitney",
+        "url": "https://guides.loc.gov/american-firearms/gunmakers/spencer-stevens-whitney",
+        "checkedAt": "2026-12-30",
+        "scope": "スペンサーの発明と米国の製造会社。"
+      },
+      {
+        "id": "meihaku-spencer",
+        "publisher": "名古屋刀剣博物館",
+        "title": "鉄砲コーナー",
+        "url": "https://www.meihaku.jp/museum-exhibition/teppo-zone/",
+        "checkedAt": "2026-12-30",
+        "scope": "『八重の桜』での描写と新島八重本人が使った銃の特定に関する留保。"
+      },
+      {
+        "id": "aizu-boshin",
+        "publisher": "会津新選組記念館",
+        "title": "会津新選組記念館の収蔵資料",
+        "url": "https://aizushinsengumi.jimdofree.com/%E4%BC%9A%E6%B4%A5%E6%96%B0%E9%81%B8%E7%B5%84%E8%A8%98%E5%BF%B5%E9%A4%A8/",
+        "checkedAt": "2026-12-30",
+        "scope": "戊辰戦争で使われた洋式銃の種類と展示。"
+      }
+    ]
+  },
+  {
+    "id": "dutch-geweer",
+    "name": "ゲベール銃（雷管式）",
+    "originalName": "Dutch Percussion Musket (Geweer)",
+    "category": "antique",
+    "subcategory": "前装式滑腔銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "参照したオランダ製の収蔵品の製造者は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "オランダ。「ゲベール」は小銃を意味するオランダ語に由来する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "hakodate-geweer",
+          "nmjh-geweer"
+        ]
+      },
+      "history": {
+        "text": "幕末の日本では火縄銃に代わる洋式銃として多数を輸入した。各藩が模倣したため、口径の異なる銃が各地に広まった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "hakodate-geweer"
+        ]
+      },
+      "appearance": {
+        "text": "国立歴史民俗博物館の資料は鉄と木でできている。銃身を留める帯金は三つで、握りの部分には「五」の焼き印がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nmjh-geweer"
+        ]
+      },
+      "culture": {
+        "text": "市立函館博物館は箱館戦争関係の資料として収蔵し、会津新選組記念館も戊辰戦争の洋式銃として展示している。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "hakodate-geweer",
+          "aizu-boshin"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "通詞が、異国の言葉と藩内での呼び名を横に並べた目録を作る。",
+      "rationale": "同じ「ゲベール」の名で届いた品でも、管理する藩によって記録の仕方が異なる。",
+      "counterpoint": "荷受けを担当した職人は、言葉の違いよりも木に残る焼き印を頼りにする。",
+      "matches": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "江戸"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "和装"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "対訳目録",
+        "荷受帳",
+        "木札"
+      ]
+    },
+    "tags": [
+      "幕末",
+      "戊辰戦争",
+      "オランダ",
+      "古式銃",
+      "歴史的な銃",
+      "実銃",
+      "19世紀",
+      "ゲベール",
+      "ゲベール銃",
+      "ゲウェール",
+      "雷管式",
+      "三バンド",
+      "滑腔銃",
+      "箱館戦争",
+      "会津"
+    ],
+    "palette": [
+      "#A8713D",
+      "#BE9850",
+      "#796858",
+      "#544332"
+    ],
+    "relatedIds": [
+      "enfield-p1853",
+      "japanese-matchlock"
+    ],
+    "sources": [
+      {
+        "id": "hakodate-geweer",
+        "publisher": "市立函館博物館",
+        "title": "ゲベール銃（資料番号500564）",
+        "url": "https://hakohaku-archives.c.fun.ac.jp/records/500564",
+        "checkedAt": "2026-12-30",
+        "scope": "オランダ製の収蔵品と幕末の輸入、各藩による模倣。"
+      },
+      {
+        "id": "nmjh-geweer",
+        "publisher": "国立歴史民俗博物館",
+        "title": "ゲベール銃（H-1573-1-37）",
+        "url": "https://khirin.rekihaku.ac.jp/pid/nmjh_collection/H-1573-1-37.html",
+        "checkedAt": "2026-12-30",
+        "scope": "オランダ語の呼び名と鉄・木の外装、焼き印、三つの帯金。"
+      },
+      {
+        "id": "aizu-boshin",
+        "publisher": "会津新選組記念館",
+        "title": "会津新選組記念館の収蔵資料",
+        "url": "https://aizushinsengumi.jimdofree.com/%E4%BC%9A%E6%B4%A5%E6%96%B0%E9%81%B8%E7%B5%84%E8%A8%98%E5%BF%B5%E9%A4%A8/",
+        "checkedAt": "2026-12-30",
+        "scope": "戊辰戦争で使われた洋式銃の種類と展示。"
+      }
+    ]
+  },
+  {
+    "id": "murata-type-13",
+    "name": "十三年式村田銃",
+    "originalName": "Murata Type 13 Rifle",
+    "category": "rifle",
+    "subcategory": "単発式小銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": 1880,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "heibonsha-murata"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "村田経芳が開発した。国立歴史民俗博物館の収蔵品には東京砲兵工廠小銃製造所の銘がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "archives-murata",
+          "nmjh-murata"
+        ]
+      },
+      "origin": {
+        "text": "日本。収蔵品の銘に記された製造地は東京。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "archives-murata",
+          "nmjh-murata"
+        ]
+      },
+      "history": {
+        "text": "1880年（明治13年）、日本陸軍が初めて国産の制式小銃として採用した。後に十八年式や二十二年式が続いた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "archives-murata",
+          "heibonsha-murata"
+        ]
+      },
+      "appearance": {
+        "text": "収蔵品には製造番号のほか、「明治十三年」「廃銃」の文字が刻まれている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nmjh-murata"
+        ]
+      },
+      "culture": {
+        "text": "輸入銃の種類が多く、補給と訓練に支障があったことが国産化の背景にある。陸軍は1875年に村田をヨーロッパに派遣した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "archives-murata"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "明治の工場で帳簿を預かる職員が、輸入元ごとに分けていた台帳を作り直す。",
+      "rationale": "書式の変化を通じて、調達先が海外の商社から国内の製造所に変わる過程を描く。",
+      "counterpoint": "職員は廃止された外国語の欄を使って、独学で覚えた単語の復習を続ける。",
+      "matches": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "大正・明治"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "工場台帳",
+        "外国語辞典",
+        "古い納品書"
+      ]
+    },
+    "tags": [
+      "明治",
+      "日本",
+      "小銃",
+      "歴史的な銃",
+      "実銃",
+      "19世紀",
+      "村田銃",
+      "村田経芳",
+      "むらたじゅう",
+      "13年式村田銃",
+      "明治十三年式",
+      "東京砲兵工廠",
+      "国産",
+      "単発式"
+    ],
+    "palette": [
+      "#A57035",
+      "#7B5734",
+      "#BBA78E",
+      "#514A40"
+    ],
+    "relatedIds": [
+      "arisaka-type-38",
+      "arisaka-type-99"
+    ],
+    "sources": [
+      {
+        "id": "archives-murata",
+        "publisher": "国立公文書館",
+        "title": "公文書にみる発明のチカラ 35. 村田銃の発明（村田経芳）",
+        "url": "https://www.archives.go.jp/exhibition/digital/hatsumei/contents/35.html",
+        "checkedAt": "2026-12-30",
+        "scope": "国産化の背景、村田経芳の欧州派遣と陸軍への配備。"
+      },
+      {
+        "id": "heibonsha-murata",
+        "publisher": "平凡社（コトバンク）",
+        "title": "改訂新版 世界大百科事典「村田銃」",
+        "url": "https://kotobank.jp/word/%E6%9D%91%E7%94%B0%E9%8A%83-140870",
+        "checkedAt": "2026-12-30",
+        "scope": "十三年式の採用年と十八年式・二十二年式との違い。"
+      },
+      {
+        "id": "nmjh-murata",
+        "publisher": "国立歴史民俗博物館",
+        "title": "十三年式村田銃（H-592-1-3）",
+        "url": "https://khirin.rekihaku.ac.jp/pid/nmjh_collection/H-592-1-3.html",
+        "checkedAt": "2026-12-30",
+        "scope": "収蔵品に刻まれた製造所名と年号。"
+      }
+    ]
+  },
+  {
+    "id": "arisaka-type-99",
+    "name": "九九式小銃",
+    "originalName": "Arisaka Type 99 Rifle",
+    "category": "rifle",
+    "subcategory": "ボルトアクション式小銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": 1939,
+    "discontinuedYear": null,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "ar-arisaka99"
+    ],
+    "statusSourceIds": [
+      "ar-arisaka99"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "オーストラリア戦争記念館にある一丁は名古屋陸軍造兵廠製。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-arisaka99"
+        ]
+      },
+      "origin": {
+        "text": "日本。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-arisaka99"
+        ]
+      },
+      "history": {
+        "text": "1939年に日本陸軍が採用。初期の長い型に続いて1941年春に短小銃の生産に移った。1945年に生産終了。販売終了年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-arisaka99"
+        ]
+      },
+      "appearance": {
+        "text": "1944年頃の収蔵品には木製の銃床と茶色の革製の負い革があり、真鍮のバックルと布の札が残る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-arisaka99"
+        ]
+      },
+      "culture": {
+        "text": "第二次世界大戦中の日本陸軍で三八式に代わる小銃となったが、戦時中にすべてを置き換えることはできなかった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-arisaka99"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "写真館の主人が、同じ部隊の集合写真に写る二種類の小銃に気づく。",
+      "rationale": "新しい型が届いた後も以前の装備が使われていたことを、写真の裏書きと照らし合わせる。",
+      "counterpoint": "遺族が年代を見分ける手掛かりにしたのは、制服の袖に残る繕い跡だった。",
+      "matches": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "集合写真",
+        "写真台紙",
+        "布の札"
+      ]
+    },
+    "tags": [
+      "昭和",
+      "日本",
+      "第二次世界大戦",
+      "歴史的な銃",
+      "実銃",
+      "20世紀",
+      "小銃",
+      "九九式短小銃",
+      "99式小銃",
+      "99式短小銃",
+      "有坂銃",
+      "名古屋",
+      "ボルトアクション",
+      "太平洋戦争"
+    ],
+    "palette": [
+      "#74402A",
+      "#5B4E3F",
+      "#493E33",
+      "#BC9451"
+    ],
+    "relatedIds": [
+      "arisaka-type-38",
+      "murata-type-13"
+    ],
+    "sources": [
+      {
+        "id": "awm-arisaka99",
+        "publisher": "オーストラリア戦争記念館",
+        "title": "Arisaka Type 99 Rifle : Japanese Military Forces",
+        "url": "https://www.awm.gov.au/collection/C141600",
+        "checkedAt": "2026-12-30",
+        "scope": "名古屋製の収蔵品の外観、布の札と三八式からの交代状況。"
+      },
+      {
+        "id": "ar-arisaka99",
+        "publisher": "American Rifleman",
+        "title": "At The Range: Type 99 Arisaka",
+        "url": "https://www.americanrifleman.org/content/at-the-range-type-99-arisaka",
+        "checkedAt": "2026-12-30",
+        "scope": "採用年、長銃身型から短小銃への移行と生産終了年。"
+      }
+    ]
+  },
+  {
+    "id": "lebel-1886-93",
+    "name": "ルベル M1886/93",
+    "originalName": "Lebel Model 1886/93 Rifle",
+    "category": "rifle",
+    "subcategory": "ボルトアクション式小銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": 1893,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "musee-armee-lebel"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "収蔵品はサンテティエンヌ造兵廠製。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-lebel"
+        ]
+      },
+      "origin": {
+        "text": "フランス。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-lebel"
+        ]
+      },
+      "history": {
+        "text": "1893年にフランスで1886年型が改修され、「1886-93年型」の名が付いた。第一次世界大戦でフランス陸軍の主力小銃となり、第二次世界大戦でも使用された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-lebel",
+          "ar-lebel",
+          "musee-armee-lebel"
+        ]
+      },
+      "appearance": {
+        "text": "中央の黒みを帯びた金属部の前後に木の部材がある。収蔵品には「Mle 1886 M93」と製作年を示す「MA S 1915」の刻印がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-lebel"
+        ]
+      },
+      "culture": {
+        "text": "フランス政府が1920年代に寄贈した一丁には、オーストラリア式の負い革が付いている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-lebel"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "学芸員が、寄贈品に残る三つの年を解説札に書き分ける。",
+      "rationale": "型式の年、改修の年、製作の年を区別すると、目録の年代が食い違って見えた理由が分かる。",
+      "counterpoint": "同僚は後から加わった革の産地を調べ、寄贈後の来歴にも一段を割く。",
+      "matches": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "解説札",
+        "寄贈状",
+        "収蔵台帳"
+      ]
+    },
+    "tags": [
+      "フランス",
+      "第一次世界大戦",
+      "小銃",
+      "歴史的な銃",
+      "実銃",
+      "19世紀",
+      "20世紀",
+      "第二次世界大戦",
+      "ルベル銃",
+      "ルベル小銃",
+      "M1886",
+      "M93",
+      "ボルトアクション",
+      "刻印"
+    ],
+    "palette": [
+      "#794429",
+      "#39383B",
+      "#A19A8B",
+      "#583A2B"
+    ],
+    "relatedIds": [
+      "mauser-gew98",
+      "lee-enfield-smle"
+    ],
+    "sources": [
+      {
+        "id": "awm-lebel",
+        "publisher": "オーストラリア戦争記念館",
+        "title": "Lebel Model 1886/93 Rifle",
+        "url": "https://www.awm.gov.au/collection/C2088513",
+        "checkedAt": "2026-12-30",
+        "scope": "フランス軍での使用、収蔵品の製造地、刻印と寄贈経緯。"
+      },
+      {
+        "id": "ar-lebel",
+        "publisher": "American Rifleman",
+        "title": "I Have This Old Gun: Model 1886 Lebel",
+        "url": "https://www.americanrifleman.org/content/i-have-this-old-gun-model-1886-lebel/",
+        "checkedAt": "2026-12-30",
+        "scope": "1886年型の改修内容と時期。"
+      },
+      {
+        "id": "musee-armee-lebel",
+        "publisher": "フランス軍事博物館",
+        "title": "Le fusil modèle 1886/93, dit fusil Lebel",
+        "url": "https://www.musee-armee.fr/fileadmin/user_upload/Documents/Support-Visite-Fiches-Objets/Fiches-1914-1918/MA_fiche-objet-Lebel.pdf#page=1",
+        "checkedAt": "2026-12-30",
+        "scope": "1893年の改修時に付いた型式名。"
+      }
+    ]
+  },
+  {
+    "id": "mauser-gew98",
+    "name": "モーゼル Gew 98",
+    "originalName": "Mauser Gewehr 98",
+    "category": "rifle",
+    "subcategory": "ボルトアクション式小銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": 1898,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "ar-gew98"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "パウル・モーゼルの設計。オーストラリア戦争記念館の収蔵品はドイツ兵器弾薬工場（DWM）製。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-gew98",
+          "ar-gew98"
+        ]
+      },
+      "origin": {
+        "text": "ドイツ。ベルリンとエアフルトで製作された例が残る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-gew98",
+          "ra-gew98"
+        ]
+      },
+      "history": {
+        "text": "1898年4月にドイツが従来の1888年型に代えて採用。第一次世界大戦でドイツ軍の主力小銃となった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-gew98",
+          "ra-gew98"
+        ]
+      },
+      "appearance": {
+        "text": "長い木製の銃床と黒みのある金属部を持つ。ベルリン製の一丁には「1916」と「GEW 98」の刻印がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-gew98"
+        ]
+      },
+      "culture": {
+        "text": "この一丁を収集したジョージ・エドガー・ワトキンスは英国出身で、オーストラリアに移住してから西部戦線に赴いた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-gew98"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "伝記作家が、収集家の生まれた町、移住先、収集品の製造地を地図に記す。",
+      "rationale": "人と物が違う経路をたどって同じ収蔵庫の記録に現れる。",
+      "counterpoint": "地図を見た家族が、記録から抜けている寄港地の絵はがきを持ってくる。",
+      "matches": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "移民名簿",
+        "地図",
+        "絵はがき"
+      ]
+    },
+    "tags": [
+      "ドイツ",
+      "第一次世界大戦",
+      "小銃",
+      "歴史的な銃",
+      "実銃",
+      "19世紀",
+      "20世紀",
+      "マウザー",
+      "モーゼル小銃",
+      "Gew98",
+      "Gewehr98",
+      "G98",
+      "西部戦線",
+      "ボルトアクション",
+      "モーゼルGew98"
+    ],
+    "palette": [
+      "#A26A3A",
+      "#604534",
+      "#726354",
+      "#C3AA88"
+    ],
+    "relatedIds": [
+      "lebel-1886-93",
+      "mauser-kar98k"
+    ],
+    "sources": [
+      {
+        "id": "awm-gew98",
+        "publisher": "オーストラリア戦争記念館",
+        "title": "Mauser Model G98 Rifle : Sergeant G E Watkins, 39 Battalion AIF",
+        "url": "https://www.awm.gov.au/collection/REL35000",
+        "checkedAt": "2026-12-30",
+        "scope": "収蔵品のベルリンの刻印、木部と収集した兵士の記録。"
+      },
+      {
+        "id": "ar-gew98",
+        "publisher": "American Rifleman",
+        "title": "At The Range: Gewehr 98",
+        "url": "https://www.americanrifleman.org/content/at-the-range-gewehr-98/",
+        "checkedAt": "2026-12-30",
+        "scope": "ドイツの小銃審査委員会による採用時期と設計者。"
+      },
+      {
+        "id": "ra-gew98",
+        "publisher": "英国王立武具博物館",
+        "title": "Mauser Model 1898 – 1904",
+        "url": "https://royalarmouries.org/collection/object/object-30583",
+        "checkedAt": "2026-12-30",
+        "scope": "第一次世界大戦での位置づけとエアフルト造兵廠の製作例。"
+      }
+    ]
+  },
+  {
+    "id": "martini-henry",
+    "name": "マルティニ・ヘンリー銃",
+    "originalName": "Martini-Henry Rifle",
+    "category": "rifle",
+    "subcategory": "単発式小銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": 1871,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "nam-martini"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "オーストラリア戦争記念館の収蔵品は英国のBSA社製。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-martini"
+        ]
+      },
+      "origin": {
+        "text": "英国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-martini"
+        ]
+      },
+      "history": {
+        "text": "1871年に英国陸軍が導入。スナイドル銃に続く主力小銃として約20年間使われた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nam-martini"
+        ]
+      },
+      "appearance": {
+        "text": "1874年製の収蔵品には王冠と「VR」の刻印があり、銃床には丸で囲んだ「VIC GOV」の文字がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-martini"
+        ]
+      },
+      "culture": {
+        "text": "ビクトリア政府が購入した一丁は、後にMk IからMk IIに改められた。現地の海軍部隊への支給を示す印も残る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-martini"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "港町の資料館で、案内係が一丁の銃に残る二種類の印を指し示す。",
+      "rationale": "英国の王冠と植民地政府の略号が、製造地と支給先を伝える。",
+      "counterpoint": "見学者の一人が海軍部隊の印に気づき、港に残る建物の来歴を話し始める。",
+      "matches": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "港の古地図",
+        "部隊名簿",
+        "展示目録"
+      ]
+    },
+    "tags": [
+      "英国",
+      "19世紀",
+      "小銃",
+      "歴史的な銃",
+      "実銃",
+      "マルティニヘンリー",
+      "マルティニ・ヘンリー",
+      "マルティニヘンリー銃",
+      "マルチニ・ヘンリー",
+      "Martini Henry",
+      "後装式",
+      "単発式",
+      "オーストラリア",
+      "刻印",
+      "マルティニ",
+      "マルチニヘンリー"
+    ],
+    "palette": [
+      "#603921",
+      "#463D36",
+      "#96704C",
+      "#B59F7A"
+    ],
+    "relatedIds": [
+      "snider-enfield",
+      "murata-type-13"
+    ],
+    "sources": [
+      {
+        "id": "nam-martini",
+        "publisher": "英国国立陸軍博物館",
+        "title": "Martini-Henry .450 inch rifle Mk I, 2nd pattern 1873",
+        "url": "https://collection.nam.ac.uk/detail.php?acc=1995-01-208-1",
+        "checkedAt": "2026-12-30",
+        "scope": "英国での導入時期とスナイドル銃からの交代。"
+      },
+      {
+        "id": "awm-martini",
+        "publisher": "オーストラリア戦争記念館",
+        "title": "Martini-Henry Mk II Rifle",
+        "url": "https://www.awm.gov.au/collection/C244411",
+        "checkedAt": "2026-12-30",
+        "scope": "ビクトリア政府の購入、型式の変更、銃床の刻印。"
+      }
+    ]
+  },
+  {
+    "id": "mosin-1891-30-pu",
+    "name": "モシン・ナガン M1891/30 PU",
+    "originalName": "Mosin-Nagant M1891/30 PU Sniper Rifle",
+    "category": "rifle",
+    "subcategory": "ボルトアクション式狙撃銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "1944年製の収蔵品には国営造兵廠の印がある。工場名は未確認。",
+        "sourceIds": [
+          "awm-mosin-pu"
+        ],
+        "confidence": "confirmed"
+      },
+      "origin": {
+        "text": "収蔵品の製作地はロシア。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-mosin-pu"
+        ]
+      },
+      "history": {
+        "text": "第二次世界大戦中のソ連では、1942年からM1891/30狙撃銃の配備が増えた。収蔵品に刻まれた1944年はこの一丁の製作年。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-mosin-pu",
+          "ar-mosin"
+        ]
+      },
+      "appearance": {
+        "text": "一体の木製銃床と布製の負い革を備える。収蔵品はPU照準器を欠き、取り付け金具だけが残っている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-mosin-pu"
+        ]
+      },
+      "culture": {
+        "text": "1950年頃の朝鮮戦争の写真には照準器を備えた同系統の銃が写る。記念館にある1944年製の一丁は、1966年にベトナムで回収された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-mosin-pu",
+          "awm-korea-carbine"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "写真の修復師が、収蔵品から失われた部品を古い写真の中に見つける。",
+      "rationale": "同じ型でも撮影された時期や場所によって、残っている部品が違う。",
+      "counterpoint": "依頼主は、写真の銃と展示品が同じ一丁だったという家族の話を確かめに来た。",
+      "matches": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "作家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "写真原板",
+        "収蔵記録",
+        "ルーペ"
+      ]
+    },
+    "tags": [
+      "ソ連",
+      "第二次世界大戦",
+      "狙撃銃",
+      "歴史的な銃",
+      "実銃",
+      "20世紀",
+      "小銃",
+      "モシンナガン",
+      "モシン・ナガン",
+      "M91/30",
+      "モシンナガン狙撃銃",
+      "ロシア",
+      "朝鮮戦争",
+      "ベトナム戦争",
+      "照準器"
+    ],
+    "palette": [
+      "#6C3B29",
+      "#352F29",
+      "#B57545",
+      "#847861"
+    ],
+    "relatedIds": [
+      "m1-carbine",
+      "remington-m24"
+    ],
+    "sources": [
+      {
+        "id": "awm-mosin-pu",
+        "publisher": "オーストラリア戦争記念館",
+        "title": "Mosin Nagant M1891/30PU Sniper Rifle",
+        "url": "https://www.awm.gov.au/collection/C153687",
+        "checkedAt": "2026-12-30",
+        "scope": "1944年の刻印と木部の特徴、ベトナムでの来歴。"
+      },
+      {
+        "id": "awm-korea-carbine",
+        "publisher": "オーストラリア戦争記念館",
+        "title": "Korea, c. 1950-11（写真 P01813.474）",
+        "url": "https://www.awm.gov.au/collection/C294145",
+        "checkedAt": "2026-12-30",
+        "scope": "朝鮮戦争の写真に写ったモシン・ナガンとM1カービン。"
+      },
+      {
+        "id": "ar-mosin",
+        "publisher": "American Rifleman",
+        "title": "Guns Of The Soviet Partisans In World War II",
+        "url": "https://www.americanrifleman.org/content/guns-of-the-soviet-partisans-in-world-war-ii/",
+        "checkedAt": "2026-12-30",
+        "scope": "第二次世界大戦中のモシン・ナガン狙撃銃とPU照準器。"
+      }
+    ]
+  },
+  {
+    "id": "m1-carbine",
+    "name": "M1カービン",
+    "originalName": "U.S. M1 Carbine",
+    "category": "rifle",
+    "subcategory": "半自動騎銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": 1941,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "ar-carbine"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ウィンチェスター社が設計した。スミソニアンの収蔵品はインランド製。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "us-army-carbine",
+          "ar-carbine",
+          "nmah-m1-carbine"
+        ]
+      },
+      "origin": {
+        "text": "米国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "us-army-carbine",
+          "ar-carbine"
+        ]
+      },
+      "history": {
+        "text": "米陸軍は1941年10月22日にM1カービンを制式化し、1942年半ばに最初の納入を受けた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "us-army-carbine",
+          "ar-carbine"
+        ]
+      },
+      "appearance": {
+        "text": "1945年製の収蔵品には木材と金属が使われている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nmah-m1-carbine"
+        ]
+      },
+      "culture": {
+        "text": "1950年11月頃に朝鮮半島で撮られた写真には、オーストラリア兵が調べているモシン・ナガンの手前にM1カービンが写っている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-korea-carbine"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "新聞社の写真係が、写真の端に写った品の名前を古い説明文に補う。",
+      "rationale": "人物の手元と手前の地面に写る二丁を区別し、それぞれの位置を明記する。",
+      "counterpoint": "紙面の都合で写真の下端が切られ、翌朝の新聞には説明文だけが残る。",
+      "matches": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "新聞の切り抜き",
+        "写真原稿",
+        "赤鉛筆"
+      ]
+    },
+    "tags": [
+      "米国",
+      "第二次世界大戦",
+      "騎銃",
+      "歴史的な銃",
+      "実銃",
+      "20世紀",
+      "小銃",
+      "M1カービン銃",
+      "M1カービン",
+      "えむわんかーびん",
+      "ウィンチェスター",
+      "カービン銃",
+      "朝鮮戦争",
+      "半自動"
+    ],
+    "palette": [
+      "#775039",
+      "#40352D",
+      "#A17E5A",
+      "#705641"
+    ],
+    "relatedIds": [
+      "garand-m1",
+      "mosin-1891-30-pu"
+    ],
+    "sources": [
+      {
+        "id": "us-army-carbine",
+        "publisher": "米陸軍軍事史センター",
+        "title": "Survey of U.S. Army Uniforms, Weapons and Accoutrements, p. 94",
+        "url": "https://history.army.mil/html/museums/uniforms/survey_uwa.pdf#page=97",
+        "checkedAt": "2026-12-30",
+        "scope": "設計した会社、米陸軍の制式化の時期と最初の納入時期。"
+      },
+      {
+        "id": "ar-carbine",
+        "publisher": "American Rifleman",
+        "title": "All The Way With The M1 Carbine",
+        "url": "https://www.americanrifleman.org/content/all-the-way-with-the-m1-carbine/",
+        "checkedAt": "2026-12-30",
+        "scope": "ウィンチェスター社の設計と1941年10月の制式化。"
+      },
+      {
+        "id": "nmah-m1-carbine",
+        "publisher": "スミソニアン国立アメリカ歴史博物館",
+        "title": "Inland Div. US M1 Carbine",
+        "url": "https://americanhistory.si.edu/collections/object/nmah_1173746",
+        "checkedAt": "2026-12-30",
+        "scope": "1945年製の収蔵品の製造部門と木・金属の材質。"
+      },
+      {
+        "id": "awm-korea-carbine",
+        "publisher": "オーストラリア戦争記念館",
+        "title": "Korea, c. 1950-11（写真 P01813.474）",
+        "url": "https://www.awm.gov.au/collection/C294145",
+        "checkedAt": "2026-12-30",
+        "scope": "朝鮮戦争の写真に写ったモシン・ナガンとM1カービン。"
+      }
+    ]
+  },
+  {
+    "id": "us-m14",
+    "name": "M14小銃",
+    "originalName": "U.S. M14 Rifle",
+    "category": "rifle",
+    "subcategory": "米軍制式小銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": 1957,
+    "discontinuedYear": null,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "us-army-m14"
+    ],
+    "statusSourceIds": [
+      "ar-m14"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "スプリングフィールド造兵廠が最初の制式銃を納入した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "us-army-m14"
+        ]
+      },
+      "origin": {
+        "text": "米国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "us-army-m14"
+        ]
+      },
+      "history": {
+        "text": "米陸軍が1957年に採用したM1ガーランドの後継。最初の納入は1959年7月。米軍向けの当初の生産は1964年までで、販売終了年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "us-army-m14",
+          "ar-m14"
+        ]
+      },
+      "appearance": {
+        "text": "初期の銃床はクルミ材。銃身の上を覆う部分にも当初はクルミ材が使われた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-m14"
+        ]
+      },
+      "culture": {
+        "text": "アーリントン国立墓地の無名戦士の墓では、衛兵交代式にM14を使う。白手袋を着けた交代指揮官が衛兵の銃を点検する場面がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "anc-changing-guard"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "式典を取材する記者が、指揮官の白手袋と衛兵の制服をスケッチする。",
+      "rationale": "記録写真に写るM14を手掛かりに、古い制式銃が儀礼の場で使われ続ける理由を取材する。",
+      "counterpoint": "同行した退役軍人が気に留めたのは、観客が一斉に会話をやめる瞬間だった。",
+      "matches": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "白手袋",
+        "式次第",
+        "取材手帳"
+      ]
+    },
+    "tags": [
+      "米国",
+      "儀仗",
+      "小銃",
+      "歴史的な銃",
+      "実銃",
+      "20世紀",
+      "M14",
+      "M-14",
+      "M14ライフル",
+      "衛兵交代式",
+      "無名戦士の墓",
+      "アーリントン国立墓地",
+      "儀礼",
+      "クルミ材"
+    ],
+    "palette": [
+      "#7C4D2E",
+      "#453A30",
+      "#594B3E",
+      "#A7835D"
+    ],
+    "relatedIds": [
+      "garand-m1",
+      "m16a1"
+    ],
+    "sources": [
+      {
+        "id": "us-army-m14",
+        "publisher": "米陸軍軍事史センター",
+        "title": "Survey of U.S. Army Uniforms, Weapons and Accoutrements, p. 121",
+        "url": "https://history.army.mil/html/museums/uniforms/survey_uwa.pdf#page=124",
+        "checkedAt": "2026-12-30",
+        "scope": "M1との関係、米陸軍の採用とスプリングフィールド造兵廠の納入。"
+      },
+      {
+        "id": "ar-m14",
+        "publisher": "American Rifleman",
+        "title": "A Look Back at the M14 Rifle",
+        "url": "https://www.americanrifleman.org/content/a-look-back-at-the-m14-rifle",
+        "checkedAt": "2026-12-30",
+        "scope": "初期の銃床の材質、米軍向けの生産期間。"
+      },
+      {
+        "id": "anc-changing-guard",
+        "publisher": "アーリントン国立墓地",
+        "title": "Changing of the Guard",
+        "url": "https://arlingtoncemetery.mil/explore/changing-of-the-guard",
+        "checkedAt": "2026-12-30",
+        "scope": "無名戦士の墓での衛兵交代式とM14。"
+      }
+    ]
+  },
+  {
+    "id": "colt-army-1860",
+    "name": "コルト 1860 アーミー",
+    "originalName": "Colt Model 1860 Army Revolver",
+    "category": "handgun",
+    "subcategory": "パーカッション式回転拳銃",
+    "kind": "type",
+    "brand": "Colt",
+    "introducedYear": 1860,
+    "discontinuedYear": null,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "met-colt-models"
+    ],
+    "statusSourceIds": [
+      "nram-colt-army"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "コルト社。米国政府が軍用に多数を購入した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nram-colt-army"
+        ]
+      },
+      "origin": {
+        "text": "米国コネチカット州ハートフォード。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nram-colt-army",
+          "met-colt-army"
+        ]
+      },
+      "history": {
+        "text": "1860年に登場し、南北戦争では騎兵や将校が使用した。コルト社は1873年に製造を終了した。販売終了年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nram-colt-army",
+          "nps-shenandoah-arms",
+          "met-colt-models"
+        ]
+      },
+      "appearance": {
+        "text": "メトロポリタン美術館にある1861年の贈呈品には細かな彫刻がある。付属品を含め、鋼、真鍮、金、銀、マホガニーなどが使われている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-colt-army"
+        ]
+      },
+      "culture": {
+        "text": "南北戦争の開戦時に、サミュエル・コルトがコネチカットの義勇兵部隊に所属するベイカー少佐へ贈った品が残る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-colt-army"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "彫金師が、将校への贈り物を収める箱の飾り板に名前を刻む。",
+      "rationale": "同じ型の軍用品でも、装飾や贈呈の記録で誰の品だったかをたどれる。",
+      "counterpoint": "受け取った将校は礼状に、箱を仕立てた職人の名も知りたいと書き添える。",
+      "matches": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "19世紀"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "贈呈箱",
+        "飾り板",
+        "礼状"
+      ]
+    },
+    "tags": [
+      "米国",
+      "南北戦争",
+      "回転式",
+      "歴史的な銃",
+      "実銃",
+      "19世紀",
+      "拳銃",
+      "コルトアーミー",
+      "コルト1860",
+      "Colt Army",
+      "M1860",
+      "リボルバー",
+      "パーカッション",
+      "騎兵",
+      "彫刻",
+      "コルト1860アーミー"
+    ],
+    "palette": [
+      "#775133",
+      "#A7763F",
+      "#615651",
+      "#C6A974"
+    ],
+    "relatedIds": [
+      "colt-navy-1851",
+      "spencer-carbine"
+    ],
+    "sources": [
+      {
+        "id": "nram-colt-army",
+        "publisher": "NRA Museums",
+        "title": "U.S. Colt Model 1860 Army Revolver",
+        "url": "https://www.nramuseum.org/the-museum/the-galleries/a-nation-asunder/case-38-arms-for-the-union-union-pistols/us-colt-model-1860-army-revolver.aspx",
+        "checkedAt": "2026-12-30",
+        "scope": "米国政府の調達とコルト社による製造期間。"
+      },
+      {
+        "id": "nps-shenandoah-arms",
+        "publisher": "米国国立公園局",
+        "title": "Civil War Weapons in the Shenandoah Valley",
+        "url": "https://www.nps.gov/articles/000/civil-war-weapons-in-the-shenandoah-valley.htm",
+        "checkedAt": "2026-12-30",
+        "scope": "南北戦争期の騎兵の装備、スペンサー騎銃とコルトの回転式拳銃。"
+      },
+      {
+        "id": "met-colt-army",
+        "publisher": "メトロポリタン美術館",
+        "title": "Cased Colt Model 1860 Army Percussion Revolver, Serial no. 7569, with Accessories",
+        "url": "https://www.metmuseum.org/art/collection/search/24892",
+        "checkedAt": "2026-12-30",
+        "scope": "1861年の贈呈品に施された彫刻、素材と贈り主。"
+      },
+      {
+        "id": "met-colt-models",
+        "publisher": "メトロポリタン美術館",
+        "title": "Gold-inlaid Colt Model 1851 Navy Revolver (serial no. 20133), with Case and Accessories",
+        "url": "https://www.metmuseum.org/art/collection/search/788195",
+        "checkedAt": "2026-12-30",
+        "scope": "1851年型との比較で記されたコルト 1860 アーミーの登場年。"
+      }
+    ]
+  },
+  {
+    "id": "nagant-m1895",
+    "name": "ナガン M1895",
+    "originalName": "Nagant Model 1895 Revolver",
+    "category": "handgun",
+    "subcategory": "回転式拳銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": 1895,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "ar-nagant"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "レオン・ナガンが設計。初期はベルギーで生産し、1899年にロシアのトゥーラ造兵廠へ生産を移した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-nagant"
+        ]
+      },
+      "origin": {
+        "text": "ベルギーとロシア。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-nagant",
+          "awm-nagant"
+        ]
+      },
+      "history": {
+        "text": "ロシア帝国が1895年に制式拳銃として採用。ソ連で後継のTT-30が採用された後も、第二次世界大戦中に引き続き使われた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-nagant"
+        ]
+      },
+      "appearance": {
+        "text": "ロシア製の収蔵品には網目模様の木製の握りと、ひもを通す輪がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-nagant"
+        ]
+      },
+      "culture": {
+        "text": "オーストラリア戦争記念館では、ロシア語の刻印と1906年の年号が残る一丁を第二次世界大戦の関連資料として収蔵している。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-nagant"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "翻訳家が、同じ拳銃にまつわる二つの国の工場名を照合する。",
+      "rationale": "生産地の移転前後で記録を分けると、別の国の製品に同じ人名が残る理由が分かる。",
+      "counterpoint": "編集者は、国名が変わった後も使い続けられた道具に注目する。",
+      "matches": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "工場名簿",
+        "対訳辞典",
+        "年表"
+      ]
+    },
+    "tags": [
+      "ロシア",
+      "19世紀",
+      "回転式",
+      "歴史的な銃",
+      "実銃",
+      "拳銃",
+      "ナガンリボルバー",
+      "ナガン拳銃",
+      "ナガンM1895",
+      "ロシア帝国",
+      "ベルギー",
+      "ソ連",
+      "リボルバー",
+      "第二次世界大戦"
+    ],
+    "palette": [
+      "#443932",
+      "#78503A",
+      "#88776A",
+      "#4D4743"
+    ],
+    "relatedIds": [
+      "tokarev-tt33",
+      "webley-mk-vi"
+    ],
+    "sources": [
+      {
+        "id": "ar-nagant",
+        "publisher": "American Rifleman",
+        "title": "This Old Gun: Model 1895 Nagant Revolver",
+        "url": "https://www.americanrifleman.org/articles/2019/3/28/i-have-this-old-gun-model-1895-nagant-revolver/",
+        "checkedAt": "2026-12-30",
+        "scope": "採用年、ベルギーからロシアへの生産移転と第二次世界大戦での使用。"
+      },
+      {
+        "id": "awm-nagant",
+        "publisher": "オーストラリア戦争記念館",
+        "title": "Nagant Model 1895 Revolver : Russian Military Forces",
+        "url": "https://www.awm.gov.au/collection/C136561",
+        "checkedAt": "2026-12-30",
+        "scope": "ロシア製の収蔵品に残る年号と木製の握り。"
+      }
+    ]
+  },
+  {
+    "id": "tokarev-tt33",
+    "name": "トカレフ TT-33",
+    "originalName": "Tokarev TT-33 Pistol",
+    "category": "handgun",
+    "subcategory": "自動拳銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": 1933,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "ar-tt33"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ソ連の設計者フョードル・トカレフが開発した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-tt33"
+        ]
+      },
+      "origin": {
+        "text": "ソビエト連邦。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-tt33",
+          "awm-tt33"
+        ]
+      },
+      "history": {
+        "text": "ソ連は1930年にTT-30を採用し、構造を簡略化したTT-33を1933年に採用した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-tt33"
+        ]
+      },
+      "appearance": {
+        "text": "オーストラリア戦争記念館の収蔵品は木製の握りを備え、製造番号が刻まれている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-tt33"
+        ]
+      },
+      "culture": {
+        "text": "記念館の一丁はソ連で製造され、ベトナムでオーストラリア軍が接収した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-tt33"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "資料整理の担当者が、三つの国名が並ぶ寄贈品のカードを作り直す。",
+      "rationale": "製造国、回収地、保管先を別の欄に記すと、一丁が移動した経路を追える。",
+      "counterpoint": "先任者は国名を一つも書かず、製造番号だけで台帳を引けるようにしていた。",
+      "matches": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "探偵"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "寄贈品カード",
+        "番号索引",
+        "地図帳"
+      ]
+    },
+    "tags": [
+      "ソ連",
+      "20世紀",
+      "自動拳銃",
+      "歴史的な銃",
+      "実銃",
+      "拳銃",
+      "トカレフ拳銃",
+      "トカレフTT33",
+      "TT33",
+      "トカレフTT-33",
+      "ソビエト連邦",
+      "ベトナム戦争",
+      "製造番号"
+    ],
+    "palette": [
+      "#453E37",
+      "#704732",
+      "#918372",
+      "#5B4B42"
+    ],
+    "relatedIds": [
+      "nagant-m1895",
+      "walther-p38"
+    ],
+    "sources": [
+      {
+        "id": "ar-tt33",
+        "publisher": "American Rifleman",
+        "title": "Chinese Tokarev Pistols–Military And Commercial Models",
+        "url": "https://www.americanrifleman.org/content/chinese-tokarev-pistols-military-and-commercial-models/",
+        "checkedAt": "2026-12-30",
+        "scope": "設計者、TT-30とTT-33の採用年、海外の派生型。"
+      },
+      {
+        "id": "awm-tt33",
+        "publisher": "オーストラリア戦争記念館",
+        "title": "Tokarev TT 33 Pistol (USSR)",
+        "url": "https://www.awm.gov.au/collection/C236582",
+        "checkedAt": "2026-12-30",
+        "scope": "ソ連製の収蔵品の外観とベトナムでの来歴。"
+      }
+    ]
+  },
+  {
+    "id": "walther-p38",
+    "name": "ワルサー P38",
+    "originalName": "Walther P38 Pistol",
+    "category": "handgun",
+    "subcategory": "自動拳銃",
+    "kind": "type",
+    "brand": "Walther",
+    "introducedYear": 1938,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "ar-p38"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ワルサー社が開発。戦時中はモーゼル社なども製造した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-p38-scarlett",
+          "ar-p38"
+        ]
+      },
+      "origin": {
+        "text": "ドイツ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-p38-scarlett"
+        ]
+      },
+      "history": {
+        "text": "ドイツ陸軍が1938年に採用。1940年半ばにP38の名称で量産が始まり、戦後はウルムで生産が再開された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-p38"
+        ]
+      },
+      "appearance": {
+        "text": "1944年製の収蔵品は黒みを帯びた鋼の本体に茶色の樹脂製の握りを備え、「P. 38」「AC 44」の刻印がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-p38-scarlett"
+        ]
+      },
+      "culture": {
+        "text": "オーストラリア戦争記念館の記録によると、1945年4月27日、ブレーメンで女性がスカーレット少佐にこの一丁を引き渡した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-p38-scarlett"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "記者が、日記と引き渡し記録に残る同じ日付を見つける。",
+      "rationale": "資料にある製造元の刻印と引き渡しの日付から、製造年と持ち主が変わった年を区別する。",
+      "counterpoint": "日記の書き手は品物の名前を記さず、手渡した人の服の色だけを覚えていた。",
+      "matches": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "日記",
+        "記録票",
+        "市街地図"
+      ]
+    },
+    "tags": [
+      "ドイツ",
+      "第二次世界大戦",
+      "自動拳銃",
+      "歴史的な銃",
+      "実銃",
+      "20世紀",
+      "拳銃",
+      "ワルサーP38",
+      "ワルサーP-38",
+      "P.38",
+      "P-38",
+      "ワルター",
+      "刻印",
+      "ブレーメン"
+    ],
+    "palette": [
+      "#383330",
+      "#815239",
+      "#827364",
+      "#51473F"
+    ],
+    "relatedIds": [
+      "luger-p08",
+      "walther-ppk"
+    ],
+    "sources": [
+      {
+        "id": "awm-p38-scarlett",
+        "publisher": "オーストラリア戦争記念館",
+        "title": "Walther P38 Pistol : Major Grahame Scarlett",
+        "url": "https://www.awm.gov.au/collection/C1028328",
+        "checkedAt": "2026-12-30",
+        "scope": "1944年製の収蔵品の刻印、材質とブレーメンでの引き渡し。"
+      },
+      {
+        "id": "ar-p38",
+        "publisher": "American Rifleman",
+        "title": "A Look Back at the Walther P38",
+        "url": "https://www.americanrifleman.org/content/a-look-back-at-the-walther-p38/",
+        "checkedAt": "2026-12-30",
+        "scope": "ドイツでの採用時期と量産開始、戦後の生産再開。"
+      }
+    ]
   }
 ]

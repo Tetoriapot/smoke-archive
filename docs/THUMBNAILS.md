@@ -1,10 +1,10 @@
 # サムネイルの作成記録
 
-2026年12月29日と30日に、Codex内蔵の画像生成ツール（imagegen）で図版29枚を作成しました。各図版から切り出した231点と、個別に描いた拳銃16点、ナイフ16点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
+2026年12月29日と30日に、Codex内蔵の画像生成ツール（imagegen）で図版30枚を作成しました。各図版から切り出した239点と、個別に描いた拳銃20点、小銃4点、ナイフ16点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
 
 ## 出所と利用範囲
 
-全265点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
+全281点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
 
 生成物の権利については、[OpenAIの利用規約](https://openai.com/policies/terms-of-use/)の「Ownership of content」と[サービス契約](https://openai.com/policies/services-agreement/)の第4条を確認しました。OpenAIとの関係では、適用法が認める範囲で利用者または契約者が出力を所有します。この記録は各メーカーからの商標の使用許諾を示すものではありません。
 
@@ -166,9 +166,9 @@ Row 4 left: Extra tall burgundy packet with a single subtle gold raised medallio
 Row 4 right: A red and white Spanish soft pack with red and navy geometric top band, wide red field near bottom and bold navy serif “FORTUNA” in the white center.
 ```
 
-## 図版10・11・16〜18・23・26・29の共通部分
+## 図版10・11・16〜18・23・26・29・30の共通部分
 
-銃・護身具の96点にも、上記の「出所と利用範囲」を適用します。図版10・11・16〜18・23・26・29には次の共通部分に各図版の本文を続けたプロンプトを使いました。
+銃・護身具の112点にも、上記の「出所と利用範囲」を適用します。図版10・11・16〜18・23・26・29・30には次の共通部分に各図版の本文を続けたプロンプトを使いました。
 
 ```text
 Use case: scientific-educational
@@ -565,3 +565,25 @@ Row 4 right: vintage butterfly folding knife, opened. One gently curved bright s
 ```
 
 「死花の短剣」の花飾りや「レドゥビア」の赤い結晶などは、資料を見分けるために加えた創作上の意匠です。「ブレードストーム」は発動時の5本のうち、1本を描いています。
+
+## 図版30
+
+`enfield-p1853`、`snider-enfield`、`spencer-carbine`、`dutch-geweer`、`murata-type-13`、`arisaka-type-99`、`lebel-1886-93`、`mauser-gew98`
+
+```text
+Curatorial plate of 8 long historical firearms from museums, for a factual illustrated history of 19th-century modernization and heritage collections. Flat side profile, the narrow metal end on the LEFT, wooden shoulder stock on the RIGHT. Full object must be visible and far from other objects. Each has a distinct silhouette and finish, fine handpainted wood grain, patinated metal. Render all specimens inclined about 12 degrees with the right end higher. Each confined to its own cell. No action, people, labels, detachable accessories or ammunition.
+Row 1 left: Victorian Pattern 1853 Enfield rifle musket. Very long and slender, 3 dark barrel bands around honey-brown full-length walnut, warm brass butt plate and trigger guard, small external hammer.
+Row 1 right: 1860s Snider-Enfield British service rifle, dark chocolate walnut with iron bands, dark raised breech block, a small external hammer and brass furniture.
+Row 2 left: American Civil War Spencer cavalry carbine, short red-brown fore-end and exposed barrel, case-hardened steel receiver, saddle ring and a large long curved lever below the plain dark wood buttstock.
+Row 2 right: mid-19th century Dutch army percussion musket with a distinctive bright silver barrel, three broad golden brass fittings on a pale chestnut one-piece stock, antique external hammer.
+Row 3 left: Early Japanese Meiji Murata Type 13 rifle, slender golden elm military stock, two narrow black bands, broad exposed central straight silver bolt and a flat angular trigger guard.
+Row 3 right: Japanese 1939 Arisaka Type 99 short rifle with dark russet full length stock and black steel, distinctive brown leather carrying sling looping underneath.
+Row 4 left: First World War French Lebel Model 1886 M93 rifle, two pieces of rich brown wood separated by distinctive blued steel central receiver, straight silver bolt and a long plain forearm.
+Row 4 right: First World War German Gewehr 98 infantry rifle, pale figured walnut stock with a round metal disc inset in the butt, medium steel barrel, bolt and a slightly raised hump sight, all in side view.
+```
+
+## 個別に作図した歴史的な銃8点
+
+`martini-henry`、`mosin-1891-30-pu`、`m1-carbine`、`us-m14`、`colt-army-1860`、`nagant-m1895`、`tokarev-tt33`、`walther-p38`
+
+2026年12月30日に、小銃4点と拳銃4点をSVGで個別に描きました。木部の形、金属の仕上げ、握りの模様などを描き分け、図版30の余白から取った紙地に重ねています。各図は型式を示すイメージです。例えばモシン・ナガンの図には照準器を描き、解説には実際の収蔵品で照準器が失われていることを記しました。

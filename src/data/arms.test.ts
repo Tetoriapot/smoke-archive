@@ -19,17 +19,56 @@ describe("illustrated firearms and personal protection", () => {
     const guns = items.filter((item) =>
       ["handgun", "rifle", "antique"].includes(item.category),
     );
-    expect(guns).toHaveLength(40);
+    expect(guns).toHaveLength(56);
     const protection = items.filter((item) =>
       ["japanese", "shield", "armor", "alarm"].includes(item.category),
     );
     expect(protection).toHaveLength(24);
-    expect(items).toHaveLength(96);
+    expect(items).toHaveLength(112);
     expect(search("", ["護身具"])).toEqual(protection.map((item) => item.id));
     expect(items.map((item) => item.id)).toEqual(expect.arrayContaining([
       "colt-saa", "garand-m1", "japanese-matchlock", "jitte", "tessen",
       "wrexham-buckler", "kusari-katabira", "metropolitan-whistle",
     ]));
+  });
+
+  it("groups documented historical firearms without treating them as game models", () => {
+    const historical = items.filter((item) => item.tags.includes("歴史的な銃"));
+    expect(historical).toHaveLength(16);
+    for (const [category, count] of [["antique", 4], ["rifle", 8], ["handgun", 4]] as const) {
+      expect(historical.filter((item) => item.category === category)).toHaveLength(count);
+    }
+    for (const item of historical) {
+      expect(item.tags).toContain("実銃");
+      expect(item.tags).not.toContain("作中モデル");
+      expect(item.facts.history.sourceIds.length, item.id).toBeGreaterThan(0);
+      expect(item.facts.culture.sourceIds.length, item.id).toBeGreaterThan(0);
+      expect(item.sources.length, item.id).toBeGreaterThanOrEqual(2);
+    }
+  });
+
+  it("finds historical firearms by conflict, model number and Japanese aliases", () => {
+    expect(search("戊辰戦争", ["歴史的な銃", "古式銃"])).toEqual([
+      "enfield-p1853", "snider-enfield", "spencer-carbine", "dutch-geweer",
+    ]);
+    expect(search("南北戦争", ["歴史的な銃"])).toEqual(["spencer-carbine", "colt-army-1860"]);
+    expect(search("むらたじゅう")).toEqual(["murata-type-13"]);
+    expect(search("９９式短小銃")).toEqual(["arisaka-type-99"]);
+    expect(search("Ｍ１カービン", ["騎銃"])).toEqual(["m1-carbine"]);
+    expect(search("Ｍ－１４ 儀仗")).toEqual(["us-m14"]);
+    expect(search("Ｇｅｗ９８")).toEqual(["mauser-gew98"]);
+    expect(search("トカレフ ＴＴ３３")).toEqual(["tokarev-tt33"]);
+    expect(search("わるさー Ｐ３８")).toEqual(["walther-p38"]);
+  });
+
+  it("keeps military production dates separate from sales and service dates", () => {
+    for (const id of ["arisaka-type-99", "colt-army-1860", "us-m14"]) {
+      const item = items.find((entry) => entry.id === id)!;
+      expect(item.status).toBe("discontinued");
+      expect(item.discontinuedYear).toBeNull();
+      expect(item.facts.history.sourceIds).toEqual(expect.arrayContaining(item.statusSourceIds));
+    }
+    expect(search("衛兵交代式")).toEqual(["us-m14"]);
   });
 
   it("separates the fictional handguns from real rifles featured in games", () => {
@@ -114,6 +153,7 @@ describe("illustrated firearms and personal protection", () => {
       "ashford-gold-luger", "fn-scar-l", "higonokami", "swiss-officers-knife",
       "apollo-13-machete", "freedom-7-knife", "puukko", "ulu",
       "village-dagger-of-deaths-flowers", "valorant-blade-storm", "elden-black-knife",
+      "dutch-geweer", "mosin-1891-30-pu",
     ]) {
       const item = items.find((entry) => entry.id === id)!;
       expect(item.introducedYear).toBeNull();
@@ -138,6 +178,11 @@ describe("illustrated firearms and personal protection", () => {
       ["remington-m24", 1988], ["simonov-sks", 1949],
       ["fallkniven-f1", 1995], ["morakniv-garberg", 2016], ["laguiole", 1829],
       ["opinel-no-8", 1897], ["buck-110", 1964], ["csgo-butterfly-knife", 2014],
+      ["enfield-p1853", 1853], ["snider-enfield", 1866], ["spencer-carbine", 1863],
+      ["murata-type-13", 1880], ["arisaka-type-99", 1939], ["mauser-gew98", 1898],
+      ["martini-henry", 1871], ["m1-carbine", 1941], ["us-m14", 1957],
+      ["nagant-m1895", 1895], ["tokarev-tt33", 1933], ["walther-p38", 1938],
+      ["lebel-1886-93", 1893], ["colt-army-1860", 1860],
     ] as const) {
       const item = items.find((entry) => entry.id === id)!;
       expect(existsInYear(item, year - 1)).toBe(false);
