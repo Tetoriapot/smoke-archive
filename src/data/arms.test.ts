@@ -19,12 +19,12 @@ describe("illustrated firearms and personal protection", () => {
     const guns = items.filter((item) =>
       ["handgun", "rifle", "antique"].includes(item.category),
     );
-    expect(guns).toHaveLength(72);
+    expect(guns).toHaveLength(88);
     const protection = items.filter((item) =>
       ["japanese", "shield", "armor", "alarm"].includes(item.category),
     );
     expect(protection).toHaveLength(24);
-    expect(items).toHaveLength(128);
+    expect(items).toHaveLength(144);
     expect(search("", ["護身具"])).toEqual(protection.map((item) => item.id));
     expect(items.map((item) => item.id)).toEqual(expect.arrayContaining([
       "colt-saa", "garand-m1", "japanese-matchlock", "jitte", "tessen",
@@ -34,8 +34,8 @@ describe("illustrated firearms and personal protection", () => {
 
   it("groups documented historical firearms without treating them as game models", () => {
     const historical = items.filter((item) => item.tags.includes("歴史的な銃"));
-    expect(historical).toHaveLength(32);
-    for (const [category, count] of [["antique", 8], ["rifle", 16], ["handgun", 8]] as const) {
+    expect(historical).toHaveLength(48);
+    for (const [category, count] of [["antique", 12], ["rifle", 24], ["handgun", 12]] as const) {
       expect(historical.filter((item) => item.category === category)).toHaveLength(count);
     }
     for (const item of historical) {
@@ -79,10 +79,37 @@ describe("illustrated firearms and personal protection", () => {
     expect(search("ステアーハーン")).toEqual(["steyr-m1912"]);
   });
 
+  it("matches historical firearms by regional names, kana and model aliases", () => {
+    for (const [query, id] of [
+      ["チベット 火縄銃", "tibetan-matchlock"],
+      ["ジェザイル", "afghan-jezail"],
+      ["てしんけ", "teschen-tschinke"],
+      ["ドゥーン", "doune-flintlock"],
+      ["トラップドア", "springfield-m1873"],
+      ["クラッグ Ｍ１８９８", "krag-m1898"],
+      ["３０年式歩兵銃", "arisaka-type-30"],
+      ["Ｐ１４", "enfield-p1914"],
+      ["マンリヘル Ｍ９５", "mannlicher-m1895"],
+      ["ベルチェ", "berthier-m1892"],
+      ["ゲベール４３", "gewehr-43"],
+      ["ＭＡＳ－３６", "mas-36"],
+      ["ポケットハンマーレス", "colt-1903-pocket"],
+      ["ＦＮ１９００", "fn-browning-1900"],
+      ["エンフィールドＮｏ２", "enfield-no2"],
+      ["ライヒスレボルバー", "reichsrevolver-m1879"],
+    ]) {
+      expect(search(query), query).toEqual([id]);
+    }
+    expect(search("", ["歴史的な銃", "輪燧式"])).toEqual(["saxon-wheellock", "teschen-tschinke"]);
+    expect(search("", ["歴史的な銃", "直動式"])).toEqual(["ross-mk-iii", "mannlicher-m1895"]);
+  });
+
   it("keeps military production dates separate from sales and service dates", () => {
     for (const id of [
       "arisaka-type-99", "colt-army-1860", "us-m14", "henry-m1860", "meiji-type-26",
       "nambu-type-94", "steyr-m1912", "remington-new-army",
+      "springfield-m1873", "krag-m1898", "mannlicher-m1895", "gewehr-43",
+      "mas-36", "colt-1903-pocket", "fn-browning-1900",
     ]) {
       const item = items.find((entry) => entry.id === id)!;
       expect(item.status).toBe("discontinued");
@@ -177,6 +204,8 @@ describe("illustrated firearms and personal protection", () => {
       "dutch-geweer", "mosin-1891-30-pu",
       "rajput-toradar", "saxon-wheellock", "british-blunderbuss", "terry-carbine",
       "sharps-m1859", "remington-new-army",
+      "tibetan-matchlock", "afghan-jezail", "teschen-tschinke", "doune-flintlock",
+      "berthier-m1892", "enfield-no2",
     ]) {
       const item = items.find((entry) => entry.id === id)!;
       expect(item.introducedYear).toBeNull();
@@ -210,6 +239,10 @@ describe("illustrated firearms and personal protection", () => {
       ["ross-mk-iii", 1910], ["carcano-m1891", 1891], ["tokarev-svt40", 1940],
       ["lithgow-l1a1", 1960], ["meiji-type-26", 1893], ["nambu-type-94", 1934],
       ["steyr-m1912", 1912],
+      ["springfield-m1873", 1873], ["krag-m1898", 1898], ["arisaka-type-30", 1897],
+      ["enfield-p1914", 1916], ["mannlicher-m1895", 1896], ["gewehr-43", 1943],
+      ["mas-36", 1936], ["colt-1903-pocket", 1903], ["fn-browning-1900", 1900],
+      ["reichsrevolver-m1879", 1879],
     ] as const) {
       const item = items.find((entry) => entry.id === id)!;
       expect(existsInYear(item, year - 1)).toBe(false);

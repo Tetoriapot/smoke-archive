@@ -16985,5 +16985,2229 @@
         "scope": "南北戦争中の各型の区別とニューモデルの刻印、仕上げ。"
       }
     ]
+  },
+  {
+    "id": "tibetan-matchlock",
+    "name": "チベットの火縄銃",
+    "originalName": "Tibetan Matchlock Musket",
+    "category": "antique",
+    "subcategory": "火縄銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "19世紀の収蔵品の製作者は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "チベット。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-tibet-musket",
+          "met-tibetan-arms"
+        ]
+      },
+      "history": {
+        "text": "チベットでは騎兵が槍や弓矢とともに火縄銃を携えた。火縄銃の基本的な形は20世紀初めまでほとんど変わらなかったとされる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-tibetan-arms"
+        ]
+      },
+      "appearance": {
+        "text": "銃身の下に細長い二本の脚がある。メトロポリタン美術館の一丁には、獅子とガルーダを透かし彫りにした銅板と、銅の環が十一個付いた革の火縄袋が残る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-tibet-musket",
+          "met-tibetan-arms"
+        ]
+      },
+      "culture": {
+        "text": "牧畜民や遊牧民は狩猟や護身に使った。17世紀以降には、守護神への供物を描いた絵にも火縄銃が登場する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-tibetan-arms"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "宗教画を調べる研究者が、供物の中に描かれた二本脚の火縄銃を写し取る。",
+      "rationale": "脚と革袋の形を一緒に記録しておくと、別の絵でも同じ道具だと見分けやすい。",
+      "counterpoint": "同行した革職人は、袋のふたに環がいくつ並んでいるか確かめる。",
+      "matches": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "宗教画の複製",
+        "写生帳",
+        "革袋"
+      ]
+    },
+    "tags": [
+      "チベット",
+      "火縄銃",
+      "牧畜",
+      "古式銃",
+      "歴史的な銃",
+      "実銃",
+      "19世紀",
+      "狩猟",
+      "騎兵",
+      "ガルーダ",
+      "透かし彫り",
+      "火縄袋"
+    ],
+    "palette": [
+      "#6B3720",
+      "#A65F35",
+      "#B48853",
+      "#555048"
+    ],
+    "relatedIds": [
+      "rajput-toradar",
+      "japanese-matchlock"
+    ],
+    "sources": [
+      {
+        "id": "met-tibet-musket",
+        "publisher": "メトロポリタン美術館",
+        "title": "Matchlock Musket (36.25.2174)",
+        "url": "https://www.metmuseum.org/art/collection/search/26916",
+        "checkedAt": "2026-12-30",
+        "scope": "19世紀のチベットの火縄銃に残る銅の透かし彫りと火縄袋、修復箇所。"
+      },
+      {
+        "id": "met-tibetan-arms",
+        "publisher": "メトロポリタン美術館",
+        "title": "Tibetan Arms and Armor",
+        "url": "https://www.metmuseum.org/essays/tibetan-arms-and-armor",
+        "checkedAt": "2026-12-30",
+        "scope": "チベットの騎兵や牧畜民による使用と宗教画での表現。"
+      }
+    ]
+  },
+  {
+    "id": "afghan-jezail",
+    "name": "ジェザイル（アフガニスタン）",
+    "originalName": "Afghan Jezail",
+    "category": "antique",
+    "subcategory": "長銃身の銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ニュージーランド国立博物館テ・パパの収蔵品は、製作者が未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "アフガニスタン。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "tepapa-jezail"
+        ]
+      },
+      "history": {
+        "text": "第一次アフガン戦争（1838〜1842年）で、アフガニスタン側が使った銃身の長い銃。英国国立陸軍博物館は、山中を撤退する部隊の記録でジェザイルに触れている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nam-jezail",
+          "nam-first-afghan-war"
+        ]
+      },
+      "appearance": {
+        "text": "テ・パパが収蔵する火打石式の一丁は鋼、木、真鍮製。メトロポリタン美術館には、骨や真珠母を使った火縄式の一丁がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "tepapa-jezail",
+          "met-jezail"
+        ]
+      },
+      "culture": {
+        "text": "英国国立陸軍博物館の一丁には、英国で作られた東インド会社の点火装置が付く。メトロポリタン美術館が所蔵する火縄式の銃身はインド製。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nam-jezail",
+          "met-jezail"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "旅先で工芸品を描く画家が、同じ名前で紹介された二丁を別々の紙に写す。",
+      "rationale": "貝の光沢や木部の色に加え、各地で作られた部品の由来を余白に書き込める。",
+      "counterpoint": "画家の旅日記を編集する友人は、絵の順番を訪れた土地ごとに並べ替える。",
+      "matches": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "19世紀"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "旅日記",
+        "画板",
+        "貝の見本"
+      ]
+    },
+    "tags": [
+      "アフガニスタン",
+      "第一次アフガン戦争",
+      "火打石式",
+      "古式銃",
+      "歴史的な銃",
+      "実銃",
+      "19世紀",
+      "ジェザイル銃",
+      "ジザイル",
+      "ジェザイール",
+      "東インド会社",
+      "真珠母"
+    ],
+    "palette": [
+      "#6F452B",
+      "#E2CFAB",
+      "#9A773B",
+      "#48423C"
+    ],
+    "relatedIds": [
+      "british-blunderbuss",
+      "rajput-toradar"
+    ],
+    "sources": [
+      {
+        "id": "tepapa-jezail",
+        "publisher": "ニュージーランド国立博物館テ・パパ",
+        "title": "Flintlock Jezail Musket",
+        "url": "https://collections.tepapa.govt.nz/object/57727",
+        "checkedAt": "2026-12-30",
+        "scope": "アフガニスタン製の火打石式の一丁とその材質。"
+      },
+      {
+        "id": "nam-jezail",
+        "publisher": "英国国立陸軍博物館",
+        "title": "Jezail, 1800 (c)",
+        "url": "https://collection.nam.ac.uk/detail.php?acc=1963-12-251-116",
+        "checkedAt": "2026-12-30",
+        "scope": "第一次アフガン戦争での使用と英国製の部品が残る収蔵品。"
+      },
+      {
+        "id": "met-jezail",
+        "publisher": "メトロポリタン美術館",
+        "title": "Matchlock Gun (Jezail)",
+        "url": "https://www.metmuseum.org/art/collection/search/30615",
+        "checkedAt": "2026-12-30",
+        "scope": "火縄式の収蔵品の年代、銃身の産地、装飾の素材。"
+      },
+      {
+        "id": "nam-first-afghan-war",
+        "publisher": "英国国立陸軍博物館",
+        "title": "First Afghan War",
+        "url": "https://www.nam.ac.uk/explore/first-afghan-war",
+        "checkedAt": "2026-12-30",
+        "scope": "山中を撤退する部隊の記録に登場するジェザイル。"
+      }
+    ]
+  },
+  {
+    "id": "teschen-tschinke",
+    "name": "テシンケ（鳥猟用の輪燧式銃）",
+    "originalName": "Tschinke Wheellock Hunting Rifle",
+    "category": "antique",
+    "subcategory": "輪燧式狩猟銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "1630年頃に作られた収蔵品の銃工名は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "シレジア地方のテッシェン。銃の呼び名は町の名に由来する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-teschen",
+          "cma-tschinki"
+        ]
+      },
+      "history": {
+        "text": "17世紀の中央ヨーロッパで広まった。クリーブランド美術館によると、1610年の年記がある作例がウィーンに残る。考案された年は分かっていない。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-teschen",
+          "cma-tschinki"
+        ]
+      },
+      "appearance": {
+        "text": "メトロポリタン美術館の一丁はブナ材を使っている。クリーブランド美術館の一丁はクルミ材の銃床に骨、鹿角、真珠母をはめ込んでいる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-teschen",
+          "cma-tschinki"
+        ]
+      },
+      "culture": {
+        "text": "テッシェンの銃工は、鳥や小動物の猟に使う小口径の軽い銃を得意とした。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-teschen"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "象眼細工の職人が、似た模様の鳥猟銃を木の種類ごとに描き分ける。",
+      "rationale": "装飾の輪郭を同じにして木目を描き分けると、職人が銃床の材質に注目していることが伝わる。",
+      "counterpoint": "図録の編集者は、同じ銃にいくつもの綴りがあることに悩む。",
+      "matches": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "作家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "木材見本",
+        "象眼の下絵",
+        "図録"
+      ]
+    },
+    "tags": [
+      "シレジア",
+      "輪燧式",
+      "鳥猟",
+      "古式銃",
+      "歴史的な銃",
+      "実銃",
+      "17世紀",
+      "テッシェン",
+      "テシンケ",
+      "テッシンケ",
+      "Teschinke",
+      "Tschinki",
+      "狩猟",
+      "象眼",
+      "真珠母"
+    ],
+    "palette": [
+      "#633B28",
+      "#CBB38B",
+      "#EEDFBF",
+      "#48423E"
+    ],
+    "relatedIds": [
+      "saxon-wheellock",
+      "doune-flintlock"
+    ],
+    "sources": [
+      {
+        "id": "met-teschen",
+        "publisher": "メトロポリタン美術館",
+        "title": "Wheellock Rifle (Teschen)",
+        "url": "https://www.metmuseum.org/art/collection/search/33885",
+        "checkedAt": "2026-12-30",
+        "scope": "テッシェンの銃工が手がけた狩猟銃の用途、普及した時期と材質。"
+      },
+      {
+        "id": "cma-tschinki",
+        "publisher": "クリーブランド美術館",
+        "title": "Tschinki (Wheel-Lock Hunting Rifle)",
+        "url": "https://www.clevelandart.org/print/art/1916.1782",
+        "checkedAt": "2026-12-30",
+        "scope": "名称の由来、現存する作例とクルミ材の銃床の象眼。"
+      }
+    ]
+  },
+  {
+    "id": "doune-flintlock",
+    "name": "ドゥーンの火打石式拳銃",
+    "originalName": "Scottish Doune Flintlock Pistol",
+    "category": "antique",
+    "subcategory": "火打石式拳銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "メトロポリタン美術館の一対には、アレクサンダー・キャンベルの署名がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-campbell-doune"
+        ]
+      },
+      "origin": {
+        "text": "スコットランドのパースシャーにあるドゥーン。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-campbell-doune"
+        ]
+      },
+      "history": {
+        "text": "スコットランドのハイランド地方の戦士は、金属だけで作られた独特の拳銃を携えた。キャンベルの一対は1750〜1770年頃の作。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-campbell-doune"
+        ]
+      },
+      "appearance": {
+        "text": "鋼に銀の装飾があり、握りの端は羊の角のように左右へ巻く。握りの銀板には所有者の名と「New York 1830」の文字がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "met-campbell-doune"
+        ]
+      },
+      "culture": {
+        "text": "19世紀にはスコットランド文化への関心が再び高まり、渦巻き形の握りを持つ拳銃が収集の対象になった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "slam-murdoch"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "遺品の目録を作る探偵が、握りに刻まれた地名を製作地の欄から所有者の欄に移す。",
+      "rationale": "銃工の署名と所有者の名を分けることで、一対の拳銃が海を渡った経緯を調べる理由が生まれる。",
+      "counterpoint": "相続人が知りたいのは、二丁を収めていた箱の行方だった。",
+      "matches": {
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "19世紀"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "遺品目録",
+        "銀板の写し",
+        "船客名簿"
+      ]
+    },
+    "tags": [
+      "スコットランド",
+      "火打石式",
+      "18世紀",
+      "古式銃",
+      "歴史的な銃",
+      "実銃",
+      "ドゥーン",
+      "ハイランド",
+      "フリントロック",
+      "銀象眼",
+      "キャンベル",
+      "Doune"
+    ],
+    "palette": [
+      "#736D62",
+      "#DAD0B9",
+      "#B49C75",
+      "#443F39"
+    ],
+    "relatedIds": [
+      "saxon-wheellock",
+      "british-blunderbuss"
+    ],
+    "sources": [
+      {
+        "id": "met-campbell-doune",
+        "publisher": "メトロポリタン美術館",
+        "title": "Pair of Flintlock Pistols (Alexander Campbell)",
+        "url": "https://www.metmuseum.org/art/collection/search/26555",
+        "checkedAt": "2026-12-30",
+        "scope": "スコットランドの高地地方での使用、製作者、握りの形、所有者を示す銀板。"
+      },
+      {
+        "id": "slam-murdoch",
+        "publisher": "セントルイス美術館",
+        "title": "Flintlock Belt Pistol",
+        "url": "https://www.slam.org/collection/objects/35777/",
+        "checkedAt": "2026-12-30",
+        "scope": "ドゥーンの別の銃工の作例と19世紀の収集熱、当初の地色に関する解説。"
+      }
+    ]
+  },
+  {
+    "id": "springfield-m1873",
+    "name": "スプリングフィールド騎銃（1873年型）",
+    "originalName": "Springfield Model 1873 Trapdoor Carbine",
+    "category": "rifle",
+    "subcategory": "単発式騎銃",
+    "kind": "type",
+    "brand": "Springfield",
+    "introducedYear": 1873,
+    "discontinuedYear": null,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "ar-trapdoor-springfield"
+    ],
+    "statusSourceIds": [
+      "nps-trapdoor-production"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "米国のスプリングフィールド造兵廠。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-trapdoor-springfield",
+          "nps-trapdoor-production"
+        ]
+      },
+      "origin": {
+        "text": "米国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nps-trapdoor-production"
+        ]
+      },
+      "history": {
+        "text": "米陸軍は1873年に小銃と騎銃の採用を決めた。造兵廠では改良を重ねながらこの系列を1893年まで製造した。販売終了年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-trapdoor-springfield",
+          "nps-trapdoor-production"
+        ]
+      },
+      "appearance": {
+        "text": "1873年型には長さの異なる三つの型がある。騎兵用の全長は41インチで、歩兵用の52インチ、士官候補生用の49インチより短い。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nps-trapdoor-sizes"
+        ]
+      },
+      "culture": {
+        "text": "米国西部での戦闘や米西戦争では、米陸軍がこの系列の小銃と騎銃を使った。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nps-trapdoor-production"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "西部の町で写真を撮る旅人が、同じ年式の銃を三種類の長さで記録する。",
+      "rationale": "馬と一緒に写る銃が短い理由を、騎兵用と歩兵用を並べた写真で説明できる。",
+      "counterpoint": "写真を受け取った学校の職員は、候補生用の一丁にだけ整理番号がないと気づく。",
+      "matches": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "19世紀"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "写真乾板",
+        "馬具",
+        "学校の備品帳"
+      ]
+    },
+    "tags": [
+      "米国",
+      "騎銃",
+      "米西戦争",
+      "小銃",
+      "歴史的な銃",
+      "実銃",
+      "19世紀",
+      "トラップドア",
+      "トラップドアカービン",
+      "M1873",
+      "スプリングフィールド騎銃",
+      "騎兵"
+    ],
+    "palette": [
+      "#693E25",
+      "#B57B51",
+      "#403B35",
+      "#8D7D6C"
+    ],
+    "relatedIds": [
+      "sharps-m1859",
+      "krag-m1898"
+    ],
+    "sources": [
+      {
+        "id": "ar-trapdoor-springfield",
+        "publisher": "American Rifleman",
+        "title": "150 Years Of The ''Trapdoor Springfield''",
+        "url": "https://www.americanrifleman.org/content/150-years-of-the-trapdoor-springfield/",
+        "checkedAt": "2026-12-30",
+        "scope": "米陸軍が1873年に採用を決めた小銃と騎銃。"
+      },
+      {
+        "id": "nps-trapdoor-production",
+        "publisher": "米国国立公園局",
+        "title": "Production Trapdoors",
+        "url": "https://www.nps.gov/spar/learn/historyculture/production-trapdoors.htm",
+        "checkedAt": "2026-12-30",
+        "scope": "スプリングフィールド造兵廠での生産期間と米西戦争での使用。"
+      },
+      {
+        "id": "nps-trapdoor-sizes",
+        "publisher": "米国国立公園局",
+        "title": "Trapdoor rifle",
+        "url": "https://www.nps.gov/spar/learn/historyculture/trapdoor-rifle.htm",
+        "checkedAt": "2026-12-30",
+        "scope": "1873年型の歩兵用、騎兵用、士官候補生用の区別。"
+      }
+    ]
+  },
+  {
+    "id": "krag-m1898",
+    "name": "クラッグ・ヨルゲンセン M1898",
+    "originalName": "U.S. Krag–Jørgensen Model 1898",
+    "category": "rifle",
+    "subcategory": "ボルトアクション式小銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": 1898,
+    "discontinuedYear": null,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "ar-krag1898"
+    ],
+    "statusSourceIds": [
+      "nps-springfield-krag"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "スプリングフィールド造兵廠。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nps-springfield-krag"
+        ]
+      },
+      "origin": {
+        "text": "米国。米軍が採用したクラッグ小銃の一型。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nps-springfield-krag",
+          "ar-krag1898"
+        ]
+      },
+      "history": {
+        "text": "米陸軍は1898年にこの型を採用した。造兵廠での製造期間は1898〜1903年。販売終了年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nps-springfield-krag",
+          "ar-krag1898"
+        ]
+      },
+      "appearance": {
+        "text": "機関部の右側に弾倉が張り出している。1892年型と1896年型にあった右後部のくぼみは、1898年型にはない。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-us-krag"
+        ]
+      },
+      "culture": {
+        "text": "米比戦争で米軍が使用した。第一次世界大戦中には小銃が不足したため、訓練にも使われた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-krag1898"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "軍の訓練所で働く事務員が、倉庫から届いた旧式の小銃を型式ごとに台帳に転記する。",
+      "rationale": "同じクラッグの名で届いた銃を、古い図解の細部と見比べる手間が伝わる。",
+      "counterpoint": "前任者が残した台帳には、型式よりも輸送箱の番号が大きく書かれている。",
+      "matches": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "大正・明治"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "備品台帳",
+        "輸送箱",
+        "荷札"
+      ]
+    },
+    "tags": [
+      "米国",
+      "米比戦争",
+      "訓練",
+      "小銃",
+      "歴史的な銃",
+      "実銃",
+      "19世紀",
+      "第一次世界大戦",
+      "クラッグ",
+      "クラッグ銃",
+      "クラグ・ヨルゲンセン",
+      "クラッグヨルゲンセン",
+      "Krag-Jorgensen",
+      "M1898"
+    ],
+    "palette": [
+      "#784128",
+      "#A56846",
+      "#534A3D",
+      "#C1A079"
+    ],
+    "relatedIds": [
+      "springfield-m1873",
+      "springfield-m1903"
+    ],
+    "sources": [
+      {
+        "id": "nps-springfield-krag",
+        "publisher": "米国国立公園局",
+        "title": "Magazine Loaded Weapons",
+        "url": "https://www.nps.gov/spar/learn/historyculture/magazine-loaded-weapons.htm",
+        "checkedAt": "2026-12-30",
+        "scope": "米国のクラッグ各型の製造期間とスプリングフィールド造兵廠の所蔵品。"
+      },
+      {
+        "id": "ar-krag1898",
+        "publisher": "American Rifleman",
+        "title": "I Have This Old Gun: U.S. Model 1898 Krag–Jørgensen",
+        "url": "https://www.americanrifleman.org/content/i-have-this-old-gun-u-s-model-1898-krag-jorgensen/",
+        "checkedAt": "2026-12-30",
+        "scope": "米陸軍の採用時期、米比戦争と第一次世界大戦中の用途。"
+      },
+      {
+        "id": "ar-us-krag",
+        "publisher": "American Rifleman",
+        "title": "The Krag-Jorgensen: America's First Bolt-Action Service Rifle",
+        "url": "https://www.americanrifleman.org/content/the-krag-jorgensen-america-s-first-bolt-action-service-rifle/",
+        "checkedAt": "2026-12-30",
+        "scope": "米国型の外観、1898年型と旧型の違い。"
+      }
+    ]
+  },
+  {
+    "id": "arisaka-type-30",
+    "name": "三十年式歩兵銃",
+    "originalName": "Arisaka Type 30 Infantry Rifle",
+    "category": "rifle",
+    "subcategory": "ボルトアクション式小銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": 1897,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "heibonsha-type30"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "東京砲兵工廠で有坂成章のチームが開発した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heibonsha-type30",
+          "cfj-type30"
+        ]
+      },
+      "origin": {
+        "text": "日本。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heibonsha-type30",
+          "cfj-type30"
+        ]
+      },
+      "history": {
+        "text": "日本陸軍は村田銃に代わる歩兵銃として1897年（明治30年）に採用した。日露戦争では主力となり、のちに改良を加えた三八式歩兵銃が登場した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heibonsha-type30"
+        ]
+      },
+      "appearance": {
+        "text": "後部の金具が鉤の形をしている。初期の銃床は一つの木材から作られ、後期には二つの木材を接ぎ合わせたものがある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cfj-type30"
+        ]
+      },
+      "culture": {
+        "text": "日露戦争当時の写真には、朝鮮半島に上陸する日本兵が三十年式歩兵銃を携える姿や、満洲での移動中に銃を立て掛けた様子が写る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-port-arthur"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "郷土史を調べる教師が、日露戦争に出征した人たちの集合写真に写る銃を拡大する。",
+      "rationale": "後部の鉤形の金具を見つけ、写真の裏に後から書かれた型式名を検討し直すきっかけになる。",
+      "counterpoint": "家族の一人は、写真の端に写る駅の看板から出発地を特定する。",
+      "matches": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "作家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "集合写真",
+        "拡大鏡",
+        "郷土史年表"
+      ]
+    },
+    "tags": [
+      "日本",
+      "明治",
+      "日露戦争",
+      "小銃",
+      "歴史的な銃",
+      "実銃",
+      "19世紀",
+      "20世紀",
+      "有坂成章",
+      "有坂銃",
+      "三十年式",
+      "30年式歩兵銃",
+      "30式歩兵銃",
+      "さんじゅうねんしきほへいじゅう",
+      "Type30"
+    ],
+    "palette": [
+      "#C39260",
+      "#E2C093",
+      "#59544C",
+      "#856241"
+    ],
+    "relatedIds": [
+      "arisaka-type-38",
+      "murata-type-13"
+    ],
+    "sources": [
+      {
+        "id": "heibonsha-type30",
+        "publisher": "平凡社『世界大百科事典』旧版／コトバンク",
+        "title": "三十年式歩兵銃",
+        "url": "https://kotobank.jp/word/%E4%B8%89%E5%8D%81%E5%B9%B4%E5%BC%8F%E6%AD%A9%E5%85%B5%E9%8A%83-1326743",
+        "checkedAt": "2026-12-30",
+        "scope": "開発者、日本陸軍の採用年、日露戦争での役割と後継の三八式。"
+      },
+      {
+        "id": "cfj-type30",
+        "publisher": "Canadian Firearms Journal",
+        "title": "The Meiji 30th Year Type Infantry Rifle",
+        "url": "https://nfa.ca/wp-content/uploads/2018/09/CFJ-Jul-Aug-2015.pdf#page=38",
+        "checkedAt": "2026-12-30",
+        "scope": "東京砲兵工廠での開発、鉤形の金具、銃床の変遷。"
+      },
+      {
+        "id": "ar-port-arthur",
+        "publisher": "American Rifleman",
+        "title": "The Guns of Port Arthur",
+        "url": "https://www.americanrifleman.org/content/the-guns-of-port-arthur/",
+        "checkedAt": "2026-12-30",
+        "scope": "日露戦争当時の日本軍の移動を写した写真に見える三十年式歩兵銃。"
+      }
+    ]
+  },
+  {
+    "id": "enfield-p1914",
+    "name": "エンフィールド P14",
+    "originalName": "Pattern 1914 Enfield Rifle",
+    "category": "rifle",
+    "subcategory": "ボルトアクション式小銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": 1916,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "hbsa-pattern14"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "英国は米国のウィンチェスター、レミントン、エディストーンの各工場に製造を発注した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "hbsa-pattern14"
+        ]
+      },
+      "origin": {
+        "text": "英国で開発され、米国で製造された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "hbsa-pattern14",
+          "awm-pattern14"
+        ]
+      },
+      "history": {
+        "text": "第一次世界大戦中に英国で小銃が不足し、英国軍は1916年からP14を使用した。1917年2月には木部の前方を厚くした型が登場した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "hbsa-pattern14"
+        ]
+      },
+      "appearance": {
+        "text": "オーストラリア戦争記念館の収蔵品には、機関部に「ERA」、木製の銃床に「PATT.'14」の刻印がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-pattern14"
+        ]
+      },
+      "culture": {
+        "text": "第二次世界大戦中には英国の郷土防衛隊や海軍の要員にも支給された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "hbsa-pattern14"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "郷土防衛隊の写真を整理する記者が、二つの世界大戦の資料に同じ型の銃を見つける。",
+      "rationale": "銃の型式だけでは撮影時期を決められないことを、異なる制服の写真から示せる。",
+      "counterpoint": "取材相手は、隊員の後ろに写る店の看板が塗り替わった年を覚えていた。",
+      "matches": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "新聞の切り抜き",
+        "制服の写真",
+        "商店名簿"
+      ]
+    },
+    "tags": [
+      "英国",
+      "第一次世界大戦",
+      "郷土防衛隊",
+      "小銃",
+      "歴史的な銃",
+      "実銃",
+      "20世紀",
+      "米国",
+      "第二次世界大戦",
+      "パターン1914",
+      "P1914",
+      "P14",
+      "エンフィールド1914",
+      "ホームガード"
+    ],
+    "palette": [
+      "#5F3B24",
+      "#8B5737",
+      "#44403B",
+      "#A48558"
+    ],
+    "relatedIds": [
+      "lee-enfield-smle",
+      "ross-mk-iii"
+    ],
+    "sources": [
+      {
+        "id": "hbsa-pattern14",
+        "publisher": "Historical Breechloading Smallarms Association",
+        "title": "Enfield P1914 magazine bolt-action rifle .303",
+        "url": "https://hbsa-uk.org/knowledge-and-research/hbsa-dvd-index-and-content/hbsa-ww1-commemorative-film/enfield-p1914-magazine-bolt-action-rifle-303/",
+        "checkedAt": "2026-12-30",
+        "scope": "英国での配備開始、米国への発注先と第二次世界大戦中の支給先。"
+      },
+      {
+        "id": "awm-pattern14",
+        "publisher": "オーストラリア戦争記念館",
+        "title": "Pattern 14 Enfield No 3 Mk I* Rifle",
+        "url": "https://www.awm.gov.au/collection/C244047",
+        "checkedAt": "2026-12-30",
+        "scope": "米国製の一丁の木部と刻印、オーストラリアでの使用。"
+      }
+    ]
+  },
+  {
+    "id": "mannlicher-m1895",
+    "name": "マンリッヒャー M1895",
+    "originalName": "Mannlicher M1895 Infantry Rifle",
+    "category": "rifle",
+    "subcategory": "直動式小銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": 1896,
+    "discontinuedYear": null,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "hbsa-mannlicher95"
+    ],
+    "statusSourceIds": [
+      "hbsa-mannlicher95"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "オーストリアのシュタイヤーとハンガリーのブダペストで製造された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "hbsa-mannlicher95",
+          "ar-mannlicher95"
+        ]
+      },
+      "origin": {
+        "text": "オーストリア＝ハンガリー帝国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "hbsa-mannlicher95"
+        ]
+      },
+      "history": {
+        "text": "設計は1895年。オーストリア＝ハンガリー軍が1896年から使用した。シュタイヤーとブダペストでは1918年まで製造が続いた。販売終了年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "hbsa-mannlicher95"
+        ]
+      },
+      "appearance": {
+        "text": "機関部に型式と製造地の表示がある。銃身の検査印はオーストリアでは双頭の鷲、ハンガリーでは盾の形をしている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-mannlicher95"
+        ]
+      },
+      "culture": {
+        "text": "先に作られた短い騎銃が好評で、これを基に長い歩兵銃が開発された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-mannlicher95"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "紋章の下絵を描く職人が、同じ型式の銃に鷲と盾の二種類の印を見つける。",
+      "rationale": "細かな印を写す仕事を通して、帝国内の二つの製造地を紹介できる。",
+      "counterpoint": "依頼人は模様の由来より、鷲の頭を二つとも描ける大きさで印刷できるかを気にする。",
+      "matches": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "19世紀"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "紋章集",
+        "転写紙",
+        "試し刷り"
+      ]
+    },
+    "tags": [
+      "オーストリア＝ハンガリー",
+      "直動式",
+      "第一次世界大戦",
+      "小銃",
+      "歴史的な銃",
+      "実銃",
+      "19世紀",
+      "20世紀",
+      "マンリッヒャー",
+      "マンリヘル",
+      "マンリッヒャーM95",
+      "ステアーM95",
+      "M95",
+      "M1895",
+      "ブダペスト",
+      "双頭の鷲"
+    ],
+    "palette": [
+      "#B57B47",
+      "#75452A",
+      "#494742",
+      "#A59070"
+    ],
+    "relatedIds": [
+      "ross-mk-iii",
+      "carcano-m1891"
+    ],
+    "sources": [
+      {
+        "id": "hbsa-mannlicher95",
+        "publisher": "Historical Breechloading Smallarms Association",
+        "title": "Mannlicher 1895 magazine straight-pull rifle 8×56mmR",
+        "url": "https://hbsa-uk.org/knowledge-and-research/hbsa-dvd-index-and-content/hbsa-ww1-commemorative-film/mannlicher-1895-magazine-straight-pull-rifle-8x56mmr/",
+        "checkedAt": "2026-12-30",
+        "scope": "設計年、軍での使用開始年、シュタイヤーとブダペストでの生産記録。"
+      },
+      {
+        "id": "ar-mannlicher95",
+        "publisher": "American Rifleman",
+        "title": "This Old Gun: Model 1895 Mannlicher Rifle",
+        "url": "https://www.americanrifleman.org/content/this-old-gun-model-1895-mannlicher-rifle/",
+        "checkedAt": "2026-12-30",
+        "scope": "騎銃から歩兵銃への変遷、製造地と検査印の違い。"
+      }
+    ]
+  },
+  {
+    "id": "berthier-m1892",
+    "name": "ベルティエ砲兵銃（1892年型）",
+    "originalName": "Berthier Mousqueton d'Artillerie Mle 1892",
+    "category": "rifle",
+    "subcategory": "砲兵用騎銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "オーストラリア戦争記念館の一丁はサンテティエンヌ造兵廠製。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-berthier-1892"
+        ]
+      },
+      "origin": {
+        "text": "フランス。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-berthier-1892",
+          "hbsa-berthier-1892"
+        ]
+      },
+      "history": {
+        "text": "砲兵用のこの型は1892年に設計された。1914年の動員時、フランス軍の記録には38万4千丁が載っていた。ギリシャでも採用された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "hbsa-berthier-1892"
+        ]
+      },
+      "appearance": {
+        "text": "一続きの木製の銃床を持つ。機関部の左側には「St Etienne Mle 1892」、銃身の右側には製造年の「1894」が刻まれている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-berthier-1892"
+        ]
+      },
+      "culture": {
+        "text": "1940年にフランスの山岳部隊を写した写真には、改修型の「Mle 1892 M16」が登場する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-france-1940"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "山岳部隊の記録を訳す作家が、写真の説明に並ぶ二つの年号を読み分ける。",
+      "rationale": "原文で型式を示す語を探す場面にすると、写真の撮影年と型式の年を区別しやすい。",
+      "counterpoint": "地元の案内人は装備の型式を知らないが、背景に写る峠をすぐに言い当てる。",
+      "matches": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "仏和辞典",
+        "山岳地図",
+        "写真の裏書き"
+      ]
+    },
+    "tags": [
+      "フランス",
+      "砲兵",
+      "騎銃",
+      "小銃",
+      "歴史的な銃",
+      "実銃",
+      "19世紀",
+      "第一次世界大戦",
+      "ベルティエ",
+      "ベルチェ",
+      "ベルティエ騎銃",
+      "ベルティエカービン",
+      "M1892",
+      "Mle1892",
+      "ギリシャ"
+    ],
+    "palette": [
+      "#9A522D",
+      "#C89262",
+      "#524840",
+      "#BDAF99"
+    ],
+    "relatedIds": [
+      "lebel-1886-93",
+      "mas-36"
+    ],
+    "sources": [
+      {
+        "id": "awm-berthier-1892",
+        "publisher": "オーストラリア戦争記念館",
+        "title": "Berthier Model 1892 Artillery Carbine",
+        "url": "https://www.awm.gov.au/collection/C238508",
+        "checkedAt": "2026-12-30",
+        "scope": "1894年製の収蔵品に残る製造所名、型式名と木部の特徴。"
+      },
+      {
+        "id": "hbsa-berthier-1892",
+        "publisher": "Historical Breechloading Smallarms Association",
+        "title": "Berthier 1890 magazine bolt-action rifle 8x50mmR",
+        "url": "https://hbsa-uk.org/knowledge-and-research/hbsa-dvd-index-and-content/hbsa-historic-machine-guns-dvd/berthier-1890-magazine-bolt-action-rifle-8x50mmr/",
+        "checkedAt": "2026-12-30",
+        "scope": "砲兵用の型式、フランス軍の1914年の保有記録とギリシャでの採用。"
+      },
+      {
+        "id": "ar-france-1940",
+        "publisher": "American Rifleman",
+        "title": "The Battle of France: Guns of Allied & Axis Troops",
+        "url": "https://www.americanrifleman.org/content/the-battle-of-france-guns-of-allied-axis-troops/",
+        "checkedAt": "2026-12-30",
+        "scope": "1940年のフランス山岳部隊が携えた改修型の写真。"
+      }
+    ]
+  },
+  {
+    "id": "gewehr-43",
+    "name": "ゲヴェーア43（G43）",
+    "originalName": "Gewehr 43",
+    "category": "rifle",
+    "subcategory": "半自動小銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": 1943,
+    "discontinuedYear": null,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "awm-g43-1944"
+    ],
+    "statusSourceIds": [
+      "awm-g43-1944"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "オーストラリア戦争記念館の二丁はいずれもカール・ワルサー社製。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-g43-1944",
+          "awm-g43"
+        ]
+      },
+      "origin": {
+        "text": "ドイツ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-g43-1944"
+        ]
+      },
+      "history": {
+        "text": "ドイツ軍がG41に続いて採用した半自動小銃。1943年に東部戦線で初めて使われ、その後はほかの戦線にも配備された。第二次世界大戦の終結まで生産が続いた。販売終了年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-g43-1944",
+          "awm-g43"
+        ]
+      },
+      "appearance": {
+        "text": "1944年製の一丁には「G43」と「ac 44」の刻印がある。銃床は積層材で、銃身上部の覆いは茶色の樹脂製。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-g43-1944"
+        ]
+      },
+      "culture": {
+        "text": "同館の別の一丁には、機関部に「G43」、弾倉に「gcb K43」と異なる刻印が残る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-g43"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "資料写真を撮る写真家が、一丁の銃に残る二つの型式名を別々に撮影する。",
+      "rationale": "写真に部位の名前を添えると、異なる刻印を見た二人が別々の名前で記録した事情を描ける。",
+      "counterpoint": "台帳を作る担当者は、二枚の写真に同じ収蔵番号を付けて一組にする。",
+      "matches": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "接写写真",
+        "収蔵番号札",
+        "撮影台帳"
+      ]
+    },
+    "tags": [
+      "ドイツ",
+      "第二次世界大戦",
+      "半自動小銃",
+      "小銃",
+      "歴史的な銃",
+      "実銃",
+      "20世紀",
+      "ゲヴェーア43",
+      "ゲベール43",
+      "G43",
+      "G-43",
+      "Gewehr43",
+      "東部戦線",
+      "ワルサー",
+      "積層材"
+    ],
+    "palette": [
+      "#845331",
+      "#593A26",
+      "#353430",
+      "#AC916A"
+    ],
+    "relatedIds": [
+      "tokarev-svt40",
+      "mauser-kar98k"
+    ],
+    "sources": [
+      {
+        "id": "awm-g43-1944",
+        "publisher": "オーストラリア戦争記念館",
+        "title": "Gewehr 43 Semi-automatic rifle (C325246)",
+        "url": "https://collection.awm.gov.au/C325246",
+        "checkedAt": "2026-12-30",
+        "scope": "製造会社、1944年製の個体の刻印と材質、初めて使われた戦線と生産期間。"
+      },
+      {
+        "id": "awm-g43",
+        "publisher": "オーストラリア戦争記念館",
+        "title": "Gewehr 43 Semi-automatic rifle (C331781)",
+        "url": "https://collection.awm.gov.au/C331781",
+        "checkedAt": "2026-12-30",
+        "scope": "前身のG41との関係、収蔵品に併存するG43とK43の刻印。"
+      }
+    ]
+  },
+  {
+    "id": "mas-36",
+    "name": "MAS 36 小銃",
+    "originalName": "Fusil MAS modèle 1936",
+    "category": "rifle",
+    "subcategory": "ボルトアクション式小銃",
+    "kind": "type",
+    "brand": "MAS",
+    "introducedYear": 1936,
+    "discontinuedYear": null,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "mf-mas36"
+    ],
+    "statusSourceIds": [
+      "mf-mas36"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "サンテティエンヌ造兵廠が開発した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mf-mas36"
+        ]
+      },
+      "origin": {
+        "text": "フランス。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-mas36",
+          "mf-mas36"
+        ]
+      },
+      "history": {
+        "text": "フランス軍は1936年に採用した。1950年代半ばまで生産が続いた。販売終了年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mf-mas36"
+        ]
+      },
+      "appearance": {
+        "text": "ボルトの取っ手が前方に傾く。オーストラリア戦争記念館が所蔵する1938年製の一丁には「MAS Mle 36」の刻印があり、茶色の革帯が付く。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-mas36"
+        ]
+      },
+      "culture": {
+        "text": "フランス歩兵が戦間期に使い、第二次世界大戦直後のインドシナでも使った。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-mas36"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "新聞の写真部で働く記者が、フランスとインドシナで撮られた写真に同じ形の取っ手を見つける。",
+      "rationale": "二つの時期の写真を並べ、装備が共通していても撮影地が違うことを背景の建物から示せる。",
+      "counterpoint": "同僚は、写真の裏に押された通信社の印から配信先をたどる。",
+      "matches": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "作家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "通信社の封筒",
+        "新聞縮刷版",
+        "地図"
+      ]
+    },
+    "tags": [
+      "フランス",
+      "戦間期",
+      "インドシナ",
+      "小銃",
+      "歴史的な銃",
+      "実銃",
+      "20世紀",
+      "MAS36",
+      "MAS-36",
+      "マス36",
+      "サンテティエンヌ",
+      "第二次世界大戦"
+    ],
+    "palette": [
+      "#B96D3C",
+      "#773E21",
+      "#4B4741",
+      "#C09365"
+    ],
+    "relatedIds": [
+      "berthier-m1892",
+      "lebel-1886-93"
+    ],
+    "sources": [
+      {
+        "id": "awm-mas36",
+        "publisher": "オーストラリア戦争記念館",
+        "title": "MAS 36 Rifle: French Army",
+        "url": "https://www.awm.gov.au/collection/C246072",
+        "checkedAt": "2026-12-30",
+        "scope": "1938年製の一丁の刻印と形状、戦間期と戦後のインドシナでの使用。"
+      },
+      {
+        "id": "mf-mas36",
+        "publisher": "Modern Firearms",
+        "title": "MAS-36",
+        "url": "https://modernfirearms.net/en/military-rifles/bolt-action-rifles/france-bolt-action-rifles/mas-36-eng/",
+        "checkedAt": "2026-12-30",
+        "scope": "開発した造兵廠とフランス軍による採用年、製造終了の時期。"
+      }
+    ]
+  },
+  {
+    "id": "colt-1903-pocket",
+    "name": "コルト M1903 ポケット・ハンマーレス",
+    "originalName": "Colt Model 1903 Pocket Hammerless",
+    "category": "handgun",
+    "subcategory": "自動拳銃",
+    "kind": "type",
+    "brand": "Colt",
+    "introducedYear": 1903,
+    "discontinuedYear": null,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "ar-general-officers"
+    ],
+    "statusSourceIds": [
+      "ar-colt-pocket"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "ジョン・ブローニングが設計し、コルト社が製造した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-general-officers",
+          "ar-colt-pocket"
+        ]
+      },
+      "origin": {
+        "text": "米国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-general-officers"
+        ]
+      },
+      "history": {
+        "text": "1903年に登場した。『American Rifleman』には1945年に生産終了とする記事と、残った部品で1953年まで生産を続けたとする記事がある。販売終了年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-general-officers",
+          "ar-colt-pocket"
+        ]
+      },
+      "appearance": {
+        "text": "「ハンマーレス」の名は、撃鉄が外から見えない形に由来する。初期の握りは硬質ゴム製で、後期にはコルトのメダリオンをはめたクルミ材が使われた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-colt-pocket"
+        ]
+      },
+      "culture": {
+        "text": "ダグラス・マッカーサー将軍は民間向けの1903年型を携えることがあった。米軍は1944年から、将官への贈呈用に1908年型を選んだ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-general-officers"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "伝記作家が、将軍の私物と軍から贈られた品を二つのカードに分けて記録する。",
+      "rationale": "外見の似た二つの型を分けて記せば、写真の説明と贈呈記録が食い違う理由を考える材料になる。",
+      "counterpoint": "編集者は、贈呈の席にいた人物の証言を先に読みたがる。",
+      "matches": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "人物写真",
+        "贈呈記録",
+        "索引カード"
+      ]
+    },
+    "tags": [
+      "米国",
+      "自動拳銃",
+      "マッカーサー",
+      "拳銃",
+      "歴史的な銃",
+      "実銃",
+      "20世紀",
+      "コルト1903",
+      "コルトM1903",
+      "ポケットハンマーレス",
+      "ポケットオート",
+      "M1903",
+      "硬質ゴム"
+    ],
+    "palette": [
+      "#413D39",
+      "#24221D",
+      "#A98B64",
+      "#B8AFA0"
+    ],
+    "relatedIds": [
+      "colt-m1911",
+      "fn-browning-1900"
+    ],
+    "sources": [
+      {
+        "id": "ar-general-officers",
+        "publisher": "American Rifleman",
+        "title": "General Officer’s Pistols",
+        "url": "https://www.americanrifleman.org/content/general-officer-s-pistols/",
+        "checkedAt": "2026-12-30",
+        "scope": "1903年型と1908年型の区別、米軍の将官への支給と生産記録。"
+      },
+      {
+        "id": "ar-colt-pocket",
+        "publisher": "American Rifleman",
+        "title": "Colt 1903 Pocket Hammerless",
+        "url": "https://www.americanrifleman.org/content/colt-1903-pocket-hammerless/",
+        "checkedAt": "2026-12-30",
+        "scope": "設計者、名称と外観の関係、握りの材質の変化と残存部品による生産。"
+      }
+    ]
+  },
+  {
+    "id": "fn-browning-1900",
+    "name": "FN ブローニング M1900",
+    "originalName": "FN Browning Model 1900",
+    "category": "handgun",
+    "subcategory": "自動拳銃",
+    "kind": "type",
+    "brand": "FN",
+    "introducedYear": 1900,
+    "discontinuedYear": null,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "ra-browning-1900"
+    ],
+    "statusSourceIds": [
+      "hbsa-fn1900"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "ジョン・ブローニングの特許を基に、ベルギーのファブリック・ナショナル（FN）が開発した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-fn1900"
+        ]
+      },
+      "origin": {
+        "text": "ベルギー。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-fn1900"
+        ]
+      },
+      "history": {
+        "text": "ベルギー軍は1900年に「モデル1900」を採用した。FNは1902年に軍用と民間向けの生産をこの型にまとめ、1914年に製造を終えた。販売終了年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ra-browning-1900",
+          "ar-browning-1899",
+          "hbsa-fn1900"
+        ]
+      },
+      "appearance": {
+        "text": "青黒い仕上げが多く、ニッケルめっきのものもあった。彫刻や金の象眼で飾った例もある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-fn1900"
+        ]
+      },
+      "culture": {
+        "text": "ベルギー軍のほか、ギリシャやロシアなどの軍でも使われた。ベルギー国王アルベールのために、装飾を施した箱入りの一丁も作られた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-fn1900"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "金工職人が、王室向けの装飾品と量産品の写真を同じ型式の欄に並べる。",
+      "rationale": "金の象眼を施した部分を拡大すると、注文主に合わせて変えた意匠を示せる。",
+      "counterpoint": "箱を担当した職人の家族は、内張りの生地も図録に載せてほしいと申し出る。",
+      "matches": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "装飾図案",
+        "箱の内張り",
+        "写真帳"
+      ]
+    },
+    "tags": [
+      "ベルギー",
+      "自動拳銃",
+      "金象眼",
+      "拳銃",
+      "歴史的な銃",
+      "実銃",
+      "20世紀",
+      "FN1900",
+      "ブローニング1900",
+      "ブローニングM1900",
+      "M1900",
+      "Browning No. 1",
+      "ニッケルめっき"
+    ],
+    "palette": [
+      "#46433F",
+      "#252422",
+      "#A58A56",
+      "#CCC2AE"
+    ],
+    "relatedIds": [
+      "colt-1903-pocket",
+      "browning-hi-power"
+    ],
+    "sources": [
+      {
+        "id": "ar-fn1900",
+        "publisher": "American Rifleman",
+        "title": "This Old Gun: FN Browning Model 1900",
+        "url": "https://www.americanrifleman.org/content/this-old-gun-fn-browning-model-1900/",
+        "checkedAt": "2026-12-30",
+        "scope": "開発の経緯、ベルギー軍での使用、表面の仕上げと国王向けの装飾。"
+      },
+      {
+        "id": "ar-browning-1899",
+        "publisher": "American Rifleman",
+        "title": "1899: Year Of The Browning Pistol",
+        "url": "https://www.americanrifleman.org/content/1899-year-of-the-browning-pistol/",
+        "checkedAt": "2026-12-30",
+        "scope": "ベルギー軍による型式の命名と、軍用と民間向けのモデルの統合。"
+      },
+      {
+        "id": "hbsa-fn1900",
+        "publisher": "Historical Breechloading Smallarms Association",
+        "title": "Browning 1900 self-loading pistol 7.65mm",
+        "url": "https://hbsa-uk.org/knowledge-and-research/hbsa-dvd-index-and-content/hbsa-ww1-commemorative-film/browning-1900-self-loading-pistol-7-65mm/",
+        "checkedAt": "2026-12-30",
+        "scope": "別名、採用国と1914年の製造終了。"
+      },
+      {
+        "id": "ra-browning-1900",
+        "publisher": "英国王立武具博物館",
+        "title": "Arms of the First World War – Browning Modèle 1900 Pistol",
+        "url": "https://royalarmouries.org/objects-and-stories/stories/arms-of-the-first-world-war",
+        "checkedAt": "2026-12-30",
+        "scope": "ベルギー軍が使用を始めた年と、前身の1899年型との区別。"
+      }
+    ]
+  },
+  {
+    "id": "enfield-no2",
+    "name": "エンフィールド No.2 Mk I",
+    "originalName": "Enfield No. 2 Mk I Revolver",
+    "category": "handgun",
+    "subcategory": "回転式拳銃",
+    "kind": "type",
+    "brand": "Enfield",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "英国国立陸軍博物館の一丁は、エンフィールドの王立小火器工廠で製造された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nam-enfield-no2"
+        ]
+      },
+      "origin": {
+        "text": "英国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nam-enfield-no2",
+          "mf-enfield-no2"
+        ]
+      },
+      "history": {
+        "text": "英国陸軍の採用年について、英国国立陸軍博物館は1931年、Military Factoryは1932年と記している。第二次世界大戦中、英国と英連邦の軍で標準的な拳銃として使われた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "nam-enfield-no2",
+          "mf-enfield-no2"
+        ]
+      },
+      "appearance": {
+        "text": "握りの下にひもを通す環がある。初期のMk Iは撃鉄に突起があり、後のMk I*ではこの突起がなくなった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mf-enfield-no2"
+        ]
+      },
+      "culture": {
+        "text": "オーストラリアは派生型のHAC No.2 Mk I*を製造し、自国の軍に支給した。1941年製の一丁は、黒い樹脂製の握りに真鍮の円板をはめ込んでいる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-hac-no2"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "博物館の学芸員が、展示札に書く採用年を決める前に二冊の資料を開く。",
+      "rationale": "資料ごとに異なる年を並べて書き留めると、年表の空欄が調査中の箇所だと分かる。",
+      "counterpoint": "展示を担当するデザイナーは、型式名の末尾にある星印を注釈の記号と読み違える。",
+      "matches": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "展示札",
+        "年表",
+        "校正用の赤鉛筆"
+      ]
+    },
+    "tags": [
+      "英国",
+      "英連邦",
+      "回転式拳銃",
+      "拳銃",
+      "歴史的な銃",
+      "実銃",
+      "20世紀",
+      "エンフィールドNo2",
+      "エンフィールドナンバー2",
+      "No2Mk1",
+      "リボルバー",
+      "第二次世界大戦"
+    ],
+    "palette": [
+      "#3A3734",
+      "#684531",
+      "#A07A4F",
+      "#877A6D"
+    ],
+    "relatedIds": [
+      "webley-mk-vi",
+      "reichsrevolver-m1879"
+    ],
+    "sources": [
+      {
+        "id": "nam-enfield-no2",
+        "publisher": "英国国立陸軍博物館",
+        "title": "Enfield .38 inch No 2 Mk I service revolver, 1932",
+        "url": "https://collection.nam.ac.uk/detail.php?acc=1991-09-32-1",
+        "checkedAt": "2026-12-30",
+        "scope": "英国の工廠での製作年、採用年に関する記述と英連邦軍での使用。"
+      },
+      {
+        "id": "mf-enfield-no2",
+        "publisher": "Military Factory",
+        "title": "Enfield No. 2 Six-Shot Service Revolver",
+        "url": "https://www.militaryfactory.com/smallarms/detail.php?smallarms_id=397",
+        "checkedAt": "2026-12-30",
+        "scope": "採用時期についての別の記録、英国での製造と握りの下の環。"
+      },
+      {
+        "id": "awm-hac-no2",
+        "publisher": "オーストラリア戦争記念館",
+        "title": "HAC No 2 Mk 1* Revolver: Australian Military Forces",
+        "url": "https://www.awm.gov.au/collection/C135608",
+        "checkedAt": "2026-12-30",
+        "scope": "オーストラリアで製造された派生型の刻印、握りと支給先。"
+      }
+    ]
+  },
+  {
+    "id": "reichsrevolver-m1879",
+    "name": "ライヒスリボルバー M1879",
+    "originalName": "Reichsrevolver M1879",
+    "category": "handgun",
+    "subcategory": "回転式拳銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": 1879,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "swinoujscie-m1879"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "英国王立武具博物館の収蔵品の製造元は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "ドイツ帝国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "swinoujscie-m1879",
+          "ra-reichsrevolver"
+        ]
+      },
+      "history": {
+        "text": "ドイツ軍の装備の近代化を担う委員会が開発し、1879年に登場した。1908年から後継の自動拳銃への交代が始まった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "swinoujscie-m1879"
+        ]
+      },
+      "appearance": {
+        "text": "鋼と木を使い、長い銃身の先に環状の出っ張りがある。後に登場した1883年型は銃身が短い。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ra-reichsrevolver",
+          "ar-commission-revolver"
+        ]
+      },
+      "culture": {
+        "text": "英国王立武具博物館はプロイセン軍向けの一丁を収蔵している。収集家の間では1879年型を「騎兵型」、1883年型を「将校型」と呼ぶことがある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ra-reichsrevolver",
+          "ar-commission-revolver"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "古い軍装の展示を準備する研究者が、寄贈者の目録にある「騎兵型」を正式な型式名と照合する。",
+      "rationale": "通称の由来を説明する場面で、二つの型の銃身の長さを図で比べられる。",
+      "counterpoint": "寄贈者は手書きの目録も一緒に展示するよう求める。",
+      "matches": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "寄贈目録",
+        "軍装図譜",
+        "展示台"
+      ]
+    },
+    "tags": [
+      "ドイツ帝国",
+      "騎兵型",
+      "回転式拳銃",
+      "拳銃",
+      "歴史的な銃",
+      "実銃",
+      "19世紀",
+      "ドイツ",
+      "プロイセン",
+      "ライヒスレボルバー",
+      "ライヒスリボルバー",
+      "帝国リボルバー",
+      "M1879",
+      "M79",
+      "German Commission Revolver"
+    ],
+    "palette": [
+      "#84482A",
+      "#BB7950",
+      "#464441",
+      "#99785D"
+    ],
+    "relatedIds": [
+      "luger-p08",
+      "enfield-no2"
+    ],
+    "sources": [
+      {
+        "id": "swinoujscie-m1879",
+        "publisher": "シフィノウイシチェ沿岸防衛博物館",
+        "title": "Reichsrevolver M1879",
+        "url": "https://muzeum.swinoujscie.pl/katalog-zabytkow/katalog-zabytkow/uzbrojenie-strzeleckie/reichsrevolver-m1879/",
+        "checkedAt": "2026-12-30",
+        "scope": "1879年の登場、ドイツ軍での装備と後継への交代。"
+      },
+      {
+        "id": "ra-reichsrevolver",
+        "publisher": "英国王立武具博物館",
+        "title": "Centrefire six-shot military revolver – Reichsrevolver M79 (Model 1879)",
+        "url": "https://royalarmouries.org/collection/object/object-11745",
+        "checkedAt": "2026-12-30",
+        "scope": "プロイセン軍向けの一丁の材質と収蔵番号。"
+      },
+      {
+        "id": "ar-commission-revolver",
+        "publisher": "American Rifleman",
+        "title": "I Have This Old Gun: German Commission Revolver",
+        "url": "https://www.americanrifleman.org/content/i-have-this-old-gun-german-commission-revolver/",
+        "checkedAt": "2026-12-30",
+        "scope": "1879年型の銃口の形、1883年型との違い、後継のルガーP08。"
+      }
+    ]
   }
 ]

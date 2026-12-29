@@ -1,10 +1,10 @@
 # サムネイルの作成記録
 
-2026年12月29日と30日に、Codex内蔵の画像生成ツール（imagegen）で図版37枚を作成しました。各図版から切り出した291点と、個別に描いた古式銃4点、拳銃20点、小銃8点、ナイフ16点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
+2026年12月29日と30日に、Codex内蔵の画像生成ツール（imagegen）で図版38枚を作成しました。各図版から切り出した299点と、個別に描いた古式銃8点、拳銃20点、小銃12点、ナイフ16点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
 
 ## 出所と利用範囲
 
-全341点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
+全357点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
 
 生成物の権利については、[OpenAIの利用規約](https://openai.com/policies/terms-of-use/)の「Ownership of content」と[サービス契約](https://openai.com/policies/services-agreement/)の第4条を確認しました。OpenAIとの関係では、適用法が認める範囲で利用者または契約者が出力を所有します。この記録は各メーカーからの商標の使用許諾を示すものではありません。
 
@@ -166,9 +166,9 @@ Row 4 left: Extra tall burgundy packet with a single subtle gold raised medallio
 Row 4 right: A red and white Spanish soft pack with red and navy geometric top band, wide red field near bottom and bold navy serif “FORTUNA” in the white center.
 ```
 
-## 図版10・11・16〜18・23・26・29・30・34の共通部分
+## 図版10・11・16〜18・23・26・29・30・34・38の共通部分
 
-銃・護身具の128点にも、上記の「出所と利用範囲」を適用します。図版10・11・16〜18・23・26・29・30・34には次の共通部分に各図版の本文を続けたプロンプトを使いました。
+銃・護身具の144点にも、上記の「出所と利用範囲」を適用します。図版10・11・16〜18・23・26・29・30・34・38には次の共通部分に各図版の本文を続けたプロンプトを使いました。
 
 ```text
 Use case: scientific-educational
@@ -709,3 +709,25 @@ Row 4 right: A neat stack of three rectangular red-brown compressed chewing toba
 ```
 
 嗅ぎタバコと噛みタバコは、粉末や小袋、ばら葉、縄状の葉、固めた葉の違いが分かるように描きました。箱の色や図柄、帯紙は創作用の意匠です。各資料の外観欄には出典で確認した特徴を記載しています。
+
+## 図版38
+
+`mannlicher-m1895`、`berthier-m1892`、`gewehr-43`、`mas-36`、`colt-1903-pocket`、`fn-browning-1900`、`enfield-no2`、`reichsrevolver-m1879`
+
+```text
+Curatorial history plate. Exactly 8 separate museum objects from the military collections of the 19th and early 20th century. Each object has its own blank space. Full side view, front end pointing left and stocks to the right, slightly diagonal up on the right about 10 degrees, with light shadows and warm brown wood texture. Rows 1 and 2 show long guns, rows 3 and 4 handguns. Only the following eight, no other objects.
+Row 1 left: Austrian Steyr-Mannlicher M1895 long service infantry rifle with very slim pale walnut stock reaching almost to its tip, steel barrel bands, small bolt on right side, dark trapezoidal magazine bulge underneath and an old reddish leather sling.
+Row 1 right: short French Berthier Mle 1892 artillery carbine, reddish walnut one-piece stock, dark steel bands and a small rounded bent-down metal bolt. Thin black barrel visible at the front and curved trigger guard underneath, no protruding magazine.
+Row 2 left: German Gewehr 43 WWII service rifle, broad dark mid-brown laminated wood, long exposed charcoal barrel with raised front sight, short squared dark metal box magazine protrudes below the centre, no scope.
+Row 2 right: French MAS-36, broad dark squared flat-sided steel receiver separating its light reddish wood fore-end from its wooden shoulder stock, strongly FORWARD angled bolt handle on side, hooded front sight.
+Row 3 left: Colt Model 1903 Pocket Hammerless pistol, slim clean dark blued steel, black checkered grips with oval silver medallions, long rounded slide without an external hammer, small rounded trigger loop.
+Row 3 right: early Belgian FN Browning 1900, old black iron, broad thick front extending beyond a short low frame, distinctive two stacked cylindrical shapes at the front end, strong vertical grooves near rear of slide, large black checkered grips with narrow white border.
+Row 4 left: Enfield No 2 Mark I British service revolver of the 1930s, dark grey steel, top-break frame, spurred hammer, ribbed flat-top tapering five inch barrel, dark brown checkered wood grips and a tiny metal lanyard ring underneath.
+Row 4 right: German 1879 Reichsrevolver with a long, narrow octagonal to cylindrical barrel ending in a pronounced ring around the muzzle, cylinder with six wide flutes, an exposed hammer, swept reddish walnut grip with a flared steel butt cap and lanyard ring. No extra items or marks.
+```
+
+## 個別に作図した古式銃4点と小銃4点（v1.4.24）
+
+`tibetan-matchlock`、`afghan-jezail`、`teschen-tschinke`、`doune-flintlock`、`springfield-m1873`、`krag-m1898`、`arisaka-type-30`、`enfield-p1914`
+
+2026年12月30日に、古式銃4点と小銃4点をSVGで個別に描き、図版38の余白から取った紙地に重ねました。チベットの火縄銃は二本の脚、ドゥーンの拳銃は羊の角のように巻いた握り、三十年式歩兵銃は後部の鉤形の金具が見分けられるように描いています。各図は型式のイメージです。収蔵品ごとの材質や刻印は、図鑑の解説と出典を参照してください。
