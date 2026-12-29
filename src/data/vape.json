@@ -1,0 +1,2438 @@
+[
+  {
+    "id": "vaporesso-xros-cube",
+    "name": "ベイパレッソ クロス キューブ",
+    "originalName": "VAPORESSO XROS CUBE",
+    "category": "vape",
+    "subcategory": "ポッド型電子タバコ",
+    "kind": "product",
+    "brand": "VAPORESSO",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "VAPORESSOのXROSシリーズ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-xros-cube"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "appearance": {
+        "text": "本体は27.8×24.9×72mm、重さは46g。フォレストグリーンやオーシャンブルーなどの色があり、ストラップが付属する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-xros-cube"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "現場ごとに道具を色分けする舞台監督。緑の本体に同じ色のストラップを付けている。",
+      "rationale": "何人分もの私物が集まる机でも、緑のひもを手がかりに持ち主を示せる。",
+      "counterpoint": "忘れ物の多い俳優が、ひもだけを衣装のポケットに残す。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "緑のひもを指でたぐる"
+      ],
+      "props": [
+        "進行表",
+        "緑のテープ",
+        "工具袋"
+      ]
+    },
+    "tags": [
+      "ポッド",
+      "角形",
+      "ストラップ",
+      "小型",
+      "電子デバイス",
+      "VAPE",
+      "ベイプ",
+      "電子タバコ",
+      "職人",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#3E5237",
+      "#968470",
+      "#272C29"
+    ],
+    "relatedIds": [
+      "vaporesso-xros4-mini",
+      "uwell-caliburn-az3",
+      "voopoo-argus-p1"
+    ],
+    "sources": [
+      {
+        "id": "vape-xros-cube",
+        "title": "XROS CUBE",
+        "publisher": "VAPORESSO",
+        "url": "https://www.vaporesso.com/series-product/xros-series/xros-cube",
+        "checkedAt": "2026-12-29",
+        "scope": "本体の寸法、重さ、色の例とストラップ。"
+      }
+    ]
+  },
+  {
+    "id": "uwell-caliburn-az3",
+    "name": "ユーウェル カリバーン AZ3",
+    "originalName": "UWELL CALIBURN AZ3",
+    "category": "vape",
+    "subcategory": "ポッド型電子タバコ",
+    "kind": "product",
+    "brand": "UWELL",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "UWELLのCALIBURNシリーズ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-caliburn-az3"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "appearance": {
+        "text": "アルミ合金製の本体にLED表示があり、ストラップ用の輪が付いている。寸法は68.9×23.8×23.6mm。ポッドの素材は樹脂のPCTG。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-caliburn-az3"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "出張の多い会社員。旅行かばんの内ポケットに小物を立てて並べる。",
+      "rationale": "ストラップの輪が上に出ていれば、かばんの中を描く場面でも向きが分かる。",
+      "counterpoint": "荷物を一つにまとめたい旅人が、鍵も小銭も同じ袋に入れている。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "内ポケットの縁から輪をつまむ"
+      ],
+      "props": [
+        "旅行かばん",
+        "名刺入れ",
+        "荷札"
+      ]
+    },
+    "tags": [
+      "ポッド",
+      "アルミ合金",
+      "ストラップ",
+      "小型",
+      "LED",
+      "電子デバイス",
+      "VAPE",
+      "ベイプ",
+      "電子タバコ",
+      "会社員",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#C7AB82",
+      "#73583C",
+      "#302F2C"
+    ],
+    "relatedIds": [
+      "uwell-caliburn-g3",
+      "uwell-caliburn-gk3",
+      "vaporesso-xros-cube"
+    ],
+    "sources": [
+      {
+        "id": "vape-caliburn-az3",
+        "title": "CALIBURN AZ3",
+        "publisher": "UWELL",
+        "url": "https://www.myuwell.com/caliburn/caliburn-az3",
+        "checkedAt": "2026-12-29",
+        "scope": "寸法、素材、LED表示、ストラップの取り付け部。"
+      }
+    ]
+  },
+  {
+    "id": "voopoo-argus-p1",
+    "name": "ブープー アーガス P1",
+    "originalName": "VOOPOO ARGUS P1",
+    "category": "vape",
+    "subcategory": "ポッド型電子タバコ",
+    "kind": "product",
+    "brand": "VOOPOO",
+    "introducedYear": 2022,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "vape-argus-p1-released"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "VOOPOOのARGUSシリーズ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-argus-p1"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "VOOPOOは2022年10月18日にARGUS P1を発表した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-argus-p1-released"
+        ]
+      },
+      "appearance": {
+        "text": "本体の半分を亜鉛合金が覆い、もう半分は透明なポリカーボネート。透明な部分から内部の電子基板が見える。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-argus-p1"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "古い電子機器の修理を請け負う職人。依頼品の写真に自分の持ち物が写り込む。",
+      "rationale": "半分だけ透けた外装と基板の形を、別の日に撮った写真の共通点にできる。",
+      "counterpoint": "機械に詳しくない画家が、基板の配線を幾何学模様としてスケッチする。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "前衛"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "写真の隅に写った基板を拡大する"
+      ],
+      "props": [
+        "ルーペ",
+        "卓上ライト",
+        "依頼票"
+      ]
+    },
+    "tags": [
+      "ポッド",
+      "透明",
+      "基板",
+      "亜鉛合金",
+      "ストラップ",
+      "角形",
+      "電子デバイス",
+      "VAPE",
+      "ベイプ",
+      "電子タバコ",
+      "職人",
+      "寡黙",
+      "現代",
+      "前衛"
+    ],
+    "palette": [
+      "#867850",
+      "#352F29",
+      "#B69559"
+    ],
+    "relatedIds": [
+      "vaporesso-xros-cube",
+      "uwell-caliburn-gk3",
+      "uwell-caliburn-az3"
+    ],
+    "sources": [
+      {
+        "id": "vape-argus-p1-released",
+        "title": "ARGUS P1 Released",
+        "publisher": "VOOPOO",
+        "url": "https://www.voopoo.com/news/106.html",
+        "checkedAt": "2026-12-29",
+        "scope": "2022年10月18日付の公式発表と外装の構成。"
+      },
+      {
+        "id": "vape-argus-p1",
+        "title": "ARGUS P1",
+        "publisher": "VOOPOO",
+        "url": "https://www.voopoo.com/argus-series/argus-p1",
+        "checkedAt": "2026-12-29",
+        "scope": "亜鉛合金と透明な外装、内部の基板。"
+      }
+    ]
+  },
+  {
+    "id": "voopoo-doric-galaxy",
+    "name": "ブープー ドリック ギャラクシー",
+    "originalName": "VOOPOO DORIC Galaxy",
+    "category": "vape",
+    "subcategory": "ペン型電子タバコと携帯用充電器",
+    "kind": "product",
+    "brand": "VOOPOO",
+    "introducedYear": 2024,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "vape-doric-galaxy-as-daily-companion"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "VOOPOOのDORICシリーズ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-doric-galaxy"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "2024年1月8日付の公式発表で、VOOPOOはペン型の本体と携帯用充電器を組み合わせたDORIC Galaxyを紹介した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-doric-galaxy-as-daily-companion"
+        ]
+      },
+      "appearance": {
+        "text": "アルミ合金製の細いペンと、外装にポリカーボネートを使った充電器が磁石でつながる。どちらにもLEDがある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-doric-galaxy"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "取材先で何度も席を移る作家。充電器を窓際に置いたまま、ペン型の本体だけを持っていく。",
+      "rationale": "本体と充電器を別々の場所に描くと、人物が元の席に戻る理由を作れる。",
+      "counterpoint": "持ち物を細かく管理する秘書が、二つをそろえてから次の会場へ向かう。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "窓際の席を振り返る"
+      ],
+      "props": [
+        "取材ノート",
+        "録音機",
+        "封筒"
+      ]
+    },
+    "tags": [
+      "ペン型",
+      "充電器",
+      "磁石",
+      "LED",
+      "アルミ合金",
+      "電子デバイス",
+      "VAPE",
+      "ベイプ",
+      "電子タバコ",
+      "作家",
+      "社交的",
+      "現代",
+      "洗練"
+    ],
+    "palette": [
+      "#677E96",
+      "#C1BFBB",
+      "#2F3844"
+    ],
+    "relatedIds": [
+      "joyetech-eroll-mac",
+      "innokin-endura-t18",
+      "innokin-klypse"
+    ],
+    "sources": [
+      {
+        "id": "vape-doric-galaxy-as-daily-companion",
+        "title": "DORIC Galaxy as Daily Companion",
+        "publisher": "VOOPOO",
+        "url": "https://www.voopoo.com/news/171.html",
+        "checkedAt": "2026-12-29",
+        "scope": "2024年1月8日付の製品発表とペン、充電器の組み合わせ。"
+      },
+      {
+        "id": "vape-doric-galaxy",
+        "title": "DORIC Galaxy",
+        "publisher": "VOOPOO",
+        "url": "https://www.voopoo.com/v-series/doric-galaxy",
+        "checkedAt": "2026-12-29",
+        "scope": "ペンと充電器の素材、接続部、LED表示。"
+      }
+    ]
+  },
+  {
+    "id": "innokin-klypse",
+    "name": "イノキン クリプス",
+    "originalName": "Innokin Klypse",
+    "category": "vape",
+    "subcategory": "ポッド型電子タバコ",
+    "kind": "product",
+    "brand": "Innokin",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "InnokinのKlypse。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-klypse"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "Innokinは2022年12月にKlypseの受賞を伝えた。発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-ecigclick-awards-2022"
+        ]
+      },
+      "appearance": {
+        "text": "本体は94×29×15.2mm。アルミ合金製で、操作ボタンはない。吸い口を覆う防じんキャップは磁石で本体の底にも付く。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-klypse"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "製本所で働く職人。作業を終えると机の隅で紙くずに紛れたキャップを探す。",
+      "rationale": "キャップだけを先に描き、次の場面で同じ色の本体を出すと、何を探していたかが分かる。",
+      "counterpoint": "片付けが苦手な作家の引き出しには、色の違うキャップがいくつもある。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "質素"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "紙くずの下からキャップを拾う"
+      ],
+      "props": [
+        "折りべら",
+        "裁ち落とした紙",
+        "糸巻き"
+      ]
+    },
+    "tags": [
+      "ポッド",
+      "キャップ",
+      "磁石",
+      "アルミ合金",
+      "ボタンなし",
+      "電子デバイス",
+      "VAPE",
+      "ベイプ",
+      "電子タバコ",
+      "職人",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#839CB2",
+      "#374859",
+      "#D1DCE4"
+    ],
+    "relatedIds": [
+      "joyetech-teros-one",
+      "smok-novo-2",
+      "voopoo-doric-galaxy"
+    ],
+    "sources": [
+      {
+        "id": "vape-klypse",
+        "title": "Klypse",
+        "publisher": "Innokin",
+        "url": "https://www.innokin.com/klypse-kit",
+        "checkedAt": "2026-12-29",
+        "scope": "アルミ合金製の外装、本体寸法、磁石付きキャップの形状。"
+      },
+      {
+        "id": "vape-ecigclick-awards-2022",
+        "title": "Ecigclick Awards 2022",
+        "publisher": "Innokin",
+        "url": "https://www.innokin.com/news/innokin-emerges-as-biggest-winner-at-ecigclick-awards-2022",
+        "checkedAt": "2026-12-29",
+        "scope": "Klypseの受賞を伝える2022年12月の記事。"
+      }
+    ]
+  },
+  {
+    "id": "joyetech-teros-one",
+    "name": "ジョイテック テロス ワン",
+    "originalName": "Joyetech TEROS ONE",
+    "category": "vape",
+    "subcategory": "ポッド型電子タバコ",
+    "kind": "product",
+    "brand": "Joyetech",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "JoyetechのTEROS ONE。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-teros-one-battery"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "appearance": {
+        "text": "外装の一部にガラスを使っている。本体には電源ボタンとUSB Type-C端子がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-teros-one-battery"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "公演の記録写真を撮る写真家。楽屋の鏡の前で赤い私物を一か所に集める。",
+      "rationale": "照明がガラスの表面に映ると、布製のポーチと同じ赤でも素材の違いが分かる。",
+      "counterpoint": "人目を避ける探偵が、光を反射する面を下にして机に置く。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "前衛"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "角度を変えて照明の映り込みを見る"
+      ],
+      "props": [
+        "赤いポーチ",
+        "レンズクロス",
+        "予備の記録カード"
+      ]
+    },
+    "tags": [
+      "ポッド",
+      "ガラス",
+      "ボタン",
+      "USB-C",
+      "テロスワン",
+      "電子デバイス",
+      "VAPE",
+      "ベイプ",
+      "電子タバコ",
+      "芸術家",
+      "大胆",
+      "現代",
+      "前衛"
+    ],
+    "palette": [
+      "#963539",
+      "#443233",
+      "#C6AC8A"
+    ],
+    "relatedIds": [
+      "smok-novo-2",
+      "innokin-klypse",
+      "uwell-caliburn-g3"
+    ],
+    "sources": [
+      {
+        "id": "vape-teros-one-battery",
+        "title": "TEROS ONE Battery",
+        "publisher": "Joyetech",
+        "url": "https://www.joyetech.com/product/teros-one-battery/",
+        "checkedAt": "2026-12-29",
+        "scope": "ガラスを使った外装、ボタン、端子。"
+      }
+    ]
+  },
+  {
+    "id": "smok-novo-2",
+    "name": "スモック ノボ 2",
+    "originalName": "SMOK Novo 2",
+    "category": "vape",
+    "subcategory": "ポッド型電子タバコ",
+    "kind": "product",
+    "brand": "SMOK",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "SMOKのNovoシリーズ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-smok-novo-2"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "初代Novoに続く第2世代の機種。メーカーの解説にある2018年は初代の発売年で、Novo 2の発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-smok-novo-2"
+        ]
+      },
+      "appearance": {
+        "text": "角を丸めた長方形の本体は亜鉛合金製。寸法は88.3×24.5×14.5mm、重さは43g。黒、青、赤、白などがある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-smok-novo-2"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "布地の見本を集める服飾デザイナー。青い柄の本体を見本帳の上に置く。",
+      "rationale": "柄の間隔が似た布と小物を同じ画面に入れると、人物の好みを示せる。",
+      "counterpoint": "無地の服を選ぶ会社員が、持ち物の中でこれにだけ柄を取り入れる。",
+      "matches": {
+        "age": [
+          "20代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "見本帳の青いページを開く"
+      ],
+      "props": [
+        "布見本",
+        "メジャー",
+        "糸切りばさみ"
+      ]
+    },
+    "tags": [
+      "ポッド",
+      "亜鉛合金",
+      "小型",
+      "ノボ2",
+      "Novo2",
+      "電子デバイス",
+      "VAPE",
+      "ベイプ",
+      "電子タバコ",
+      "芸術家",
+      "社交的",
+      "現代",
+      "洗練"
+    ],
+    "palette": [
+      "#467896",
+      "#273C54",
+      "#AEC4C9"
+    ],
+    "relatedIds": [
+      "joyetech-teros-one",
+      "vaporesso-xros4-mini",
+      "innokin-klypse"
+    ],
+    "sources": [
+      {
+        "id": "vape-smok-novo-2",
+        "title": "Smok Novo 2",
+        "publisher": "SMOK",
+        "url": "https://www.smoktech.com/blog/default/smok-novo-2-the-ultimate-vape-pod-for-beginners-and-vaping-enthusiasts",
+        "checkedAt": "2026-12-29",
+        "scope": "寸法、重さ、素材、色、初代Novoとの関係。"
+      }
+    ]
+  },
+  {
+    "id": "aspire-veynom-ex",
+    "name": "アスパイア ヴェイノム EX",
+    "originalName": "Aspire Veynom EX",
+    "category": "vape",
+    "subcategory": "ポッド型電子タバコ（ポッドMOD）",
+    "kind": "product",
+    "brand": "Aspire",
+    "introducedYear": 2023,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "vape-veynom-lx-and-veynom-ex"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "AspireのVeynomシリーズ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-veynom-lx-and-veynom-ex"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "Aspireは2023年7月12日にVeynom EXとLXを発表した。EXは電池交換式で、LXは電池を内蔵する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-veynom-lx-and-veynom-ex"
+        ]
+      },
+      "appearance": {
+        "text": "本体の上にポッドがあり、正面には0.96インチのTFTカラー画面がある。外装には磨いた金属と革を使っている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-veynom-lx-and-veynom-ex",
+          "vape-veynom-ex"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "革製品の修理店を営む職人。受付の脇に置いた私物にも革を選んでいる。",
+      "rationale": "革の部分は鈍く、金属の縁は明るく描くと、店の照明の位置が伝わる。",
+      "counterpoint": "舞台美術家が、遠くからでも分かるように金属の縁だけを強調して描く。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "指先で革の縁をなぞる"
+      ],
+      "props": [
+        "革見本",
+        "受付簿",
+        "糸切りばさみ"
+      ]
+    },
+    "tags": [
+      "ポッド",
+      "画面付き",
+      "革",
+      "金属",
+      "ポッドMOD",
+      "電子デバイス",
+      "VAPE",
+      "ベイプ",
+      "電子タバコ",
+      "職人",
+      "寡黙",
+      "現代",
+      "伝統"
+    ],
+    "palette": [
+      "#754428",
+      "#A99379",
+      "#322C29"
+    ],
+    "relatedIds": [
+      "geekvape-aegis-legend-2",
+      "innokin-coolfire-z80",
+      "uwell-caliburn-gk3"
+    ],
+    "sources": [
+      {
+        "id": "vape-veynom-lx-and-veynom-ex",
+        "title": "Veynom LX and Veynom EX",
+        "publisher": "Aspire",
+        "url": "https://www.aspirecig.com/community/veynom-lx-and-veynom-ex-elevating-vaping-to-new-heights-with-power-and-elegance/",
+        "checkedAt": "2026-12-29",
+        "scope": "2023年7月12日の発表、外装と画面、LXとの違い。"
+      },
+      {
+        "id": "vape-veynom-ex",
+        "title": "Veynom EX",
+        "publisher": "Aspire",
+        "url": "https://www.aspirecig.com/veynom-series/veynom-ex/",
+        "checkedAt": "2026-12-29",
+        "scope": "ポッド、本体と画面の構成。"
+      }
+    ]
+  },
+  {
+    "id": "joyetech-eroll-mac",
+    "name": "ジョイテック イーロール マック",
+    "originalName": "Joyetech eRoll MAC",
+    "category": "vape",
+    "subcategory": "ペン型電子タバコと携帯用充電ケース",
+    "kind": "product",
+    "brand": "Joyetech",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "JoyetechのeRollシリーズ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-eroll-mac"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "Joyetechの公式サイトには、eRoll MACの紹介動画が2019年5月22日付で掲載されている。発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-video-eroll-mac"
+        ]
+      },
+      "appearance": {
+        "text": "細いペン型の本体に操作ボタンはない。携帯用充電ケースには本体1本と予備のカートリッジ2個が収まる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-eroll-mac"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "取材道具の数を毎朝確かめる探偵。机の上に金属のケースと細い本体を並べる。",
+      "rationale": "ペン型の本体と筆記具を並べると、ペン先の形で区別できる。",
+      "counterpoint": "旅先で荷物を急いで詰めた作家が、ケースだけを宿に忘れる。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "ケースの表面をハンカチで拭く"
+      ],
+      "props": [
+        "万年筆",
+        "手帳",
+        "金属のケース"
+      ]
+    },
+    "tags": [
+      "ペン型",
+      "充電ケース",
+      "ボタンなし",
+      "充電器",
+      "PCC",
+      "電子デバイス",
+      "VAPE",
+      "ベイプ",
+      "電子タバコ",
+      "探偵",
+      "几帳面",
+      "現代",
+      "洗練"
+    ],
+    "palette": [
+      "#BFB3A4",
+      "#6F625C",
+      "#E2DBD3"
+    ],
+    "relatedIds": [
+      "voopoo-doric-galaxy",
+      "innokin-endura-t18",
+      "joyetech-teros-one"
+    ],
+    "sources": [
+      {
+        "id": "vape-eroll-mac",
+        "title": "eRoll MAC",
+        "publisher": "Joyetech",
+        "url": "https://www.joyetech.com/product/eroll-mac/",
+        "checkedAt": "2026-12-29",
+        "scope": "ペンの形と携帯用充電ケースの構成。"
+      },
+      {
+        "id": "vape-video-eroll-mac",
+        "title": "Video – eRoll MAC",
+        "publisher": "Joyetech",
+        "url": "https://www.joyetech.com/video/",
+        "checkedAt": "2026-12-29",
+        "scope": "eRoll MACの公式動画の掲載日。"
+      }
+    ]
+  },
+  {
+    "id": "innokin-endura-t18",
+    "name": "イノキン エンデュラ T18",
+    "originalName": "Innokin Endura T18",
+    "category": "vape",
+    "subcategory": "ペン型電子タバコ",
+    "kind": "product",
+    "brand": "Innokin",
+    "introducedYear": 2015,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "vape-endura-series-platform-series-anniversary-celebration"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "InnokinのEnduraシリーズ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-endura-t18"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "Innokinはシリーズの周年記念記事で、2015年にEndura T18を発売したと記している。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-endura-series-platform-series-anniversary-celebration"
+        ]
+      },
+      "appearance": {
+        "text": "直径18mm、全長136mmの円筒形。側面にボタンがあり、タンクにはステンレスとパイレックスガラスを使っている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-endura-t18"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "調査を終えて机を片付ける研究者。円筒形の小物をまとめて浅いトレーに戻す。",
+      "rationale": "太めの筆記具と並べても、タンクの金属枠と透明なガラスで見分けられる。",
+      "counterpoint": "外回りの多い会社員が、ペンケースの代わりに眼鏡入れを使う。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "転がりかけた本体を指で止める"
+      ],
+      "props": [
+        "浅いトレー",
+        "定規",
+        "フェルトペン"
+      ]
+    },
+    "tags": [
+      "ペン型",
+      "ステンレス",
+      "ガラス",
+      "円筒形",
+      "ボタン",
+      "タンク",
+      "電子デバイス",
+      "VAPE",
+      "ベイプ",
+      "電子タバコ",
+      "研究者",
+      "内向的",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#22565F",
+      "#B4A48D",
+      "#202928"
+    ],
+    "relatedIds": [
+      "joyetech-eroll-mac",
+      "voopoo-doric-galaxy",
+      "aspire-nautilus3s"
+    ],
+    "sources": [
+      {
+        "id": "vape-endura-series-platform-series-anniversary-celebration",
+        "title": "Endura Series & Platform Series Anniversary Celebration",
+        "publisher": "Innokin",
+        "url": "https://www.innokin.com/endura-series-platform-series-anniversary-celebration",
+        "checkedAt": "2026-12-29",
+        "scope": "Endura T18の発売年。"
+      },
+      {
+        "id": "vape-endura-t18",
+        "title": "Endura T18",
+        "publisher": "Innokin",
+        "url": "https://www.innokin.com/endura-t18",
+        "checkedAt": "2026-12-29",
+        "scope": "本体の寸法と材質、タンクのガラス。"
+      }
+    ]
+  },
+  {
+    "id": "joyetech-egrip-oled",
+    "name": "ジョイテック イーグリップ OLED CS",
+    "originalName": "Joyetech eGrip OLED CS Version",
+    "category": "vape",
+    "subcategory": "ボックス型電子タバコ（一体型）",
+    "kind": "product",
+    "brand": "Joyetech",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "JoyetechのeGripシリーズ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-egrip-oled-cs-version"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "Joyetechが2015年6月22日付で掲載した説明書の表題は「eGrip OLED」。CS版の発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-manuals-egrip-oled"
+        ]
+      },
+      "appearance": {
+        "text": "吸い口を含む寸法は46.4×20.4×99.5mm。側面に丸い調整リングと有機EL画面が並ぶ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-egrip-oled-cs-version"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "時計を修理する職人。作業台の奥にダイヤルの付いた小物をまとめている。",
+      "rationale": "丸い調整リングと四角い画面を縦に並べると、小さなコマでも側面の向きが伝わる。",
+      "counterpoint": "新しい機械を集める経営者が、木目調の機器を一つだけ残している。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "作業台の端で小物の向きをそろえる"
+      ],
+      "props": [
+        "懐中時計",
+        "ピンセット",
+        "革の敷物"
+      ]
+    },
+    "tags": [
+      "ボックス型",
+      "ダイヤル",
+      "画面付き",
+      "有機EL",
+      "一体型",
+      "電子デバイス",
+      "VAPE",
+      "ベイプ",
+      "電子タバコ",
+      "職人",
+      "几帳面",
+      "現代",
+      "伝統"
+    ],
+    "palette": [
+      "#89472D",
+      "#BEA381",
+      "#372A26"
+    ],
+    "relatedIds": [
+      "joyetech-evic-vt",
+      "eleaf-istick-pico",
+      "uwell-caliburn-gk3"
+    ],
+    "sources": [
+      {
+        "id": "vape-egrip-oled-cs-version",
+        "title": "eGrip OLED CS Version",
+        "publisher": "Joyetech",
+        "url": "https://www.joyetech.com/product/egrip-oled-cs/",
+        "checkedAt": "2026-12-29",
+        "scope": "吸い口を含む寸法、有機EL画面、調整リング。"
+      },
+      {
+        "id": "vape-manuals-egrip-oled",
+        "title": "Manuals – eGrip OLED",
+        "publisher": "Joyetech",
+        "url": "https://www.joyetech.com/manuals/",
+        "checkedAt": "2026-12-29",
+        "scope": "eGrip OLEDの取扱説明書の掲載日。"
+      }
+    ]
+  },
+  {
+    "id": "joyetech-evic-vt",
+    "name": "ジョイテック イービック VT",
+    "originalName": "Joyetech eVic-VT",
+    "category": "vape",
+    "subcategory": "ボックス型電子タバコ（本体）",
+    "kind": "product",
+    "brand": "Joyetech",
+    "introducedYear": 2015,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "vape-evic-vt-launching"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "JoyetechのeVicシリーズ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-evic-vt"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "Joyetechは2015年5月20日にeVic-VTを発表した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-evic-vt-launching"
+        ]
+      },
+      "appearance": {
+        "text": "本体は47×25.5×85.6mmで、有機EL画面を備える。色はRacing Yellow、Cool Black、Dazzling Whiteの3種類。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-evic-vt"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "レースの記事を書く記者。資料を撮影したときに、黄色い本体が写真の隅に写り込む。",
+      "rationale": "黄色い面に黒い線が入った小物を二枚の写真に写すと、撮影者が同じだと示せる。",
+      "counterpoint": "目立つ服装を避ける探偵が、小物だけは暗い車内で探しやすい色にそろえる。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "前衛"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "写真の端をトリミングする"
+      ],
+      "props": [
+        "取材証",
+        "コース図",
+        "カメラ"
+      ]
+    },
+    "tags": [
+      "ボックス型",
+      "有機EL",
+      "画面付き",
+      "ボックスMOD",
+      "eVicVT",
+      "電子デバイス",
+      "VAPE",
+      "ベイプ",
+      "電子タバコ",
+      "作家",
+      "社交的",
+      "現代",
+      "前衛"
+    ],
+    "palette": [
+      "#DF9F1E",
+      "#282321",
+      "#C4AD82"
+    ],
+    "relatedIds": [
+      "joyetech-egrip-oled",
+      "eleaf-istick-pico",
+      "geekvape-aegis-legend-2"
+    ],
+    "sources": [
+      {
+        "id": "vape-evic-vt-launching",
+        "title": "eVic-VT Launching",
+        "publisher": "Joyetech",
+        "url": "https://www.joyetech.com/news/evic-vt-launching/",
+        "checkedAt": "2026-12-29",
+        "scope": "2015年5月20日付の製品発表。"
+      },
+      {
+        "id": "vape-evic-vt",
+        "title": "eVic-VT",
+        "publisher": "Joyetech",
+        "url": "https://www.joyetech.com/product/evic-vt/",
+        "checkedAt": "2026-12-29",
+        "scope": "本体寸法、画面の種類、色の名称。"
+      }
+    ]
+  },
+  {
+    "id": "eleaf-istick-pico",
+    "name": "イーリーフ アイスティック ピコ",
+    "originalName": "Eleaf iStick Pico Kit",
+    "category": "vape",
+    "subcategory": "ボックス型電子タバコ（キット）",
+    "kind": "product",
+    "brand": "Eleaf",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "EleafのiStickシリーズ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-istick-pico-kit"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "appearance": {
+        "text": "本体は45×23×70.5mm。上面には円形の電池蓋と付属のアトマイザー「MELO III Mini」が並ぶ。調整ボタンは底面にある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-istick-pico-kit"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "金物店の店主。閉店後にカウンターの上を真上から撮って記録を残す。",
+      "rationale": "電池蓋とタンクの高さの違いを影で描くと、上から見た二つの円を区別できる。",
+      "counterpoint": "雑然とした机の持ち主なら、座金や硬貨の間に二つの円を紛れ込ませる。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "カウンターの真上にカメラを構える"
+      ],
+      "props": [
+        "座金",
+        "硬貨",
+        "在庫表"
+      ]
+    },
+    "tags": [
+      "ボックス型",
+      "電池蓋",
+      "タンク",
+      "ボックスMOD",
+      "小型",
+      "MELO",
+      "電子デバイス",
+      "VAPE",
+      "ベイプ",
+      "電子タバコ",
+      "経営者",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#B7AA94",
+      "#776856",
+      "#31302A"
+    ],
+    "relatedIds": [
+      "innokin-coolfire-z80",
+      "joyetech-evic-vt",
+      "aspire-nautilus3s"
+    ],
+    "sources": [
+      {
+        "id": "vape-istick-pico-kit",
+        "title": "iStick Pico Kit",
+        "publisher": "Eleaf",
+        "url": "https://www.eleafworld.com/istick-pico-kit/",
+        "checkedAt": "2026-12-29",
+        "scope": "本体寸法、電池蓋と底面のボタン、付属のMELO III Mini。"
+      }
+    ]
+  },
+  {
+    "id": "geekvape-aegis-legend-2",
+    "name": "ギークベイプ イージス レジェンド 2",
+    "originalName": "Geekvape L200 (Aegis Legend 2)",
+    "category": "vape",
+    "subcategory": "ボックス型電子タバコ（キット）",
+    "kind": "product",
+    "brand": "Geekvape",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "GeekvapeのL200。別名はAegis Legend 2。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-geekvape-l200-aegis-legend-2"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "付属タンクの名称は「Geekvape Z Sub-ohm 2021 Tank」。本体の発売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-geekvape-l200-aegis-legend-2"
+        ]
+      },
+      "appearance": {
+        "text": "金属の縁取りと側面の革、上下のシリコーン製カバーが特徴。前面に1.08インチのカラー画面、側面にスライド式のスイッチがある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-geekvape-l200-aegis-legend-2"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "旅行記を執筆しながら各地を巡る旅人。宿の机に革の手帳と金属の縁がある本体を置く。",
+      "rationale": "同じ茶色の革でも、手帳の折り目と本体の縁を描き分ければ形の違いが出る。",
+      "counterpoint": "いつもスーツを着る経営者が、休日だけ使う道具を帆布の袋にまとめている。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "革の手帳に領収書を挟む"
+      ],
+      "props": [
+        "帆布の袋",
+        "革の手帳",
+        "宿の鍵"
+      ]
+    },
+    "tags": [
+      "ボックス型",
+      "画面付き",
+      "革",
+      "ボックスMOD",
+      "タンク",
+      "金属",
+      "シリコーン",
+      "レジェンド2",
+      "電子デバイス",
+      "VAPE",
+      "ベイプ",
+      "電子タバコ",
+      "旅人",
+      "寡黙",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#75472F",
+      "#3F3933",
+      "#B59A74"
+    ],
+    "relatedIds": [
+      "aspire-veynom-ex",
+      "innokin-coolfire-z80",
+      "eleaf-istick-pico"
+    ],
+    "sources": [
+      {
+        "id": "vape-geekvape-l200-aegis-legend-2",
+        "title": "Geekvape L200 (Aegis Legend 2)",
+        "publisher": "Geekvape",
+        "url": "https://us.geekvape.com/product/geekvape-L200.html",
+        "checkedAt": "2026-12-29",
+        "scope": "製品名と別名、画面、革と金属の外装、付属のタンク。"
+      }
+    ]
+  },
+  {
+    "id": "innokin-coolfire-z80",
+    "name": "イノキン クールファイア Z80",
+    "originalName": "Innokin Coolfire Z80 & Zenith II",
+    "category": "vape",
+    "subcategory": "ボックス型電子タバコ（キット）",
+    "kind": "product",
+    "brand": "Innokin",
+    "introducedYear": 2021,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "vape-2021-innokin-rewind"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "InnokinのCoolfireシリーズ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-coolfire-z80-zenith-ii"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "Innokinは2021年にCoolfire Z80本体とZenith IIタンクのキットを発売した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-2021-innokin-rewind"
+        ]
+      },
+      "appearance": {
+        "text": "亜鉛合金のフレームに、スエードや革に似た質感のグリップが付く。本体は83.55×38.3×27.6mmで、タンクを含む高さは131.75mm。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-coolfire-z80-zenith-ii",
+          "vape-2021-innokin-rewind"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "内装の色を決めるデザイナー。白い小物を生地見本の横に並べて比べる。",
+      "rationale": "金属のフレームと淡いグリップを同じ光で描くと、反射の差で素材を示せる。",
+      "counterpoint": "汚れを気にする職人が、白い本体を使い古した布で丁寧に包む。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "裕福"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "窓際で生地見本の色を比べる"
+      ],
+      "props": [
+        "生地見本",
+        "色票",
+        "巻き尺"
+      ]
+    },
+    "tags": [
+      "ボックス型",
+      "亜鉛合金",
+      "タンク",
+      "ボックスMOD",
+      "ゼニス",
+      "グリップ",
+      "電子デバイス",
+      "VAPE",
+      "ベイプ",
+      "電子タバコ",
+      "芸術家",
+      "几帳面",
+      "現代",
+      "洗練"
+    ],
+    "palette": [
+      "#DFCEA7",
+      "#947B5E",
+      "#383531"
+    ],
+    "relatedIds": [
+      "geekvape-aegis-legend-2",
+      "eleaf-istick-pico",
+      "aspire-veynom-ex"
+    ],
+    "sources": [
+      {
+        "id": "vape-2021-innokin-rewind",
+        "title": "2021 Innokin Rewind",
+        "publisher": "Innokin",
+        "url": "https://www.innokin.com/news/2021-innokin-rewind",
+        "checkedAt": "2026-12-29",
+        "scope": "2021年発売のキットと亜鉛合金製のフレーム。"
+      },
+      {
+        "id": "vape-coolfire-z80-zenith-ii",
+        "title": "Coolfire Z80 & Zenith II",
+        "publisher": "Innokin",
+        "url": "https://www.innokin.com/coolfire-z80",
+        "checkedAt": "2026-12-29",
+        "scope": "タンクの有無による寸法の違いとグリップの質感。"
+      }
+    ]
+  },
+  {
+    "id": "smok-guardian-pipe-iii",
+    "name": "スモック ガーディアン パイプ III",
+    "originalName": "SMOK Guardian Pipe III",
+    "category": "vape",
+    "subcategory": "パイプ型電子タバコ",
+    "kind": "product",
+    "brand": "SMOK",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "SMOKのGuardian IIIキットに含まれるパイプ型の本体。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-guardian-iii-kit"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "appearance": {
+        "text": "丸いボウルを持つパイプ型で、黒いピアノ塗装を施している。本体の素材はポリカーボネートとABSの混合樹脂。画面には時刻も表示できる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "vape-guardian-iii-kit"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "古い家具を集める作家。書斎の机に黒いパイプ型の電子機器を置いている。",
+      "rationale": "遠景ではパイプの輪郭を見せ、手元のアップで時刻表示を描けば、現代の機器と分かる。",
+      "counterpoint": "新製品を扱う会社員が、曲線のある昔ながらの形だけは手放さずにいる。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "裕福"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "手元の画面で時刻を確かめる"
+      ],
+      "props": [
+        "木製の文箱",
+        "原稿用紙",
+        "文鎮"
+      ]
+    },
+    "tags": [
+      "パイプ型",
+      "黒",
+      "画面付き",
+      "電子パイプ",
+      "時刻表示",
+      "ガーディアン3",
+      "Guardian3",
+      "電子デバイス",
+      "VAPE",
+      "ベイプ",
+      "電子タバコ",
+      "作家",
+      "内向的",
+      "現代",
+      "伝統"
+    ],
+    "palette": [
+      "#252220",
+      "#A68E6B",
+      "#6B6058"
+    ],
+    "relatedIds": [
+      "joyetech-egrip-oled",
+      "joyetech-evic-vt",
+      "aspire-nautilus3s"
+    ],
+    "sources": [
+      {
+        "id": "vape-guardian-iii-kit",
+        "title": "Guardian III Kit",
+        "publisher": "SMOK",
+        "url": "https://eu.smoktech.com/faq/71",
+        "checkedAt": "2026-12-29",
+        "scope": "パイプ型の形状、黒い仕上げ、樹脂の素材と時刻表示。"
+      }
+    ]
+  }
+]

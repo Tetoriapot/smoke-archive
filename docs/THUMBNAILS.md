@@ -1,16 +1,16 @@
 # サムネイルの作成記録
 
-2026年12月29日に、Codex内蔵の画像生成ツール（imagegen）で図版20枚を作成しました。各図版から切り出した160点と、別に描いた拳銃8点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
+2026年12月29日に、Codex内蔵の画像生成ツール（imagegen）で図版22枚を作成しました。各図版から切り出した176点と、別に描いた拳銃8点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
 
 ## 出所と利用範囲
 
-全168点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
+全184点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
 
 生成物の権利については、[OpenAIの利用規約](https://openai.com/policies/terms-of-use/)の「Ownership of content」と[サービス契約](https://openai.com/policies/services-agreement/)の第4条を確認しました。OpenAIとの関係では、適用法が認める範囲で利用者または契約者が出力を所有します。この記録は各メーカーからの商標の使用許諾を示すものではありません。
 
 アプリでは同梱の画像を読み込みます。実行時に画像生成サービスへの通信は発生しません。資料JSONや設定帳の保存形式は変わりません。
 
-## 図版1〜9・12〜15・19・20の生成プロンプトの共通部分
+## 図版1〜9・12〜15・19〜22の生成プロンプトの共通部分
 
 各図版のプロンプトは、共通部分の後に図版ごとの本文を続けたものです。資料IDは図版の左上から、各行の左、右の順に並べています。
 
@@ -360,4 +360,44 @@ Row 3 left: Rectangular standing flexible dark charcoal resealable pouch with cr
 Row 3 right: Rectangular standing charcoal foil pouch with zip seal, side gussets. Muted dusty rose and ivory front panel printed with a single pale pink white peach next to a cut half showing pale white flesh and brown pit.
 Row 4 left: Standing charcoal zip pouch, a slightly creased foil packet. Cinnamon-brown panel with a printed still-life vignette of cinnamon bark scrolls, star anise, green cardamom pods and nutmeg. No fruit.
 Row 4 right: Standing charcoal zip pouch with teal front panel, detailed printed illustration ON label of three segmented dark chocolate squares and fresh pointed veined mint leaves.
+```
+
+## 図版21
+
+`vaporesso-xros-cube`、`uwell-caliburn-az3`、`voopoo-argus-p1`、`voopoo-doric-galaxy`、`innokin-klypse`、`joyetech-teros-one`、`smok-novo-2`、`aspire-veynom-ex`
+
+```text
+Eight individually identifiable non-operating electronic cigarette specimens for a neutral industrial design catalog for adults only. No glamour or product promotion. No packaging, NO liquids, no action, NO vapor. Each in a three-quarter side view, isolated in the middle of a cell. No text, no branding, no digits, no logos, displays are dark and inactive. Pod devices do NOT have long glass tank attachments. Render real-world materials and scale. Vary silhouettes and angles distinctly: slim subjects lie at a rising diagonal from lower left to upper right, always including their full mouthpiece and bottom end. Compact objects upright. Do not crop anything, leave plenty of empty margin between rows.
+Row 1 left: Compact pod with rectangular cross-section, short upright rounded square prism, about 2.6 times as tall as wide. Satin dark forest green upper half, translucent smokey lower half showcasing a small inner housing, very short flattened black duckbill mouthpiece at top. No buttons.
+Row 1 right: A chunky short aluminum micro pod with a rounded square cross section, about 2.9 times as tall as wide; warm brushed champagne metal body with a slim vertical dark pod-level inset below black duckbill, tiny lanyard loop near top corner, a tiny indicator along bottom. Three-quarter angle slightly tilted left.
+Row 2 left: Mechanical design. Very compact, flat, nearly square rounded device, standing upright, small black mouth tip placed off-center at top left. Left half brushed olive zinc alloy and right half transparent smoke-gray window revealing a detailed internal electronic circuit board, a little loop on top right. Width about 75% of height.
+Row 2 right: A set of two matching parts, side by side. One elegant long thin silver tubular vaporizer pen with tiny dark round tip, leaning diagonally beside a flat elongated rounded silver and slate blue power bank with a long open magnetic groove in the side, three subtle indicator dots. Same length. Both fully visible.
+Row 3 left: A simple slim blue-grey satin aluminum capsule-shaped pod device about three times as long as wide lying diagonally, rounded at ends, dark flattened pod tip exposed at upper right, alongside a small removable matching hollow magnetic dust cap. Restrained and featureless body.
+Row 3 right: A slim short flat rectangular pod device with polished black metal edges and glossy wine-red marbled GLASS face panel, round small button beneath a short transparent dark flattened black tip. Leaning on a diagonal to the left.
+Row 4 left: Very slim curved pod, long shape, width to height 1:3.6; rounded chrome outline frames a mottled muted blue and black cobra-scale pattern on the face, with a gently curved wide black duckbill mouthpiece. Small pinhole light on front. No buttons. Lying diagonally.
+Row 4 right: An upright broad, robust rounded pod mod with a dark brown leather-grained grip, sharp reflective metal framing and black front with circular button over a small dark rectangular inactive display. A short, smoky transparent round pod with short black cylinder mouth tip is attached at top. Substantial body tapering at shoulder.
+```
+
+## 図版22
+
+`joyetech-eroll-mac`、`innokin-endura-t18`、`joyetech-egrip-oled`、`joyetech-evic-vt`、`eleaf-istick-pico`、`geekvape-aegis-legend-2`、`innokin-coolfire-z80`、`smok-guardian-pipe-iii`
+
+```text
+An adult cultural archive of eight different historic powered-off electronic cigarette hardware designs. Displayed neutrally as industrial design artifacts. No promotion, absolutely no writing, brand names, logos, numbers, accessories, packaging, liquids or vapor. No reflections on floor. Every item complete and fully within its nearly horizontal individual cell, with enough room above and below. Choose orientations to show silhouette and details. ALL displays are OFF, glossy black. For devices with tanks keep realistic proportions and clear separation of atomizer, metal collar and opaque body.
+Row 1 left: Early cigarette-size electronic pen and flat matching charging case. An extremely skinny pencil-thin silver 10 to 1 cylinder with narrow transparent cartridge ending in a slim dark tapered filter tip, laid on a diagonal over its own flat closed silver rounded rectangular pocket case, like a slim metal card holder. Both shown whole.
+Row 1 right: Long simple cylindrical metallic dark teal pen-style electronic device lying diagonally rising from lower left to upper right. Same diameter all along. A small ROUND button with a silver rim, a matching teal steel tank with stacked horizontal elongated rounded rectangular slots showing glass inside and a short narrow black mouthpiece.
+Row 2 left: Early all-in-one small box design, upright satin mahogany woodgrain rectangular casing, rounded corners, chrome top, a very short plain narrow tubular silver mouthpiece directly from one corner. Slim glass juice level slit on broad side. On front narrow side a knurled round silver dial with button center and tiny dark screen below. No protruding tank.
+Row 2 right: Box mod only, broad upright rounded rectangular body in vintage mustard racing yellow with two vertical black racing stripes, top silver control switch and round metal connector. Gloss black narrow face with small round button above dark tall window. No protruding tank, no mouthpiece.
+Row 3 left: Compact upright silver mini box mod with curved sides. Atop a low satin silver rounded cuboid body sits a distinctive raised coin-shaped knurled silver battery cap NEXT TO a slightly taller chrome and clear glass tank with short black tip, side by side. Small black display and tiny oblong button on the narrow front face.
+Row 3 right: Rugged large upright box mod with a glass cylinder tank on top. Angular dark charcoal metal exoskeleton, brushed dark bronze angular frame trim and stitched brown leather cushioned back grip, black front screen, trapezoid switch. Tank has a bulging clear glass body between dark metal rings, stubby wide black tip. Three-quarter view.
+Row 4 left: Refined curved ivory and light grey metal single battery box with rounded chalk-white suede inset on one side. Thin black control panel on other front side with silver rimmed circular button, black screen, and small buttons below. Chrome Zenith II tank on top with metal protection wrapping the glass, a small black tapered mouthpiece. Offset to one side, upright.
+Row 4 right: Unusual black glossy electric PIPE mod, in horizontal side profile. Resembles a classic short tobacco pipe but with a large rounded bulbous futuristic piano-black bowl on left with circular flat electronic display on top, silver seam. A SHORT silver and glass cylindrical vape tank extends sideways at a rising diagonal from the stem to the right ending in a black mouth tip. One single assembled object.
+```
+
+### 図版22の修正
+
+左上の`joyetech-eroll-mac`は、本体のボタンを取り除いた修正版を使いました。ほかの7点は修正前の図版から切り出しました。
+
+```text
+Edit the given illustrated museum plate with one precise correction to the TOP LEFT cell only. This early eRoll MAC specimen is completely BUTTONLESS. Remove the single small circular metallic pushbutton halfway down the silver pen lying diagonally across its charging case. The silver cylinder there must be perfectly smooth, uninterrupted, simple, and free of any switch, dot, circle or marking. Preserve the slim clear cartridge near its black tip, the case beneath and the original positioning, angle, style, shadow, paper grain and ivory background exactly. Do not add or change any other objects, do not change grid layout, no captions, no graphics. Preserve the other seven cells.
 ```
