@@ -1,0 +1,2810 @@
+[
+  {
+    "id": "iqos-24-plus",
+    "name": "アイコス 2.4 プラス",
+    "originalName": "IQOS 2.4 PLUS",
+    "category": "heated",
+    "subcategory": "加熱式タバコ用デバイス",
+    "kind": "product",
+    "brand": "IQOS",
+    "introducedYear": 2017,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "heated-iqos-history"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "フィリップ モリス ジャパンが日本での発売を発表。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-iqos-history",
+          "heated-blade-announcement"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "2017年3月に日本で発売。2023年の販売終了の発表は、ブレード型の専用たばこが対象。機器の終売年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-iqos-history",
+          "heated-blade-announcement"
+        ]
+      },
+      "appearance": {
+        "text": "細いホルダーと、上にふたが付いたポケットチャージャーの組み合わせ。ホルダーにはキャップと表示灯がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-iqos-plus-guide",
+          "heated-iqos-parts"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "数年前の持ち物を調べる探偵。古い写真の机に、白い充電器と細いホルダーが並んでいる。",
+      "rationale": "ふたの継ぎ目が見える写真なら、横開きの機種と区別する手がかりになる。",
+      "counterpoint": "撮影日を覚えていない旅人が、旅先でなくしたホルダーを写真で見つける。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "写真の机の部分を拡大する"
+      ],
+      "props": [
+        "古い写真",
+        "拡大鏡",
+        "付箋"
+      ]
+    },
+    "tags": [
+      "分離型",
+      "ブレード式",
+      "ふた付き",
+      "ホルダー",
+      "IQOS2.4",
+      "アイコス2.4プラス",
+      "加熱式",
+      "電子デバイス",
+      "加熱式タバコ",
+      "加熱式煙草",
+      "HTP",
+      "探偵",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#E6D9C1",
+      "#A88952",
+      "#726757"
+    ],
+    "relatedIds": [
+      "iqos-3",
+      "iqos-3-duo",
+      "iqos-3-multi"
+    ],
+    "sources": [
+      {
+        "id": "heated-iqos-history",
+        "title": "加熱式たばこIQOSの日本での展開",
+        "publisher": "フィリップ モリス ジャパン",
+        "url": "https://jp.iqos.com/news/iqos-first-launch-in-japan",
+        "checkedAt": "2026-12-29",
+        "scope": "日本での2.4 PLUS、3、3 MULTIの発売時期と本体の構成。"
+      },
+      {
+        "id": "heated-blade-announcement",
+        "title": "ブレード型IQOS専用たばこ販売終了について",
+        "publisher": "フィリップ モリス ジャパン",
+        "url": "https://www.pmi.com/markets/japan/ja/news/20230123-pmj-pressrelease-blade-iqos",
+        "checkedAt": "2026-12-29",
+        "scope": "ブレードを備える機種名と、専用たばこの販売終了に関する発表の対象。"
+      },
+      {
+        "id": "heated-iqos-plus-guide",
+        "title": "IQOS 2.4 Plus ユーザーガイド",
+        "publisher": "フィリップ モリス ジャパン",
+        "url": "https://jp.iqos.com/sites/g/files/jwsttm126/files/2021-07/H171810_P325558_IQOS_2.4%20Plus_Full_User_Guide_JP_5.pdf",
+        "checkedAt": "2026-12-29",
+        "scope": "ホルダーとふた付きのポケットチャージャー。"
+      },
+      {
+        "id": "heated-iqos-parts",
+        "title": "IQOSの各モデルのパーツ名称",
+        "publisher": "フィリップ モリス ジャパン",
+        "url": "https://jp.iqos.com/support/faq/how-to-know-my-device",
+        "checkedAt": "2026-12-29",
+        "scope": "各モデルの構成部品と名称。"
+      }
+    ]
+  },
+  {
+    "id": "iqos-3",
+    "name": "アイコス 3",
+    "originalName": "IQOS 3",
+    "category": "heated",
+    "subcategory": "加熱式タバコ用デバイス",
+    "kind": "product",
+    "brand": "IQOS",
+    "introducedYear": 2018,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "heated-iqos-3-launch"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "フィリップ モリス ジャパンが日本での発売を発表。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-iqos-3-launch",
+          "heated-iqos-3-design"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "2018年11月15日に日本で発売。同日に一体型のIQOS 3 MULTIも登場した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-iqos-3-launch",
+          "heated-iqos-history"
+        ]
+      },
+      "appearance": {
+        "text": "ブレード式。ポケットチャージャーは側面が開く構造で、外形は43×22.3×114.7mm。長さ92.3mmのホルダーが収まる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-iqos-3-design",
+          "heated-blade-announcement"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "会議室で席を移った会社員。窓際の席に充電器を残し、移動先の机にはホルダーだけがある。",
+      "rationale": "二つの机に同じ青の小物を置くと、移動前と移動後の席を結び付けられる。",
+      "counterpoint": "道具を決まった場所に置く職人なら、二つの部品を一緒にしまう革の袋を自作する。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "会議が終わってから窓際の席に戻る"
+      ],
+      "props": [
+        "議事録",
+        "青い名刺入れ",
+        "会議室の鍵"
+      ]
+    },
+    "tags": [
+      "分離型",
+      "ブレード式",
+      "横開き",
+      "ホルダー",
+      "IQOS3",
+      "アイコス3",
+      "加熱式",
+      "電子デバイス",
+      "加熱式タバコ",
+      "加熱式煙草",
+      "HTP",
+      "会社員",
+      "社交的",
+      "現代",
+      "洗練"
+    ],
+    "palette": [
+      "#344763",
+      "#8397AA",
+      "#1C2637"
+    ],
+    "relatedIds": [
+      "iqos-24-plus",
+      "iqos-3-duo",
+      "iqos-3-multi"
+    ],
+    "sources": [
+      {
+        "id": "heated-iqos-3-launch",
+        "title": "2018年11月15日発売のIQOS 3とIQOS 3 MULTI",
+        "publisher": "フィリップ モリス ジャパン",
+        "url": "https://jp.iqos.com/news/iqos-model-change-new-iqos3",
+        "checkedAt": "2026-12-29",
+        "scope": "IQOS 3と3 MULTIの日本での発売日。"
+      },
+      {
+        "id": "heated-iqos-3-design",
+        "title": "IQOS 3とIQOS 3 MULTIの発表",
+        "publisher": "Impress Watch",
+        "url": "https://www.watch.impress.co.jp/docs/news/1149332.html",
+        "checkedAt": "2026-12-29",
+        "scope": "両機種の外装、寸法、重量、充電器の構造と本体色。"
+      },
+      {
+        "id": "heated-iqos-history",
+        "title": "加熱式たばこIQOSの日本での展開",
+        "publisher": "フィリップ モリス ジャパン",
+        "url": "https://jp.iqos.com/news/iqos-first-launch-in-japan",
+        "checkedAt": "2026-12-29",
+        "scope": "日本での2.4 PLUS、3、3 MULTIの発売時期と本体の構成。"
+      },
+      {
+        "id": "heated-blade-announcement",
+        "title": "ブレード型IQOS専用たばこ販売終了について",
+        "publisher": "フィリップ モリス ジャパン",
+        "url": "https://www.pmi.com/markets/japan/ja/news/20230123-pmj-pressrelease-blade-iqos",
+        "checkedAt": "2026-12-29",
+        "scope": "ブレードを備える機種名と、専用たばこの販売終了に関する発表の対象。"
+      }
+    ]
+  },
+  {
+    "id": "iqos-3-multi",
+    "name": "アイコス 3 マルチ",
+    "originalName": "IQOS 3 MULTI",
+    "category": "heated",
+    "subcategory": "加熱式タバコ用デバイス",
+    "kind": "product",
+    "brand": "IQOS",
+    "introducedYear": 2018,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "heated-iqos-3-launch"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "フィリップ モリス ジャパンが日本での発売を発表。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-iqos-3-launch",
+          "heated-iqos-3-design"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "2018年11月15日、IQOS 3と同時に日本で発売された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-iqos-3-launch"
+        ]
+      },
+      "appearance": {
+        "text": "ブレード式。ホルダーと充電器を一つにまとめた縦長の本体。外形は25.3×15.1×119.3mmで、重さは50g。発売時は白、金、青、グレーの4色。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-iqos-history",
+          "heated-iqos-3-design",
+          "heated-blade-announcement"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "乗り換えのたびに荷物を点検する旅人。細長い持ち物を小さな袋の中に並べる。",
+      "rationale": "外形が一本にまとまっているので、手荷物の数を確かめる場面で描きやすい。",
+      "counterpoint": "小物を集める作家が、何本もの万年筆と一緒に無造作に引き出しにしまう。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "質素"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "和装"
+        ]
+      },
+      "gestures": [
+        "袋の中の持ち物を指で数える"
+      ],
+      "props": [
+        "布の小袋",
+        "乗車券",
+        "ボールペン"
+      ]
+    },
+    "tags": [
+      "一体型",
+      "ブレード式",
+      "軽量",
+      "IQOS3MULTI",
+      "アイコス3マルチ",
+      "加熱式",
+      "電子デバイス",
+      "加熱式タバコ",
+      "加熱式煙草",
+      "HTP",
+      "旅人",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#494440",
+      "#92867B",
+      "#2B2928"
+    ],
+    "relatedIds": [
+      "iqos-3",
+      "iqos-iluma-one",
+      "iqos-iluma-i-one"
+    ],
+    "sources": [
+      {
+        "id": "heated-iqos-3-launch",
+        "title": "2018年11月15日発売のIQOS 3とIQOS 3 MULTI",
+        "publisher": "フィリップ モリス ジャパン",
+        "url": "https://jp.iqos.com/news/iqos-model-change-new-iqos3",
+        "checkedAt": "2026-12-29",
+        "scope": "IQOS 3と3 MULTIの日本での発売日。"
+      },
+      {
+        "id": "heated-iqos-3-design",
+        "title": "IQOS 3とIQOS 3 MULTIの発表",
+        "publisher": "Impress Watch",
+        "url": "https://www.watch.impress.co.jp/docs/news/1149332.html",
+        "checkedAt": "2026-12-29",
+        "scope": "両機種の外装、寸法、重量、充電器の構造と本体色。"
+      },
+      {
+        "id": "heated-iqos-history",
+        "title": "加熱式たばこIQOSの日本での展開",
+        "publisher": "フィリップ モリス ジャパン",
+        "url": "https://jp.iqos.com/news/iqos-first-launch-in-japan",
+        "checkedAt": "2026-12-29",
+        "scope": "日本での2.4 PLUS、3、3 MULTIの発売時期と本体の構成。"
+      },
+      {
+        "id": "heated-blade-announcement",
+        "title": "ブレード型IQOS専用たばこ販売終了について",
+        "publisher": "フィリップ モリス ジャパン",
+        "url": "https://www.pmi.com/markets/japan/ja/news/20230123-pmj-pressrelease-blade-iqos",
+        "checkedAt": "2026-12-29",
+        "scope": "ブレードを備える機種名と、専用たばこの販売終了に関する発表の対象。"
+      }
+    ]
+  },
+  {
+    "id": "iqos-3-duo",
+    "name": "アイコス 3 デュオ",
+    "originalName": "IQOS 3 DUO",
+    "category": "heated",
+    "subcategory": "加熱式タバコ用デバイス",
+    "kind": "product",
+    "brand": "IQOS",
+    "introducedYear": 2019,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "heated-iqos-duo"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "フィリップ モリス ジャパンが日本での発売を発表。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-iqos-duo",
+          "heated-blade-announcement"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "2019年9月25日に日本で発表。従来の4色に銅色のウォームカッパーが加わった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-iqos-duo",
+          "heated-iqos-3-design"
+        ]
+      },
+      "appearance": {
+        "text": "ポケットチャージャーとホルダーが分かれている。ホルダーにはボタンがあり、二つのライトの点灯数で状態を示す。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-iqos-duo-guide"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "銅製品を扱う工房の職人。作業台の端に銅色の充電器とホルダーを置いている。",
+      "rationale": "磨いた銅板と似た色の機器を並べると、ホルダーの小さな表示灯で金属片と見分けられる。",
+      "counterpoint": "無彩色の部屋で暮らす研究者が、この一組だけは目立つ色でそろえている。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "銅板の端に映った光を目で追う"
+      ],
+      "props": [
+        "銅板",
+        "研磨布",
+        "革の前掛け"
+      ]
+    },
+    "tags": [
+      "分離型",
+      "ブレード式",
+      "表示灯",
+      "ホルダー",
+      "IQOS3DUO",
+      "アイコス3デュオ",
+      "加熱式",
+      "電子デバイス",
+      "加熱式タバコ",
+      "加熱式煙草",
+      "HTP",
+      "職人",
+      "寡黙",
+      "現代",
+      "伝統"
+    ],
+    "palette": [
+      "#B36B4E",
+      "#703E2C",
+      "#EAB69A"
+    ],
+    "relatedIds": [
+      "iqos-3",
+      "iqos-24-plus",
+      "iqos-iluma"
+    ],
+    "sources": [
+      {
+        "id": "heated-iqos-duo",
+        "title": "2019年9月25日のIQOS 3 DUO発表",
+        "publisher": "フィリップ モリス ジャパン",
+        "url": "https://jp.iqos.com/news/iqos-duo-release",
+        "checkedAt": "2026-12-29",
+        "scope": "3 DUOの発売日と本体色。"
+      },
+      {
+        "id": "heated-blade-announcement",
+        "title": "ブレード型IQOS専用たばこ販売終了について",
+        "publisher": "フィリップ モリス ジャパン",
+        "url": "https://www.pmi.com/markets/japan/ja/news/20230123-pmj-pressrelease-blade-iqos",
+        "checkedAt": "2026-12-29",
+        "scope": "ブレードを備える機種名と、専用たばこの販売終了に関する発表の対象。"
+      },
+      {
+        "id": "heated-iqos-3-design",
+        "title": "IQOS 3とIQOS 3 MULTIの発表",
+        "publisher": "Impress Watch",
+        "url": "https://www.watch.impress.co.jp/docs/news/1149332.html",
+        "checkedAt": "2026-12-29",
+        "scope": "両機種の外装、寸法、重量、充電器の構造と本体色。"
+      },
+      {
+        "id": "heated-iqos-duo-guide",
+        "title": "IQOS 3 DUO ユーザーガイド",
+        "publisher": "フィリップ モリス ジャパン",
+        "url": "https://jp.iqos.com/sites/g/files/default/files/2021-07/H171810_P325556_IQOS_3%20DUO_Full_User_Guide_JP_4%5B2%5D.pdf",
+        "checkedAt": "2026-12-29",
+        "scope": "ポケットチャージャー、ホルダー、点灯するライトの数。"
+      }
+    ]
+  },
+  {
+    "id": "iqos-iluma-prime",
+    "name": "アイコス イルマ プライム",
+    "originalName": "IQOS ILUMA PRIME",
+    "category": "heated",
+    "subcategory": "加熱式タバコ用デバイス",
+    "kind": "product",
+    "brand": "IQOS",
+    "introducedYear": 2021,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "heated-iluma-launch"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "フィリップ モリス ジャパンが日本での発売を発表。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-iluma-launch"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "2021年8月に日本で発表された初代イルマシリーズの1機種。加熱用のブレードをなくした。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-iluma-launch"
+        ]
+      },
+      "appearance": {
+        "text": "ホルダーと充電器が分かれ、充電器には本体を包むラップカバーが付く。発売時はジェイドグリーンなど4色。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-iluma-launch",
+          "heated-iluma-comparison"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "生地を仕入れる会社員。手帳の表紙と充電器のカバーを同系色にそろえている。",
+      "rationale": "表紙とカバーの織り目を描き分ければ、同じ緑でも素材の違いを示せる。",
+      "counterpoint": "見た目に無頓着な経営者が、贈られたカバーだけは長く使っている。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "裕福"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "手帳の上に充電器を重ねる"
+      ],
+      "props": [
+        "生地見本",
+        "布張りの手帳",
+        "糸見本"
+      ]
+    },
+    "tags": [
+      "分離型",
+      "ラップカバー",
+      "ブレードレス",
+      "ホルダー",
+      "イルマプライム",
+      "加熱式",
+      "電子デバイス",
+      "加熱式タバコ",
+      "加熱式煙草",
+      "HTP",
+      "会社員",
+      "几帳面",
+      "現代",
+      "洗練"
+    ],
+    "palette": [
+      "#485D50",
+      "#8E997A",
+      "#C2A567"
+    ],
+    "relatedIds": [
+      "iqos-iluma",
+      "iqos-iluma-i",
+      "iqos-3-duo"
+    ],
+    "sources": [
+      {
+        "id": "heated-iluma-launch",
+        "title": "新型IQOS ILUMAの発表",
+        "publisher": "フィリップ モリス ジャパン",
+        "url": "https://jp.iqos.com/news/new-iqos-iluma-terea",
+        "checkedAt": "2026-12-29",
+        "scope": "2021年8月の2機種の発表とカバーの違い。"
+      },
+      {
+        "id": "heated-iluma-comparison",
+        "title": "IQOS イルマ プライム、イルマ、イルマ ワンの比較",
+        "publisher": "フィリップ モリス ジャパン",
+        "url": "https://jp.iqos.com/news/iqos-iluma-prime-and-iqos-iluma-and-iqos-iluma-one",
+        "checkedAt": "2026-12-29",
+        "scope": "3機種のホルダーと充電器の構成、色、アクセサリー。"
+      }
+    ]
+  },
+  {
+    "id": "iqos-iluma",
+    "name": "アイコス イルマ",
+    "originalName": "IQOS ILUMA",
+    "category": "heated",
+    "subcategory": "加熱式タバコ用デバイス",
+    "kind": "product",
+    "brand": "IQOS",
+    "introducedYear": 2021,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "heated-iluma-launch"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "フィリップ モリス ジャパンが日本での発売を発表。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-iluma-launch"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "2021年8月に日本で登場。イルマ プライムと同じく、ホルダーに加熱用のブレードがない。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-iluma-launch"
+        ]
+      },
+      "appearance": {
+        "text": "ホルダーとポケットチャージャーが分かれている。充電器の側面には交換式のドアカバーがあり、本体色はサンセットレッドなど5色。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-iluma-launch",
+          "heated-iluma-comparison"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "共同のアトリエを使う画家。私物の目印として赤いドアカバーを選んでいる。",
+      "rationale": "充電器を横から描くと、丸い輪郭に沿った赤いカバーが離れた場所からも見える。",
+      "counterpoint": "持ち物を目立たせたくない探偵なら、本体と同じ色のカバーを選ぶ。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "前衛"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "作業台の赤いカバーに手を伸ばす"
+      ],
+      "props": [
+        "筆洗い",
+        "色見本",
+        "布製の道具袋"
+      ]
+    },
+    "tags": [
+      "分離型",
+      "ドアカバー",
+      "ブレードレス",
+      "ホルダー",
+      "アイコスイルマ",
+      "加熱式",
+      "電子デバイス",
+      "加熱式タバコ",
+      "加熱式煙草",
+      "HTP",
+      "芸術家",
+      "社交的",
+      "現代",
+      "前衛"
+    ],
+    "palette": [
+      "#A63F3B",
+      "#CC7A69",
+      "#69302E"
+    ],
+    "relatedIds": [
+      "iqos-iluma-prime",
+      "iqos-iluma-i",
+      "iqos-iluma-one"
+    ],
+    "sources": [
+      {
+        "id": "heated-iluma-launch",
+        "title": "新型IQOS ILUMAの発表",
+        "publisher": "フィリップ モリス ジャパン",
+        "url": "https://jp.iqos.com/news/new-iqos-iluma-terea",
+        "checkedAt": "2026-12-29",
+        "scope": "2021年8月の2機種の発表とカバーの違い。"
+      },
+      {
+        "id": "heated-iluma-comparison",
+        "title": "IQOS イルマ プライム、イルマ、イルマ ワンの比較",
+        "publisher": "フィリップ モリス ジャパン",
+        "url": "https://jp.iqos.com/news/iqos-iluma-prime-and-iqos-iluma-and-iqos-iluma-one",
+        "checkedAt": "2026-12-29",
+        "scope": "3機種のホルダーと充電器の構成、色、アクセサリー。"
+      }
+    ]
+  },
+  {
+    "id": "iqos-iluma-one",
+    "name": "アイコス イルマ ワン",
+    "originalName": "IQOS ILUMA ONE",
+    "category": "heated",
+    "subcategory": "加熱式タバコ用デバイス",
+    "kind": "product",
+    "brand": "IQOS",
+    "introducedYear": 2022,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "heated-iluma-one"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "フィリップ モリス ジャパンが日本での発売を発表。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-iluma-one"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "2022年3月8日に日本で順次発売。2021年に登場したイルマシリーズに一体型が加わった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-iluma-one",
+          "heated-iluma-comparison"
+        ]
+      },
+      "appearance": {
+        "text": "ホルダーと充電器が一体になっている。本体にはボタンとステータスライトがあり、モスグリーンなど5色を展開した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-iluma-one",
+          "heated-iluma-comparison",
+          "heated-iluma-one-guide"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "屋外で調査する研究者。機材のそばに置く私物には緑色の印を付けている。",
+      "rationale": "本体を方眼ノートの横に置くと、ます目を基準に大きさを描ける。",
+      "counterpoint": "普段から荷物の多い会社員が、紛失を避けるため携帯品ごとに袋を分けている。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "方眼ノートと本体を片手でまとめる"
+      ],
+      "props": [
+        "方眼ノート",
+        "緑のテープ",
+        "計測器"
+      ]
+    },
+    "tags": [
+      "一体型",
+      "ブレードレス",
+      "表示灯",
+      "イルマワン",
+      "ボタン",
+      "加熱式",
+      "電子デバイス",
+      "加熱式タバコ",
+      "加熱式煙草",
+      "HTP",
+      "研究者",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#687146",
+      "#364339",
+      "#B0AC7F"
+    ],
+    "relatedIds": [
+      "iqos-iluma-i-one",
+      "iqos-3-multi",
+      "iqos-iluma"
+    ],
+    "sources": [
+      {
+        "id": "heated-iluma-one",
+        "title": "IQOS ILUMA ONEの発売",
+        "publisher": "フィリップ モリス ジャパン",
+        "url": "https://jp.iqos.com/news/iqos-iluma-one-launch",
+        "checkedAt": "2026-12-29",
+        "scope": "2022年3月の発売日と一体型の構造。"
+      },
+      {
+        "id": "heated-iluma-comparison",
+        "title": "IQOS イルマ プライム、イルマ、イルマ ワンの比較",
+        "publisher": "フィリップ モリス ジャパン",
+        "url": "https://jp.iqos.com/news/iqos-iluma-prime-and-iqos-iluma-and-iqos-iluma-one",
+        "checkedAt": "2026-12-29",
+        "scope": "3機種のホルダーと充電器の構成、色、アクセサリー。"
+      },
+      {
+        "id": "heated-iluma-one-guide",
+        "title": "IQOS ILUMA ONE ユーザーガイド",
+        "publisher": "フィリップ モリス ジャパン",
+        "url": "https://jp.iqos.com/sites/g/files/default/files/2022-02/H210754_P403921_AA_P1_40_IQOS_ILUMA_ONE_FUG_JP.pdf",
+        "checkedAt": "2026-12-29",
+        "scope": "本体のボタンとステータスライト。"
+      }
+    ]
+  },
+  {
+    "id": "iqos-iluma-i-one",
+    "name": "アイコス イルマ i ワン",
+    "originalName": "IQOS ILUMA i ONE",
+    "category": "heated",
+    "subcategory": "加熱式タバコ用デバイス",
+    "kind": "product",
+    "brand": "IQOS",
+    "introducedYear": 2024,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "heated-iluma-i-series"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "フィリップ モリス ジャパンが日本での発売を発表。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-iluma-i-series"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "2024年3月13日から日本で順次発売。イルマ i、イルマ i プライムと同時に発表された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-iluma-i-series"
+        ]
+      },
+      "appearance": {
+        "text": "ホルダーと充電器をまとめた一体型。外形は121.4×30.6×16.4mmで、デジタルバイオレットやブリーズブルーなどの色がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-iluma-i-design",
+          "heated-iqos-parts"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "舞台の衣装を手がけるデザイナー。楽屋の私物入れには紫色の小物が多い。",
+      "rationale": "色の違う上下の境目を描くと、細長い本体が衣装の布に重なっても輪郭が分かる。",
+      "counterpoint": "黒い持ち物を好む職人が、作業台で見失いやすい道具だけ明るい色に替える。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "前衛"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "衣装の端から紫の本体を拾い上げる"
+      ],
+      "props": [
+        "衣装袋",
+        "紫の糸巻き",
+        "仕立て用の白墨"
+      ]
+    },
+    "tags": [
+      "一体型",
+      "ブレードレス",
+      "イルマアイワン",
+      "イルマiワン",
+      "イルマアイ",
+      "加熱式",
+      "電子デバイス",
+      "加熱式タバコ",
+      "加熱式煙草",
+      "HTP",
+      "芸術家",
+      "大胆",
+      "現代",
+      "前衛"
+    ],
+    "palette": [
+      "#857FAD",
+      "#49456B",
+      "#B8B4D9"
+    ],
+    "relatedIds": [
+      "iqos-iluma-one",
+      "iqos-iluma-i",
+      "iqos-3-multi"
+    ],
+    "sources": [
+      {
+        "id": "heated-iluma-i-series",
+        "title": "2024年3月13日のIQOS ILUMA iシリーズ発表",
+        "publisher": "フィリップ モリス ジャパン",
+        "url": "https://www.pmi.com/markets/japan/ja/news/20240313-pmj-pressrelease-iqos-iluma-i-series",
+        "checkedAt": "2026-12-29",
+        "scope": "イルマ iシリーズの日本での発売日と3機種の違い。"
+      },
+      {
+        "id": "heated-iluma-i-design",
+        "title": "IQOS イルマ iとIQOS イルマの機種比較",
+        "publisher": "フィリップ モリス ジャパン",
+        "url": "https://jp.iqos.com/news/iqos-iluma-i-what-is-new",
+        "checkedAt": "2026-12-29",
+        "scope": "イルマとイルマ iの各モデルの寸法と色。"
+      },
+      {
+        "id": "heated-iqos-parts",
+        "title": "IQOSの各モデルのパーツ名称",
+        "publisher": "フィリップ モリス ジャパン",
+        "url": "https://jp.iqos.com/support/faq/how-to-know-my-device",
+        "checkedAt": "2026-12-29",
+        "scope": "各モデルの構成部品と名称。"
+      }
+    ]
+  },
+  {
+    "id": "ploom-tech-plus",
+    "name": "プルーム・テック・プラス",
+    "originalName": "Ploom TECH+",
+    "category": "heated",
+    "subcategory": "加熱式タバコ用デバイス",
+    "kind": "product",
+    "brand": "Ploom",
+    "introducedYear": 2019,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "heated-tech-s"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "JTが日本での発売を発表。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-tech-s"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "JTは2019年1月29日、低温加熱型のプルーム・テック・プラスと高温加熱型のプルーム・エスを日本で発売した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-tech-s"
+        ]
+      },
+      "appearance": {
+        "text": "バッテリー、カートリッジカバー、カプセルホルダーが縦に並ぶ。初期の定番色は黒と白で、青や紫に光るLEDがある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-tech-plus-spec"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "原稿を紙に書く作家。机の引き出しには太さの違う黒い筆記具と細長い機器が入っている。",
+      "rationale": "黒い軸が並ぶ中でカートリッジカバーの継ぎ目を描くと、どれが機器かを示せる。",
+      "counterpoint": "筆記具を一本しか持たない会社員なら、機器とペンを左右のポケットに分けている。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "和装"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "引き出しの中で黒い軸を一本ずつ確かめる"
+      ],
+      "props": [
+        "原稿用紙",
+        "鉛筆",
+        "木製の筆箱"
+      ]
+    },
+    "tags": [
+      "低温加熱型",
+      "カプセル式",
+      "表示灯",
+      "プルームテックプラス",
+      "TECHPLUS",
+      "テックプラス",
+      "加熱式",
+      "電子デバイス",
+      "加熱式タバコ",
+      "加熱式煙草",
+      "HTP",
+      "作家",
+      "内向的",
+      "現代",
+      "伝統"
+    ],
+    "palette": [
+      "#33302F",
+      "#92795F",
+      "#B6B0A9"
+    ],
+    "relatedIds": [
+      "ploom-tech-plus-with",
+      "with-2",
+      "ploom-s"
+    ],
+    "sources": [
+      {
+        "id": "heated-tech-s",
+        "title": "プルーム・テック・プラスとプルーム・エスの発売",
+        "publisher": "JT",
+        "url": "https://www.jti.co.jp/investors/library/press_releases/20190117_01.html",
+        "checkedAt": "2026-12-29",
+        "scope": "2019年1月に発売した2機種と加熱方式の区別。"
+      },
+      {
+        "id": "heated-tech-plus-spec",
+        "title": "製品概要「プルーム・テック・プラス」",
+        "publisher": "JT",
+        "url": "https://www.jti.co.jp/investors/library/press_releases/pdf/2019/20190117_01_appendix_01.pdf",
+        "checkedAt": "2026-12-29",
+        "scope": "定番色、カートリッジカバー、カプセルホルダーと表示灯。"
+      }
+    ]
+  },
+  {
+    "id": "ploom-s",
+    "name": "プルーム・エス",
+    "originalName": "Ploom S",
+    "category": "heated",
+    "subcategory": "加熱式タバコ用デバイス",
+    "kind": "product",
+    "brand": "Ploom",
+    "introducedYear": 2019,
+    "discontinuedYear": null,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "heated-tech-s"
+    ],
+    "statusSourceIds": [
+      "heated-ploom-s-end"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "JTが日本での発売を発表。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-tech-s"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "2019年1月29日に日本で発売。後継機の登場に伴い、JTは2020年9月以降に在庫がなくなり次第販売を終えると発表した。完売した年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-tech-s",
+          "heated-ploom-s-end"
+        ]
+      },
+      "appearance": {
+        "text": "上部にスライドカバーと電源スイッチがある。黒と白に加え、発売時には赤土色のSUPPLE CLAYと琥珀色のUNIQUE AMBERも登場した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-ploom-s-body",
+          "heated-ploom-s-colors"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "焼き物を作る職人。作業台に並べた試し焼きの小片に、赤土色の本体が紛れている。",
+      "rationale": "本体上部のスイッチを見せると、色のよく似た焼き物と機器を区別できる。",
+      "counterpoint": "白い器だけを集める経営者が、机の上に赤土色の私物を一つ置いている。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "試し焼きの小片を端から並べ直す"
+      ],
+      "props": [
+        "釉薬の見本",
+        "麻布",
+        "木べら"
+      ]
+    },
+    "tags": [
+      "高温加熱型",
+      "スライドカバー",
+      "ボタン",
+      "プルームエス",
+      "PloomS",
+      "加熱式",
+      "電子デバイス",
+      "加熱式タバコ",
+      "加熱式煙草",
+      "HTP",
+      "職人",
+      "寡黙",
+      "現代",
+      "伝統"
+    ],
+    "palette": [
+      "#B95A3B",
+      "#93755D",
+      "#422E2A"
+    ],
+    "relatedIds": [
+      "ploom-x",
+      "ploom-x-advanced",
+      "ploom-tech-plus"
+    ],
+    "sources": [
+      {
+        "id": "heated-tech-s",
+        "title": "プルーム・テック・プラスとプルーム・エスの発売",
+        "publisher": "JT",
+        "url": "https://www.jti.co.jp/investors/library/press_releases/20190117_01.html",
+        "checkedAt": "2026-12-29",
+        "scope": "2019年1月に発売した2機種と加熱方式の区別。"
+      },
+      {
+        "id": "heated-ploom-s-end",
+        "title": "プルーム・エス（2019年発売モデル）の販売終了",
+        "publisher": "JT",
+        "url": "https://www.jti.co.jp/news/20200820_01.html",
+        "checkedAt": "2026-12-29",
+        "scope": "2020年の販売終了の発表と在庫に関する条件。"
+      },
+      {
+        "id": "heated-ploom-s-body",
+        "title": "JTの加熱式たばこ新モデル発表",
+        "publisher": "家電 Watch",
+        "url": "https://kaden.watch.impress.co.jp/docs/news/1165093.html",
+        "checkedAt": "2026-12-29",
+        "scope": "プルーム・エス本体上部のカバーとスイッチ。"
+      },
+      {
+        "id": "heated-ploom-s-colors",
+        "title": "プルーム・エスのカラー展開",
+        "publisher": "JT",
+        "url": "https://www.jti.co.jp/news/20190128_01.html",
+        "checkedAt": "2026-12-29",
+        "scope": "定番色と2019年1月に加わった2色。"
+      }
+    ]
+  },
+  {
+    "id": "ploom-tech-plus-with",
+    "name": "プルーム・テック・プラス・ウィズ",
+    "originalName": "Ploom TECH+ with",
+    "category": "heated",
+    "subcategory": "加熱式タバコ用デバイス",
+    "kind": "product",
+    "brand": "Ploom",
+    "introducedYear": 2020,
+    "discontinuedYear": null,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "heated-tech-plus-with"
+    ],
+    "statusSourceIds": [
+      "heated-plus-with-end"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "JTが日本での発売を発表。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-tech-plus-with"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "日本では2020年11月2日に一部の店舗とオンラインで発売。JTは2023年に在庫がなくなり次第販売を終了すると発表した。完売した年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-tech-plus-with",
+          "heated-plus-with-end"
+        ]
+      },
+      "appearance": {
+        "text": "高さ約78mm、幅約40mm、奥行き約18mmで、重さは約37g。上面にボタンと、カプセルや電池の残量を示す画面がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-tech-plus-with",
+          "heated-with-comparison"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "机を片付けながら過去の調査記録を読み返す探偵。書類の山から黒い小型機器が出てくる。",
+      "rationale": "上からの構図なら、紙のすき間に見える上面の画面とボタンで持ち物を特定できる。",
+      "counterpoint": "持ち物を記録する研究者なら、購入日を書いたラベルを底に貼っている。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "質素"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "書類を持ち上げて上面の画面を確かめる"
+      ],
+      "props": [
+        "調査記録",
+        "書類箱",
+        "日付印"
+      ]
+    },
+    "tags": [
+      "低温加熱型",
+      "カプセル式",
+      "画面付き",
+      "ボタン",
+      "プルームテックプラスウィズ",
+      "テックプラスウィズ",
+      "加熱式",
+      "電子デバイス",
+      "加熱式タバコ",
+      "加熱式煙草",
+      "HTP",
+      "探偵",
+      "寡黙",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#323133",
+      "#625F5C",
+      "#181818"
+    ],
+    "relatedIds": [
+      "with-2",
+      "ploom-tech-plus",
+      "ploom-s"
+    ],
+    "sources": [
+      {
+        "id": "heated-tech-plus-with",
+        "title": "プルーム・テック・プラス・ウィズの発売",
+        "publisher": "JT",
+        "url": "https://www.jti.co.jp/investors/library/press_releases/20201007_01.html",
+        "checkedAt": "2026-12-29",
+        "scope": "2020年11月の発売、寸法、上面の表示とボタン。"
+      },
+      {
+        "id": "heated-plus-with-end",
+        "title": "プルーム・テック・プラス・1.5とプラス・ウィズの販売終了",
+        "publisher": "JT",
+        "url": "https://www.jti.co.jp/news/20230629_01.html",
+        "checkedAt": "2026-12-29",
+        "scope": "2023年の在庫限りでの販売終了の発表と対象機種。"
+      },
+      {
+        "id": "heated-with-comparison",
+        "title": "JTの新デバイス「ウィズ2」と従来機の比較",
+        "publisher": "マイナビニュース",
+        "url": "https://news.mynavi.jp/article/20230808-2745237/",
+        "checkedAt": "2026-12-29",
+        "scope": "プルーム・テック・プラス・ウィズとウィズ2の寸法、重さ、表示の比較。"
+      }
+    ]
+  },
+  {
+    "id": "with-2",
+    "name": "ウィズ2",
+    "originalName": "with 2",
+    "category": "heated",
+    "subcategory": "加熱式タバコ用デバイス",
+    "kind": "product",
+    "brand": "with",
+    "introducedYear": 2023,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "heated-with-2"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "JTが日本での発売を発表。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-with-2"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "JTが新ブランド「with」の機器として発表。日本では2023年8月7日に先行発売し、9月5日から順次全国で発売した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-with-2"
+        ]
+      },
+      "appearance": {
+        "text": "高さ約74mm、幅約42mm、奥行き約19mmで、重さは約43g。黒と白の2色があり、画面にはモードが表示される。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-with-2",
+          "heated-with-comparison"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "出張の支度をする会社員。ポーチの中で白い本体と同じ色の充電器が隣り合っている。",
+      "rationale": "上から少し突き出た吸い口を見せると、似た大きさの白い小物と見分けられる。",
+      "counterpoint": "旅先で荷物を減らしたい写真家が、機材袋の端に私物をまとめる。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "ポーチの仕切りを指で広げる"
+      ],
+      "props": [
+        "白い充電器",
+        "仕切り付きポーチ",
+        "旅程表"
+      ]
+    },
+    "tags": [
+      "カプセル式",
+      "画面付き",
+      "インフューズド",
+      "with2",
+      "加熱式",
+      "電子デバイス",
+      "加熱式タバコ",
+      "加熱式煙草",
+      "HTP",
+      "会社員",
+      "几帳面",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#E9D8BC",
+      "#BDA98C",
+      "#4E4A43"
+    ],
+    "relatedIds": [
+      "ploom-tech-plus-with",
+      "ploom-tech-plus",
+      "glo-hilo-plus"
+    ],
+    "sources": [
+      {
+        "id": "heated-with-2",
+        "title": "新ブランド「with」とウィズ2の発表",
+        "publisher": "JT",
+        "url": "https://www.jti.co.jp/investors/library/press_releases/20230727_J01.html",
+        "checkedAt": "2026-12-29",
+        "scope": "ウィズ2の先行発売と全国発売、本体色、旧機種の販売終了条件。"
+      },
+      {
+        "id": "heated-with-comparison",
+        "title": "JTの新デバイス「ウィズ2」と従来機の比較",
+        "publisher": "マイナビニュース",
+        "url": "https://news.mynavi.jp/article/20230808-2745237/",
+        "checkedAt": "2026-12-29",
+        "scope": "プルーム・テック・プラス・ウィズとウィズ2の寸法、重さ、表示の比較。"
+      }
+    ]
+  },
+  {
+    "id": "ploom-x-advanced",
+    "name": "プルーム・エックス・アドバンスド",
+    "originalName": "Ploom X ADVANCED",
+    "category": "heated",
+    "subcategory": "加熱式タバコ用デバイス",
+    "kind": "product",
+    "brand": "Ploom",
+    "introducedYear": 2023,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "heated-ploom-x-advanced"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "JTが日本での発売を発表。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-ploom-x-advanced"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "プルーム・エックスの後継機。日本では2023年10月31日に会員向けの先行販売を始め、11月21日から順次全国で発売した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-ploom-x-advanced"
+        ]
+      },
+      "appearance": {
+        "text": "丸みのある本体の上部にスライドカバーがある。前面パネルは磁石で取り外せる。発売時の本体色は黒とシルバー。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-ploom-x-advanced"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "共同事務所の経営者。机に残された銀色の本体を前面パネルの傷で見分ける。",
+      "rationale": "パネルの角に付いた傷を別の場面でも描けば、同じ人物の持ち物だと伝えられる。",
+      "counterpoint": "道具を丁寧に扱う職人が、古いパネルを外して小箱に保管している。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "裕福"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "窓の方に本体を傾けて傷を見る"
+      ],
+      "props": [
+        "小物入れ",
+        "共有机の鍵",
+        "眼鏡拭き"
+      ]
+    },
+    "tags": [
+      "前面パネル",
+      "磁石",
+      "スライドカバー",
+      "プルームエックスアドバンスド",
+      "プルームXアドバンスド",
+      "PloomX",
+      "加熱式",
+      "電子デバイス",
+      "加熱式タバコ",
+      "加熱式煙草",
+      "HTP",
+      "経営者",
+      "几帳面",
+      "現代",
+      "洗練"
+    ],
+    "palette": [
+      "#C7BFB0",
+      "#756C60",
+      "#EFE6D7"
+    ],
+    "relatedIds": [
+      "ploom-x",
+      "ploom-aura",
+      "ploom-s"
+    ],
+    "sources": [
+      {
+        "id": "heated-ploom-x-advanced",
+        "title": "Ploom X ADVANCEDの全国発売",
+        "publisher": "JT",
+        "url": "https://www.jti.co.jp/investors/library/press_releases/20231030_J01.html",
+        "checkedAt": "2026-12-29",
+        "scope": "先行販売日と全国発売日、磁石式の前面パネルと本体色。"
+      }
+    ]
+  },
+  {
+    "id": "ploom-aura",
+    "name": "プルーム・オーラ",
+    "originalName": "Ploom AURA",
+    "category": "heated",
+    "subcategory": "加熱式タバコ用デバイス",
+    "kind": "product",
+    "brand": "Ploom",
+    "introducedYear": 2025,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "heated-ploom-aura"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "JTが日本での発売を発表。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-ploom-aura"
+        ]
+      },
+      "origin": {
+        "text": "日本で世界に先駆けて発売された。製造国は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-ploom-aura"
+        ]
+      },
+      "history": {
+        "text": "日本では2025年5月27日に先行発売し、7月1日から順次全国で発売した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-ploom-aura"
+        ]
+      },
+      "appearance": {
+        "text": "幅24.2mm、高さ109.4mm、奥行き29.2mmの細身の本体。発売時にはローズゴールドなど本体4色と、交換用の前面パネル10色が発表された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-ploom-aura"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "装丁を手がけるデザイナー。机の色見本のそばに細身のローズゴールドの機器を置いている。",
+      "rationale": "背表紙に使う箔の見本と本体を重ねると、平面と曲面で光の反射がどう変わるか描ける。",
+      "counterpoint": "古書を扱う店主が、手帳や文具にはない金属色を小物に一つだけ取り入れる。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "和装"
+        ]
+      },
+      "gestures": [
+        "箔の見本を本体の横にかざす"
+      ],
+      "props": [
+        "箔見本",
+        "製本用のへら",
+        "装丁見本"
+      ]
+    },
+    "tags": [
+      "前面パネル",
+      "曲面",
+      "スリム",
+      "プルームオーラ",
+      "PloomAura",
+      "加熱式",
+      "電子デバイス",
+      "加熱式タバコ",
+      "加熱式煙草",
+      "HTP",
+      "芸術家",
+      "内向的",
+      "現代",
+      "洗練"
+    ],
+    "palette": [
+      "#C78871",
+      "#E3B4A2",
+      "#784B40"
+    ],
+    "relatedIds": [
+      "ploom-x-advanced",
+      "ploom-x",
+      "iqos-iluma-i-one"
+    ],
+    "sources": [
+      {
+        "id": "heated-ploom-aura",
+        "title": "Ploom AURAの先行発売",
+        "publisher": "JT",
+        "url": "https://www.jti.co.jp/investors/library/press_releases/20250527_J01.html",
+        "checkedAt": "2026-12-29",
+        "scope": "日本での先行販売と全国発売、寸法、色、フロントパネル。"
+      }
+    ]
+  },
+  {
+    "id": "glo-hyper-x2",
+    "name": "グロー・ハイパー・エックス・ツー",
+    "originalName": "glo hyper X2",
+    "category": "heated",
+    "subcategory": "加熱式タバコ用デバイス",
+    "kind": "product",
+    "brand": "glo",
+    "introducedYear": 2022,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "heated-glo-x2"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ブリティッシュ・アメリカン・タバコ・ジャパン（BATジャパン）が発売を発表。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-glo-x2"
+        ]
+      },
+      "origin": {
+        "text": "日本で世界に先駆けて発売された。製造国は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-glo-x2"
+        ]
+      },
+      "history": {
+        "text": "日本では2022年7月に先行発売。販売の一時休止を経て、9月20日に直営店などで販売を再開した。全国販売は9月30日から。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-glo-x2",
+          "heated-glo-x2-resume"
+        ]
+      },
+      "appearance": {
+        "text": "上部に回転式のシャッターがある。モードごとにボタンが分かれ、本体の状態をLEDで示す。発表時の本体色はメタルオレンジなど5色。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-glo-x2"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "展示会の設営に携わる職人。工具箱のふたにオレンジ色の私物を置き忘れる。",
+      "rationale": "工具箱と同じ色でも、上部の丸いシャッターと側面のボタンが機器の目印になる。",
+      "counterpoint": "普段は目立つ色を避ける探偵が、暗い車内でも探せるように明るい色を選ぶ。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "工具箱を閉じる前に私物をよける"
+      ],
+      "props": [
+        "工具箱",
+        "軍手",
+        "撤収用の伝票"
+      ]
+    },
+    "tags": [
+      "回転式シャッター",
+      "ボタン",
+      "表示灯",
+      "グローハイパーX2",
+      "エックスツー",
+      "ハイパーX2",
+      "加熱式",
+      "電子デバイス",
+      "加熱式タバコ",
+      "加熱式煙草",
+      "HTP",
+      "職人",
+      "大胆",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#DF731B",
+      "#3C3430",
+      "#F6AB52"
+    ],
+    "relatedIds": [
+      "glo-hyper",
+      "glo-hyper-air",
+      "glo-hilo-plus"
+    ],
+    "sources": [
+      {
+        "id": "heated-glo-x2",
+        "title": "glo hyper X2の日本発売",
+        "publisher": "ブリティッシュ・アメリカン・タバコ・ジャパン",
+        "url": "https://digitalpr.jp/r/61219",
+        "checkedAt": "2026-12-29",
+        "scope": "2022年7月の先行発売、ボタン、シャッター、LEDと本体色。"
+      },
+      {
+        "id": "heated-glo-x2-resume",
+        "title": "glo hyper X2の全国発売および販売再開について",
+        "publisher": "ブリティッシュ・アメリカン・タバコ・ジャパン",
+        "url": "https://www.batj.com/content/dam/endmarkets/jp/ja/download/media/press-releases/2022/Announcement-of-Nationwide-Launch-and-Resumption-of-Sales-of-glo-hyper-X2.pdf",
+        "checkedAt": "2026-12-29",
+        "scope": "一部店舗での販売再開と全国販売の開始時期。"
+      }
+    ]
+  },
+  {
+    "id": "glo-hyper-air",
+    "name": "グロー・ハイパー・エア",
+    "originalName": "glo hyper air",
+    "category": "heated",
+    "subcategory": "加熱式タバコ用デバイス",
+    "kind": "product",
+    "brand": "glo",
+    "introducedYear": 2023,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "heated-glo-air"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ブリティッシュ・アメリカン・タバコ・ジャパン（BATジャパン）が発売を発表。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-glo-air"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "2023年6月19日に日本でオンライン一般販売を開始した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-glo-air"
+        ]
+      },
+      "appearance": {
+        "text": "高さ97.3mm、幅47.1mm、厚さ12.5mm、重さ約75g。アルミニウムの外装に、スライド式のシャッターとLED表示を備える。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-glo-air"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "駅ごとに建物の写真を撮る旅人。地図を入れたポケットに薄い本体をしまう。",
+      "rationale": "ポケットの縁から出た青い金属の側面を描くと、折り畳んだ地図との厚さの違いが分かる。",
+      "counterpoint": "大きな革かばんを持ち歩く作家が、小物だけは薄いものにそろえている。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "和装"
+        ]
+      },
+      "gestures": [
+        "地図の折り目を指で伸ばす"
+      ],
+      "props": [
+        "折り畳み地図",
+        "小型カメラ",
+        "乗車券"
+      ]
+    },
+    "tags": [
+      "薄型",
+      "スライドカバー",
+      "アルミニウム",
+      "グローハイパーエア",
+      "ハイパーエア",
+      "表示灯",
+      "加熱式",
+      "電子デバイス",
+      "加熱式タバコ",
+      "加熱式煙草",
+      "HTP",
+      "旅人",
+      "寡黙",
+      "現代",
+      "実用"
+    ],
+    "palette": [
+      "#82A7C2",
+      "#364A66",
+      "#BFD5DE"
+    ],
+    "relatedIds": [
+      "glo-hyper-x2",
+      "glo-hyper",
+      "ploom-x-advanced"
+    ],
+    "sources": [
+      {
+        "id": "heated-glo-air",
+        "title": "glo hyper airの発売",
+        "publisher": "ブリティッシュ・アメリカン・タバコ・ジャパン",
+        "url": "https://prtimes.jp/a/?c=51859&f=d51859-60-114e4c67cca5a9b6d6dd0866fc65bf1f.pdf&r=60",
+        "checkedAt": "2026-12-29",
+        "scope": "発売時期、寸法、重さ、アルミニウムの外装とシャッター。"
+      }
+    ]
+  },
+  {
+    "id": "glo-hilo-plus",
+    "name": "グロー・ヒーロ・プラス",
+    "originalName": "glo Hilo Plus",
+    "category": "heated",
+    "subcategory": "加熱式タバコ用デバイス",
+    "kind": "product",
+    "brand": "glo",
+    "introducedYear": 2025,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "heated-hilo-plus"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ブリティッシュ・アメリカン・タバコ・ジャパン（BATジャパン）が発売を発表。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-hilo-plus"
+        ]
+      },
+      "origin": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "history": {
+        "text": "日本では2025年9月1日に全国発売。宮城県で先に発売されたglo Hiloとは別の機種で、ペンが充電ケースから外れる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-hilo-plus",
+          "heated-hilo-comparison"
+        ]
+      },
+      "appearance": {
+        "text": "タッチスクリーンを備えた細いペンと充電ケースの組み合わせ。ケースと一体にした状態で118.1×42×19.5mm、重さは124g。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "heated-hilo-plus",
+          "heated-hilo-comparison"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "打ち合わせのたびに持ち物を机に出す編集者。青いケースとペン型の本体を手帳の脇に置く。",
+      "rationale": "ケースのくぼみとペンの輪郭を同じ角度で描くと、離れていても一組だと分かる。",
+      "counterpoint": "机が散らかりがちな作家なら、ケースを見つけてもペンは原稿の下に隠れたままになる。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "空のケースを手にして机を見回す"
+      ],
+      "props": [
+        "編集手帳",
+        "校正紙",
+        "青い布袋"
+      ]
+    },
+    "tags": [
+      "分離型",
+      "画面付き",
+      "ペン型",
+      "タッチスクリーン",
+      "充電ケース",
+      "グローヒーロプラス",
+      "ヒーロプラス",
+      "加熱式",
+      "電子デバイス",
+      "加熱式タバコ",
+      "加熱式煙草",
+      "HTP",
+      "会社員",
+      "社交的",
+      "現代",
+      "洗練"
+    ],
+    "palette": [
+      "#304C85",
+      "#1F2B49",
+      "#8299B9"
+    ],
+    "relatedIds": [
+      "glo-hyper-air",
+      "glo-hyper-x2",
+      "iqos-iluma-i"
+    ],
+    "sources": [
+      {
+        "id": "heated-hilo-plus",
+        "title": "glo Hilo Plusの全国発売",
+        "publisher": "ブリティッシュ・アメリカン・タバコ・ジャパン",
+        "url": "https://digitalpr.jp/pdf.php?r=116414",
+        "checkedAt": "2026-12-29",
+        "scope": "全国発売日、着脱式のペン、タッチスクリーンと本体色。"
+      },
+      {
+        "id": "heated-hilo-comparison",
+        "title": "gloのHilo PlusとHiloの比較",
+        "publisher": "Impress Watch",
+        "url": "https://www.watch.impress.co.jp/docs/news/2041080.html",
+        "checkedAt": "2026-12-29",
+        "scope": "ケースとペンの構造、Hiloとの違い、外形寸法と重量。"
+      }
+    ]
+  }
+]

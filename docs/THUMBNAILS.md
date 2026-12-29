@@ -1,16 +1,16 @@
 # サムネイルの作成記録
 
-2026年12月29日に、Codex内蔵の画像生成ツール（imagegen）で図版23枚を作成しました。各図版から切り出した184点と、別に描いた拳銃16点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
+2026年12月29日に、Codex内蔵の画像生成ツール（imagegen）で図版25枚を作成しました。各図版から切り出した199点と、個別に描いた拳銃16点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
 
 ## 出所と利用範囲
 
-全200点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
+全217点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
 
 生成物の権利については、[OpenAIの利用規約](https://openai.com/policies/terms-of-use/)の「Ownership of content」と[サービス契約](https://openai.com/policies/services-agreement/)の第4条を確認しました。OpenAIとの関係では、適用法が認める範囲で利用者または契約者が出力を所有します。この記録は各メーカーからの商標の使用許諾を示すものではありません。
 
 アプリでは同梱の画像を読み込みます。実行時に画像生成サービスへの通信は発生しません。資料JSONや設定帳の保存形式は変わりません。
 
-## 図版1〜9・12〜15・19〜22の生成プロンプトの共通部分
+## 図版1〜9・12〜15・19〜22・24・25の生成プロンプトの共通部分
 
 各図版のプロンプトは、共通部分の後に図版ごとの本文を続けたものです。資料IDは図版の左上から、各行の左、右の順に並べています。
 
@@ -422,4 +422,66 @@ Row 3 left: German G36C with distinctive long low bridge on top, compact black p
 Row 3 right: French FAMAS F1, iconic very long high rectangular top carrying handle, vertical straight magazine at rear, matte dark charcoal bullpup silhouette, plain stock and thin forward barrel.
 Row 4 left: Accuracy International AWM, emerald olive stock with a large sculpted thumbhole, black metal barrel, long scope with front bell and dark butt pad.
 Row 4 right: midcentury Soviet SKS carbine, glossy warm orange birch wood stock, dark metal upper handguard, short internal magazine housing below, no bayonet extended.
+```
+
+## 図版24
+
+`iqos-24-plus`、`iqos-3`、`iqos-3-multi`、`iqos-3-duo`、`iqos-iluma-prime`、`iqos-iluma`、`iqos-iluma-one`、`iqos-iluma-i-one`
+
+```text
+Neutral historical specimens of heated tobacco electronics, 2017–24. NEVER include tobacco sticks, cigarettes, cartridges, exposed blades, vapour or any packaging. No words or logos. Chargers look like rounded pocket electronics; holders are smooth short pen-width cylinders with flush caps and flat empty tops. Each pair must stay neatly together inside its own cell with negative space around it. Do not add stray objects.
+Row 1 left: Two items together, standing upright. One matte ivory early IQOS 2.4 Plus pocket charger shaped like a simple vertical white rounded brick, height twice its width. Horizontal top lid seam across the upper fifth, tiny white side controls and indicator lights. One shorter slender white holder with a gold band standing next to it.
+Row 1 right: Two items. Upright midnight navy blue IQOS 3 elongated pocket charger, pill-shaped highly rounded ends with a long inset narrow silver-blue door running up its curved side, almost featureless matte navy front. One smooth shorter navy cylinder with slim metallic cap ring lying on the ground in front, diagonally.
+Row 2 left: One slim dark gunmetal IQOS 3 MULTI, single tall narrow flattened oval column, length about 4.5 times its width, lying on diagonal from lower left to upper right. Smooth metal casing, flush rotating top cap, narrow pill-shaped button near the top and tiny indicator dots near foot. No separate pen.
+Row 2 right: Two items, copper colored IQOS 3 Duo set. Rounded elongated pocket charger with curved copper ridge side door and a tiny pair of status dots near top and small dots near base. Matching thin copper pen holder half the width, shorter, two tiny lights. Pair lying together in parallel at a slight diagonal.
+Row 3 left: Two items, upright: jade green squared rectangular aluminum pocket charger with rounded corners, flat top, two thirds of the face covered by a deep green woven wrap cover with a vertical curved edge like an IQOS Iluma Prime, and a matching shorter jade cylinder holder with fine gold rim beside it.
+Row 3 right: Two items: a muted carmine sunset-red ILUMA pocket charger with smooth rounded ends, long gently curved lighter red metallic side door panel and tiny LED indicators. One matching slim warm red holder with silver band at top. Both standing slightly apart.
+Row 4 left: One elongated moss green IQOS ILUMA ONE device lying flat, angled lower left to upper right. Slim rounded rectangle with a flush sliding lid, upper two thirds anodized olive, lower third dark forest green rubber, a tiny oblong switch and four short vertical indicator marks aligned above it. No separate pen.
+Row 4 right: One long ultra-slim standing blue-violet IQOS ILUMA i ONE device, height four times its width, rounded flat column with closed top slider and a sliver of shiny violet rim. Two-tone, smooth metallic lavender upper body and dark violet tactile lower grip with a tiny oblong button and four narrow LEDs on the center line. No screen. No separate pen.
+```
+
+## 図版25
+
+`ploom-tech-plus`、`ploom-s`、`ploom-tech-plus-with`、`with-2`、`ploom-x-advanced`、`ploom-aura`、`glo-hyper-x2`、`glo-hyper-air`
+
+```text
+Individual heated tobacco devices as neutral industrial-design specimens for adults, from 2019–2025. One isolated electronic device per cell. No logos, writing, visible screens with text, packaging, tobacco sticks, smoke, or extras. Devices are not operating. Clear changes in silhouette from cell to cell. No cigarette sticking out of any of them.
+Row 1 left: A single very long slender matte black pen-shaped Ploom TECH+ cylinder resting diagonally from bottom left to upper right. Black tube, a single small round button, a short dark translucent cartridge window section close to the black flat cylindrical tip and subtle silver seam ring. Length 10 times diameter.
+Row 1 right: One Ploom S device upright, wide and short, plump and pebble-shaped, like a rounded computer mouse stood on its flat bottom. Soft terracotta clay red shell and taupe curved side panel, dark small slider and button on shallow sloping top, no protrusion, front blank.
+Row 2 left: One compact matte-black Ploom TECH+ with device, standing. Narrow flat rounded box body with subtly vertical ribbing along narrow side, height about 1.65 times width. Small round button and small dark screen ON TOP. A very short cylindrical black mouth tip comes out of one corner of the roof. Front plain.
+Row 2 right: One compact ivory white with 2 device standing, a squat flat round-corner rectangular body with very fine soft chevron texture on face. Offset short narrow dark grey stub of a cylindrical mouthpiece on top left, a tiny horizontal black display and a button visible on the top surface, darker silver trim, no other accessories.
+Row 3 left: One silver Ploom X ADVANCED, standing. A softly sculpted compact silver pebble, height twice its width with curved shoulders. Champagne silver side strip, integrated reflective pale silver front panel with an extremely fine vertical status line. Closed flat dark sliding cover recessed on top. No protrusion and no buttons.
+Row 3 right: One standing Ploom AURA tall slender satin rose-gold device with soft elliptical cross-section, curved edges, height roughly 4 times its width. Closed flush top slider, smoky metallic rose front panel with a fine vertical line near the upper center and softly curved side seam. No buttons on front, no protrusion.
+Row 4 left: One upright glo hyper X2 handheld device. Broad orange metal slab with rounded edges, black rounded spine along one side. Black circular iris shutter lying flush on the top. Large outlined round dark LED ring high up on the front face, tiny separate controls on narrow edge. Height about twice width.
+Row 4 right: One ultra-thin broad flat glo hyper air device standing at a slight angle to show the thin edge, sky blue brushed aluminum, slim rounded oblong rectangle about twice as tall as wide. Contrasting dark blue narrow outer edge and roof with a flush sliding shutter, slim LED dash on side, plain smooth blue front.
+```
+
+### 図版25の修正
+
+`ploom-tech-plus-with`は、ボタンの位置を上面に修正した図から切り出しました。ほかの7点は修正前の図版を使用しています。
+
+```text
+Correct one misplaced button on this exact illustrated encyclopedia plate. Only change the black handheld electronic object in ROW TWO, LEFT cell just below the long black pen. REMOVE the round button from its large vertical FRONT face. This front surface must be completely plain smooth matte black with no circle, label, control or dot. The tiny button belongs on the horizontal TOP surface next to the small top screen, just like on the adjacent white device. Preserve the short stub in black, top display, vertical side ribbing and silhouette. Preserve original position, scale, perspective, paper texture and colors. Keep all other seven cells unchanged. No captions or borders.
+```
+
+## 加熱式タバコの個別図
+
+図版24の`iqos-3-duo`は、ホルダーの表示灯の数が資料と一致しなかったため、消灯した状態で描き直しました。`glo-hilo-plus`は本体と充電ケースを並べて描きました。
+
+### `iqos-3-duo`
+
+```text
+Use case: scientific-educational
+Asset type: ONE isolated individual specimen on a single wide LANDSCAPE 16:9 ivory watercolor paper background. Center the specimen at the center of the canvas with generous plain margins. No border, captions, logos, text or signature. Include a subtle short grey umber contact shadow immediately underneath.
+Style: exceptionally detailed vintage Japanese illustrated encyclopedia plates, precise fine sepia ink outlines, controlled cross hatching, naturalistic colored gouache and transparent watercolor washes, crisp edges, tactile paper grain, directional overhead left light, convincing volume, accurate materials, high legibility at small sizes. Objective, restrained and informational. No advertising, no people, no flame, no smoke, no scenery or decorative extras. All shapes and designs are original illustrative interpretations, no copying commercial logos.
+Draw ONLY a copper IQOS 3 DUO charging case and its slender cylindrical holder. No other objects. The case on the left is a matte warm copper vertical pill shaped pocket electronic case, with rounded ends and a slightly brighter copper inset side door along its right edge, clean smooth surface. Parallel to it on the right is a slim copper closed cylinder 80% the length of the case and 1/3 its width with a thin silver seam around one end, and one small oblong flush copper-colored button. Both lying on the paper at the same angle from lower left to upper right. Entire specimen centered horizontally and vertically, filling 78% of image HEIGHT, completely visible. Show them switched off, completely unlit, smooth unmarked copper body. NO white dots whatsoever, NO tiny shiny reflections, NO lights, NO visible LEDs, NO lettering, NO brand marks, no tobacco sticks, no packaging, no extras. Museum reference only.
+```
+
+### `glo-hilo-plus`
+
+```text
+Use case: scientific-educational
+Asset type: ONE isolated individual specimen on a single wide LANDSCAPE 16:9 ivory watercolor paper background. Center the specimen at the center of the canvas with generous plain margins. No border, captions, logos, text or signature. Include a subtle short grey umber contact shadow immediately underneath.
+Style: exceptionally detailed vintage Japanese illustrated encyclopedia plates, precise fine sepia ink outlines, controlled cross hatching, naturalistic colored gouache and transparent watercolor washes, crisp edges, tactile paper grain, directional overhead left light, convincing volume, accurate materials, high legibility at small sizes. Objective, restrained and informational. No advertising, no people, no flame, no smoke, no scenery or decorative extras. All shapes and designs are original illustrative interpretations, no copying commercial logos.
+One neutral, historically informed illustration of a glo Hilo Plus heated tobacco device with TWO components lying parallel diagonally across the center of the canvas. One elongated sapphire blue charging case with a flat rounded rectangular body, soft-touch royal blue woven textile inset over the broad face, and a longitudinal recessed docking groove along one long edge; beside it a separate slimmer sapphire blue EasySwitch handheld pen with a rounded closed flat end, slender oblong dark glass unlit touchscreen set flush on its side. The pen is almost as long as the case, about half its width. Keep both items inside the central 65% of the frame. No tobacco sticks, no packaging, no third objects, no marks or labels of any kind.
 ```
