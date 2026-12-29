@@ -84,10 +84,19 @@ export const armsFactLabels: Record<CommonFactKey, string> = {
   appearance: "外観・形状・素材",
   culture: "文化・時代背景",
 };
-export function factFieldsFor(category?: Category) {
-  const labels = armsCategories.some((c) => c.id === category)
-    ? armsFactLabels
-    : factLabels;
+const mixedFactLabels: Record<FactKey, string> = {
+  ...factLabels,
+  manufacturer: "製作者・製造元・ブランド運営元",
+  origin: "国・地域",
+  appearance: "外観・形状・素材・パッケージ",
+  culture: "文化・時代背景・映画・文学",
+};
+export function factFieldsFor(category?: Category | "mixed") {
+  const labels = category === "mixed"
+    ? mixedFactLabels
+    : armsCategories.some((c) => c.id === category)
+      ? armsFactLabels
+      : factLabels;
   return Object.entries(labels) as [FactKey, string][];
 }
 export const criteria: { id: Criterion; label: string; options: string[] }[] = [

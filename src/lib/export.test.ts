@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { catalogCSV, csvCell } from "./export";
-import { items, armsCatalog } from "../data";
+import { items, armsCatalog, smokingCatalog } from "../data";
 
 describe("catalog CSV", () => {
   it("escapes quotes, line breaks and formula injection", () => {
@@ -24,5 +24,16 @@ describe("catalog CSV", () => {
       expect(rows[i]).toContain(item.facts.appearance.confidence);
       expect(rows[i]).toContain(item.sources[0].url);
     });
+  });
+  it("keeps columns and values for both catalogs regardless of sort order", () => {
+    const smoking = smokingCatalog.items[0];
+    const arm = armsCatalog.items[0];
+    const [header, first, second] = catalogCSV([arm, smoking]).split("\r\n");
+    expect(header).toContain("外観・形状・素材・パッケージ");
+    expect(header).toContain("味・香り");
+    expect(first).toContain(csvCell(arm.facts.appearance.text));
+    expect(second).toContain(csvCell(smoking.facts.aroma!.text));
+    expect(second).toContain(csvCell(smoking.facts.aroma!.confidence));
+    expect(catalogCSV([smoking, arm]).split("\r\n")).toEqual([header, second, first]);
   });
 });

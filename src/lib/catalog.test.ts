@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { armsCatalog, items } from "../data";
+import { armsCatalog, items, smokingCatalog } from "../data";
 import {
   existsInYear,
   filterItems,
@@ -9,6 +9,20 @@ import {
   similarItems,
 } from "./catalog";
 describe("catalog search and history", () => {
+  it("searches both catalogs together and keeps each catalog's filters", () => {
+    for (const query of ["せぶんすたー", "るがー Ｐ０８", "防犯 ぶざー", "昭和"]) {
+      const filters = { ...initialFilters, query };
+      const smoking = filterItems(smokingCatalog.items, filters);
+      const arms = filterItems(armsCatalog.items, filters);
+      expect(filterItems(items, filters)).toEqual([...smoking, ...arms]);
+    }
+    const results = filterItems(items, { ...initialFilters, query: "昭和" });
+    expect(results.map((item) => item.id)).toEqual(
+      expect.arrayContaining(["seven-stars", "walther-ppk"]),
+    );
+    const tagged = filterItems(items, { ...initialFilters, tags: ["江戸", "捕物"], query: "じって" });
+    expect(tagged.map((item) => item.id)).toEqual(["jitte"]);
+  });
   it("finds guns and protection by aliases, model numbers and tags", () => {
     const search = (query: string, tags: string[] = []) =>
       filterItems(armsCatalog.items, { ...initialFilters, query, tags }).map((i) => i.id);

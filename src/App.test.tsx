@@ -28,7 +28,10 @@ describe("archive navigation", () => {
     expect(html).toMatch(/<section class="category-section"[^>]* hidden/);
     expect(html).toContain('<h1 id="collection-title">資料を探す');
     expect(html).toContain('id="archive-search"');
-    expect(html.match(/class="card-art"/g)).toHaveLength(smokingCatalog.items.length);
+    expect(html).toContain('placeholder="銘柄・喫煙具と銃・護身具を検索"');
+    const ids = Array.from(html.matchAll(/href="#\/item\/([^"]+)" class="card-art"/g), (m) => m[1]);
+    expect(ids).toEqual(items.map((item) => item.id));
+    expect(html).toContain("表示中の" + items.length + "件を書き出す");
   });
 
   it("keeps catalog cards and category filters separate", () => {

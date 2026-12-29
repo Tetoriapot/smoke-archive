@@ -1,4 +1,5 @@
 import type { Item } from "../types";
+import { catalogFor } from "../data";
 import { factFieldsFor, kindLabels, statusLabels } from "../constants";
 export function download(text: string, filename: string, type: string) {
   const url = URL.createObjectURL(new Blob([text], { type }));
@@ -14,7 +15,8 @@ export function csvCell(value: unknown) {
   return `"${text.replace(/"/g, '""')}"`;
 }
 export function catalogCSV(items: Item[]) {
-  const fields = factFieldsFor(items[0]?.category);
+  const mixed = new Set(items.map(catalogFor)).size > 1;
+  const fields = factFieldsFor(mixed ? "mixed" : items[0]?.category);
   const header = [
     "ID",
     "日本語名",

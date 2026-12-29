@@ -17,7 +17,9 @@
 
 銃の型式に軍の採用年を使う場合は、`facts.history`で採用した組織と年を明記します。博物館の収蔵品の製作年や試験の開始年だけが分かる場合、`introducedYear`は`null`です。
 
-`facts`の共通項目は`manufacturer`（製作者・製造元）、`origin`（国・地域）、`history`（歴史）、`appearance`（外観）、`culture`（文化）の5項目です。銘柄・喫煙具では従来どおり`aroma`（香味）、`advertising`（広告）、`japanImage`（日本での通俗的イメージ）を含む8項目を使います。詳細画面とCSVは図鑑ごとの項目名を使います。
+`facts`の共通項目は`manufacturer`（製作者・製造元）、`origin`（国・地域）、`history`（歴史）、`appearance`（外観）、`culture`（文化）の5項目です。銘柄・喫煙具では従来どおり`aroma`（香味）、`advertising`（広告）、`japanImage`（日本での通俗的イメージ）を含む8項目を使います。
+
+詳細画面と、片方の図鑑の資料だけを書き出すCSVでは、図鑑ごとの項目名を使います。両図鑑の資料をまとめて書き出すCSVは、並び順にかかわらず8項目です。共通項目の列名は両図鑑の内容に合わせ、銃・護身具にない3項目とその確実性・出典IDは空欄にします。
 
 各項目に`text`、`confidence`、`sourceIds`を持たせます。`confirmed`は出典で確認した内容、`attributed`は出典側の評価・説明、`unverified`は未確認です。確認できない内容は本文でも「未確認」と明示します。
 

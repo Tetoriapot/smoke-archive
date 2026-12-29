@@ -21,20 +21,22 @@ export function Catalog({
   home?: boolean;
   catalog?: CatalogData;
 }) {
-  const { items, categories } = catalog;
+  const items = home ? allItems : catalog.items;
+  const { categories } = catalog;
+  const searchHint = home ? "銘柄・喫煙具と銃・護身具を検索" : catalog.placeholder;
   const CollectionTitle = home ? "h1" : "h2";
   const [filters, setFilters] = useState(initialFilters);
   const [sort, setSort] = useState("archive");
   const [expanded, setExpanded] = useState(false);
-  const tags = useMemo(
-    () =>
-      [...new Set(items.flatMap((i) => i.tags))].sort(
-        (a, b) =>
-          items.filter((i) => i.tags.includes(b)).length -
-          items.filter((i) => i.tags.includes(a)).length,
-      ),
-    [items],
-  );
+  const tags = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const item of items) {
+      for (const tag of new Set(item.tags)) {
+        counts.set(tag, (counts.get(tag) ?? 0) + 1);
+      }
+    }
+    return [...counts].sort((a, b) => b[1] - a[1]).map(([tag]) => tag);
+  }, [items]);
   const filtered = filterItems(items, filters);
   if (sort === "name")
     filtered.sort((a, b) => a.name.localeCompare(b.name, "ja"));
@@ -154,13 +156,13 @@ export function Catalog({
         <div className="search-bar">
           <Search size={20} />
           <label className="sr-only" htmlFor="archive-search">
-            資料を検索
+            {home ? searchHint : "資料を検索"}
           </label>
           <input
             id="archive-search"
             value={filters.query}
             onChange={(e) => setFilters({ ...filters, query: e.target.value })}
-            placeholder={catalog.placeholder}
+            placeholder={searchHint}
           />
           {filters.query && (
             <button
@@ -222,9 +224,14 @@ export function Catalog({
               登場年が未確認の資料も含める
             </label>
             <p className="muted small full-width">
-              {catalog === armsCatalog
-                ? "登場年・終売年で絞り込みます。軍の採用年を登場年とした資料もあります。収蔵品の製作年や当時の地域ごとの法規制は別途確認してください。"
-                : "登場年・終売年で絞り込みます。当時の地域別流通、パッケージ、法規制は別途確認してください。"}
+              登場年・終売年で絞り込みます。
+              {(home || catalog === armsCatalog) &&
+                "銃の登場年に軍の採用年を使った資料もあります。"}
+              {home
+                ? "収蔵品の製作年や当時の流通、パッケージ、地域ごとの法規制は別途確認してください。"
+                : catalog === armsCatalog
+                  ? "収蔵品の製作年や当時の地域ごとの法規制は別途確認してください。"
+                  : "当時の地域別流通、パッケージ、法規制は別途確認してください。"}
               終売年が未確認の資料は除外しません。
             </p>
             <label className="full-width">
