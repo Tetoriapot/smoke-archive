@@ -60,17 +60,18 @@ export function Catalog({
     if (home) byScope.set(null, [...byScope.values()].flat());
     return byScope;
   }, [catalog, filters, home]);
+  const scopeCount = (option: SearchScope) => results.get(option.catalog)?.length ?? 0;
   // Keep the archive order intact when sorting or switching scopes.
   const filtered = results.get(target)?.slice() ?? [];
   const totalCount = results.get(null)?.length ?? 0;
   if (home && scope.catalog && shouldSearchAll(filtered.length, totalCount)) {
     setSelection({ scope: searchScopes[0], switchedFrom: scope });
-  } else if (switchedFrom && (!totalCount || results.get(switchedFrom.catalog)?.length)) {
+  } else if (switchedFrom && (!totalCount || scopeCount(switchedFrom))) {
     // Keep the notice while typing, but never show it again for an unrelated search.
     setSelection({ scope });
   }
   const matchingScope = switchedFrom && searchScopes.find(
-    (option) => option.catalog && results.get(option.catalog)?.length,
+    (option) => option.catalog && scopeCount(option) > 0,
   );
   if (sort === "name")
     filtered.sort((a, b) => a.name.localeCompare(b.name, "ja"));
@@ -197,7 +198,7 @@ export function Catalog({
             <span id="scope-label">検索対象</span>
             <div className="scope-options">
               {searchScopes.map((option) => {
-                const count = results.get(option.catalog)?.length ?? 0;
+                const count = scopeCount(option);
                 return (
                   <label key={option.value}>
                     <input
@@ -257,7 +258,7 @@ export function Catalog({
             {switchedFrom && matchingScope && (
               <>
                 <Info size={15} aria-hidden="true" />
-                <span>「{switchedFrom.label}」が0件で、「{matchingScope.label}」に結果があるため、検索対象を「すべて」に切り替えました。</span>
+                <span>「{switchedFrom.label}」が0件で、「{matchingScope.label}」に{scopeCount(matchingScope)}件あるため、検索対象を「すべて」に切り替えました。</span>
               </>
             )}
           </p>
