@@ -55,6 +55,9 @@ export function filterItems(items: Item[], filters: Filters) {
     );
   });
 }
+export function shouldSearchAll(selectedCount: number, totalCount: number) {
+  return selectedCount === 0 && totalCount > 0;
+}
 export function similarItems(item: Item, items: Item[]) {
   return items
     .filter((other) => other.id !== item.id)

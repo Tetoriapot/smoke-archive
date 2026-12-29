@@ -11,7 +11,7 @@ import { categories as allCategories } from "../constants";
 import { armsCatalog, catalogs, items as allItems, smokingCatalog } from "../data";
 import type { CatalogData } from "../data";
 import type { Item } from "../types";
-import { filterItems, initialFilters, randomItem } from "../lib/catalog";
+import { filterItems, initialFilters, randomItem, shouldSearchAll } from "../lib/catalog";
 import { catalogCSV, download } from "../lib/export";
 import { ItemCard, Empty, PageHeading } from "../components/Common";
 import { HeroArtwork, Silhouette } from "../components/Artwork";
@@ -57,6 +57,13 @@ export function Catalog({
   }, [catalog, filters, home]);
   // Keep the archive order intact when sorting or switching scopes.
   const filtered = results.get(target)?.slice() ?? [];
+  if (
+    home && scope.catalog &&
+    shouldSearchAll(filtered.length, results.get(null)?.length ?? 0)
+  ) {
+    // Keep "all" selected even if the next search matches the previous scope again.
+    setScope(searchScopes[0]);
+  }
   if (sort === "name")
     filtered.sort((a, b) => a.name.localeCompare(b.name, "ja"));
   if (sort === "year")
@@ -365,13 +372,7 @@ export function Catalog({
           </div>
         ) : (
           <Empty title="条件に一致する資料がありません">
-            <p>
-              {!home
-                ? "カテゴリーや検索条件を変更してください。"
-                : results.get(null)?.length
-                  ? "検索対象または検索条件を変更してください。"
-                  : "検索条件を変更してください。"}
-            </p>
+            <p>{home ? "検索条件を変更してください。" : "カテゴリーや検索条件を変更してください。"}</p>
             <button
               className="secondary-button"
               onClick={resetFilters}

@@ -6,9 +6,21 @@ import {
   initialFilters,
   normalize,
   randomItem,
+  shouldSearchAll,
   similarItems,
 } from "./catalog";
 describe("catalog search and history", () => {
+  it.each([
+    ["るがー Ｐ０８", smokingCatalog, true],
+    ["せぶんすたー", armsCatalog, true],
+    ["昭和", armsCatalog, false],
+    ["存在しない資料XYZ", smokingCatalog, false],
+  ] as const)("decides whether to search all for %s", (query, selected, expected) => {
+    const filters = { ...initialFilters, query };
+    const selectedCount = filterItems(selected.items, filters).length;
+    const totalCount = filterItems(items, filters).length;
+    expect(shouldSearchAll(selectedCount, totalCount)).toBe(expected);
+  });
   it("searches both catalogs together and keeps each catalog's filters", () => {
     for (const query of ["せぶんすたー", "るがー Ｐ０８", "防犯 ぶざー", "昭和"]) {
       const filters = { ...initialFilters, query };
