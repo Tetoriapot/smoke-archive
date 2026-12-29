@@ -1,10 +1,10 @@
 # サムネイルの作成記録
 
-2026年12月29日に、Codex内蔵の画像生成ツール（imagegen）で図版22枚を作成しました。各図版から切り出した176点と、別に描いた拳銃8点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
+2026年12月29日に、Codex内蔵の画像生成ツール（imagegen）で図版23枚を作成しました。各図版から切り出した184点と、別に描いた拳銃16点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
 
 ## 出所と利用範囲
 
-全184点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
+全200点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
 
 生成物の権利については、[OpenAIの利用規約](https://openai.com/policies/terms-of-use/)の「Ownership of content」と[サービス契約](https://openai.com/policies/services-agreement/)の第4条を確認しました。OpenAIとの関係では、適用法が認める範囲で利用者または契約者が出力を所有します。この記録は各メーカーからの商標の使用許諾を示すものではありません。
 
@@ -166,9 +166,9 @@ Row 4 left: Extra tall burgundy packet with a single subtle gold raised medallio
 Row 4 right: A red and white Spanish soft pack with red and navy geometric top band, wide red field near bottom and bold navy serif “FORTUNA” in the white center.
 ```
 
-## 図版10・11・16〜18の共通部分
+## 図版10・11・16〜18・23の共通部分
 
-銃・護身具の48点にも、上記の「出所と利用範囲」を適用します。図版10・11・16〜18には次の共通部分に各図版の本文を続けたプロンプトを使いました。
+銃・護身具の64点にも、上記の「出所と利用範囲」を適用します。図版10・11・16〜18・23には次の共通部分に各図版の本文を続けたプロンプトを使いました。
 
 ```text
 Use case: scientific-educational
@@ -400,4 +400,26 @@ Row 4 right: Unusual black glossy electric PIPE mod, in horizontal side profile.
 
 ```text
 Edit the given illustrated museum plate with one precise correction to the TOP LEFT cell only. This early eRoll MAC specimen is completely BUTTONLESS. Remove the single small circular metallic pushbutton halfway down the silver pen lying diagonally across its charging case. The silver cylinder there must be perfectly smooth, uninterrupted, simple, and free of any switch, dot, circle or marking. Preserve the slim clear cartridge near its black tip, the case beneath and the original positioning, angle, style, shadow, paper grain and ivory background exactly. Do not add or change any other objects, do not change grid layout, no captions, no graphics. Preserve the other seven cells.
+```
+
+## 作中モデルの拳銃8点
+
+`samurai-edge-jill`、`sg-09-r`、`sentinel-nine`、`lightning-hawk`、`matilda`、`ashford-gold-luger`、`sls-60`、`requiem`
+
+握りの意匠、金属の色、銃身の長さなどを個別に描いたSVGイラストです。ゲーム画面や公式の画像素材は使っていません。図版23の余白から作った紙地と重ね、WebPに変換しました。
+
+## 図版23
+
+`mauser-kar98k`、`remington-m24`、`steyr-aug`、`fn-scar-l`、`hk-g36c`、`famas-f1`、`accuracy-international-awm`、`simonov-sks`
+
+```text
+One illustrated catalogue plate of small, inactive historical museum objects; eight independent silhouette studies differentiated by their era, materials and colors. Left-facing broad side views of historic rifle types for a nontechnical art reference, no ammunition, no people, no equipment, no markings, no text, no diagrams, no scene or environment. Full uncropped view of each separate object, angled slightly upward toward the right. Keep the two columns and four rows perfectly aligned with no edges touching. In row-major order:
+Row 1 left: Mauser Kar98k, 1930s, warm dark walnut stock, metal butt plate, dark grey metal bands, plain iron sights.
+Row 1 right: Remington M24, black cylindrical telescope sight, dark green speckled solid stock with narrow front, slim long dark barrel, no bipod.
+Row 2 left: Steyr AUG, late 1970s olive green asymmetric molded bullpup body, distinct large oval hand opening, short integral carrying handle optic, dark barrel to left.
+Row 2 right: FN SCAR-L, blocky sand tan body, matching wide stock, dark rectangular magazine, restrained flat ochre and charcoal hues.
+Row 3 left: German G36C with distinctive long low bridge on top, compact black polymer body and open triangular skeleton stock.
+Row 3 right: French FAMAS F1, iconic very long high rectangular top carrying handle, vertical straight magazine at rear, matte dark charcoal bullpup silhouette, plain stock and thin forward barrel.
+Row 4 left: Accuracy International AWM, emerald olive stock with a large sculpted thumbhole, black metal barrel, long scope with front bell and dark butt pad.
+Row 4 right: midcentury Soviet SKS carbine, glossy warm orange birch wood stock, dark metal upper handguard, short internal magazine housing below, no bayonet extended.
 ```

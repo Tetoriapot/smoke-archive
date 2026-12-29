@@ -6,7 +6,12 @@ export default defineConfig({
   base: "./",
   build: {
     rollupOptions: {
-      output: { manualChunks: { "archive-data": ["./src/data/index.ts"] } },
+      output: {
+        manualChunks: {
+          "arms-data": ["./src/data/arms.json"],
+          "archive-data": ["./src/data/index.ts"],
+        },
+      },
     },
   },
 });

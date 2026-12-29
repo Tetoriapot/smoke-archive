@@ -5964,5 +5964,2229 @@
         "scope": "商品コード、素材、リールの長さと想定用途。"
       }
     ]
+  },
+  {
+    "id": "samurai-edge-jill",
+    "name": "サムライエッジ・ジルモデル",
+    "originalName": "Samurai Edge – Jill Valentine Model",
+    "category": "handgun",
+    "subcategory": "自動拳銃（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "作中でサムライ・エッジを手がけたのは、銃職人のジョウ・ケンド。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "sentinel-project"
+        ]
+      },
+      "origin": {
+        "text": "ラクーンシティ警察の特殊部隊S.T.A.R.S.に由来する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "sentinel-project"
+        ]
+      },
+      "history": {
+        "text": "ベレッタのM92Fをもとに、隊員に合わせた仕様が生まれた。ジル・バレンタイン用もその一つ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "marui-jill",
+          "sentinel-project"
+        ]
+      },
+      "appearance": {
+        "text": "握りは木目とラバー調の二つの面に分かれ、金色のメダリオンに水色が入る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "marui-jill"
+        ]
+      },
+      "culture": {
+        "text": "『バイオハザード レジスタンス』では、ジルのスキルにも「サムライエッジ」の名が付いている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ps-resistance-jill"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "劇団の小道具係が、同じ形の模型を握りの色で役ごとに仕分ける。",
+      "rationale": "全員が同じ制服を着る場面でも、水色の飾りが一つあれば持ち主を特定できる。",
+      "counterpoint": "代役を務める俳優は、前任者の色を残してほしいと頼む。",
+      "matches": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "配役表",
+        "色見本",
+        "木箱"
+      ]
+    },
+    "tags": [
+      "バイオハザード",
+      "ジル",
+      "S.T.A.R.S.",
+      "ゲーム",
+      "作中モデル",
+      "拳銃",
+      "サムライ・エッジ",
+      "サムライエッジ",
+      "バイオハザードレジスタンス",
+      "BIOHAZARD",
+      "Resident Evil",
+      "Resistance",
+      "M92F"
+    ],
+    "palette": [
+      "#393632",
+      "#86502D",
+      "#76ADBA",
+      "#C4984E"
+    ],
+    "relatedIds": [
+      "beretta-m9",
+      "sg-09-r"
+    ],
+    "sources": [
+      {
+        "id": "marui-jill",
+        "publisher": "東京マルイ／カプコン",
+        "title": "サムライ・エッジ〈ジル・バレンタイン モデル〉",
+        "url": "https://www.tokyo-marui.co.jp/bio/sp/lineup/limited03/",
+        "checkedAt": "2026-12-29",
+        "scope": "ベースとなった型式とグリップの意匠。"
+      },
+      {
+        "id": "sentinel-project",
+        "publisher": "東京マルイ／カプコン",
+        "title": "センチネルナイン徹底解明 第1回",
+        "url": "https://www.tokyo-marui.co.jp/bio/special/sentinelnine/01/",
+        "checkedAt": "2026-12-29",
+        "scope": "サムライ・エッジの製作者と、DSOが引き継いだ開発計画。"
+      },
+      {
+        "id": "ps-resistance-jill",
+        "publisher": "PlayStation.Blog",
+        "title": "『バイオハザード レジスタンス』にジル・バレンタインが参戦",
+        "url": "https://blog.ja.playstation.com/2020/04/17/20200417-biohazardre3/",
+        "checkedAt": "2026-12-29",
+        "scope": "ジルのスキル名と使用する武器。"
+      }
+    ]
+  },
+  {
+    "id": "sg-09-r",
+    "name": "SG-09 R",
+    "originalName": "SG-09 R",
+    "category": "handgun",
+    "subcategory": "自動拳銃（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": 2023,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "marui-sg09r",
+      "ps-re4"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "作中の製作者はジョウ・ケンド。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "marui-sg09r"
+        ]
+      },
+      "origin": {
+        "text": "H&KのUSPをベースにした作中独自のモデル。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "marui-sg09r"
+        ]
+      },
+      "history": {
+        "text": "2023年発売の『バイオハザード RE:4』で新たに登場した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "marui-sg09r",
+          "ps-re4"
+        ]
+      },
+      "appearance": {
+        "text": "銀色のスライドの右側に「kendo」の文字がある。握りの前面には指に沿ったくぼみが並ぶ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "marui-sg09r"
+        ]
+      },
+      "culture": {
+        "text": "『バイオハザード RE:4』で、大統領令嬢の救出に向かうレオン・S・ケネディが携える。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "marui-sg09r",
+          "ps-re4"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "映像資料を整理する編集者が、銀色の部分に残る小さな文字から左右反転したカットを見つける。",
+      "rationale": "右側にあるはずの文字の位置を、撮影時の記録写真と照合する。",
+      "counterpoint": "ポスターを描いた画家は、左右を入れ替えた理由を人物の視線から説明する。",
+      "matches": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "記録写真",
+        "絵コンテ",
+        "赤鉛筆"
+      ]
+    },
+    "tags": [
+      "バイオハザード",
+      "RE:4",
+      "レオン",
+      "ゲーム",
+      "作中モデル",
+      "拳銃",
+      "バイオハザードRE4",
+      "バイオRE4",
+      "RE4",
+      "BIOHAZARD",
+      "Resident Evil",
+      "SG09R",
+      "SG-09R",
+      "USP",
+      "ケンド",
+      "バイオハザードRE:4",
+      "バイオRE:4"
+    ],
+    "palette": [
+      "#302B27",
+      "#C1BAB2",
+      "#E3DCD3",
+      "#756759"
+    ],
+    "relatedIds": [
+      "sentinel-nine",
+      "samurai-edge-jill"
+    ],
+    "sources": [
+      {
+        "id": "marui-sg09r",
+        "publisher": "東京マルイ／カプコン",
+        "title": "SG-09 R（LIMITED EDITION vol.18）",
+        "url": "https://www.tokyo-marui.co.jp/bio/sp/lineup/limited17/",
+        "checkedAt": "2026-12-29",
+        "scope": "作中の製作者、原型、外観とリメイク版での登場。"
+      },
+      {
+        "id": "ps-re4",
+        "publisher": "PlayStation.Blog",
+        "title": "『バイオハザード RE:4』発売特集 第4回",
+        "url": "https://blog.ja.playstation.com/2023/03/24/20230324-biore4/",
+        "checkedAt": "2026-12-29",
+        "scope": "リメイク版の発売日とレオンの役割。"
+      }
+    ]
+  },
+  {
+    "id": "sentinel-nine",
+    "name": "センチネル ナイン",
+    "originalName": "Sentinel Nine",
+    "category": "handgun",
+    "subcategory": "自動拳銃（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "作中の対バイオテロ組織DSOが、P226E2をもとに開発した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "sentinel-selection"
+        ]
+      },
+      "origin": {
+        "text": "米国の組織FBCが残した資料をDSOが引き継ぎ、レオンも開発に参加した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "sentinel-project"
+        ]
+      },
+      "history": {
+        "text": "「ナイン」は9番目の試作モデルを指す呼び名で、DSOの採用後も名称に残った。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "sentinel-selection"
+        ]
+      },
+      "appearance": {
+        "text": "東京マルイとカプコンが手がけた立体モデルは銀と黒の配色で、握りは左右非対称。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "sentinel-design"
+        ]
+      },
+      "culture": {
+        "text": "『バイオハザード RE:4』では追加コンテンツの特別武器として登場する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "watch-re4"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "元開発員が展示会の準備中に「9号」とだけ書いた試作品の写真を見つける。",
+      "rationale": "展示パネルの正式名と写真の日付を並べると、仮の呼び名が定着した経緯が分かる。",
+      "counterpoint": "当時を知らない広報担当者は、1号から8号にも正式名があると思い込む。",
+      "matches": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "試作台帳",
+        "展示パネル",
+        "写真の裏書き"
+      ]
+    },
+    "tags": [
+      "バイオハザード",
+      "RE:4",
+      "レオン",
+      "ゲーム",
+      "作中モデル",
+      "拳銃",
+      "バイオハザードRE4",
+      "バイオRE4",
+      "RE4",
+      "BIOHAZARD",
+      "Resident Evil",
+      "センチネルナイン",
+      "DSO",
+      "P226E2",
+      "バイオハザードRE:4",
+      "バイオRE:4"
+    ],
+    "palette": [
+      "#423A31",
+      "#C8BEB3",
+      "#24221F",
+      "#B89A70"
+    ],
+    "relatedIds": [
+      "sg-09-r",
+      "lightning-hawk"
+    ],
+    "sources": [
+      {
+        "id": "sentinel-selection",
+        "publisher": "東京マルイ／カプコン",
+        "title": "センチネルナイン徹底解明 第6回",
+        "url": "https://www.tokyo-marui.co.jp/bio/special/sentinelnine/06/",
+        "checkedAt": "2026-12-29",
+        "scope": "作中の採用モデルの原型と名称の由来。"
+      },
+      {
+        "id": "sentinel-project",
+        "publisher": "東京マルイ／カプコン",
+        "title": "センチネルナイン徹底解明 第1回",
+        "url": "https://www.tokyo-marui.co.jp/bio/special/sentinelnine/01/",
+        "checkedAt": "2026-12-29",
+        "scope": "サムライ・エッジの製作者と、DSOが引き継いだ開発計画。"
+      },
+      {
+        "id": "sentinel-design",
+        "publisher": "東京マルイ／カプコン",
+        "title": "センチネルナイン徹底解明 第5回",
+        "url": "https://www.tokyo-marui.co.jp/bio/special/sentinelnine/05/",
+        "checkedAt": "2026-12-29",
+        "scope": "コラボモデルの配色とグリップのデザイン。"
+      },
+      {
+        "id": "watch-re4",
+        "publisher": "GAME Watch",
+        "title": "『バイオハザード RE:4』発売記事",
+        "url": "https://game.watch.impress.co.jp/docs/news/1487650.html",
+        "checkedAt": "2026-12-29",
+        "scope": "追加コンテンツに含まれる特別武器の名称。"
+      }
+    ]
+  },
+  {
+    "id": "lightning-hawk",
+    "name": "ライトニングホーク",
+    "originalName": "Lightning Hawk",
+    "category": "handgun",
+    "subcategory": "大型自動拳銃（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "作中の製作者はジョウ・ケンド。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "marui-lightning"
+        ]
+      },
+      "origin": {
+        "text": "デザートイーグル .50AEを原型とする。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "marui-lightning"
+        ]
+      },
+      "history": {
+        "text": "『バイオハザード2』をリメイクした『バイオハザード RE:2』で、レオンの装備として登場する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "marui-lightning"
+        ]
+      },
+      "appearance": {
+        "text": "握りの模様は「K」がモチーフ。10インチ型の銃身上部には試作品を示す印字がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "marui-lightning"
+        ]
+      },
+      "culture": {
+        "text": "『バイオハザード RE:2』の設定資料では、握りの模様と木箱の印字から製作者が分かる。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "marui-lightning"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "探偵が遺品の木箱と古い写真に共通する一文字を見つける。",
+      "rationale": "持ち主の頭文字と一致しないため、箱を作った工房の記録を取り寄せる。",
+      "counterpoint": "遺族は同じ図案が便箋にもあったと話し、写真の年代を問い直す。",
+      "matches": {
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "作家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "木箱",
+        "便箋",
+        "工房の名簿"
+      ]
+    },
+    "tags": [
+      "バイオハザード",
+      "RE:2",
+      "レオン",
+      "ゲーム",
+      "作中モデル",
+      "拳銃",
+      "バイオハザードRE2",
+      "バイオRE2",
+      "RE2",
+      "BIOHAZARD",
+      "Resident Evil",
+      "デザートイーグル",
+      "Desert Eagle",
+      "ケンド",
+      "マグナム",
+      "バイオハザードRE:2",
+      "バイオRE:2"
+    ],
+    "palette": [
+      "#36302A",
+      "#999188",
+      "#CFC2AC",
+      "#685448"
+    ],
+    "relatedIds": [
+      "matilda",
+      "requiem"
+    ],
+    "sources": [
+      {
+        "id": "marui-lightning",
+        "publisher": "東京マルイ／カプコン",
+        "title": "ライトニングホーク .50AE 10インチ マグナポートカスタム",
+        "url": "https://www.tokyo-marui.co.jp/bio/lineup/limited16/",
+        "checkedAt": "2026-12-29",
+        "scope": "原型と製作者、試作品の外見、登場作品と使用者。"
+      }
+    ]
+  },
+  {
+    "id": "matilda",
+    "name": "マチルダ",
+    "originalName": "Matilda",
+    "category": "handgun",
+    "subcategory": "自動拳銃（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "作中の製造元は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "舞台はレオンが新人警官として赴任するラクーンシティ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ps-re2"
+        ]
+      },
+      "history": {
+        "text": "『バイオハザード2』のリメイク版で、レオンの初期装備になっている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gamewith-matilda",
+          "ps-re2"
+        ]
+      },
+      "appearance": {
+        "text": "本体上部は直線的で、後部に肩当ての付いたものもある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gamewith-matilda",
+          "er-matilda"
+        ]
+      },
+      "culture": {
+        "text": "『バイオハザード RE:2』のレオン編に登場する。英語表記は「Matilda」。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-matilda",
+          "ps-re2"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "翻訳者が、小道具一覧の「マチルダ」を出演者の名簿へ転記してしまう。",
+      "rationale": "台本の同じ名に二通りの挿絵があり、肩当ての有無から一つの道具だと気付く。",
+      "counterpoint": "校閲者は誤記が見つかる前から、人名にも読めることを脚本の伏線だと考えていた。",
+      "matches": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "対訳台本",
+        "小道具一覧",
+        "校正刷り"
+      ]
+    },
+    "tags": [
+      "バイオハザード",
+      "RE:2",
+      "レオン",
+      "ゲーム",
+      "作中モデル",
+      "拳銃",
+      "バイオハザードRE2",
+      "バイオRE2",
+      "RE2",
+      "BIOHAZARD",
+      "Resident Evil",
+      "ラクーンシティ",
+      "バイオハザードRE:2",
+      "バイオRE:2"
+    ],
+    "palette": [
+      "#292825",
+      "#514A42",
+      "#6B6357",
+      "#BFA786"
+    ],
+    "relatedIds": [
+      "sls-60",
+      "lightning-hawk"
+    ],
+    "sources": [
+      {
+        "id": "gamewith-matilda",
+        "publisher": "GameWith",
+        "title": "『バイオRE2』マチルダとカスタムパーツ",
+        "url": "https://gamewith.jp/biohazard-re2/article/show/141892",
+        "checkedAt": "2026-12-29",
+        "scope": "レオンの初期装備とストックを付けた姿。"
+      },
+      {
+        "id": "er-matilda",
+        "publisher": "Evil Resource",
+        "title": "Matilda (Resident Evil 2 Remake)",
+        "url": "https://www.evilresource.com/resident-evil-2-remake/weaponry/matilda",
+        "checkedAt": "2026-12-29",
+        "scope": "英語表記、外観と登場シナリオ。"
+      },
+      {
+        "id": "ps-re2",
+        "publisher": "PlayStation.Blog",
+        "title": "『バイオハザード RE:2』の魅力を大紹介！",
+        "url": "https://blog.ja.playstation.com/2018/12/21/20181221-biohazardre2/",
+        "checkedAt": "2026-12-29",
+        "scope": "原作との関係、ラクーンシティを訪れたレオンとクレアの事情。"
+      }
+    ]
+  },
+  {
+    "id": "ashford-gold-luger",
+    "name": "アシュフォード・ゴールドルガー",
+    "originalName": "Ashford Gold Luger / Gold Lugers",
+    "category": "handgun",
+    "subcategory": "自動拳銃（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "作中の製造元は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "登場するのはロックフォート島。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "marui-incidents"
+        ]
+      },
+      "history": {
+        "text": "作中年表では1998年12月の事件で、クレアと行動を共にしたスティーブ・バーンサイドが使用した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "marui-incidents"
+        ]
+      },
+      "appearance": {
+        "text": "金色の拳銃が二丁で一組。銃本体から握りにかけて彫刻が入る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "marui-ashford",
+          "er-lugers"
+        ]
+      },
+      "culture": {
+        "text": "『バイオハザード CODE：Veronica』では、二丁を壁のレリーフにはめると扉が開く。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "marui-ashford",
+          "er-lugers"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "旧邸の目録を作る学芸員が、別々の蔵で見つかった金色の模型を一組の調度品として登録する。",
+      "rationale": "壁飾りに残る左右のくぼみと、模型に刻まれた模様の向きが一致する。",
+      "counterpoint": "相続人は二人で一つずつ受け取った品だと言い、一組で展示することをためらう。",
+      "matches": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "旧邸の見取図",
+        "拓本",
+        "遺産目録"
+      ]
+    },
+    "tags": [
+      "バイオハザード",
+      "ベロニカ",
+      "スティーブ",
+      "ゲーム",
+      "作中モデル",
+      "拳銃",
+      "ゴールドルガー",
+      "バイオハザードコードベロニカ",
+      "コードベロニカ",
+      "CODE:Veronica",
+      "ヴェロニカ",
+      "クレア",
+      "BIOHAZARD",
+      "Resident Evil",
+      "金色"
+    ],
+    "palette": [
+      "#83511D",
+      "#D9A14C",
+      "#FFE9AF",
+      "#AB6A23"
+    ],
+    "relatedIds": [
+      "luger-p08",
+      "samurai-edge-jill"
+    ],
+    "sources": [
+      {
+        "id": "marui-ashford",
+        "publisher": "東京マルイ／カプコン",
+        "title": "アシュフォード・ゴールドルガーとゴールドレリーフ",
+        "url": "https://www.tokyo-marui.co.jp/bio/lineup/limited06/",
+        "checkedAt": "2026-12-29",
+        "scope": "装飾と劇中での鍵の役割、立体化の経緯。"
+      },
+      {
+        "id": "marui-incidents",
+        "publisher": "東京マルイ／カプコン",
+        "title": "Incidents（ロックフォート島事件）",
+        "url": "https://biouas.tokyo-marui.co.jp/incidents.html",
+        "checkedAt": "2026-12-29",
+        "scope": "作中の事件の時期、使用者と同行者。"
+      },
+      {
+        "id": "er-lugers",
+        "publisher": "Evil Resource",
+        "title": "Gold Lugers (Resident Evil Code: Veronica)",
+        "url": "https://www.evilresource.com/resident-evil-code-veronica/weaponry/gold-lugers",
+        "checkedAt": "2026-12-29",
+        "scope": "登場作品と英語名。"
+      }
+    ]
+  },
+  {
+    "id": "sls-60",
+    "name": "SLS 60",
+    "originalName": "SLS 60",
+    "category": "handgun",
+    "subcategory": "回転式拳銃（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "作中の製造元は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "舞台はクレア・レッドフィールドが兄を捜しに訪れたラクーンシティ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ps-re2"
+        ]
+      },
+      "history": {
+        "text": "『バイオハザード2』のリメイク版でクレアが最初から持つ拳銃。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gamewith-sls",
+          "ps-re2"
+        ]
+      },
+      "appearance": {
+        "text": "短い銃身と丸みのある握りの間に、円筒形の弾倉が見える小型の回転式拳銃。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "gamewith-sls",
+          "er-sls"
+        ]
+      },
+      "culture": {
+        "text": "『バイオハザード RE:2』のクレア編に登場する。英語の資料では「SLS 60」と数字の前に空白を入れている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "er-sls",
+          "ps-re2"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "漫画家が、同じ夜を別々の人物から描く二つの章に違う形の小道具を描き込む。",
+      "rationale": "顔が映らないコマでも、短い銃身と丸い握りから、読者はどちらの章かを判別できる。",
+      "counterpoint": "アシスタントは、二人が同じ場所を訪れる一場面だけ小道具を画面の外に置く。",
+      "matches": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "ネーム",
+        "人物設定表",
+        "トレーシングペーパー"
+      ]
+    },
+    "tags": [
+      "バイオハザード",
+      "RE:2",
+      "クレア",
+      "ゲーム",
+      "作中モデル",
+      "拳銃",
+      "SLS60",
+      "バイオハザードRE2",
+      "バイオRE2",
+      "RE2",
+      "BIOHAZARD",
+      "Resident Evil",
+      "リボルバー",
+      "バイオハザードRE:2",
+      "バイオRE:2"
+    ],
+    "palette": [
+      "#9B9187",
+      "#E1D4C3",
+      "#674330",
+      "#362D27"
+    ],
+    "relatedIds": [
+      "matilda",
+      "requiem"
+    ],
+    "sources": [
+      {
+        "id": "gamewith-sls",
+        "publisher": "GameWith",
+        "title": "『バイオRE2』SLS60とカスタムパーツ",
+        "url": "https://gamewith.jp/biohazard-re2/article/show/141893",
+        "checkedAt": "2026-12-29",
+        "scope": "クレアの初期装備と外観。"
+      },
+      {
+        "id": "er-sls",
+        "publisher": "Evil Resource",
+        "title": "SLS 60 (Resident Evil 2 Remake)",
+        "url": "https://www.evilresource.com/resident-evil-2-remake/weaponry/sls-60",
+        "checkedAt": "2026-12-29",
+        "scope": "英語表記、サイズと登場シナリオ。"
+      },
+      {
+        "id": "ps-re2",
+        "publisher": "PlayStation.Blog",
+        "title": "『バイオハザード RE:2』の魅力を大紹介！",
+        "url": "https://blog.ja.playstation.com/2018/12/21/20181221-biohazardre2/",
+        "checkedAt": "2026-12-29",
+        "scope": "原作との関係、ラクーンシティを訪れたレオンとクレアの事情。"
+      }
+    ]
+  },
+  {
+    "id": "requiem",
+    "name": "レクイエム",
+    "originalName": "Requiem",
+    "category": "handgun",
+    "subcategory": "回転式拳銃（作中モデル）",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "作中の製造元は未確認。",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "グレースがレオンから受け取った拳銃。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "watch-requiem"
+        ]
+      },
+      "history": {
+        "text": "2026年発売の『バイオハザード レクイエム』に、作品と同じ名の拳銃が登場する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "watch-requiem",
+          "ps-requiem"
+        ]
+      },
+      "appearance": {
+        "text": "大ぶりな回転式拳銃。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "watch-requiem",
+          "denfami-requiem"
+        ]
+      },
+      "culture": {
+        "text": "『バイオハザード レクイエム』の開発者は、か弱く見えるグレースにいかつい拳銃を持たせる発想から生まれたと語っている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "denfami-requiem"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "舞台監督が、小柄な役者のために用意した大きな模型を衣装合わせに持ち込む。",
+      "rationale": "同じ模型が別の俳優の手に渡ると、寸法は同じでも客席からの見え方が変わる。",
+      "counterpoint": "衣装係は袖の長さを変えた二枚の写真を示し、俳優の体格だけで決めないよう求める。",
+      "matches": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "前衛"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "衣装合わせの写真",
+        "採寸表",
+        "模型"
+      ]
+    },
+    "tags": [
+      "バイオハザード",
+      "グレース",
+      "レオン",
+      "ゲーム",
+      "作中モデル",
+      "拳銃",
+      "バイオハザードレクイエム",
+      "バイオ9",
+      "バイオハザード9",
+      "RE9",
+      "BIOHAZARD",
+      "Resident Evil",
+      "リボルバー"
+    ],
+    "palette": [
+      "#453C36",
+      "#A69A8C",
+      "#72513A",
+      "#C3A463"
+    ],
+    "relatedIds": [
+      "sls-60",
+      "lightning-hawk"
+    ],
+    "sources": [
+      {
+        "id": "watch-requiem",
+        "publisher": "GAME Watch",
+        "title": "『バイオ レクイエム』試遊版レポート",
+        "url": "https://game.watch.impress.co.jp/docs/preview/2080571.html",
+        "checkedAt": "2026-12-29",
+        "scope": "回転式の拳銃をレオンから受け取る場面。"
+      },
+      {
+        "id": "denfami-requiem",
+        "publisher": "電ファミニコゲーマー",
+        "title": "『バイオハザード レクイエム』開発者インタビュー",
+        "url": "https://news.denfaminicogamer.jp/interview/260127r/2",
+        "checkedAt": "2026-12-29",
+        "scope": "グレースと拳銃の組み合わせを考えた理由。"
+      },
+      {
+        "id": "ps-requiem",
+        "publisher": "PlayStation.Blog",
+        "title": "『バイオハザード レクイエム』発売前特集",
+        "url": "https://blog.ja.playstation.com/2026/02/26/20260226-requiem/comment-page-1/",
+        "checkedAt": "2026-12-29",
+        "scope": "作品の発売年と主人公の交代。"
+      }
+    ]
+  },
+  {
+    "id": "mauser-kar98k",
+    "name": "モーゼル Kar98k",
+    "originalName": "Mauser Karabiner 98k",
+    "category": "rifle",
+    "subcategory": "ボルトアクション式小銃",
+    "kind": "type",
+    "brand": "Mauser",
+    "introducedYear": 1935,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "mf-kar98k"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "オーストラリア戦争記念館の収蔵品はモーゼル（マウザー）社製。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-kar98k"
+        ]
+      },
+      "origin": {
+        "text": "ドイツ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-kar98k"
+        ]
+      },
+      "history": {
+        "text": "1935年に登場。名称の末尾の「k」はドイツ語で「短い」を意味する「kurz」に由来する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mf-kar98k"
+        ]
+      },
+      "appearance": {
+        "text": "木製の銃床に鋼の尾板が付く。1941年製の収蔵品にはポルトガルの紋章がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "awm-kar98k"
+        ]
+      },
+      "culture": {
+        "text": "『PUBG: BATTLEGROUNDS』と『Call of Duty: Modern Warfare III』では、いずれも「Kar98k」と表記される。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pubg-sr",
+          "cod-mw3-s4"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "博物館の翻訳員が、ドイツ製の資料に別の国の紋章を見つける。",
+      "rationale": "展示ラベルにある国名が製造地を指すのか、注文主を指すのかを古い受入簿で確かめる。",
+      "counterpoint": "寄贈者の孫は、祖父が最後に暮らした国も書き添えてほしいと言う。",
+      "matches": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "作家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "受入簿",
+        "紋章図鑑",
+        "展示ラベル"
+      ]
+    },
+    "tags": [
+      "PUBG",
+      "CoD",
+      "ドイツ",
+      "ゲーム",
+      "実銃",
+      "小銃",
+      "ライフル",
+      "マウザー",
+      "カー98k",
+      "Kar98",
+      "Kar-98k",
+      "Karabiner98k",
+      "コールオブデューティ",
+      "モダンウォーフェア",
+      "MWIII",
+      "MW3",
+      "SR",
+      "Call of Duty"
+    ],
+    "palette": [
+      "#46352B",
+      "#894E2C",
+      "#B48055",
+      "#72665A"
+    ],
+    "relatedIds": [
+      "arisaka-type-38",
+      "lee-enfield-smle"
+    ],
+    "sources": [
+      {
+        "id": "awm-kar98k",
+        "publisher": "オーストラリア戦争記念館",
+        "title": "Mauser Kar 98k Rifle",
+        "url": "https://www.awm.gov.au/collection/C1017354",
+        "checkedAt": "2026-12-29",
+        "scope": "収蔵品の製作年、製造元と刻印、銃床の材質。"
+      },
+      {
+        "id": "mf-kar98k",
+        "publisher": "Military Factory",
+        "title": "Mauser Karabiner Kar 98k",
+        "url": "https://www.militaryfactory.com/smallarms/detail.php?smallarms_id=49",
+        "checkedAt": "2026-12-29",
+        "scope": "登場年と名称の由来。"
+      },
+      {
+        "id": "pubg-sr",
+        "publisher": "KRAFTON",
+        "title": "PUBG: BATTLEGROUNDS 武器一覧（SR）",
+        "url": "https://www.pubg.com/ja/game-info/weapons/sr",
+        "checkedAt": "2026-12-29",
+        "scope": "Kar98k、M24、AWMの表記とゲーム内での分類。"
+      },
+      {
+        "id": "cod-mw3-s4",
+        "publisher": "Activision",
+        "title": "Call of Duty: Modern Warfare III シーズン4 パッチノート",
+        "url": "https://www.callofduty.com/ja/patchnotes/2024/05/call-of-duty-modern-warfare-iii-season-4-patch-notes",
+        "checkedAt": "2026-12-29",
+        "scope": "ゲーム内でのKar98kの表記。"
+      }
+    ]
+  },
+  {
+    "id": "remington-m24",
+    "name": "レミントン M24",
+    "originalName": "Remington M24",
+    "category": "rifle",
+    "subcategory": "ボルトアクション式狙撃銃",
+    "kind": "type",
+    "brand": "Remington",
+    "introducedYear": 1988,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "ar-m24"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "レミントン・アームズ社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-m24"
+        ]
+      },
+      "origin": {
+        "text": "米国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-m24"
+        ]
+      },
+      "history": {
+        "text": "米陸軍は試験を経て1988年にこの小銃を承認し、M24と名付けた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-m24"
+        ]
+      },
+      "appearance": {
+        "text": "金属部には粉体塗装を施し、合成素材の銃床には光を反射しにくい塗料を使っている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-m24"
+        ]
+      },
+      "culture": {
+        "text": "『PUBG: BATTLEGROUNDS』の公式一覧では「M24」の名で、Kar98kやAWMと同じSRに分類されている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pubg-sr"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "資料写真を撮る職人が、暗い銃床と背景の境目が分かるまで台紙を取り替える。",
+      "rationale": "金属部と銃床で光の反射が違うため、試し刷りに素材名を書き込んで残す。",
+      "counterpoint": "装丁家は写真の輪郭が消えた最初の一枚を表紙に選ぶ。",
+      "matches": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "灰色の台紙",
+        "試し刷り",
+        "色鉛筆"
+      ]
+    },
+    "tags": [
+      "PUBG",
+      "米国",
+      "狙撃銃",
+      "ゲーム",
+      "実銃",
+      "小銃",
+      "ライフル",
+      "M-24",
+      "レミントン",
+      "SR"
+    ],
+    "palette": [
+      "#393734",
+      "#666040",
+      "#91896F",
+      "#322D28"
+    ],
+    "relatedIds": [
+      "accuracy-international-awm",
+      "springfield-m1903"
+    ],
+    "sources": [
+      {
+        "id": "ar-m24",
+        "publisher": "American Rifleman",
+        "title": "The Remington M24 Sniper Weapon System",
+        "url": "https://www.americanrifleman.org/content/the-remington-m24-sniper-weapon-system/",
+        "checkedAt": "2026-12-29",
+        "scope": "開発元、米陸軍の承認年と銃床の素材。"
+      },
+      {
+        "id": "pubg-sr",
+        "publisher": "KRAFTON",
+        "title": "PUBG: BATTLEGROUNDS 武器一覧（SR）",
+        "url": "https://www.pubg.com/ja/game-info/weapons/sr",
+        "checkedAt": "2026-12-29",
+        "scope": "Kar98k、M24、AWMの表記とゲーム内での分類。"
+      }
+    ]
+  },
+  {
+    "id": "steyr-aug",
+    "name": "ステアー AUG",
+    "originalName": "Steyr AUG",
+    "category": "rifle",
+    "subcategory": "ブルパップ式小銃",
+    "kind": "type",
+    "brand": "Steyr",
+    "introducedYear": 1977,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "steyr-history"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ステアー社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "steyr-history"
+        ]
+      },
+      "origin": {
+        "text": "オーストリア。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "steyr-history"
+        ]
+      },
+      "history": {
+        "text": "1960年代末に開発が始まった。1977年にオーストリア連邦軍がAUG A1を採用し、のちにStG 77と呼んだ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "steyr-history"
+        ]
+      },
+      "appearance": {
+        "text": "握りの前を大きな枠が囲み、初期型では本体の上に細い筒状の照準器が載る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mf-aug"
+        ]
+      },
+      "culture": {
+        "text": "『PUBG: BATTLEGROUNDS』の公式一覧では、ARに分類される「AUG」として登場する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pubg-ar"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "映画の美術担当者が、昔のポスターに描かれた小道具の年代を調べる。",
+      "rationale": "近未来の物語に登場する模型の輪郭が、古い資料の握りを囲む枠と一致する。",
+      "counterpoint": "当時のデザイナーは、枠よりも塗装の色を決めるのに時間がかかったと話す。",
+      "matches": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "aesthetic": [
+          "前衛"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "復刻ポスター",
+        "色指定表",
+        "年表"
+      ]
+    },
+    "tags": [
+      "PUBG",
+      "オーストリア",
+      "ブルパップ",
+      "ゲーム",
+      "実銃",
+      "小銃",
+      "ライフル",
+      "シュタイヤー",
+      "ステアーAUG",
+      "StG77",
+      "AR"
+    ],
+    "palette": [
+      "#5A5238",
+      "#8B8156",
+      "#B6A274",
+      "#38332D"
+    ],
+    "relatedIds": [
+      "famas-f1",
+      "hk-g36c"
+    ],
+    "sources": [
+      {
+        "id": "steyr-history",
+        "publisher": "STEYR ARMS",
+        "title": "History（1977年）",
+        "url": "https://www.steyr-arms.com/en/company/history/",
+        "checkedAt": "2026-12-29",
+        "scope": "開発時期、オーストリア軍の採用と制式名。"
+      },
+      {
+        "id": "mf-aug",
+        "publisher": "Military Factory",
+        "title": "Steyr AUG",
+        "url": "https://www.militaryfactory.com/smallarms/detail.php?smallarms_id=33",
+        "checkedAt": "2026-12-29",
+        "scope": "握りを囲む枠と本体上部の形。"
+      },
+      {
+        "id": "pubg-ar",
+        "publisher": "KRAFTON",
+        "title": "PUBG: BATTLEGROUNDS 武器一覧（AR）",
+        "url": "https://www.pubg.com/ja/game-info/weapons/ar",
+        "checkedAt": "2026-12-29",
+        "scope": "AUG、SCAR-L、G36C、FAMASの表記とゲーム内での分類。"
+      }
+    ]
+  },
+  {
+    "id": "fn-scar-l",
+    "name": "FN SCAR-L",
+    "originalName": "FN SCAR-L",
+    "category": "rifle",
+    "subcategory": "自動小銃",
+    "kind": "type",
+    "brand": "FN Herstal",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ベルギーのFNハースタル社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fn-scar-mk2",
+          "mf-scar"
+        ]
+      },
+      "origin": {
+        "text": "ベルギーの企業が受注し、米国サウスカロライナ州の拠点で製造する計画だった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mf-scar"
+        ]
+      },
+      "history": {
+        "text": "2004年はSCARシリーズの最初の契約年。SCAR-L単独の登場年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mf-scar"
+        ]
+      },
+      "appearance": {
+        "text": "メーカーが紹介するMK2には、長さと高さを調整できる折り畳み式の銃床がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fn-scar-mk2"
+        ]
+      },
+      "culture": {
+        "text": "『PUBG: BATTLEGROUNDS』の公式一覧では「SCAR-L」と表記され、ARに分類されている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pubg-ar"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "舞台の制作会社で、担当者が倉庫の「SCAR」とだけ書かれた箱を開ける。",
+      "rationale": "写真台帳には末尾の文字が違う型が並び、銃床の形も少しずつ異なる。",
+      "counterpoint": "倉庫係は型式よりも、どの公演で誰が使ったかを箱に書きたいと提案する。",
+      "matches": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "荷札",
+        "写真台帳",
+        "公演プログラム"
+      ]
+    },
+    "tags": [
+      "PUBG",
+      "ベルギー",
+      "SCAR",
+      "ゲーム",
+      "実銃",
+      "小銃",
+      "ライフル",
+      "SCARL",
+      "スカー",
+      "スカーL",
+      "FNハースタル",
+      "AR"
+    ],
+    "palette": [
+      "#B69059",
+      "#DAC092",
+      "#614B34",
+      "#322F2B"
+    ],
+    "relatedIds": [
+      "hk-g36c",
+      "m16a1"
+    ],
+    "sources": [
+      {
+        "id": "fn-scar-mk2",
+        "publisher": "FN Herstal",
+        "title": "FN SCAR® L MK2",
+        "url": "https://fnherstal.com/en/security/carbines-rifles/fn-scar-l-mk2/",
+        "checkedAt": "2026-12-29",
+        "scope": "MK2の製造元と銃床の形。"
+      },
+      {
+        "id": "mf-scar",
+        "publisher": "Military Factory",
+        "title": "Fabrique Nationale FN SCAR (Mk 16 / Mk 17)",
+        "url": "https://www.militaryfactory.com/smallarms/detail.php?smallarms_id=376",
+        "checkedAt": "2026-12-29",
+        "scope": "SCAR計画の契約と米国での製造。"
+      },
+      {
+        "id": "pubg-ar",
+        "publisher": "KRAFTON",
+        "title": "PUBG: BATTLEGROUNDS 武器一覧（AR）",
+        "url": "https://www.pubg.com/ja/game-info/weapons/ar",
+        "checkedAt": "2026-12-29",
+        "scope": "AUG、SCAR-L、G36C、FAMASの表記とゲーム内での分類。"
+      }
+    ]
+  },
+  {
+    "id": "hk-g36c",
+    "name": "H&K G36C",
+    "originalName": "Heckler & Koch G36C",
+    "category": "rifle",
+    "subcategory": "小型自動小銃",
+    "kind": "type",
+    "brand": "Heckler & Koch",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ヘッケラー＆コッホ社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mf-g36"
+        ]
+      },
+      "origin": {
+        "text": "ドイツ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mf-g36"
+        ]
+      },
+      "history": {
+        "text": "G36Kをさらに短くした派生型。末尾のCは「Compact」の頭文字で、この型の登場年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mf-g36"
+        ]
+      },
+      "appearance": {
+        "text": "G36Kに比べて銃身と前部の覆いが短く、上部には低いレールがある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mf-g36"
+        ]
+      },
+      "culture": {
+        "text": "『レインボーシックス シージ』ではAshの装備に含まれる。『PUBG: BATTLEGROUNDS』でも「G36C」の名で登場する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ubi-ash",
+          "pubg-ar"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "小道具の貸出係が、返却された模型と箱の型番が一文字だけ違うことに気付く。",
+      "rationale": "側面の写真を縮尺のそろった台帳と見比べると、前端の長さが違う。",
+      "counterpoint": "撮影助手は箱を取り違えた日のことを、別の班と交わした手書きの伝言から思い出す。",
+      "matches": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "貸出票",
+        "方眼紙",
+        "伝言メモ"
+      ]
+    },
+    "tags": [
+      "PUBG",
+      "R6S",
+      "ドイツ",
+      "ゲーム",
+      "実銃",
+      "小銃",
+      "ライフル",
+      "レインボーシックスシージ",
+      "シージ",
+      "虹6",
+      "Rainbow Six Siege",
+      "Ash",
+      "アッシュ",
+      "HK",
+      "G36",
+      "AR"
+    ],
+    "palette": [
+      "#35312D",
+      "#665E55",
+      "#948779",
+      "#4D443A"
+    ],
+    "relatedIds": [
+      "fn-scar-l",
+      "steyr-aug"
+    ],
+    "sources": [
+      {
+        "id": "mf-g36",
+        "publisher": "Military Factory",
+        "title": "Heckler & Koch HK G36",
+        "url": "https://www.militaryfactory.com/smallarms/detail.php?smallarms_id=89",
+        "checkedAt": "2026-12-29",
+        "scope": "G36シリーズの開発国、G36Cの名称とG36Kとの違い。"
+      },
+      {
+        "id": "ubi-ash",
+        "publisher": "Ubisoft",
+        "title": "レインボーシックス シージ オペレーター「Ash」",
+        "url": "https://www.ubisoft.com/ja-jp/game/rainbow-six/siege/game-info/operators/ash",
+        "checkedAt": "2026-12-29",
+        "scope": "AshのメインウェポンにあるG36Cの表記。"
+      },
+      {
+        "id": "pubg-ar",
+        "publisher": "KRAFTON",
+        "title": "PUBG: BATTLEGROUNDS 武器一覧（AR）",
+        "url": "https://www.pubg.com/ja/game-info/weapons/ar",
+        "checkedAt": "2026-12-29",
+        "scope": "AUG、SCAR-L、G36C、FAMASの表記とゲーム内での分類。"
+      }
+    ]
+  },
+  {
+    "id": "famas-f1",
+    "name": "ファマス F1",
+    "originalName": "FAMAS F1",
+    "category": "rifle",
+    "subcategory": "ブルパップ式小銃",
+    "kind": "type",
+    "brand": "MAS",
+    "introducedYear": 1978,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "mf-famas"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "サン＝テティエンヌ造兵廠。FAMASという名には同造兵廠のフランス語名が含まれる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mf-famas"
+        ]
+      },
+      "origin": {
+        "text": "フランス。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mf-famas"
+        ]
+      },
+      "history": {
+        "text": "フランス陸軍は1978年にFAMASを採用し、1981年に配備を始めた。最初の量産型がF1。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mf-famas"
+        ]
+      },
+      "appearance": {
+        "text": "本体の上に長い持ち手があり、弾倉は握りの後方に位置する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mf-famas"
+        ]
+      },
+      "culture": {
+        "text": "『メタルギア アシッド』のカード解説と『PUBG: BATTLEGROUNDS』の武器一覧での表記は「FAMAS」。どちらも一覧の名称だけではF1と特定できない。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "konami-mga",
+          "pubg-ar"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "印刷工房で、職人が古い図版を小さなカードに刷り直す。",
+      "rationale": "長い持ち手と本体の隙間が黒く埋まらないよう、原寸と縮小版の試し刷りを並べる。",
+      "counterpoint": "収集家は、持ち手がつぶれて見える初版だけを探し続けている。",
+      "matches": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "aesthetic": [
+          "前衛"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "活版印刷の版",
+        "校正紙",
+        "カードケース"
+      ]
+    },
+    "tags": [
+      "PUBG",
+      "メタルギア",
+      "フランス",
+      "ゲーム",
+      "実銃",
+      "小銃",
+      "ライフル",
+      "ブルパップ",
+      "メタルギアアシッド",
+      "METAL GEAR ACID",
+      "MGA",
+      "ファーマス",
+      "FA-MAS",
+      "AR"
+    ],
+    "palette": [
+      "#39332F",
+      "#554D44",
+      "#8A7C6B",
+      "#B7A694"
+    ],
+    "relatedIds": [
+      "steyr-aug",
+      "fn-scar-l"
+    ],
+    "sources": [
+      {
+        "id": "mf-famas",
+        "publisher": "Military Factory",
+        "title": "MAS FAMAS Bullpup Assault Rifle",
+        "url": "https://www.militaryfactory.com/smallarms/detail.php?smallarms_id=79",
+        "checkedAt": "2026-12-29",
+        "scope": "生産元、フランス陸軍の採用年、初期型と持ち手の特徴。"
+      },
+      {
+        "id": "konami-mga",
+        "publisher": "コナミ",
+        "title": "METAL GEAR ACID",
+        "url": "https://www.konami.com/mg/archive/mga/japanese/game_play_play2.html",
+        "checkedAt": "2026-12-29",
+        "scope": "ゲーム内でのFAMASの表記とカードの説明。"
+      },
+      {
+        "id": "pubg-ar",
+        "publisher": "KRAFTON",
+        "title": "PUBG: BATTLEGROUNDS 武器一覧（AR）",
+        "url": "https://www.pubg.com/ja/game-info/weapons/ar",
+        "checkedAt": "2026-12-29",
+        "scope": "AUG、SCAR-L、G36C、FAMASの表記とゲーム内での分類。"
+      }
+    ]
+  },
+  {
+    "id": "accuracy-international-awm",
+    "name": "アキュラシー・インターナショナル AWM",
+    "originalName": "Accuracy International AWM",
+    "category": "rifle",
+    "subcategory": "ボルトアクション式狙撃銃",
+    "kind": "type",
+    "brand": "Accuracy International",
+    "introducedYear": 1996,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "mf-awm"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "アキュラシー・インターナショナル社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mf-awm"
+        ]
+      },
+      "origin": {
+        "text": "英国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mf-awm"
+        ]
+      },
+      "history": {
+        "text": "1996年に同社の製品に加わった。AWMは「Arctic Warfare Magnum」の略。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mf-awm"
+        ]
+      },
+      "appearance": {
+        "text": "銃床に、頬を載せる部分と肩に当てる部分があり、それぞれ位置を調整できる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "mf-awm"
+        ]
+      },
+      "culture": {
+        "text": "『PUBG: BATTLEGROUNDS』では「AWM」の名でSRの一覧に掲載されている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pubg-sr"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "辞書の編集者が、取材ノートの「AWM」をメーカー名の索引から型式の索引へ移す。",
+      "rationale": "手書きの略称の横に正式名を併記し、写真に付いた説明札の誤植を見つける。",
+      "counterpoint": "写真家は古い札も一緒に写さないと、訂正の経緯が伝わらないと主張する。",
+      "matches": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "英国"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "取材ノート",
+        "索引カード",
+        "説明札"
+      ]
+    },
+    "tags": [
+      "PUBG",
+      "英国",
+      "狙撃銃",
+      "ゲーム",
+      "実銃",
+      "小銃",
+      "ライフル",
+      "Arctic Warfare Magnum",
+      "アークティックウォーフェアマグナム",
+      "SR"
+    ],
+    "palette": [
+      "#555237",
+      "#838155",
+      "#A7A380",
+      "#282723"
+    ],
+    "relatedIds": [
+      "remington-m24",
+      "mauser-kar98k"
+    ],
+    "sources": [
+      {
+        "id": "mf-awm",
+        "publisher": "Military Factory",
+        "title": "Accuracy International AWM (Arctic Warfare Magnum)",
+        "url": "https://www.militaryfactory.com/smallarms/detail.php?smallarms_id=1034",
+        "checkedAt": "2026-12-29",
+        "scope": "英国の製造元、登場年と銃床の外観。"
+      },
+      {
+        "id": "pubg-sr",
+        "publisher": "KRAFTON",
+        "title": "PUBG: BATTLEGROUNDS 武器一覧（SR）",
+        "url": "https://www.pubg.com/ja/game-info/weapons/sr",
+        "checkedAt": "2026-12-29",
+        "scope": "Kar98k、M24、AWMの表記とゲーム内での分類。"
+      }
+    ]
+  },
+  {
+    "id": "simonov-sks",
+    "name": "シモノフ SKS",
+    "originalName": "Simonov SKS-45",
+    "category": "rifle",
+    "subcategory": "半自動小銃",
+    "kind": "type",
+    "brand": "",
+    "introducedYear": 1949,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "ar-sks-carbine"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "設計はセルゲイ・シモノフ。初期の製造所の一つにトゥーラ造兵廠がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-sks-carbine",
+          "ar-sks-history"
+        ]
+      },
+      "origin": {
+        "text": "ソビエト連邦。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-sks-carbine"
+        ]
+      },
+      "history": {
+        "text": "ソ連軍が1949年に採用した。SKS-45の「45」は制式名に含まれる1945年を指す。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-sks-carbine"
+        ]
+      },
+      "appearance": {
+        "text": "硬い木材を使った銃床が、金属部分を下から包む。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "ar-sks-history"
+        ]
+      },
+      "culture": {
+        "text": "『PUBG: BATTLEGROUNDS』の公式一覧では「SKS」と表記され、DMRに分類される。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "pubg-dmr"
+        ]
+      }
+    },
+    "creative": {
+      "summary": "古書店主が、戦後の資料に記された二つの年を見て目録の発行年欄を空白に戻す。",
+      "rationale": "型式の数字と採用年の違いを確かめても、その本を印刷した年までは分からない。",
+      "counterpoint": "買い手の研究者は、裏表紙の値札と書店印から本の流通時期を絞り込む。",
+      "matches": {
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ]
+      },
+      "gestures": [],
+      "props": [
+        "古書目録",
+        "書店印",
+        "値札"
+      ]
+    },
+    "tags": [
+      "PUBG",
+      "ソ連",
+      "半自動",
+      "ゲーム",
+      "実銃",
+      "小銃",
+      "ライフル",
+      "SKS45",
+      "SKSカービン",
+      "シモノフ",
+      "ソビエト",
+      "DMR"
+    ],
+    "palette": [
+      "#884626",
+      "#BD6C32",
+      "#D59957",
+      "#3F3931"
+    ],
+    "relatedIds": [
+      "garand-m1",
+      "ak-47"
+    ],
+    "sources": [
+      {
+        "id": "ar-sks-carbine",
+        "publisher": "American Rifleman",
+        "title": "I Have This Old Gun: Russian SKS-45 Carbine",
+        "url": "https://www.americanrifleman.org/content/i-have-this-old-gun-russian-sks-45-carbine/",
+        "checkedAt": "2026-12-29",
+        "scope": "設計者、ソ連での採用年と制式名。"
+      },
+      {
+        "id": "ar-sks-history",
+        "publisher": "American Rifleman",
+        "title": "A Look Back at the SKS-45 Rifle",
+        "url": "https://www.americanrifleman.org/content/a-look-back-at-the-sks-45-rifle/",
+        "checkedAt": "2026-12-29",
+        "scope": "初期の製造所と銃床の素材。"
+      },
+      {
+        "id": "pubg-dmr",
+        "publisher": "KRAFTON",
+        "title": "PUBG: BATTLEGROUNDS 武器一覧（DMR）",
+        "url": "https://www.pubg.com/ja/game-info/weapons/dmr",
+        "checkedAt": "2026-12-29",
+        "scope": "SKSの表記とゲーム内での分類。"
+      }
+    ]
   }
 ]

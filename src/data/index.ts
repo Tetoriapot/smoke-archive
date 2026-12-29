@@ -37,7 +37,7 @@ export const armsCatalog = {
   path: "/arms",
   label: "銃・護身具図鑑",
   description: "銃や護身具の外観、素材、歴史を調べられます。人物設定や小道具の案も掲載しています。",
-  placeholder: "名称・型番・キーワードで検索",
+  placeholder: "名称・型番・作品名・キーワードで検索",
   filename: "SMOKE-ARCHIVE_銃・護身具",
   items: arms as Item[],
   categories: armsCategories,
