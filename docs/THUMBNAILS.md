@@ -1,16 +1,16 @@
 # サムネイルの作成記録
 
-2026年12月29日と30日に、Codex内蔵の画像生成ツール（imagegen）で図版49枚を作成しました。各図版から切り出した387点と、個別に描いた古式銃8点、拳銃20点、小銃12点、ナイフ16点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
+2026年12月29日から31日までに、Codex内蔵の画像生成ツール（imagegen）で図版51枚を作成しました。各図版から切り出した403点と、個別に描いた古式銃8点、拳銃20点、小銃12点、ナイフ16点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
 
 ## 出所と利用範囲
 
-全445点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
+全461点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
 
 生成物の権利については、[OpenAIの利用規約](https://openai.com/policies/terms-of-use/)の「Ownership of content」と[サービス契約](https://openai.com/policies/services-agreement/)の第4条を確認しました。OpenAIとの関係では、適用法が認める範囲で利用者または契約者が出力を所有します。この記録は各メーカーからの商標の使用許諾を示すものではありません。
 
 アプリでは同梱の画像を読み込みます。実行時に画像生成サービスへの通信は発生しません。資料JSONや設定帳の保存形式は変わりません。
 
-## 図版1〜9・12〜15・19〜22・24・25・27・28・31・32・35〜37・39〜49の生成プロンプトの共通部分
+## 図版1〜9・12〜15・19〜22・24・25・27・28・31・32・35〜37・39〜51の生成プロンプトの共通部分
 
 各図版のプロンプトは、共通部分の後に図版ごとの本文を続けたものです。資料IDは図版の左上から、各行の左、右の順に並べています。
 
@@ -913,3 +913,37 @@ Row 4 right: a closed upright contemporary dark charcoal gray rectangular cigare
 ```
 
 図版46は台湾・インドネシア・韓国、47は欧州、48は米国・ブラジル、49は日本の紙巻きです。箱や缶を見分けやすいように、図柄と配色は創作用にアレンジしています。
+
+## 図版50
+
+`cig-glory`、`cig-corona-jp`、`cig-fuji`、`cig-pearl`、`cig-ikoi`、`cig-midori-jp`、`cig-olympias`、`cig-marina`
+
+```text
+A museum plate of eight historic Japanese cigarette packets between 1928 and 1976. Lay each closed paper box at a slight angle, showing one narrow side and the whole main face. All eight distinct. Do not draw words, inscriptions, numbers, letters, brand marks or logos. No loose cigarettes. Printed pictures on each box only. From top to bottom:
+Row 1 left: small horizontal ivory and pale golden yellow paper box from 1928, decorative Japanese imperial era commemorative illustration of a pair of elegant cranes in flight among mauve and red flowing clouds with delicate gold edging.
+Row 1 right: 1946 slightly shabby thin landscape rectangular packet with a large annular eclipse, black circle with a burning gold rim and coral orange sun rays on a deep indigo sky.
+Row 2 left: slim early 1950s horizontal slide drawer cigarette box, illustration of Mt Fuji with a snow cap, white peak on dark blue with fine gold framing lines, pale sage foothills, a sliver of inner drawer visible.
+Row 2 right: late 1950s vertical cream and pale pink folded paper pack with a fine silver stripe near the top, large detailed printed illustration of an open pearl oyster shell with one pearl on its blue-green inner surface.
+Row 3 left: soft pack, vertical, warm brown ochre sides with a bright yellow folded top, small horizontal white stylized flock of swallows on the front, 1950s utilitarian design.
+Row 3 right: a mint green, cream and forest green upright mid-century paper pack. Printed geometric diagonal panels and a small pattern of three mint leaves, fine creased corners.
+Row 4 left: a slim Japanese 1963 commemorative horizontal paper drawer box with a stylized ancient Greek running athlete silhouette printed in brick-red on a buff ground, fine geometric key pattern on blue border, no Olympic symbols.
+Row 4 right: white and bright navy upright 1970s paper packet, bold graphic wind-filled white sails of a ship on a cobalt sea with a little red pennant, geometric red and yellow stripe.
+```
+
+## 図版51
+
+`cig-tw-red-jasmine`、`cig-export-ca`、`cig-tw-shichisei`、`cig-parliament`、`cig-tw-akebono`、`cig-lark`、`cig-winfield`、`cig-brandon-slims`
+
+```text
+A museum plate of eight distinct historical cigarette packets, slightly tilted on a tabletop. All graphics printed on paper board, showing fine creases and slight wear. One complete closed box in each cell. Leave clear vertical separation. No lettering, no logos, no numerals, no loose cigarettes. From upper left:
+Row 1 left: 1922 Taiwanese small thin vermilion red flat horizontal packet with antique golden linework and a botanical illustration of two pale jasmine blossoms on a sprig, cream border.
+Row 1 right: 1935 vintage Canadian cigarette soft pack, upright cream packet with a small green Scottish tartan patterned shield, broad navy and red tartan stripe across the bottom and a thin border.
+Row 2 left: 1930 thin horizontal packet, emerald green, antique pale ink landscape of a mountain range with seven little cream-colored stars in the sky, printed fine border.
+Row 2 right: 1956 classic upright white hard flip-top box with bright medium blue upper panel and a pair of very fine gold line accents, small abstract column pattern. Spare and clean.
+Row 3 left: 1935 small thin rectangular horizontal box in blue and white, intricate vintage ocean woodcut print of a wooden double masted junk with battened sails and a rising pale sun on the waves, white edging.
+Row 3 right: a soft upright 1960s American deep burgundy-red packet, folded edges, an engraved tiny gold songbird on a plain dark wine field with double fine white border and silver foil edge at top.
+Row 4 left: stout slightly wider upright 1976 red-orange and ivory pack with navy diagonal broad stripe, small gold oval at center, 1970s geometric design.
+Row 4 right: a notably wide rectangular folded 1988 forty-cigarette carton, landscape format, pearl grey-white with angled modern bands of dusty lilac, golden ochre and dark teal, stylized pinstripes. No letters.
+```
+
+図版50には昭和の日本の紙巻きを、図版51には台湾、カナダ、米国、オーストラリアの紙巻きを描きました。包装の図柄と配色は創作用にアレンジしています。

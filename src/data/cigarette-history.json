@@ -5193,5 +5193,2696 @@
         "scope": "2023年の発売日、カプセルを含むフィルター、メーカーによる香りの説明。"
       }
     ]
+  },
+  {
+    "id": "cig-glory",
+    "name": "グローリー（御大典記念）",
+    "originalName": "Glory (1928)",
+    "category": "cigarette",
+    "subcategory": "即位記念の両切たばこ",
+    "kind": "product",
+    "brand": "グローリー",
+    "introducedYear": 1928,
+    "discontinuedYear": null,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "cig-archive-glory",
+      "cig-archive-pre"
+    ],
+    "statusSourceIds": [
+      "cig-archive-glory"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "大蔵省専売局。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-pre"
+        ]
+      },
+      "origin": {
+        "text": "日本。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-glory"
+        ]
+      },
+      "history": {
+        "text": "1928年、昭和天皇の即位を記念して「昭和」とともに発売。期間限定の記念たばこで、販売終了年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-glory",
+          "cig-archive-pre"
+        ]
+      },
+      "appearance": {
+        "text": "10本入りの両切たばこ。箱のデザインは岡田三郎助が手がけた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-glory",
+          "cig-archive-pre"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "専売局が「バット」の生産設備の一部をこの銘柄に回したため、当時の「バット」の品不足が長引いた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-pre"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "式典の写真を整理する記者が、空き箱を写真の束にはさんで即位の年を示す。",
+      "rationale": "即位を記念した銘柄なら、写真に年を書き込まずに撮影時期を伝えられる。",
+      "counterpoint": "同僚の画家は式典よりも箱の図案を誰が描いたかに関心を持つ。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "和装"
+        ]
+      },
+      "gestures": [
+        "箱を写真の間にすべり込ませる"
+      ],
+      "props": [
+        "記念写真",
+        "封筒",
+        "万年筆"
+      ]
+    },
+    "tags": [
+      "日本",
+      "昭和",
+      "1920年代",
+      "両切",
+      "記念たばこ",
+      "御大典",
+      "即位式",
+      "岡田三郎助",
+      "10本入り",
+      "グローリイ",
+      "即位記念の両切たばこ",
+      "紙巻きたばこ",
+      "紙巻き",
+      "作家",
+      "几帳面",
+      "伝統"
+    ],
+    "palette": [
+      "#d7ab59",
+      "#8d3241",
+      "#e7d9bf"
+    ],
+    "relatedIds": [
+      "cig-yachiyo",
+      "golden-bat",
+      "cig-hibiki"
+    ],
+    "sources": [
+      {
+        "id": "cig-archive-glory",
+        "title": "パッケージで時間旅行　記念・観光たばこの世界（戦前の記念たばこ）",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://newscast.jp/news/7237003",
+        "checkedAt": "2026-12-31",
+        "scope": "昭和天皇の即位記念としての発売、期間限定の性格、写真4のデザイン担当者。"
+      },
+      {
+        "id": "cig-archive-pre",
+        "title": "昭和財政史　昭和初期のたばこ専売制度",
+        "publisher": "財務省財務総合政策研究所",
+        "url": "https://www.mof.go.jp/pri/publication/policy_history/series/senzen/07_01.pdf#page=71",
+        "checkedAt": "2026-12-31",
+        "scope": "「グローリー」の種別と本数。製造に伴う「バット」の供給への影響。"
+      }
+    ]
+  },
+  {
+    "id": "cig-corona-jp",
+    "name": "コロナ（戦後の両切）",
+    "originalName": "Corona (1946)",
+    "category": "cigarette",
+    "subcategory": "自由販売の両切たばこ",
+    "kind": "brand",
+    "brand": "コロナ",
+    "introducedYear": 1946,
+    "discontinuedYear": 1949,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "cig-archive-litho",
+      "cig-archive-post",
+      "cig-archive-corona"
+    ],
+    "statusSourceIds": [
+      "cig-archive-corona"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "大蔵省専売局。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-post"
+        ]
+      },
+      "origin": {
+        "text": "日本。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-post"
+        ]
+      },
+      "history": {
+        "text": "1946年1月に「ピース」と同時に発売。配給の続いていた時期に、配給の枠外で販売された。1949年5月に販売終了。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-post",
+          "cig-archive-litho",
+          "cig-archive-corona"
+        ]
+      },
+      "appearance": {
+        "text": "10本入りの両切たばこ。包装の収集記録によると、公募で選ばれた金環食の絵が箱に描かれていた。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cig-archive-corona",
+          "cig-archive-eclipse"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "京都市立芸術大学には「コロナ」と「ピース」の包装を印刷するための石版が残る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-litho"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "家計簿をつける店主が、日食の絵の空き箱に配給外の領収書をまとめる。",
+      "rationale": "配給品と自由販売品を分けて記帳する場面で、箱の役割が分かる。",
+      "counterpoint": "帳簿を継いだ息子は、領収書よりも箱に残る古い値書きを調べる。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "和装"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "紙片を二つに折って箱にしまう"
+      ],
+      "props": [
+        "家計簿",
+        "領収書",
+        "そろばん"
+      ]
+    },
+    "tags": [
+      "日本",
+      "昭和",
+      "1940年代",
+      "両切",
+      "自由販売",
+      "戦後",
+      "金環食",
+      "金環日食",
+      "石版",
+      "10本入り",
+      "自由販売の両切たばこ",
+      "紙巻きたばこ",
+      "紙巻き",
+      "経営者",
+      "几帳面",
+      "実用"
+    ],
+    "palette": [
+      "#282d49",
+      "#e1943a",
+      "#c46740"
+    ],
+    "relatedIds": [
+      "peace",
+      "cig-shinsei",
+      "cig-hikari"
+    ],
+    "sources": [
+      {
+        "id": "cig-archive-litho",
+        "title": "京都市立芸術大学所蔵の石版について",
+        "publisher": "京都市立芸術大学",
+        "url": "https://www.kcua.ac.jp/arc/wp/wp-content/uploads/2025/11/SLP.pdf#page=12",
+        "checkedAt": "2026-12-31",
+        "scope": "「コロナ」の発売年と印刷用の石版。「いこい」の配色変更と販売期間。"
+      },
+      {
+        "id": "cig-archive-post",
+        "title": "昭和財政史　戦中戦後のたばこ供給強化策と専売益金確保",
+        "publisher": "財務省財務総合政策研究所",
+        "url": "https://www.mof.go.jp/pri/publication/policy_history/series/syusenkouwa/09_04.pdf#page=7",
+        "checkedAt": "2026-12-31",
+        "scope": "「コロナ」と「ピース」を両切の自由販売品として売り出した経緯。"
+      },
+      {
+        "id": "cig-archive-corona",
+        "title": "昭和財政史　公社制以降のたばこ専売の推移",
+        "publisher": "財務省財務総合政策研究所",
+        "url": "https://www.mof.go.jp/pri/publication/policy_history/series/syusenkouwa/09_04.pdf#page=79",
+        "checkedAt": "2026-12-31",
+        "scope": "表5-9の「コロナ」の規格と販売終了年月。戦後の「憩」の終了時期。"
+      },
+      {
+        "id": "cig-archive-eclipse",
+        "title": "終戦直後のたばこ　コロナとピースの包装",
+        "publisher": "アリタリアfuji（包装の収集記録）",
+        "url": "https://ameblo.jp/alitalia-yasuto/entry-12724188557.html",
+        "checkedAt": "2026-12-31",
+        "scope": "収集家が紹介する「コロナ」の金環食の図柄と公募。"
+      }
+    ]
+  },
+  {
+    "id": "cig-fuji",
+    "name": "富士（両切）",
+    "originalName": "Fuji (1953)",
+    "category": "cigarette",
+    "subcategory": "引き出し式の紙箱",
+    "kind": "brand",
+    "brand": "富士",
+    "introducedYear": 1953,
+    "discontinuedYear": null,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "cig-archive-pack",
+      "cig-archive-law53"
+    ],
+    "statusSourceIds": [
+      "cig-archive-pack"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "日本専売公社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-law53"
+        ]
+      },
+      "origin": {
+        "text": "日本。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-law53"
+        ]
+      },
+      "history": {
+        "text": "1953年に20本入りが登場。1955年に10本入りが加わった。収集記録によると、20本入りは1957年、10本入りは1974年に製造を終了。販売終了年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-pack",
+          "cig-archive-law53",
+          "cig-archive-gifu"
+        ]
+      },
+      "appearance": {
+        "text": "1953年の規格では長さ70ミリ、内周27ミリの両切たばこ。外箱から内箱を引き出す形式で、20本入りと10本入りで開け方は同じ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-law53",
+          "cig-archive-pack"
+        ]
+      },
+      "aroma": {
+        "text": "1953年の規格は黄色種の葉を80％以上使い、加香するもの。香りの種類は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-law53"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "時計職人が「富士」の空き箱を引き出し、預かった時計のねじを数える。",
+      "rationale": "内箱を少しずつ引き出せば、小さな部品が順に現れる。",
+      "counterpoint": "客の方は隣の大きな箱を指し、前に来たときとの違いを話し始める。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "親指で内箱を押し出す"
+      ],
+      "props": [
+        "時計",
+        "ねじ",
+        "ピンセット"
+      ]
+    },
+    "tags": [
+      "日本",
+      "昭和",
+      "1950年代",
+      "両切",
+      "ふじ",
+      "引き出し式",
+      "シェル＆スライド",
+      "20本入り",
+      "10本入り",
+      "引き出し式の紙箱",
+      "紙巻きたばこ",
+      "紙巻き",
+      "職人",
+      "寡黙",
+      "実用"
+    ],
+    "palette": [
+      "#26446f",
+      "#eae7d6",
+      "#b8a26a"
+    ],
+    "relatedIds": [
+      "cig-pearl",
+      "cig-ikoi",
+      "peace"
+    ],
+    "sources": [
+      {
+        "id": "cig-archive-pack",
+        "title": "日本専売公社の両切たばこ　富士・パール・みどり・オリンピアスほか",
+        "publisher": "アリタリアfuji（包装の収集記録）",
+        "url": "https://ameblo.jp/alitalia-yasuto/entry-12724040470.html",
+        "checkedAt": "2026-12-31",
+        "scope": "各銘柄の包装と入数、製造中止の記録。「富士」の20本入りと10本入りの発売時期。"
+      },
+      {
+        "id": "cig-archive-law53",
+        "title": "昭和28年法律第27号　日本専売公社製造たばこ価格表",
+        "publisher": "衆議院",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01519530328027.htm",
+        "checkedAt": "2026-12-31",
+        "scope": "1953年の「富士」の区分、長さ、内周、原料の規格。"
+      },
+      {
+        "id": "cig-archive-gifu",
+        "title": "令和5年度年報　たばこの展示資料一覧",
+        "publisher": "岐阜市歴史博物館",
+        "url": "https://www.rekihaku.gifu.gifu.jp/gmh/wp-content/uploads/2024/12/R5nenpo.pdf#page=23",
+        "checkedAt": "2026-12-31",
+        "scope": "資料26〜30、38、104〜105。発売年、箱の種類、デザイナー、色違いの包装。"
+      }
+    ]
+  },
+  {
+    "id": "cig-pearl",
+    "name": "パール（専売公社）",
+    "originalName": "Pearl (1955)",
+    "category": "cigarette",
+    "subcategory": "真珠貝を描いた両切たばこ",
+    "kind": "brand",
+    "brand": "パール",
+    "introducedYear": 1955,
+    "discontinuedYear": null,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "cig-archive-gifu",
+      "cig-archive-pack"
+    ],
+    "statusSourceIds": [
+      "cig-archive-pack"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "日本専売公社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-law56",
+          "cig-archive-pack"
+        ]
+      },
+      "origin": {
+        "text": "日本。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-gifu",
+          "cig-archive-law56"
+        ]
+      },
+      "history": {
+        "text": "1955年10月に10本入り、翌月に20本入りを発売。収集記録では10本入りは1961年、20本入りは1966年に製造を終了した。販売終了年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-gifu",
+          "cig-archive-pack"
+        ]
+      },
+      "appearance": {
+        "text": "10本入りは内箱を引き出す紙箱。20本入りの包装を見比べた収集家によると、1957年に上部に銀線が加わり、1965年には真珠貝と文字が小さくなった。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cig-archive-pack"
+        ]
+      },
+      "aroma": {
+        "text": "1956年の規格には、黄色種の葉を40％以上使い、オリエント葉を配合するとある。味の評価は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-law56"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "装丁家が手帳に貼った二枚の包み紙を並べ、真珠貝の大きさを測る。",
+      "rationale": "同じ銘柄の図案を見比べると、包装の年代を絞れる。",
+      "counterpoint": "隣の印刷工は絵の大小よりも、上端に銀の線があるかを先に見る。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "和装"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "透明な定規を貝の絵に重ねる"
+      ],
+      "props": [
+        "定規",
+        "手帳",
+        "包み紙"
+      ]
+    },
+    "tags": [
+      "日本",
+      "昭和",
+      "1950年代",
+      "両切",
+      "真珠貝",
+      "銀線",
+      "10本入り",
+      "20本入り",
+      "シェル＆スライド",
+      "真珠貝を描いた両切たばこ",
+      "紙巻きたばこ",
+      "紙巻き",
+      "芸術家",
+      "几帳面",
+      "洗練"
+    ],
+    "palette": [
+      "#d39b8c",
+      "#458580",
+      "#efe7d1"
+    ],
+    "relatedIds": [
+      "cig-fuji",
+      "cig-ikoi",
+      "cig-midori-jp"
+    ],
+    "sources": [
+      {
+        "id": "cig-archive-gifu",
+        "title": "令和5年度年報　たばこの展示資料一覧",
+        "publisher": "岐阜市歴史博物館",
+        "url": "https://www.rekihaku.gifu.gifu.jp/gmh/wp-content/uploads/2024/12/R5nenpo.pdf#page=23",
+        "checkedAt": "2026-12-31",
+        "scope": "資料26〜30、38、104〜105。発売年、箱の種類、デザイナー、色違いの包装。"
+      },
+      {
+        "id": "cig-archive-pack",
+        "title": "日本専売公社の両切たばこ　富士・パール・みどり・オリンピアスほか",
+        "publisher": "アリタリアfuji（包装の収集記録）",
+        "url": "https://ameblo.jp/alitalia-yasuto/entry-12724040470.html",
+        "checkedAt": "2026-12-31",
+        "scope": "各銘柄の包装と入数、製造中止の記録。「富士」の20本入りと10本入りの発売時期。"
+      },
+      {
+        "id": "cig-archive-law56",
+        "title": "昭和31年法律第3号　製造たばこの定価に関する改正",
+        "publisher": "衆議院",
+        "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/houritsu/02419560223003.htm",
+        "checkedAt": "2026-12-31",
+        "scope": "「パール」と「いこい」の原料に関する規格。"
+      }
+    ]
+  },
+  {
+    "id": "cig-ikoi",
+    "name": "いこい（日本専売公社）",
+    "originalName": "Ikoi (1956)",
+    "category": "cigarette",
+    "subcategory": "包装の色が変わった両切たばこ",
+    "kind": "brand",
+    "brand": "いこい",
+    "introducedYear": 1956,
+    "discontinuedYear": 1974,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "cig-archive-gifu",
+      "cig-archive-litho"
+    ],
+    "statusSourceIds": [
+      "cig-archive-litho"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "日本専売公社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-law56",
+          "cig-archive-ikoi"
+        ]
+      },
+      "origin": {
+        "text": "日本。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-litho"
+        ]
+      },
+      "history": {
+        "text": "1956年発売。1968年5月に包装の色を変え、1974年4月まで販売した。漢字表記の「憩」は1952年2月に販売を終えた別の銘柄。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-litho",
+          "cig-archive-gifu",
+          "cig-archive-corona"
+        ]
+      },
+      "appearance": {
+        "text": "両切たばこ。収集家の記録では初期の包装は茶色で、開封部は黄色。1968年の改版で地色が黄土色系から焦げ茶色に変わった。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cig-archive-litho",
+          "cig-archive-ikoi"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "京都市立芸術大学で確認されたたばこ包装用の石版のうち、最も新しい図案は改版前の「いこい」。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-litho"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "映画の小道具係が、撮影年を書いた封筒から黄土色の包み紙を取り出す。",
+      "rationale": "1968年の配色変更を境に、同じ名前の包装を使い分けられる。",
+      "counterpoint": "監督は色の違いに気づかず、台本の「憩」という漢字だけを直す。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "二枚の包みを窓際で重ねて透かす"
+      ],
+      "props": [
+        "撮影台本",
+        "仕分け封筒",
+        "色見本"
+      ]
+    },
+    "tags": [
+      "日本",
+      "昭和",
+      "1950年代",
+      "両切",
+      "石版",
+      "黄土色",
+      "茶色",
+      "ひらがな",
+      "包装の色が変わった両切たばこ",
+      "紙巻きたばこ",
+      "紙巻き",
+      "職人",
+      "几帳面",
+      "実用"
+    ],
+    "palette": [
+      "#aa693b",
+      "#e6b443",
+      "#e8d8b8"
+    ],
+    "relatedIds": [
+      "cig-fuji",
+      "cig-pearl",
+      "cig-shinsei"
+    ],
+    "sources": [
+      {
+        "id": "cig-archive-gifu",
+        "title": "令和5年度年報　たばこの展示資料一覧",
+        "publisher": "岐阜市歴史博物館",
+        "url": "https://www.rekihaku.gifu.gifu.jp/gmh/wp-content/uploads/2024/12/R5nenpo.pdf#page=23",
+        "checkedAt": "2026-12-31",
+        "scope": "資料26〜30、38、104〜105。発売年、箱の種類、デザイナー、色違いの包装。"
+      },
+      {
+        "id": "cig-archive-litho",
+        "title": "京都市立芸術大学所蔵の石版について",
+        "publisher": "京都市立芸術大学",
+        "url": "https://www.kcua.ac.jp/arc/wp/wp-content/uploads/2025/11/SLP.pdf#page=12",
+        "checkedAt": "2026-12-31",
+        "scope": "「コロナ」の発売年と印刷用の石版。「いこい」の配色変更と販売期間。"
+      },
+      {
+        "id": "cig-archive-law56",
+        "title": "昭和31年法律第3号　製造たばこの定価に関する改正",
+        "publisher": "衆議院",
+        "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/houritsu/02419560223003.htm",
+        "checkedAt": "2026-12-31",
+        "scope": "「パール」と「いこい」の原料に関する規格。"
+      },
+      {
+        "id": "cig-archive-ikoi",
+        "title": "両切たばこ「いこい」　1968年のパッケージ",
+        "publisher": "アリタリアfuji（包装の収集記録）",
+        "url": "https://ameblo.jp/alitalia-yasuto/entry-12722950967.html",
+        "checkedAt": "2026-12-31",
+        "scope": "初期の開封部の色と改版後の地色。"
+      },
+      {
+        "id": "cig-archive-corona",
+        "title": "昭和財政史　公社制以降のたばこ専売の推移",
+        "publisher": "財務省財務総合政策研究所",
+        "url": "https://www.mof.go.jp/pri/publication/policy_history/series/syusenkouwa/09_04.pdf#page=79",
+        "checkedAt": "2026-12-31",
+        "scope": "表5-9の「コロナ」の規格と販売終了年月。戦後の「憩」の終了時期。"
+      }
+    ]
+  },
+  {
+    "id": "cig-midori-jp",
+    "name": "みどり（日本専売公社）",
+    "originalName": "Midori (1957)",
+    "category": "cigarette",
+    "subcategory": "薄荷入りの両切たばこ",
+    "kind": "brand",
+    "brand": "みどり",
+    "introducedYear": 1957,
+    "discontinuedYear": null,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "cig-archive-mint"
+    ],
+    "statusSourceIds": [
+      "cig-archive-pack"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "日本専売公社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-mint"
+        ]
+      },
+      "origin": {
+        "text": "日本。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-mint"
+        ]
+      },
+      "history": {
+        "text": "1957年8月1日に試験販売を開始。翌年、販売を続けるための法案が国会で審議された。収集記録では1965年9月に製造終了。販売終了年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-mint",
+          "cig-archive-pack"
+        ]
+      },
+      "appearance": {
+        "text": "20本入り。フィルターの付かない両切たばこ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-mint",
+          "cig-archive-pack"
+        ]
+      },
+      "aroma": {
+        "text": "収集記録では、葉に薄荷の成分を加えたメンソールたばこと紹介されている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cig-archive-pack"
+        ]
+      },
+      "culture": {
+        "text": "1958年の衆議院本会議では、1957年7月に試験販売を始めたフィルター付きの「ホープ」とともに取り上げられた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-mint"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "資料室の職員が「みどり」と「ホープ」の試験販売の日付を別々のカードに転記する。",
+      "rationale": "同じ議事録に両切とフィルター付きの二銘柄が並び、発売月も比べられる。",
+      "counterpoint": "助手は年代順のカードを箱の形ごとに並べ直す。",
+      "matches": {
+        "age": [
+          "20代"
+        ],
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "月の数字を指で追って一枚ずつ記す"
+      ],
+      "props": [
+        "索引カード",
+        "議事録",
+        "鉛筆"
+      ]
+    },
+    "tags": [
+      "日本",
+      "昭和",
+      "1950年代",
+      "両切",
+      "はっか",
+      "薄荷",
+      "メントール",
+      "メンソール",
+      "試製販売",
+      "20本入り",
+      "薄荷入りの両切たばこ",
+      "紙巻きたばこ",
+      "紙巻き",
+      "研究者",
+      "几帳面",
+      "実用"
+    ],
+    "palette": [
+      "#426642",
+      "#a0bd9e",
+      "#eee6d5"
+    ],
+    "relatedIds": [
+      "hope-10",
+      "cig-ikoi",
+      "cig-pearl"
+    ],
+    "sources": [
+      {
+        "id": "cig-archive-mint",
+        "title": "第28回国会　衆議院本会議第13号（1958年3月6日）",
+        "publisher": "国立国会図書館",
+        "url": "https://kokkai.ndl.go.jp/simple/detail?minId=102805254X01319580306&spkNum=4",
+        "checkedAt": "2026-12-31",
+        "scope": "「みどり」の試製販売開始日、紙巻きの種別、継続販売のための法案。"
+      },
+      {
+        "id": "cig-archive-pack",
+        "title": "日本専売公社の両切たばこ　富士・パール・みどり・オリンピアスほか",
+        "publisher": "アリタリアfuji（包装の収集記録）",
+        "url": "https://ameblo.jp/alitalia-yasuto/entry-12724040470.html",
+        "checkedAt": "2026-12-31",
+        "scope": "各銘柄の包装と入数、製造中止の記録。「富士」の20本入りと10本入りの発売時期。"
+      }
+    ]
+  },
+  {
+    "id": "cig-olympias",
+    "name": "オリンピアス（両切）",
+    "originalName": "Olympias (Plain)",
+    "category": "cigarette",
+    "subcategory": "東京五輪の寄付金付きたばこ",
+    "kind": "product",
+    "brand": "オリンピアス",
+    "introducedYear": 1963,
+    "discontinuedYear": null,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "cig-archive-gifu",
+      "cig-archive-games"
+    ],
+    "statusSourceIds": [
+      "cig-archive-pack"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "日本専売公社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-pack"
+        ]
+      },
+      "origin": {
+        "text": "日本。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-gifu",
+          "cig-archive-games"
+        ]
+      },
+      "history": {
+        "text": "1963年4月に両切を発売。同年12月にはフィルター付きも登場した。収集記録では両切は1964年8月に製造終了。販売終了年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-games",
+          "cig-archive-gifu",
+          "cig-archive-pack"
+        ]
+      },
+      "appearance": {
+        "text": "10本入りの引き出し式の箱。宇野亜喜良がデザインし、両切とフィルター付きで配色を変えた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-games",
+          "cig-archive-gifu",
+          "cig-archive-pack"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "売り上げの一部を1964年の東京オリンピック組織委員会に寄付し、大会の運営費などに充てた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-games"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "大会準備の事務員が、寄付金の集計表の脇に色違いの見本箱を置く。",
+      "rationale": "同じ図柄でも配色を手掛かりに両切とフィルター付きを分けられる。",
+      "counterpoint": "集計を頼まれた同僚は、二つの箱が同時に発売されたと思い込んでいる。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "二つの見本を表の列に合わせる"
+      ],
+      "props": [
+        "集計表",
+        "見本箱",
+        "卓上カレンダー"
+      ]
+    },
+    "tags": [
+      "日本",
+      "昭和",
+      "1960年代",
+      "両切",
+      "10本入り",
+      "東京五輪",
+      "東京オリンピック",
+      "寄付金",
+      "宇野亜喜良",
+      "シェル＆スライド",
+      "東京五輪の寄付金付きたばこ",
+      "紙巻きたばこ",
+      "紙巻き",
+      "会社員",
+      "几帳面",
+      "実用"
+    ],
+    "palette": [
+      "#b0512c",
+      "#264563",
+      "#d8ba86"
+    ],
+    "relatedIds": [
+      "cig-yachiyo",
+      "cig-glory",
+      "cig-fuji"
+    ],
+    "sources": [
+      {
+        "id": "cig-archive-gifu",
+        "title": "令和5年度年報　たばこの展示資料一覧",
+        "publisher": "岐阜市歴史博物館",
+        "url": "https://www.rekihaku.gifu.gifu.jp/gmh/wp-content/uploads/2024/12/R5nenpo.pdf#page=23",
+        "checkedAt": "2026-12-31",
+        "scope": "資料26〜30、38、104〜105。発売年、箱の種類、デザイナー、色違いの包装。"
+      },
+      {
+        "id": "cig-archive-games",
+        "title": "五輪マーク入りたばこ売っていた1964年東京大会",
+        "publisher": "日刊スポーツ",
+        "url": "https://www.nikkansports.com/olympic/column/edition/news/1868532.html",
+        "checkedAt": "2026-12-31",
+        "scope": "寄付金の用途、「オリンピアス」の両切とフィルター付きの発売月、1箱の本数。"
+      },
+      {
+        "id": "cig-archive-pack",
+        "title": "日本専売公社の両切たばこ　富士・パール・みどり・オリンピアスほか",
+        "publisher": "アリタリアfuji（包装の収集記録）",
+        "url": "https://ameblo.jp/alitalia-yasuto/entry-12724040470.html",
+        "checkedAt": "2026-12-31",
+        "scope": "各銘柄の包装と入数、製造中止の記録。「富士」の20本入りと10本入りの発売時期。"
+      }
+    ]
+  },
+  {
+    "id": "cig-marina",
+    "name": "マリーナ",
+    "originalName": "Marina (1972)",
+    "category": "cigarette",
+    "subcategory": "信号旗と帆船の紙巻き",
+    "kind": "brand",
+    "brand": "マリーナ",
+    "introducedYear": 1972,
+    "discontinuedYear": null,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "cig-archive-gifu",
+      "cig-archive-marina"
+    ],
+    "statusSourceIds": [
+      "cig-archive-marina"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "日本専売公社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-marina"
+        ]
+      },
+      "origin": {
+        "text": "日本。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-gifu",
+          "cig-archive-marina"
+        ]
+      },
+      "history": {
+        "text": "1972年10月発売。収集記録によると1976年7月に包装を変更し、1978年7月に製造を終えた。販売終了年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-gifu",
+          "cig-archive-marina"
+        ]
+      },
+      "appearance": {
+        "text": "フィルター付き。発売時の箱は仲條正義がデザインした。収集記録では初期の箱に信号旗が、改版後の箱に帆船が描かれている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-gifu",
+          "cig-archive-marina"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "港で絵を描く画家が、見慣れた箱の図柄が信号旗から帆船に変わったと気づく。",
+      "rationale": "改版前後で同じ銘柄に二つの海の図案がある。",
+      "counterpoint": "船員は箱の帆船に見向きもせず、古いスケッチの信号旗を指さす。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "スケッチの横に箱の正面を合わせる"
+      ],
+      "props": [
+        "スケッチ帳",
+        "色鉛筆",
+        "海図"
+      ]
+    },
+    "tags": [
+      "日本",
+      "昭和",
+      "1970年代",
+      "フィルター付き",
+      "信号旗",
+      "帆船",
+      "船",
+      "仲條正義",
+      "仲条正義",
+      "信号旗と帆船の紙巻き",
+      "紙巻きたばこ",
+      "紙巻き",
+      "芸術家",
+      "内向的",
+      "洗練"
+    ],
+    "palette": [
+      "#244587",
+      "#d8643e",
+      "#ebd06a"
+    ],
+    "relatedIds": [
+      "hi-lite",
+      "cig-cherry-1970",
+      "cig-olympias"
+    ],
+    "sources": [
+      {
+        "id": "cig-archive-gifu",
+        "title": "令和5年度年報　たばこの展示資料一覧",
+        "publisher": "岐阜市歴史博物館",
+        "url": "https://www.rekihaku.gifu.gifu.jp/gmh/wp-content/uploads/2024/12/R5nenpo.pdf#page=23",
+        "checkedAt": "2026-12-31",
+        "scope": "資料26〜30、38、104〜105。発売年、箱の種類、デザイナー、色違いの包装。"
+      },
+      {
+        "id": "cig-archive-marina",
+        "title": "「マリーナ」の変遷　フィルターたばこの包装",
+        "publisher": "アリタリアfuji（包装の収集記録）",
+        "url": "https://ameblo.jp/alitalia-yasuto/entry-12862024573.html",
+        "checkedAt": "2026-12-31",
+        "scope": "発売当初と1976年の改版後の絵柄、製造中止の時期。"
+      }
+    ]
+  },
+  {
+    "id": "cig-tw-red-jasmine",
+    "name": "紅茉莉（台湾）",
+    "originalName": "Red Jasmine",
+    "category": "cigarette",
+    "subcategory": "赤い箱のジャスミン系列",
+    "kind": "product",
+    "brand": "紅茉莉",
+    "introducedYear": 1922,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-archive-red"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "台湾専売局。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-red"
+        ]
+      },
+      "origin": {
+        "text": "台湾。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-red"
+        ]
+      },
+      "history": {
+        "text": "1922年に登場。1915年に発売された「ジャスミン」の系列で、第二ジャスミンや第三ジャスミンもあった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-red"
+        ]
+      },
+      "appearance": {
+        "text": "赤を基調とした10本入りの箱。英字の「RED JASMINE」と漢字の「臺灣專賣局」「十本入」が併記されている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-red"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "古書店の主人が、洋書に挟まっていた赤い厚紙を取り出して英字を読む。",
+      "rationale": "漢字と英字が一枚に残り、包装が作られた地域を調べるきっかけになる。",
+      "counterpoint": "客の翻訳家は花の名前よりも「十本入」の活字の形に目を留める。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "大正・明治"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "厚紙をしおりの跡に戻す"
+      ],
+      "props": [
+        "洋書",
+        "しおり",
+        "虫眼鏡"
+      ]
+    },
+    "tags": [
+      "海外",
+      "1920年代",
+      "台湾",
+      "臺灣",
+      "アジア",
+      "紅茉莉牌",
+      "レッドジャスミン",
+      "レッド・ジャスミン",
+      "台湾専売局",
+      "臺灣專賣局",
+      "10本入り",
+      "赤い箱のジャスミン系列",
+      "紙巻きたばこ",
+      "紙巻き",
+      "経営者",
+      "寡黙",
+      "伝統"
+    ],
+    "palette": [
+      "#aa3223",
+      "#eac579",
+      "#f3ebcf"
+    ],
+    "relatedIds": [
+      "cig-tw-shichisei",
+      "cig-tw-akebono",
+      "cig-tw-shuang-shi"
+    ],
+    "sources": [
+      {
+        "id": "cig-archive-red",
+        "title": "臺灣專賣局紅茉莉牌香菸盒",
+        "publisher": "国立台湾歴史博物館（國家文化記憶庫）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=11000014088&indexCode=MOCCOLLECTIONS",
+        "checkedAt": "2026-12-31",
+        "scope": "ジャスミンの系列と紅茉莉の登場年。箱の地色、表記、本数。"
+      }
+    ]
+  },
+  {
+    "id": "cig-export-ca",
+    "name": "エクスポート（カナダ）",
+    "originalName": "Export (Canada)",
+    "category": "cigarette",
+    "subcategory": "タータン柄のキルトを描いた包装",
+    "kind": "brand",
+    "brand": "エクスポート",
+    "introducedYear": 1928,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-archive-expo"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "マクドナルド・タバコ社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-expo"
+        ]
+      },
+      "origin": {
+        "text": "カナダ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-expo"
+        ]
+      },
+      "history": {
+        "text": "1928年発売。当初の銘柄名は「British Consol Export」。同社が紙巻きの製造に参入したのは、その6年前の1922年。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-expo"
+        ]
+      },
+      "appearance": {
+        "text": "1935年3月から、タータン柄のキルトを着たスコットランドの女性を箱に描いた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-expo"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "この女性の絵はカナダの画家レックス・ウッズが手がけ、会社のシンボルにもなった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-expo"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "仕立屋が包装に描かれたキルトを見て、棚から格子柄の生地見本を探す。",
+      "rationale": "絵の中の布と実物を並べれば、職人が何を見比べているのかが伝わる。",
+      "counterpoint": "常連客は人物画のない古い包装を覚えている。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "柄の交点に親指を置く"
+      ],
+      "props": [
+        "生地見本",
+        "巻き尺",
+        "裁ちばさみ"
+      ]
+    },
+    "tags": [
+      "海外",
+      "1920年代",
+      "カナダ",
+      "北米",
+      "エキスポート",
+      "British",
+      "Consol",
+      "Export",
+      "ブリティッシュ・コンソル・エクスポート",
+      "タータン",
+      "キルト",
+      "レックス・ウッズ",
+      "タータン柄のキルトを描いた包装",
+      "紙巻きたばこ",
+      "紙巻き",
+      "職人",
+      "几帳面",
+      "伝統"
+    ],
+    "palette": [
+      "#315549",
+      "#8a372e",
+      "#202c41"
+    ],
+    "relatedIds": [
+      "cig-smart-export",
+      "cig-players-navy-cut",
+      "cig-parliament"
+    ],
+    "sources": [
+      {
+        "id": "cig-archive-expo",
+        "title": "RJR-Macdonald Inc.",
+        "publisher": "カナダ国立図書館・文書館収録の企業史",
+        "url": "https://epe.lac-bac.gc.ca/100/205/301/ic/cdc/heirloom_series/volume3/chapter21/RJR.htm?nodisclaimer=1",
+        "checkedAt": "2026-12-31",
+        "scope": "カナダでの紙巻きの製造開始、エクスポートの発売、旧称、1935年に加わった図柄。"
+      }
+    ]
+  },
+  {
+    "id": "cig-tw-shichisei",
+    "name": "七星（台湾・シチセイ）",
+    "originalName": "Shichisei (Taiwan)",
+    "category": "cigarette",
+    "subcategory": "七星山にちなむ紙巻き",
+    "kind": "brand",
+    "brand": "七星",
+    "introducedYear": 1930,
+    "discontinuedYear": 1936,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "cig-archive-seven"
+    ],
+    "statusSourceIds": [
+      "cig-archive-seven"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "台湾総督府専売局。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-seven"
+        ]
+      },
+      "origin": {
+        "text": "台湾。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-seven"
+        ]
+      },
+      "history": {
+        "text": "1930年11月3日発売。1936年5月に販売を終了した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-seven"
+        ]
+      },
+      "appearance": {
+        "text": "緑色の箱に山並みと星を描いた10本入り。「シチセイ」の読みが片仮名で入る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-seven"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "国立台湾歴史博物館の解説によると、銘柄名は台湾の七星山に由来する。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cig-archive-seven"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "登山記録を整理する旅人が、山並みの箱を地図の七星山の横に置く。",
+      "rationale": "銘柄名の由来を、地図の文字と箱の絵で示せる。",
+      "counterpoint": "同行者は山の形よりも箱の片仮名を手帳に写す。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "地図の折り目を箱で押さえる"
+      ],
+      "props": [
+        "地形図",
+        "登山手帳",
+        "方位磁針"
+      ]
+    },
+    "tags": [
+      "海外",
+      "1930年代",
+      "台湾",
+      "臺灣",
+      "アジア",
+      "七星牌",
+      "しちせい",
+      "七星山",
+      "台湾専売局",
+      "臺灣專賣局",
+      "山並み",
+      "10本入り",
+      "七星山にちなむ紙巻き",
+      "紙巻きたばこ",
+      "紙巻き",
+      "旅人",
+      "社交的",
+      "実用"
+    ],
+    "palette": [
+      "#1e4634",
+      "#d2b775",
+      "#e4dcba"
+    ],
+    "relatedIds": [
+      "cig-tw-red-jasmine",
+      "cig-tw-akebono",
+      "cig-tw-new-paradise"
+    ],
+    "sources": [
+      {
+        "id": "cig-archive-seven",
+        "title": "臺灣專賣局七星牌香菸盒",
+        "publisher": "国立台湾歴史博物館（國家文化記憶庫）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=11000014084&indexCode=MOCCOLLECTIONS",
+        "checkedAt": "2026-12-31",
+        "scope": "発売日と販売終了月、七星山に由来する銘柄名、包装の図柄と本数。"
+      }
+    ]
+  },
+  {
+    "id": "cig-parliament",
+    "name": "パーラメント（米国）",
+    "originalName": "Parliament",
+    "category": "cigarette",
+    "subcategory": "上蓋付きの箱とソフトパック",
+    "kind": "brand",
+    "brand": "パーラメント",
+    "introducedYear": 1931,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-archive-parliament"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "発売元はベンソン＆ヘッジス。1954年にフィリップ モリスの子会社となった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-parliament"
+        ]
+      },
+      "origin": {
+        "text": "米国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-parliament"
+        ]
+      },
+      "history": {
+        "text": "1931年に通常品とコルクの吸い口付きが登場。1932年にはフィルター付きが、1964年には炭を使ったフィルター付きが加わった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-parliament"
+        ]
+      },
+      "appearance": {
+        "text": "1956年に青、金、白の3色を使った上蓋式の箱が登場。1958年の記録にはこの形式とソフトパックの両方がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-parliament"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "撮影所の小道具係が、同じ名前の箱とソフトパックを年代順に並べる。",
+      "rationale": "銘柄が登場した時期と上蓋式の箱が出た時期を、別の札で示せる。",
+      "counterpoint": "主演俳優は包装よりも吸い口の形を気にしている。",
+      "matches": {
+        "age": [
+          "20代"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "スーツ"
+        ]
+      },
+      "gestures": [
+        "上蓋を開けて仕切りの位置を確かめる"
+      ],
+      "props": [
+        "年代札",
+        "衣装箱",
+        "絵コンテ"
+      ]
+    },
+    "tags": [
+      "海外",
+      "1930年代",
+      "米国",
+      "アメリカ",
+      "北米",
+      "フィルター付き",
+      "ソフトパック",
+      "フリップトップ",
+      "ベンソン＆ヘッジス",
+      "上蓋付きの箱とソフトパック",
+      "紙巻きたばこ",
+      "紙巻き",
+      "職人",
+      "几帳面",
+      "実用"
+    ],
+    "palette": [
+      "#346194",
+      "#b89150",
+      "#eae4da"
+    ],
+    "relatedIds": [
+      "cig-viceroy",
+      "cig-lark",
+      "kent"
+    ],
+    "sources": [
+      {
+        "id": "cig-archive-parliament",
+        "title": "Philip Morris の企業年表（1931〜1964年）",
+        "publisher": "スタンフォード大学所蔵の業界資料",
+        "url": "https://tobacco-img.stanford.edu/wp-content/uploads/2020/04/06212232/pmhistory.pdf#page=4",
+        "checkedAt": "2026-12-31",
+        "scope": "発売当時の企業名と仕様、1956年の箱の配色、1958年の包装、1964年のフィルター。"
+      }
+    ]
+  },
+  {
+    "id": "cig-tw-akebono",
+    "name": "曙（台湾・あけぼの）",
+    "originalName": "Akebono (Taiwan)",
+    "category": "cigarette",
+    "subcategory": "帆船を描いた記念銘柄",
+    "kind": "brand",
+    "brand": "曙",
+    "introducedYear": 1935,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-archive-dawn"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "台湾専売局。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-dawn"
+        ]
+      },
+      "origin": {
+        "text": "台湾。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-dawn"
+        ]
+      },
+      "history": {
+        "text": "1935年、台湾でのたばこ専売開始から30年を記念して発売された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-dawn"
+        ]
+      },
+      "appearance": {
+        "text": "青と白を基調とする10本入りの箱。帆船の絵に、漢字の「曙」とローマ字の「AKEBONO」を添えている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-dawn"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "国立台湾歴史博物館は、発売に際して包装のデザインを公募したと記している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cig-archive-dawn"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "船の絵を集める作家が、青白い箱のローマ字を航海日誌の余白に書き写す。",
+      "rationale": "漢字とローマ字のどちらが残っていても、後から名前を調べられる。",
+      "counterpoint": "同乗した画家は文字のない側を選び、帆柱だけを写生する。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "横長の箱を日誌の罫線に沿わせる"
+      ],
+      "props": [
+        "航海日誌",
+        "インク瓶",
+        "ペン先"
+      ]
+    },
+    "tags": [
+      "海外",
+      "1930年代",
+      "台湾",
+      "臺灣",
+      "アジア",
+      "曙牌",
+      "台湾専売局",
+      "臺灣專賣局",
+      "帆船",
+      "あけぼの",
+      "10本入り",
+      "記念たばこ",
+      "帆船を描いた記念銘柄",
+      "紙巻きたばこ",
+      "紙巻き",
+      "作家",
+      "内向的",
+      "伝統"
+    ],
+    "palette": [
+      "#345981",
+      "#7697ab",
+      "#e8dec0"
+    ],
+    "relatedIds": [
+      "cig-tw-shichisei",
+      "cig-tw-red-jasmine",
+      "cig-marina"
+    ],
+    "sources": [
+      {
+        "id": "cig-archive-dawn",
+        "title": "臺灣專賣局曙牌香菸盒",
+        "publisher": "国立台湾歴史博物館（國家文化記憶庫）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=11000014083&indexCode=MOCCOLLECTIONS",
+        "checkedAt": "2026-12-31",
+        "scope": "専売30年の記念銘柄、図案募集、箱の配色と帆船の絵、英字表記。"
+      }
+    ]
+  },
+  {
+    "id": "cig-lark",
+    "name": "ラーク（米国）",
+    "originalName": "Lark",
+    "category": "cigarette",
+    "subcategory": "炭を使ったフィルター付き紙巻き",
+    "kind": "brand",
+    "brand": "ラーク",
+    "introducedYear": 1963,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-archive-lark",
+      "cig-archive-liggett"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "発売元はリゲット＆マイヤーズ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-lark",
+          "cig-archive-liggett"
+        ]
+      },
+      "origin": {
+        "text": "米国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-lark",
+          "cig-archive-liggett"
+        ]
+      },
+      "history": {
+        "text": "米国での全国発売は、長さ85ミリの製品が1963年、100ミリの製品が1968年。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-lark"
+        ]
+      },
+      "appearance": {
+        "text": "どちらの長さも20本入りで、炭を使ったフィルターが付く。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-lark"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "当時の業界資料によると、広告ではフィルターに入れた粒状の炭を取り上げていた。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cig-archive-liggett"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "道具係が二種類の「ラーク」の見本を並べ、長い方を別の年代の棚に戻す。",
+      "rationale": "長さが違う同名の製品を、登場年を確かめる手掛かりにできる。",
+      "counterpoint": "演出家は長さの差よりも、古い広告の掲載日に注目する。",
+      "matches": {
+        "age": [
+          "20代"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "端をそろえて目盛りを読む"
+      ],
+      "props": [
+        "定規",
+        "資料棚",
+        "雑誌広告"
+      ]
+    },
+    "tags": [
+      "海外",
+      "1960年代",
+      "米国",
+      "アメリカ",
+      "北米",
+      "フィルター付き",
+      "チャコールフィルター",
+      "リゲット＆マイヤーズ",
+      "20本入り",
+      "85mm",
+      "100mm",
+      "炭を使ったフィルター付き紙巻き",
+      "紙巻きたばこ",
+      "紙巻き",
+      "職人",
+      "几帳面",
+      "実用"
+    ],
+    "palette": [
+      "#862d29",
+      "#d3ad60",
+      "#e7dbca"
+    ],
+    "relatedIds": [
+      "cig-parliament",
+      "kent",
+      "cig-viceroy"
+    ],
+    "sources": [
+      {
+        "id": "cig-archive-lark",
+        "title": "Brand Introduction — Liggett",
+        "publisher": "スタンフォード大学所蔵の業界資料",
+        "url": "https://tobacco-img.stanford.edu/wp-content/uploads/2020/04/06212447/brandhistorybycompany.pdf#page=69",
+        "checkedAt": "2026-12-31",
+        "scope": "ラークの試験販売と全国発売の年、長さ、入数、フィルターの種類。"
+      },
+      {
+        "id": "cig-archive-liggett",
+        "title": "Parliament Brand History（1963〜1964年の競合銘柄）",
+        "publisher": "スタンフォード大学所蔵の業界資料",
+        "url": "https://tobacco-img.stanford.edu/wp-content/uploads/2020/03/06212253/parliament_brandhistory.pdf#page=222",
+        "checkedAt": "2026-12-31",
+        "scope": "ラークの発売元と、粒状の炭を使ったフィルターの広告。"
+      }
+    ]
+  },
+  {
+    "id": "cig-winfield",
+    "name": "ウィンフィールド（豪州）",
+    "originalName": "Winfield",
+    "category": "cigarette",
+    "subcategory": "20本入りと25本入りの紙巻き",
+    "kind": "brand",
+    "brand": "ウィンフィールド",
+    "introducedYear": 1972,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-archive-australia"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "25本入りを発売したのはロスマンズ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-australia"
+        ]
+      },
+      "origin": {
+        "text": "オーストラリア。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-australia"
+        ]
+      },
+      "history": {
+        "text": "1972年に20本入りが登場。1976年後半にロスマンズが25本入りを発売した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-australia"
+        ]
+      },
+      "appearance": {
+        "text": "初期の包装は20本入りと25本入り。2019年までには30本入りや40本入りの箱も登場した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-australia",
+          "cig-archive-winfield"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "1972年の発売時の広告には、俳優でコメディアンのポール・ホーガンが登場した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-australia"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "会計係が「ウィンフィールド」の棚卸し表を見て、入数の欄を二列に分ける。",
+      "rationale": "同名の20本入りと25本入りが帳簿上で区別できる。",
+      "counterpoint": "店主は入数を尋ねられ、広告に出ていた俳優の名前を答える。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "帳簿に縦の線を一本引く"
+      ],
+      "props": [
+        "棚卸し表",
+        "鉛筆",
+        "伝票"
+      ]
+    },
+    "tags": [
+      "海外",
+      "1970年代",
+      "オーストラリア",
+      "豪州",
+      "オセアニア",
+      "20本入り",
+      "25本入り",
+      "ウインフィールド",
+      "ロスマンズ",
+      "20本入りと25本入りの紙巻き",
+      "紙巻きたばこ",
+      "紙巻き",
+      "会社員",
+      "几帳面",
+      "実用"
+    ],
+    "palette": [
+      "#af3b24",
+      "#223558",
+      "#c7a552"
+    ],
+    "relatedIds": [
+      "cig-brandon-slims",
+      "cig-benson-special",
+      "marlboro"
+    ],
+    "sources": [
+      {
+        "id": "cig-archive-australia",
+        "title": "Tobacco in Australia — Timeline",
+        "publisher": "Cancer Council Victoria",
+        "url": "https://www.tobaccoinaustralia.org.au/downloads/chapters/Tobacco%20in%20Australia%20timeline%20text%20only.pdf#page=21",
+        "checkedAt": "2026-12-31",
+        "scope": "1972年と1976年のウィンフィールドの包装と広告、1988年のブランドン・スリムの発売。"
+      },
+      {
+        "id": "cig-archive-winfield",
+        "title": "Tobacco in Australia 13.4.4.1 — Winfield brand family, 2004 to 2024",
+        "publisher": "Cancer Council Victoria",
+        "url": "https://www.tobaccoinaustralia.org.au/chapter-13-taxation/13-4-factors-that-influence-the-price-of-tobacco-products-in-australia",
+        "checkedAt": "2026-12-31",
+        "scope": "1976年の25本入りと、2019年までに加わった30本入りと40本入り。"
+      }
+    ]
+  },
+  {
+    "id": "cig-brandon-slims",
+    "name": "ブランドン・スリム（40本入り）",
+    "originalName": "Brandon Slims 40s",
+    "category": "cigarette",
+    "subcategory": "40本入りの紙巻き",
+    "kind": "product",
+    "brand": "ブランドン・スリム",
+    "introducedYear": 1988,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-archive-australia"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ロスマンズ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-australia"
+        ]
+      },
+      "origin": {
+        "text": "オーストラリア。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-australia"
+        ]
+      },
+      "history": {
+        "text": "1988年10月にロスマンズがオーストラリアで発売。ここでの登場年は40本入りの製品を指す。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-australia"
+        ]
+      },
+      "appearance": {
+        "text": "1箱40本入り。発売時の箱の寸法や配色は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-australia"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "オーストラリアのたばこ史年表には、1983年に30本入り、1987年に35本入り、1988年にこの40本入りが登場したと記録されている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-archive-australia"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "資料館の職員が棚の端の空き箱を取り、40本入りの列に移す。",
+      "rationale": "年代と入数を併記した展示なら、箱の変化を順に追える。",
+      "counterpoint": "展示を担当するデザイナーは、入数順の配置を崩して同じ年の品をまとめる。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "棚札の数字を確かめて箱を移す"
+      ],
+      "props": [
+        "展示ケース",
+        "棚札",
+        "資料台帳"
+      ]
+    },
+    "tags": [
+      "海外",
+      "1980年代",
+      "オーストラリア",
+      "豪州",
+      "オセアニア",
+      "40本入り",
+      "ブランドンスリム",
+      "ブランドン・スリムズ",
+      "ロスマンズ",
+      "40本入りの紙巻き",
+      "紙巻きたばこ",
+      "紙巻き",
+      "研究者",
+      "寡黙",
+      "実用"
+    ],
+    "palette": [
+      "#246061",
+      "#b4a0b4",
+      "#d3a64b"
+    ],
+    "relatedIds": [
+      "cig-winfield",
+      "cig-capri",
+      "cig-more"
+    ],
+    "sources": [
+      {
+        "id": "cig-archive-australia",
+        "title": "Tobacco in Australia — Timeline",
+        "publisher": "Cancer Council Victoria",
+        "url": "https://www.tobaccoinaustralia.org.au/downloads/chapters/Tobacco%20in%20Australia%20timeline%20text%20only.pdf#page=21",
+        "checkedAt": "2026-12-31",
+        "scope": "1972年と1976年のウィンフィールドの包装と広告、1988年のブランドン・スリムの発売。"
+      }
+    ]
   }
 ]

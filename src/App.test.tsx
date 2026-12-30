@@ -107,10 +107,12 @@ describe("archive navigation", () => {
     }
   });
 
-  it("keeps the active catalog, facts, sources and related links on detail routes", () => {
-    for (const catalog of [smokingCatalog, armsCatalog]) {
-      const ids = new Set(catalog.items.map((i) => i.id));
-      for (const item of catalog.items) {
+  describe.each([smokingCatalog, armsCatalog])("$label detail routes", (catalog) => {
+    const ids = new Set(catalog.items.map((i) => i.id));
+    it.each(catalog.categories)("keeps the active catalog, facts, sources and related links for $label", ({ id }) => {
+      const entries = catalog.items.filter((item) => item.category === id);
+      expect(entries.length).toBeGreaterThan(0);
+      for (const item of entries) {
         const html = renderRoute(`#/item/${item.id}`);
         expect(html).toContain(`href="#${catalog.path}" class="back-link"`);
         expect(html).toContain(`href="#${catalog.path}" class="active `);
@@ -121,7 +123,7 @@ describe("archive navigation", () => {
         expect(links.length).toBeGreaterThan(0);
         expect(links.every((id) => ids.has(id) && id !== item.id)).toBe(true);
       }
-    }
+    });
   });
 
   it("links sources to records in both catalogs", () => {

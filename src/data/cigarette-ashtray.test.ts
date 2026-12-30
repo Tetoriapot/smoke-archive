@@ -16,7 +16,7 @@ function find(category: "cigarette" | "ashtray", query = "", filters: Partial<Fi
 describe("cigarette packs and ashtrays", () => {
   it("keeps the original cigarettes searchable under every spelling", () => {
     const ids = find("cigarette");
-    expect(ids).toHaveLength(87);
+    expect(ids).toHaveLength(103);
     expect(ids).toContain("seven-stars");
     expect(ids).toContain("cig-murai-hero");
     for (const query of ["紙巻きたばこ", "紙巻タバコ", "紙巻煙草", "紙巻き煙草", "ＣＩＧＡＲＥＴＴＥＳ"]) {
