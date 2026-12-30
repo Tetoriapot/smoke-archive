@@ -1,0 +1,5197 @@
+[
+  {
+    "id": "cig-tw-new-paradise",
+    "name": "新楽園（台湾）",
+    "originalName": "New Paradise",
+    "category": "cigarette",
+    "subcategory": "湖畔の風景画",
+    "kind": "brand",
+    "brand": "新楽園",
+    "introducedYear": 1948,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-tw1"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "台湾省菸酒公売局。松山の工場で製造。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-tw1"
+        ]
+      },
+      "origin": {
+        "text": "台湾。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-tw1"
+        ]
+      },
+      "history": {
+        "text": "1948年発売。戦後の台湾で、農村の暮らしを題材にした銘柄の一つ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-tw1"
+        ]
+      },
+      "appearance": {
+        "text": "20本入りの紙箱。表裏とも湖畔の風景を描いているが、両面で木の種類が異なる。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-tw1"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "国立台湾歴史博物館は、農業に携わる人を意識した意匠だと説明している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cig-era-tw1"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "湖畔の宿で旅人が空き箱を表裏に返し、窓の外と同じ木を探す。",
+      "rationale": "同じ景色でも描かれた樹木が違うため、箱を何度も返す理由ができる。",
+      "counterpoint": "宿の主人は絵の場所を尋ねられ、対岸の村を指す。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "親指と人さし指で箱を裏返す"
+      ],
+      "props": [
+        "渡し船の切符",
+        "絵はがき",
+        "宿帳"
+      ]
+    },
+    "tags": [
+      "台湾",
+      "1940年代",
+      "湖畔",
+      "紙箱",
+      "新樂園",
+      "新乐园",
+      "しんらくえん",
+      "松山菸廠",
+      "農村",
+      "海外",
+      "アジア",
+      "湖畔の風景画",
+      "紙巻きたばこ",
+      "紙巻き",
+      "旅人",
+      "社交的",
+      "実用",
+      "新樂園香煙"
+    ],
+    "palette": [
+      "#395840",
+      "#aab987",
+      "#dab361"
+    ],
+    "relatedIds": [
+      "cig-dji-sam-soe",
+      "cig-tw-shuang-shi",
+      "cig-tw-long-life"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-tw1",
+        "title": "臺灣省菸酒公賣局出品新樂園香煙",
+        "publisher": "国立台湾歴史博物館（國家文化記憶庫）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=11000108437&indexCode=MOCCOLLECTIONS",
+        "checkedAt": "2026-12-30",
+        "scope": "1948年の発売、松山工場、湖畔を描いた箱の表と裏。"
+      }
+    ]
+  },
+  {
+    "id": "cig-tw-shuang-shi",
+    "name": "双喜（台湾）",
+    "originalName": "Shuang Shi",
+    "category": "cigarette",
+    "subcategory": "カササギの紙箱",
+    "kind": "brand",
+    "brand": "双喜",
+    "introducedYear": 1950,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-tw2"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "台湾省菸酒公売局。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-tw2"
+        ]
+      },
+      "origin": {
+        "text": "台湾。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-tw2"
+        ]
+      },
+      "history": {
+        "text": "台湾で1950年に発行。ここでは同局が手がけた「雙喜」を扱う。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-tw2"
+        ]
+      },
+      "appearance": {
+        "text": "博物館に残る淡い緑の箱には、向かい合って羽を広げるカササギが2羽描かれている。片面に「雙喜」、反対側に「SHUANG SHI」とある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-tw2"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "赤い「囍」の字と鳥の組み合わせで、祝い事を表している。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cig-era-tw2"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "印刷工が校正刷りを窓に透かし、向かい合う鳥の羽先を確かめる。",
+      "rationale": "黒い羽と赤い文字の位置を基準に、色版のずれを探せる。",
+      "counterpoint": "注文主は色よりも、縁起のよい字が包みの折り目にかからないかを気にする。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "光にかざした紙を片目で見る"
+      ],
+      "props": [
+        "校正刷り",
+        "拡大鏡",
+        "色見本"
+      ]
+    },
+    "tags": [
+      "台湾",
+      "1950年代",
+      "カササギ",
+      "紙箱",
+      "雙喜",
+      "双囍",
+      "囍",
+      "そうき",
+      "そうきたばこ",
+      "喜鵲",
+      "緑",
+      "海外",
+      "アジア",
+      "カササギの紙箱",
+      "紙巻きたばこ",
+      "紙巻き",
+      "職人",
+      "几帳面",
+      "伝統",
+      "雙喜香煙"
+    ],
+    "palette": [
+      "#b5c8a2",
+      "#b63e2d",
+      "#242f35"
+    ],
+    "relatedIds": [
+      "cig-tw-new-paradise",
+      "cig-tw-long-life",
+      "cig-raison"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-tw2",
+        "title": "臺灣省菸酒公賣局出品雙喜香煙",
+        "publisher": "国立台湾歴史博物館（國家文化記憶庫）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=11000106394&indexCode=MOCCOLLECTIONS",
+        "checkedAt": "2026-12-30",
+        "scope": "台湾での発行年と淡い緑の紙箱に描かれたカササギ。"
+      }
+    ]
+  },
+  {
+    "id": "cig-tw-long-life",
+    "name": "長寿（台湾）",
+    "originalName": "Long Life",
+    "category": "cigarette",
+    "subcategory": "鶴と寿星の缶",
+    "kind": "brand",
+    "brand": "長寿",
+    "introducedYear": 1958,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-tw3"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "台湾省菸酒公売局。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-tw3"
+        ]
+      },
+      "origin": {
+        "text": "台湾。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-tw3"
+        ]
+      },
+      "history": {
+        "text": "前身は記念たばこの「壽」。1958年に「長壽」と改称して市販した。登場年はこの名で販売を始めた年。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-tw3"
+        ]
+      },
+      "appearance": {
+        "text": "所蔵品は黄色い紙を巻いた円筒形の鉄缶。長いひげの老人と白い鶴を描き、ふたには銘柄名を浮き出させている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-tw3"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "白鶴と老人の組み合わせは長寿を表す。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cig-era-tw3"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "時計修理店の主人が鶴の缶に古い時計のぜんまいをしまう。",
+      "rationale": "円筒形の缶なら、輪になった部品を机の上でまとめておける。",
+      "counterpoint": "依頼人はふたの文字を読み、かつて同じ缶を持っていたと話す。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "ふたの縁を両手で少しずつ持ち上げる"
+      ],
+      "props": [
+        "ぜんまい",
+        "ピンセット",
+        "作業台"
+      ]
+    },
+    "tags": [
+      "台湾",
+      "1950年代",
+      "缶入り",
+      "白鶴",
+      "長壽",
+      "长寿",
+      "ちょうじゅ",
+      "円筒形",
+      "壽",
+      "記念たばこ",
+      "フィルター付き",
+      "海外",
+      "アジア",
+      "鶴と寿星の缶",
+      "紙巻きたばこ",
+      "紙巻き",
+      "職人",
+      "寡黙",
+      "実用",
+      "長壽香煙"
+    ],
+    "palette": [
+      "#e7b943",
+      "#fdf4cd",
+      "#ac3925"
+    ],
+    "relatedIds": [
+      "cig-tw-new-paradise",
+      "cig-tw-shuang-shi",
+      "cig-airship"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-tw3",
+        "title": "臺灣省菸酒公賣局出品長壽香煙罐",
+        "publisher": "国立台湾歴史博物館（國家文化記憶庫）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=11000076120&indexCode=MOCCOLLECTIONS",
+        "checkedAt": "2026-12-30",
+        "scope": "記念品の「壽」と市販名「長壽」の関係、発売年、円筒形の缶。"
+      }
+    ]
+  },
+  {
+    "id": "cig-dji-sam-soe",
+    "name": "ジーサムスー",
+    "originalName": "Dji Sam Soe",
+    "category": "cigarette",
+    "subcategory": "手巻きクレテック",
+    "kind": "brand",
+    "brand": "ジーサムスー",
+    "introducedYear": 1913,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-smp"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "リム・セン・テーが製造を始めた。後のサンポルナ社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-smp"
+        ]
+      },
+      "origin": {
+        "text": "インドネシア。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-smp"
+        ]
+      },
+      "history": {
+        "text": "サンポルナの社史は、1913年にスラバヤの自宅で始めた製造販売をこの銘柄の起点としている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-smp"
+        ]
+      },
+      "appearance": {
+        "text": "丁子を使うクレテック。メーカーはこの銘柄を手巻きに分類している。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-smp2",
+          "cig-era-smp3"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "1930年に家族の住居と工場がタマン・サンポルナに移った。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-smp"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "スラバヤの商人が店の移転前の納品書を広げ、手書きの銘柄名を拾う。",
+      "rationale": "工場を移す前から続く商いを、古い日付と品名で示せる。",
+      "counterpoint": "息子は品名よりも、控えに残る実家の住所に目を留める。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "人さし指で帳簿の一行を追う"
+      ],
+      "props": [
+        "納品書",
+        "複写紙",
+        "布張りの帳簿"
+      ]
+    },
+    "tags": [
+      "インドネシア",
+      "1910年代",
+      "クレテック",
+      "手巻き製法",
+      "丁子",
+      "クローブ",
+      "丁字",
+      "チョウジ",
+      "ジサムスー",
+      "ジー・サム・スー",
+      "ジーサムスー",
+      "ジーサムソー",
+      "Djie",
+      "スラバヤ",
+      "サンポルナ",
+      "kretek",
+      "SKT",
+      "海外",
+      "アジア",
+      "手巻きクレテック",
+      "紙巻きたばこ",
+      "紙巻き",
+      "経営者",
+      "几帳面",
+      "伝統"
+    ],
+    "palette": [
+      "#d39d27",
+      "#292621",
+      "#b24129"
+    ],
+    "relatedIds": [
+      "cig-sampoerna-a-mild",
+      "cig-gudang-international",
+      "cig-tw-new-paradise"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-smp",
+        "title": "Annual Report 2014 – Sampoerna’s History",
+        "publisher": "PT HM Sampoerna Tbk.",
+        "url": "https://www.sampoerna.com/resources/docs/default-source/sampoerna-market-documents/annual-reports---en/annual-report-2014.pdf#page=9",
+        "checkedAt": "2026-12-30",
+        "scope": "スラバヤで始めた事業と、ジーサムスー、Aマイルドの来歴。"
+      },
+      {
+        "id": "cig-era-smp2",
+        "title": "About us",
+        "publisher": "PT HM Sampoerna Tbk.",
+        "url": "https://www.sampoerna.com/en/about-us",
+        "checkedAt": "2026-12-30",
+        "scope": "1913年のジーサムスーと1989年のサンポルナAの位置づけ。"
+      },
+      {
+        "id": "cig-era-smp3",
+        "title": "Our Products – Product Portfolio",
+        "publisher": "PT HM Sampoerna Tbk.",
+        "url": "https://www.sampoerna.com/en/about-us/our-products",
+        "checkedAt": "2026-12-30",
+        "scope": "手巻きと機械巻きのクレテックの区別。"
+      }
+    ]
+  },
+  {
+    "id": "cig-sampoerna-a-mild",
+    "name": "サンポルナ・Aマイルド",
+    "originalName": "Sampoerna A Mild",
+    "category": "cigarette",
+    "subcategory": "機械巻きクレテック",
+    "kind": "brand",
+    "brand": "サンポルナ・Aマイルド",
+    "introducedYear": 1989,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-smp"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "サンポルナ社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-smp"
+        ]
+      },
+      "origin": {
+        "text": "インドネシア。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-smp"
+        ]
+      },
+      "history": {
+        "text": "1989年にインドネシアで発売。サンポルナ社は年報でブランド名を「A Mild」と記している。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-smp"
+        ]
+      },
+      "appearance": {
+        "text": "丁子を使った機械巻きの紙巻きたばこ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-smp3"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "同社は、機械巻きクレテックのうち低タール表示の製品群に位置づけている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-smp2"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "工場の事務員が機械巻きの新しい銘柄を入荷台帳に書き足す。",
+      "rationale": "手巻きと機械巻きで記入する欄が違い、同じメーカーの箱を仕分ける動作に意味が出る。",
+      "counterpoint": "配達員は銘柄よりも新しい荷札の記号を目印にする。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "帳簿の欄に定規を当てる"
+      ],
+      "props": [
+        "入荷台帳",
+        "定規",
+        "荷札"
+      ]
+    },
+    "tags": [
+      "インドネシア",
+      "1980年代",
+      "クレテック",
+      "機械巻き",
+      "クローブ",
+      "丁字",
+      "チョウジ",
+      "エーマイルド",
+      "Aマイルド",
+      "A",
+      "Mild",
+      "SKM",
+      "kretek",
+      "丁子",
+      "海外",
+      "アジア",
+      "機械巻きクレテック",
+      "紙巻きたばこ",
+      "紙巻き",
+      "会社員",
+      "几帳面",
+      "実用"
+    ],
+    "palette": [
+      "#a33423",
+      "#f5efdb",
+      "#918a78"
+    ],
+    "relatedIds": [
+      "cig-dji-sam-soe",
+      "cig-gudang-international",
+      "cig-esse"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-smp",
+        "title": "Annual Report 2014 – Sampoerna’s History",
+        "publisher": "PT HM Sampoerna Tbk.",
+        "url": "https://www.sampoerna.com/resources/docs/default-source/sampoerna-market-documents/annual-reports---en/annual-report-2014.pdf#page=9",
+        "checkedAt": "2026-12-30",
+        "scope": "スラバヤで始めた事業と、ジーサムスー、Aマイルドの来歴。"
+      },
+      {
+        "id": "cig-era-smp2",
+        "title": "About us",
+        "publisher": "PT HM Sampoerna Tbk.",
+        "url": "https://www.sampoerna.com/en/about-us",
+        "checkedAt": "2026-12-30",
+        "scope": "1913年のジーサムスーと1989年のサンポルナAの位置づけ。"
+      },
+      {
+        "id": "cig-era-smp3",
+        "title": "Our Products – Product Portfolio",
+        "publisher": "PT HM Sampoerna Tbk.",
+        "url": "https://www.sampoerna.com/en/about-us/our-products",
+        "checkedAt": "2026-12-30",
+        "scope": "手巻きと機械巻きのクレテックの区別。"
+      }
+    ]
+  },
+  {
+    "id": "cig-esse",
+    "name": "エッセ（韓国）",
+    "originalName": "ESSE",
+    "category": "cigarette",
+    "subcategory": "スーパースリム",
+    "kind": "brand",
+    "brand": "エッセ",
+    "introducedYear": 1996,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-kt"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "KT&G。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-kt"
+        ]
+      },
+      "origin": {
+        "text": "韓国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-kt"
+        ]
+      },
+      "history": {
+        "text": "1996年に韓国で登場した細巻きのブランド。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-kt"
+        ]
+      },
+      "appearance": {
+        "text": "通常の紙巻きよりも細いスーパースリム型。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-kt"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "韓国での発売後、海外にも販路を広げた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-kt"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "革職人が細い箱を型紙に載せ、古いケースの脇に残るすき間を測る。",
+      "rationale": "細巻きの箱を収める仕切りを、注文に合わせて作り直す場面。",
+      "counterpoint": "依頼人はそのすき間に小さな鍵を入れたいと頼む。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "革にへらで折り線を引く"
+      ],
+      "props": [
+        "革片",
+        "型紙",
+        "小さな鍵"
+      ]
+    },
+    "tags": [
+      "韓国",
+      "1990年代",
+      "極細",
+      "スーパースリム",
+      "에쎄",
+      "エッセ",
+      "ESSE",
+      "超スリム",
+      "細巻き",
+      "KT&G",
+      "海外",
+      "アジア",
+      "紙巻きたばこ",
+      "紙巻き",
+      "職人",
+      "寡黙",
+      "洗練",
+      "韓国たばこ"
+    ],
+    "palette": [
+      "#478279",
+      "#e9e4cf",
+      "#b09a5c"
+    ],
+    "relatedIds": [
+      "cig-capri",
+      "cig-raison",
+      "cig-bohem"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-kt",
+        "title": "ESSE CHANGE 発売発表",
+        "publisher": "KT&G",
+        "url": "https://en.ktng.com/media/news/press-release/detail/13063",
+        "checkedAt": "2026-12-30",
+        "scope": "エッセの初発売年、極細の形状、国内外への展開。"
+      }
+    ]
+  },
+  {
+    "id": "cig-raison",
+    "name": "レゾン（韓国）",
+    "originalName": "RAISON",
+    "category": "cigarette",
+    "subcategory": "猫の意匠",
+    "kind": "brand",
+    "brand": "レゾン",
+    "introducedYear": 2002,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-kt2"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "KT&G。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-kt2"
+        ]
+      },
+      "origin": {
+        "text": "韓国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-kt2"
+        ]
+      },
+      "history": {
+        "text": "2002年発売。2013年に発表した第4世代で、ブラック、ブルー、グリーンの3種の箱を刷新した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-kt2"
+        ]
+      },
+      "appearance": {
+        "text": "第4世代の箱は白地に波模様。ブランド名のRとSを使って猫の姿を描き、品名を上部に置いた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-kt2"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "装丁家が猫の輪郭を薄紙に写し、線の中に隠れた二つの文字を探す。",
+      "rationale": "第4世代の箱を使うと、絵と文字の両方から図案を読み取れる。",
+      "counterpoint": "印刷担当は白地に走る波線の太さだけを測る。",
+      "matches": {
+        "age": [
+          "20代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "前衛"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "薄紙の端を小指で押さえる"
+      ],
+      "props": [
+        "薄紙",
+        "鉛筆",
+        "字体見本"
+      ]
+    },
+    "tags": [
+      "韓国",
+      "2000年代",
+      "猫",
+      "波模様",
+      "レジョン",
+      "레종",
+      "ねこ",
+      "レゾン",
+      "KT&G",
+      "白地",
+      "海外",
+      "アジア",
+      "猫の意匠",
+      "紙巻きたばこ",
+      "紙巻き",
+      "芸術家",
+      "内向的",
+      "前衛"
+    ],
+    "palette": [
+      "#295887",
+      "#e9e6db",
+      "#253456"
+    ],
+    "relatedIds": [
+      "cig-esse",
+      "cig-bohem",
+      "cig-tw-shuang-shi"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-kt2",
+        "title": "KT&G Launches Fourth-Generation RAISON",
+        "publisher": "KT&G",
+        "url": "https://en.ktng.com/media/news/press-release/detail/13037",
+        "checkedAt": "2026-12-30",
+        "scope": "2002年の発売と2013年の第4世代の箱の意匠。"
+      }
+    ]
+  },
+  {
+    "id": "cig-bohem",
+    "name": "ボヘム・シガー",
+    "originalName": "BOHEM Cigar",
+    "category": "cigarette",
+    "subcategory": "葉巻用の葉を使う紙巻き",
+    "kind": "brand",
+    "brand": "ボヘム・シガー",
+    "introducedYear": 2007,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-bo"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "KT&G。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-bo"
+        ]
+      },
+      "origin": {
+        "text": "韓国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-bo"
+        ]
+      },
+      "history": {
+        "text": "2007年に韓国で発売。葉巻に使う葉を紙巻きに取り入れた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-bo"
+        ]
+      },
+      "appearance": {
+        "text": "発売時は全長84mm。キューバなど中南米の葉巻用たばこ葉を30％配合した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-bo"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "「ボヘム」はボヘミアンに、「シガー」は葉巻用の葉を使うことに由来する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-bo"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "小説の校正者が原稿の「葉巻」に線を引き、余白に「紙巻き」と書く。",
+      "rationale": "名前にシガーとあっても、葉巻用の葉を配合した紙巻きだと分かる場面。",
+      "counterpoint": "作者は、登場人物が商品名だけで種類を取り違えた台詞として残す。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "校正記号を入れて該当の行を囲む"
+      ],
+      "props": [
+        "赤鉛筆",
+        "ゲラ",
+        "資料写真"
+      ]
+    },
+    "tags": [
+      "韓国",
+      "2000年代",
+      "葉巻用たばこ葉",
+      "ボヘム",
+      "ボヘムシガー",
+      "보헴시가",
+      "보헴",
+      "시가",
+      "KT&G",
+      "シガーリーフ",
+      "海外",
+      "アジア",
+      "葉巻用の葉を使う紙巻き",
+      "紙巻きたばこ",
+      "紙巻き",
+      "作家",
+      "几帳面",
+      "実用"
+    ],
+    "palette": [
+      "#693d29",
+      "#bd8847",
+      "#372a21"
+    ],
+    "relatedIds": [
+      "cig-esse",
+      "cig-raison",
+      "cig-sampoerna-a-mild"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-bo",
+        "title": "KT&G, 시가엽 함유 '보헴 시가' 출시",
+        "publisher": "毎日新聞（韓国・大邱、매일신문）",
+        "url": "https://www.imaeil.com/page/view/2007082809564003405",
+        "checkedAt": "2026-12-30",
+        "scope": "2007年の発売発表、当初の長さと配合、命名の由来。"
+      }
+    ]
+  },
+  {
+    "id": "cig-superiores",
+    "name": "スペリオーレス（スペイン）",
+    "originalName": "Superiores",
+    "category": "cigarette",
+    "subcategory": "19世紀の小束",
+    "kind": "brand",
+    "brand": "スペリオーレス",
+    "introducedYear": 1888,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-es"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "スペイン。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-es"
+        ]
+      },
+      "history": {
+        "text": "スペインで1888年に発売された。銘柄ごとの小分け包装が広がる時期の資料。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-es"
+        ]
+      },
+      "appearance": {
+        "text": "25本を一つの小さな束にまとめていた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-es"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "セビリア大学の資料では、後の小箱につながる包装の例に挙げている。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cig-era-es"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "店主が棚から25本の小束を取り出し、注文の数だけ紙に包む。",
+      "rationale": "箱が並ぶ時代とは異なる売り場を、束の形と手の動きで表せる。",
+      "counterpoint": "注文を取りに来た商人は束をほどかず、包みの数だけ帳面に付ける。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "19世紀"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "質素"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "両手で包みの端を折り込む"
+      ],
+      "props": [
+        "包装紙",
+        "麻ひも",
+        "売上帳"
+      ]
+    },
+    "tags": [
+      "スペイン",
+      "1880年代",
+      "小束",
+      "25本入り",
+      "19世紀",
+      "スペリオレス",
+      "スーペリオーレス",
+      "海外",
+      "ヨーロッパ",
+      "欧州",
+      "19世紀の小束",
+      "紙巻きたばこ",
+      "紙巻き",
+      "経営者",
+      "几帳面",
+      "実用"
+    ],
+    "palette": [
+      "#80552c",
+      "#7e2821",
+      "#d8ad51"
+    ],
+    "relatedIds": [
+      "cig-bisonte",
+      "cig-ducados",
+      "cig-memphis"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-es",
+        "title": "Reseñas históricas de Altadis",
+        "publisher": "セビリア大学（工学部資料）",
+        "url": "https://ereding.etsi.us.es/bibing/proyectos/use/abreproy/2794/fichero/2.1--hist-tabaca.pdf#page=4",
+        "checkedAt": "2026-12-30",
+        "scope": "スペインの紙巻きの発売年、束の本数、葉の種類と包装。"
+      }
+    ]
+  },
+  {
+    "id": "cig-memphis",
+    "name": "メンフィス（オーストリア）",
+    "originalName": "Memphis",
+    "category": "cigarette",
+    "subcategory": "楕円形の両切",
+    "kind": "brand",
+    "brand": "メンフィス",
+    "introducedYear": 1897,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-at"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "オーストリア・タバク社の銘柄。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-at"
+        ]
+      },
+      "origin": {
+        "text": "オーストリア。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-at"
+        ]
+      },
+      "history": {
+        "text": "1897年に登場。1969年にフィルターを付けたメンフィス・クラシックが出た。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-at"
+        ]
+      },
+      "appearance": {
+        "text": "初期は断面が楕円形の両切。パッケージは1910年頃には茶色、1930年代には緑だった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-at"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "2003年の限定版では、箱を覆うフィルムに葉の図を印刷した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-at"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "収集家が断面の楕円をスケッチし、後年のフィルター付きと別の台紙に貼る。",
+      "rationale": "同名でも年代により形状の違う品を整理する理由が伝わる。",
+      "counterpoint": "同僚は箱の茶色と緑の違いから、おおよその年代を見積もる。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "紙面に楕円の長軸を引く"
+      ],
+      "props": [
+        "スケッチ帳",
+        "台紙",
+        "方眼定規"
+      ]
+    },
+    "tags": [
+      "オーストリア",
+      "1890年代",
+      "楕円形",
+      "両切",
+      "19世紀",
+      "フィルターなし",
+      "メンフィス・クラシック",
+      "ウィーン",
+      "海外",
+      "ヨーロッパ",
+      "欧州",
+      "楕円形の両切",
+      "紙巻きたばこ",
+      "紙巻き",
+      "研究者",
+      "几帳面",
+      "伝統"
+    ],
+    "palette": [
+      "#356572",
+      "#ceac66",
+      "#e9dbb9"
+    ],
+    "relatedIds": [
+      "cig-smart-export",
+      "cig-salem-aleikum",
+      "cig-superiores"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-at",
+        "title": "Memphis Classic in Sonderausführung",
+        "publisher": "Austria Tabak（APA-OTS）",
+        "url": "https://www.ots.at/presseaussendung/OTS_20030616_OTS0041/memphis-classic-in-sonderausfuehrung",
+        "checkedAt": "2026-12-30",
+        "scope": "1897年の形と1969年のフィルター採用、限定包装。"
+      }
+    ]
+  },
+  {
+    "id": "cig-salem-aleikum",
+    "name": "ザレム・アライクム",
+    "originalName": "Salem Aleikum",
+    "category": "cigarette",
+    "subcategory": "ドレスデンの紙巻き",
+    "kind": "brand",
+    "brand": "ザレム・アライクム",
+    "introducedYear": 1897,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-de"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ドレスデンのイェニッツェ社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-de"
+        ]
+      },
+      "origin": {
+        "text": "ドイツ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-de"
+        ]
+      },
+      "history": {
+        "text": "1897年にドレスデンで発売。1956年に米国で登場したメンソールの「セーラム」とは別の銘柄。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-de"
+        ]
+      },
+      "appearance": {
+        "text": "1930年代の同社の「ザレム」には、断面が丸く吸い口のないタイプがあった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-de2"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "1910〜1930年代の絵はがきでは、工場の屋上に銘柄名の電飾看板が見える。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-de3"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "ドレスデンを訪れた旅人が絵はがきを裏返し、屋上の大きな文字を家族宛てに書き写す。",
+      "rationale": "工場の外観と電飾看板が一枚のはがきに収まる。",
+      "counterpoint": "同行者は異国風の建物を工場だと知り、旅行案内の地図を開く。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "大正・明治"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "絵はがきを街並みに重ねる"
+      ],
+      "props": [
+        "絵はがき",
+        "万年筆",
+        "旅行案内"
+      ]
+    },
+    "tags": [
+      "ドイツ",
+      "1890年代",
+      "ドレスデン",
+      "唐草模様",
+      "19世紀",
+      "サレムアレイコム",
+      "サレム・アライクム",
+      "イェニッツェ",
+      "Yenidze",
+      "ザレム",
+      "海外",
+      "ヨーロッパ",
+      "欧州",
+      "ドレスデンの紙巻き",
+      "紙巻きたばこ",
+      "紙巻き",
+      "旅人",
+      "社交的",
+      "伝統"
+    ],
+    "palette": [
+      "#782815",
+      "#c8963e",
+      "#392822"
+    ],
+    "relatedIds": [
+      "cig-memphis",
+      "cig-ernte-23",
+      "cig-mogul"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-de",
+        "title": "Markenlexikon – Salem / Reyno",
+        "publisher": "Brandslex",
+        "url": "https://www.brandslex.de/markenlexikon/cover/s/markenlexikon-salem-reyno",
+        "checkedAt": "2026-12-30",
+        "scope": "ドレスデンのザレム・アライクムと米国のセーラムの違い、各銘柄の登場年。"
+      },
+      {
+        "id": "cig-era-de2",
+        "title": "Aufstieg und Fall der „Orient-Zigarette“",
+        "publisher": "ハンブルク歴史博物館財団",
+        "url": "https://www.shmh.de/journal-aufstieg-und-fall-der-orient-zigarette/",
+        "checkedAt": "2026-12-30",
+        "scope": "ドレスデン製のザレムの形と1930年代の記録。"
+      },
+      {
+        "id": "cig-era-de3",
+        "title": "Whataboutorientalism?",
+        "publisher": "ドレスデン市立博物館",
+        "url": "https://www.blog-stadtmuseum-dresden.de/whataboutorientalism/",
+        "checkedAt": "2026-12-30",
+        "scope": "イェニッツェ工場の屋上広告を写した絵はがき。"
+      }
+    ]
+  },
+  {
+    "id": "cig-gitanes",
+    "name": "ジタン",
+    "originalName": "Gitanes",
+    "category": "cigarette",
+    "subcategory": "フランスの黒たばこ",
+    "kind": "brand",
+    "brand": "ジタン",
+    "introducedYear": 1910,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-fr"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "フランスの専売組織SEITAが製造した銘柄。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-fr"
+        ]
+      },
+      "origin": {
+        "text": "フランス。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-fr"
+        ]
+      },
+      "history": {
+        "text": "1910年にゴロワーズと同時に誕生。第一次世界大戦後に普及した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-fr"
+        ]
+      },
+      "appearance": {
+        "text": "1947年にマックス・ポンティが手がけた青と白の箱には、背を向けて踊る人物の影絵がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-fr2"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "銘柄名は隣国スペインを連想させるために選ばれた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-fr"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "舞台美術家が青い箱の踊り手を切り抜き、書き割りの模型に立てる。",
+      "rationale": "影絵なら小さな模型の中でも体の向きが分かる。",
+      "counterpoint": "照明係は人影を抜いた残りの紙を光にかざす。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "はさみを止めて紙の向きを変える"
+      ],
+      "props": [
+        "青い厚紙",
+        "小ばさみ",
+        "舞台模型"
+      ]
+    },
+    "tags": [
+      "フランス",
+      "1910年代",
+      "黒たばこ",
+      "踊り手",
+      "シルエット",
+      "ジターヌ",
+      "ジタンヌ",
+      "ポンティ",
+      "SEITA",
+      "海外",
+      "ヨーロッパ",
+      "欧州",
+      "フランスの黒たばこ",
+      "紙巻きたばこ",
+      "紙巻き",
+      "芸術家",
+      "大胆",
+      "洗練"
+    ],
+    "palette": [
+      "#213556",
+      "#ded3bd",
+      "#7184a2"
+    ],
+    "relatedIds": [
+      "gauloises",
+      "cig-ducados",
+      "cig-salem-aleikum"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-fr",
+        "title": "Gitanes/Gauloises",
+        "publisher": "Encyclopedia.com",
+        "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/gitanesgauloises",
+        "checkedAt": "2026-12-30",
+        "scope": "フランスの2銘柄が登場した年、銘柄名と葉の配合。"
+      },
+      {
+        "id": "cig-era-fr2",
+        "title": "Tanz und Malerei – Max Ponty",
+        "publisher": "Nele Lipp（ケルン・ドイツ舞踊資料館）",
+        "url": "https://www.deutsches-tanzarchiv.de/fileadmin/user_upload/www.tanzarchiv-koeln.de/Archivalie_des_Monats/Nele_Lipp/Nele_Lipp_Tanz_Malerei-Ein_Lexikon.pdf#page=622",
+        "checkedAt": "2026-12-30",
+        "scope": "1947年にマックス・ポンティが描いた踊り手と箱の色。"
+      }
+    ]
+  },
+  {
+    "id": "cig-ernte-23",
+    "name": "エルンテ23",
+    "originalName": "Ernte 23",
+    "category": "cigarette",
+    "subcategory": "収穫年に由来する銘柄",
+    "kind": "brand",
+    "brand": "エルンテ23",
+    "introducedYear": 1925,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-ern"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "レームツマ社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-ern"
+        ]
+      },
+      "origin": {
+        "text": "ドイツ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-ern"
+        ]
+      },
+      "history": {
+        "text": "1925年発売。社に伝わる話では、銘柄名の「23」は葉の収穫年である1923年に由来する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-ern"
+        ]
+      },
+      "appearance": {
+        "text": "濃いオレンジを基調に緑を配し、収穫した葉を入れた籠を描いた。後に花の咲いた株も加わった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-ern"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "広告では葉の産地や収穫年、工場での加工を取り上げた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-ern"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "資料係が「1923年」の引き出しから箱を移し、1925年の資料と並べる。",
+      "rationale": "数字を発売年と思い込んだ前任者の誤りを、収穫の記録から突き止める。",
+      "counterpoint": "農業史を調べる同僚は、収穫年からも引けるよう索引を一枚増やす。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "索引札を抜き、鉛筆で年を直す"
+      ],
+      "props": [
+        "収穫記録",
+        "索引札",
+        "木製の引き出し"
+      ]
+    },
+    "tags": [
+      "ドイツ",
+      "1920年代",
+      "収穫年",
+      "収穫かご",
+      "エルンテ",
+      "Ernte23",
+      "レームツマ",
+      "Reemtsma",
+      "戦間期",
+      "海外",
+      "ヨーロッパ",
+      "欧州",
+      "収穫年に由来する銘柄",
+      "紙巻きたばこ",
+      "紙巻き",
+      "研究者",
+      "几帳面",
+      "実用"
+    ],
+    "palette": [
+      "#da7b25",
+      "#435932",
+      "#201f1b"
+    ],
+    "relatedIds": [
+      "cig-salem-aleikum",
+      "cig-bisonte",
+      "cig-memphis"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-ern",
+        "title": "Osmanen in Hamburg – Reemtsmaとたばこ広告",
+        "publisher": "Hamburg University Press",
+        "url": "https://hup.sub.uni-hamburg.de/oa-pub/de/catalog/download/196/chapter-09/1094?inline=1#page=17",
+        "checkedAt": "2026-12-30",
+        "scope": "エルンテ23の発売年、社名、収穫年の由来と箱の配色。"
+      }
+    ]
+  },
+  {
+    "id": "cig-bisonte",
+    "name": "ビソンテ",
+    "originalName": "Bisonte",
+    "category": "cigarette",
+    "subcategory": "アメリカ式の両切",
+    "kind": "brand",
+    "brand": "ビソンテ",
+    "introducedYear": 1934,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-es"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "スペイン。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-es"
+        ]
+      },
+      "history": {
+        "text": "1934年にスペインで発売。明るい色の葉を使ったアメリカ式の紙巻き。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-es"
+        ]
+      },
+      "appearance": {
+        "text": "発売時のビソンテはフィルターのない両切だった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-es",
+          "cig-era-es2"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "スペインでフィルター付きの紙巻きが投入されるのは1958年のこと。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-es"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "脚本家が戦前のスペインを描いた場面の小道具から、フィルター付きの一本を外す。",
+      "rationale": "1934年発売の両切を置くことで、同時代の机を再現する。",
+      "counterpoint": "演出家は机の上の中身を片付け、空き箱だけを残す。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "道具表の欄を指で押さえる"
+      ],
+      "props": [
+        "台本",
+        "小道具表",
+        "卓上灰皿"
+      ]
+    },
+    "tags": [
+      "スペイン",
+      "1930年代",
+      "両切",
+      "フィルターなし",
+      "ビゾンテ",
+      "ビソンテ",
+      "海外",
+      "ヨーロッパ",
+      "欧州",
+      "アメリカ式の両切",
+      "紙巻きたばこ",
+      "紙巻き",
+      "作家",
+      "内向的",
+      "伝統"
+    ],
+    "palette": [
+      "#99402b",
+      "#e3b052",
+      "#563121"
+    ],
+    "relatedIds": [
+      "cig-superiores",
+      "cig-ducados",
+      "cig-ernte-23"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-es",
+        "title": "Reseñas históricas de Altadis",
+        "publisher": "セビリア大学（工学部資料）",
+        "url": "https://ereding.etsi.us.es/bibing/proyectos/use/abreproy/2794/fichero/2.1--hist-tabaca.pdf#page=4",
+        "checkedAt": "2026-12-30",
+        "scope": "スペインの紙巻きの発売年、束の本数、葉の種類と包装。"
+      },
+      {
+        "id": "cig-era-es2",
+        "title": "Monografía Tabaco",
+        "publisher": "スペイン保健省",
+        "url": "https://pnsd.sanidad.gob.es/gl/profesionales/publicaciones/catalogo/bibliotecaDigital/publicaciones/pdf/tabaco.pdf#page=20",
+        "checkedAt": "2026-12-30",
+        "scope": "ビソンテの種類とドゥカドスの発売年。"
+      }
+    ]
+  },
+  {
+    "id": "cig-smart-export",
+    "name": "スマート・エクスポート",
+    "originalName": "Smart Export",
+    "category": "cigarette",
+    "subcategory": "フィルター付き紙巻き",
+    "kind": "brand",
+    "brand": "スマート・エクスポート",
+    "introducedYear": 1959,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-at2"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "オーストリア・タバク社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-at2"
+        ]
+      },
+      "origin": {
+        "text": "オーストリア。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-at2"
+        ]
+      },
+      "history": {
+        "text": "1959年9月7日にオーストリアで発売。1968年に派生銘柄のゴールデン・スマートが加わった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-at2"
+        ]
+      },
+      "appearance": {
+        "text": "発売当初からフィルター付き。全長100mmという記録は後発のゴールデン・スマートを指す。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-at2"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "同社によると、1968年に国内での人気がアウストリア3を上回った。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cig-era-at2"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "新製品の見本を運ぶ社員が、細長い箱だけ鞄の仕切りに入らず手を止める。",
+      "rationale": "通常のスマートと後発の100mm製品を、鞄に収める動きで区別できる。",
+      "counterpoint": "同僚は仕切りを一枚抜き、見本を横にして二つ並べる。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "鞄の留め具を外して中を測る"
+      ],
+      "props": [
+        "見本箱",
+        "物差し",
+        "仕切り板"
+      ]
+    },
+    "tags": [
+      "オーストリア",
+      "1950年代",
+      "フィルター付き",
+      "スマートエクスポート",
+      "オーストリアタバク",
+      "ゴールデンスマート",
+      "海外",
+      "ヨーロッパ",
+      "欧州",
+      "フィルター付き紙巻き",
+      "紙巻きたばこ",
+      "紙巻き",
+      "会社員",
+      "几帳面",
+      "実用"
+    ],
+    "palette": [
+      "#b7452c",
+      "#ead2a1",
+      "#998573"
+    ],
+    "relatedIds": [
+      "cig-memphis",
+      "cig-viceroy",
+      "cig-ducados"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-at2",
+        "title": "Die Smart Export-Familie wächst",
+        "publisher": "Austria Tabak（APA-OTS）",
+        "url": "https://www.ots.at/presseaussendung/OTS_20030627_OTS0053/die-smart-export-familie-waechst",
+        "checkedAt": "2026-12-30",
+        "scope": "1959年のフィルター付きたばこの発売と1968年の派生銘柄。"
+      }
+    ]
+  },
+  {
+    "id": "cig-ducados",
+    "name": "ドゥカドス",
+    "originalName": "Ducados",
+    "category": "cigarette",
+    "subcategory": "黒たばこのロングサイズ",
+    "kind": "brand",
+    "brand": "ドゥカドス",
+    "introducedYear": 1963,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-es"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "origin": {
+        "text": "スペイン。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-es"
+        ]
+      },
+      "history": {
+        "text": "1963年にスペインで発売。黒たばこの葉を使った長い紙巻き。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-es"
+        ]
+      },
+      "appearance": {
+        "text": "紙と厚紙を使い分けた2種類の包装があった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-es"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "夜行列車を降りた旅人が、つぶれた紙の包みを厚紙の箱に挟んで伸ばす。",
+      "rationale": "同じ銘柄の異なる包装に、荷物の中で付いた折り目の差が出る。",
+      "counterpoint": "同行者は薄い包みを開き、内側に宿までの道順を書き込む。",
+      "matches": {
+        "age": [
+          "20代"
+        ],
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "質素"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "折れた角を爪で押し戻す"
+      ],
+      "props": [
+        "列車の半券",
+        "鉛筆",
+        "折り畳み地図"
+      ]
+    },
+    "tags": [
+      "スペイン",
+      "1960年代",
+      "黒たばこ",
+      "ロングサイズ",
+      "デュカドス",
+      "ドゥカドス",
+      "黒色種",
+      "タバカレラ",
+      "海外",
+      "ヨーロッパ",
+      "欧州",
+      "黒たばこのロングサイズ",
+      "紙巻きたばこ",
+      "紙巻き",
+      "旅人",
+      "寡黙",
+      "実用"
+    ],
+    "palette": [
+      "#1d3870",
+      "#6591b3",
+      "#dab26d"
+    ],
+    "relatedIds": [
+      "cig-bisonte",
+      "cig-gitanes",
+      "fortuna"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-es",
+        "title": "Reseñas históricas de Altadis",
+        "publisher": "セビリア大学（工学部資料）",
+        "url": "https://ereding.etsi.us.es/bibing/proyectos/use/abreproy/2794/fichero/2.1--hist-tabaca.pdf#page=4",
+        "checkedAt": "2026-12-30",
+        "scope": "スペインの紙巻きの発売年、束の本数、葉の種類と包装。"
+      },
+      {
+        "id": "cig-era-es2",
+        "title": "Monografía Tabaco",
+        "publisher": "スペイン保健省",
+        "url": "https://pnsd.sanidad.gob.es/gl/profesionales/publicaciones/catalogo/bibliotecaDigital/publicaciones/pdf/tabaco.pdf#page=20",
+        "checkedAt": "2026-12-30",
+        "scope": "ビソンテの種類とドゥカドスの発売年。"
+      }
+    ]
+  },
+  {
+    "id": "cig-mogul",
+    "name": "モーグル（米国）",
+    "originalName": "Mogul",
+    "category": "cigarette",
+    "subcategory": "トルコ葉の紙巻き",
+    "kind": "brand",
+    "brand": "モーグル",
+    "introducedYear": 1892,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-mog"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ニューヨークでソテリオス・アナルギロスが発売。後にロリラード社が製造を引き継いだ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-mog"
+        ]
+      },
+      "origin": {
+        "text": "米国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-mog"
+        ]
+      },
+      "history": {
+        "text": "1892年にニューヨークで登場。トルコ葉を使いながら、広告では「エジプトたばこ」と称した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-mog"
+        ]
+      },
+      "appearance": {
+        "text": "劇場のプログラムに載った広告には、エジプト風の頭飾りを描いた箱と「CORK TIP」の表記がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-mog2"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "上流層の洋装を描いた広告も、エジプト風の図柄を使った広告も残る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-mog"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "劇場の広告を描く画家が、客席で拾ったプログラムから箱の絵を写す。",
+      "rationale": "ニューヨークの劇場とエジプト風の図案を一冊の中で結びつけられる。",
+      "counterpoint": "衣装係は小さな箱の絵よりも、隣に描かれた男性の帽子を模写する。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "挿絵の輪郭を指先で追う"
+      ],
+      "props": [
+        "観劇券",
+        "劇場プログラム",
+        "素描帳"
+      ]
+    },
+    "tags": [
+      "米国",
+      "1890年代",
+      "トルコ葉",
+      "ニューヨーク",
+      "19世紀",
+      "モグル",
+      "アメリカ",
+      "エジプト風",
+      "海外",
+      "北米",
+      "トルコ葉の紙巻き",
+      "紙巻きたばこ",
+      "紙巻き",
+      "芸術家",
+      "大胆",
+      "洗練"
+    ],
+    "palette": [
+      "#394d52",
+      "#d4a45e",
+      "#ebdbb6"
+    ],
+    "relatedIds": [
+      "cig-salem-aleikum",
+      "cig-memphis",
+      "pall-mall"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-mog",
+        "title": "Mogul",
+        "publisher": "スタンフォード大学（SRITA）",
+        "url": "https://tobacco.stanford.edu/cigarettes/early-orientalist/mogul/",
+        "checkedAt": "2026-12-30",
+        "scope": "ニューヨークでの発売、原料と広告上のエジプトの表現。"
+      },
+      {
+        "id": "cig-era-mog2",
+        "title": "Cort Theatre – Peg O’ My Heart Program",
+        "publisher": "Cort Theatre（Internet Archive所蔵）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Cort_Theatre_Peg_O%27_My_Heart_Program_%28IA_corttheatrepegom00unse%29.pdf#page=36",
+        "checkedAt": "2026-12-30",
+        "scope": "劇場プログラムの広告に描かれたモーグルの箱と表記。"
+      }
+    ]
+  },
+  {
+    "id": "cig-hollywood-br",
+    "name": "ハリウッド（ブラジル）",
+    "originalName": "Hollywood – Souza Cruz",
+    "category": "cigarette",
+    "subcategory": "ブラジルの紙巻き",
+    "kind": "brand",
+    "brand": "ハリウッド",
+    "introducedYear": 1931,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-br"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ソウザ・クルス社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-br"
+        ]
+      },
+      "origin": {
+        "text": "ブラジル。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-br"
+        ]
+      },
+      "history": {
+        "text": "1931年にブラジルで発売。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-br"
+        ]
+      },
+      "appearance": {
+        "text": "1967年にはフィルターを付けたキングサイズが登場した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-br"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "1980年代の広告では、動きの激しいスポーツと銘柄を結びつけた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-br2"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "音響係が古いテレビ広告の曲を探し、レコードのジャケットと空き箱を見比べる。",
+      "rationale": "ブラジルの映像広告を手掛かりに、曲名が分からない音源を探す場面。",
+      "counterpoint": "仲間は曲よりも、画面に登場したスポーツをよく覚えている。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "その他"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "前衛"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "レコードの縁を両手で持つ"
+      ],
+      "props": [
+        "レコード",
+        "放送台本",
+        "録画テープ"
+      ]
+    },
+    "tags": [
+      "ブラジル",
+      "1930年代",
+      "ソウザクルス",
+      "スポーツ",
+      "ソウザ・クルス",
+      "Souza",
+      "Cruz",
+      "映像広告",
+      "キングサイズ",
+      "海外",
+      "南米",
+      "ブラジルの紙巻き",
+      "紙巻きたばこ",
+      "紙巻き",
+      "芸術家",
+      "社交的",
+      "前衛"
+    ],
+    "palette": [
+      "#cb5828",
+      "#253857",
+      "#f7ecd7"
+    ],
+    "relatedIds": [
+      "cig-viceroy",
+      "cig-bisonte",
+      "cig-merit"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-br",
+        "title": "Cigarros Hollywood – Anos 50",
+        "publisher": "Propagandas Históricas",
+        "url": "https://www.propagandashistoricas.com.br/2015/01/cigarros-hollywood-anos-50.html",
+        "checkedAt": "2026-12-30",
+        "scope": "ブラジルでの発売、1967年のフィルター付きとテレビ広告の音楽。"
+      },
+      {
+        "id": "cig-era-br2",
+        "title": "Campanhas educativas de controle do tabagismo",
+        "publisher": "Reciis（Fiocruz）",
+        "url": "https://doi.org/10.29397/reciis.v13i4.1629",
+        "checkedAt": "2026-12-30",
+        "scope": "1931年の発売とスポーツを題材にした広告。"
+      }
+    ]
+  },
+  {
+    "id": "cig-viceroy",
+    "name": "バイスロイ",
+    "originalName": "Viceroy",
+    "category": "cigarette",
+    "subcategory": "初期のフィルター付き紙巻き",
+    "kind": "brand",
+    "brand": "バイスロイ",
+    "introducedYear": 1936,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-vic"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ブラウン＆ウィリアムソン社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-vic"
+        ]
+      },
+      "origin": {
+        "text": "米国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-vic"
+        ]
+      },
+      "history": {
+        "text": "1936年発売。1950年にはフィルターにアセチルセルロースを採用した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-vic"
+        ]
+      },
+      "appearance": {
+        "text": "発売当初のフィルターは表面に細かなしわを付けたクレープ紙を加工したもの。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-vic"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "1953年までにレギュラーとキングサイズの2種類が出ていた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-vic"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "資料室の職員が初期のフィルターを拡大し、紙のしわを図に描く。",
+      "rationale": "同じ銘柄のフィルターでも、製造時期により素材が異なる。",
+      "counterpoint": "写真担当は中身を分解せず、断面だけを接写して台帳に貼る。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "拡大鏡の焦点を合わせる"
+      ],
+      "props": [
+        "ルーペ",
+        "方眼紙",
+        "紙製の標本箱"
+      ]
+    },
+    "tags": [
+      "米国",
+      "1930年代",
+      "フィルター付き",
+      "紙製フィルター",
+      "ヴァイスロイ",
+      "クレープ紙",
+      "アセテート",
+      "アメリカ",
+      "海外",
+      "北米",
+      "初期のフィルター付き紙巻き",
+      "紙巻きたばこ",
+      "紙巻き",
+      "研究者",
+      "几帳面",
+      "実用"
+    ],
+    "palette": [
+      "#8d2926",
+      "#efdfc7",
+      "#b18445"
+    ],
+    "relatedIds": [
+      "cig-smart-export",
+      "kent",
+      "cig-hollywood-br"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-vic",
+        "title": "Cigarettes with defective filters marketed for 40 years",
+        "publisher": "Tobacco Control（PubMed Central所収）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1766058/",
+        "checkedAt": "2026-12-30",
+        "scope": "バイスロイの発売年、初期の紙製フィルターと素材の変更。"
+      }
+    ]
+  },
+  {
+    "id": "cig-eve",
+    "name": "イブ（米国）",
+    "originalName": "Eve",
+    "category": "cigarette",
+    "subcategory": "花柄の紙巻き",
+    "kind": "brand",
+    "brand": "イブ",
+    "introducedYear": 1971,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-eve"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "リゲット＆マイヤーズ社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-eve"
+        ]
+      },
+      "origin": {
+        "text": "米国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-eve"
+        ]
+      },
+      "history": {
+        "text": "1971年にバージニア・スリムに対抗して登場した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-eve"
+        ]
+      },
+      "appearance": {
+        "text": "20世紀の製品は箱と紙巻き本体の両方に花模様をあしらっていた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-eve"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "広告の文案でも、外側の花柄と中身を対にしている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-eve"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "印刷工が包装と巻紙の花柄を並べ、縮小しても残る花びらの線を探す。",
+      "rationale": "二つの面積に同じ主題を印刷する難しさを、実物の比較で描ける。",
+      "counterpoint": "担当者は花の形よりインクの色がそろっているかを確かめる。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "刷り見本の端をそろえる"
+      ],
+      "props": [
+        "色見本",
+        "刷り見本",
+        "拡大鏡"
+      ]
+    },
+    "tags": [
+      "米国",
+      "1970年代",
+      "花柄",
+      "巻紙",
+      "イヴ",
+      "イブ",
+      "花模様",
+      "アメリカ",
+      "リゲット",
+      "海外",
+      "北米",
+      "花柄の紙巻き",
+      "紙巻きたばこ",
+      "紙巻き",
+      "職人",
+      "内向的",
+      "洗練"
+    ],
+    "palette": [
+      "#ca7e96",
+      "#526538",
+      "#f5e8d1"
+    ],
+    "relatedIds": [
+      "virginia-slims",
+      "cig-more",
+      "cig-capri"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-eve",
+        "title": "Eve",
+        "publisher": "スタンフォード大学（SRITA）",
+        "url": "https://tobacco.stanford.edu/cigarettes/womens-cigarettes/eve/",
+        "checkedAt": "2026-12-30",
+        "scope": "発売年、花柄を施した位置と広告での扱い。"
+      }
+    ]
+  },
+  {
+    "id": "cig-more",
+    "name": "モア（米国）",
+    "originalName": "More",
+    "category": "cigarette",
+    "subcategory": "120mmの紙巻き",
+    "kind": "brand",
+    "brand": "モア",
+    "introducedYear": 1974,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-more"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "R.J.レイノルズ社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-more"
+        ]
+      },
+      "origin": {
+        "text": "米国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-more"
+        ]
+      },
+      "history": {
+        "text": "1974年に登場。紙巻きの長さを競う製品が相次いだ時期に発売された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-more"
+        ]
+      },
+      "appearance": {
+        "text": "全長120mm。100mmの紙巻きより20mm長い。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-more"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "広告では長さと、英語で「もっと」を意味する銘柄名を結びつけていた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-more"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "探偵が預かったケースの内寸を測り、証言にある120mmの一本が収まるか確かめる。",
+      "rationale": "わずか20mmの違いを手掛かりに、証言と持ち物の食い違いを示せる。",
+      "counterpoint": "助手はケースの仕切りが外れることに気づき、対角線も測り直す。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "探偵"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "ケースの内側に細い定規を差し込む"
+      ],
+      "props": [
+        "金属ケース",
+        "目盛り付き定規",
+        "証言メモ"
+      ]
+    },
+    "tags": [
+      "米国",
+      "1970年代",
+      "120mm",
+      "ロングサイズ",
+      "モア",
+      "120ミリ",
+      "アメリカ",
+      "レイノルズ",
+      "海外",
+      "北米",
+      "120mmの紙巻き",
+      "紙巻きたばこ",
+      "紙巻き",
+      "探偵",
+      "寡黙",
+      "実用"
+    ],
+    "palette": [
+      "#67301c",
+      "#381616",
+      "#d8aa5a"
+    ],
+    "relatedIds": [
+      "cig-eve",
+      "cig-capri",
+      "virginia-slims"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-more",
+        "title": "More",
+        "publisher": "スタンフォード大学（SRITA）",
+        "url": "https://tobacco.stanford.edu/cigarettes/womens-cigarettes/more/",
+        "checkedAt": "2026-12-30",
+        "scope": "登場年、全長、長さと銘柄名を使った広告。"
+      }
+    ]
+  },
+  {
+    "id": "cig-merit",
+    "name": "メリット（米国）",
+    "originalName": "Merit",
+    "category": "cigarette",
+    "subcategory": "新聞記事風の広告",
+    "kind": "brand",
+    "brand": "メリット",
+    "introducedYear": 1976,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-mer"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "フィリップ・モリス社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-mer"
+        ]
+      },
+      "origin": {
+        "text": "米国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-mer"
+        ]
+      },
+      "history": {
+        "text": "1976年1月に全米で発売。銘柄名には「長所」「価値」の意味がある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-mer"
+        ]
+      },
+      "appearance": {
+        "text": "1976年4月の新聞広告には、濃淡の異なる斜めのしまを配した箱が写る。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-mer2"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "研究結果を報じる新聞記事のように見出しと本文を組み、製品の主張を信用させようとした。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-mer"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "新聞記者が切り抜き帳から広告を一枚はがし、記事とは別の封筒に入れる。",
+      "rationale": "大見出しを読んでから紙面の下の箱に気づき、分類を改める。",
+      "counterpoint": "編集者は広告が記事に似ていること自体を取材の題材に選ぶ。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "紙面の下端まで目を走らせる"
+      ],
+      "props": [
+        "新聞",
+        "切り抜き帳",
+        "封筒"
+      ]
+    },
+    "tags": [
+      "米国",
+      "1970年代",
+      "新聞広告",
+      "見出し",
+      "メリット",
+      "フィリップモリス",
+      "Philip",
+      "Morris",
+      "アメリカ",
+      "海外",
+      "北米",
+      "新聞記事風の広告",
+      "紙巻きたばこ",
+      "紙巻き",
+      "作家",
+      "几帳面",
+      "実用"
+    ],
+    "palette": [
+      "#cf9522",
+      "#eee3cf",
+      "#243c62"
+    ],
+    "relatedIds": [
+      "cig-fact",
+      "cig-more",
+      "cig-viceroy"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-mer",
+        "title": "Merit",
+        "publisher": "スタンフォード大学（SRITA）",
+        "url": "https://tobacco.stanford.edu/cigarettes/reassuring-brand-names/merit/",
+        "checkedAt": "2026-12-30",
+        "scope": "全米発売の時期と新聞記事に似せた広告の構成。"
+      },
+      {
+        "id": "cig-era-mer2",
+        "title": "Orange Coast Pilot（1976年4月8日）",
+        "publisher": "Newport Beach Public Library",
+        "url": "https://archive.newportbeachlibrary.org/NBPL/0/edoc/1230587/1976-04-08%20-%20Orange%20Coast%20Pilot.pdf#page=16",
+        "checkedAt": "2026-12-30",
+        "scope": "当時の新聞に載った広告の配置と箱のしま模様。"
+      }
+    ]
+  },
+  {
+    "id": "cig-fact",
+    "name": "ファクト（米国）",
+    "originalName": "Fact",
+    "category": "cigarette",
+    "subcategory": "フィルターを掲げた広告",
+    "kind": "brand",
+    "brand": "ファクト",
+    "introducedYear": 1976,
+    "discontinuedYear": null,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "cig-era-fact"
+    ],
+    "statusSourceIds": [
+      "cig-era-fact"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "ブラウン＆ウィリアムソン社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-fact"
+        ]
+      },
+      "origin": {
+        "text": "米国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-fact"
+        ]
+      },
+      "history": {
+        "text": "1976年11月に全米で発売し、1978年に製造を終了した。販売終了年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-fact"
+        ]
+      },
+      "appearance": {
+        "text": "広告ではフィルターを「selective filter」と呼んだ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-fact"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "英語で「事実」を意味する商品名を用い、科学的な説明を装った広告を展開した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-fact"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "倉庫係が出荷記録の末尾をめくり、製造を終えた銘柄の残数を数え直す。",
+      "rationale": "生産をやめた年と店頭から消えた年の違いを示せる。",
+      "counterpoint": "同僚は最後に売れた日を調べるため、小売店の帳面を借りに行く。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "在庫表の一行に付箋を貼る"
+      ],
+      "props": [
+        "在庫表",
+        "荷札",
+        "出荷伝票"
+      ]
+    },
+    "tags": [
+      "米国",
+      "1970年代",
+      "フィルター付き",
+      "広告資料",
+      "ファクト",
+      "選択式フィルター",
+      "アメリカ",
+      "製造中止",
+      "海外",
+      "北米",
+      "フィルターを掲げた広告",
+      "紙巻きたばこ",
+      "紙巻き",
+      "会社員",
+      "寡黙",
+      "実用"
+    ],
+    "palette": [
+      "#8a3533",
+      "#425878",
+      "#dfd3bd"
+    ],
+    "relatedIds": [
+      "cig-merit",
+      "cig-viceroy",
+      "cig-eve"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-fact",
+        "title": "Fact",
+        "publisher": "スタンフォード大学（SRITA）",
+        "url": "https://tobacco.stanford.edu/cigarettes/reassuring-brand-names/fact/",
+        "checkedAt": "2026-12-30",
+        "scope": "全米展開と製造終了の時期、フィルターを取り上げた広告。"
+      }
+    ]
+  },
+  {
+    "id": "cig-capri",
+    "name": "カプリ（米国）",
+    "originalName": "Capri Super Slims",
+    "category": "cigarette",
+    "subcategory": "スーパースリム",
+    "kind": "brand",
+    "brand": "カプリ",
+    "introducedYear": 1987,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-cap"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "ブラウン＆ウィリアムソン社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-cap"
+        ]
+      },
+      "origin": {
+        "text": "米国。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-cap"
+        ]
+      },
+      "history": {
+        "text": "1987年、細さを特徴とする紙巻きとして発売された。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-cap"
+        ]
+      },
+      "appearance": {
+        "text": "カプリ・スーパー・スリムの円周は17mm。直径を表す数値ではない。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-cap"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "広告では、ファッション誌で細身を好む傾向と紙巻きの細さを結びつけた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-cap"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "小道具係が紙を一周巻いて印を付け、細巻きの太さを模型に写す。",
+      "rationale": "寸法表の17mmを直径と読み違えた模型を、現場で見分ける場面。",
+      "counterpoint": "衣装係は本体よりも胸ポケットから見える箱の幅を気にする。",
+      "matches": {
+        "age": [
+          "20代"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "米国"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "紙帯の重なった位置を鉛筆で印す"
+      ],
+      "props": [
+        "帯状の紙",
+        "寸法表",
+        "紙製の模型"
+      ]
+    },
+    "tags": [
+      "米国",
+      "1980年代",
+      "極細",
+      "スーパースリム",
+      "細巻き",
+      "カプリ",
+      "17mm",
+      "アメリカ",
+      "海外",
+      "北米",
+      "紙巻きたばこ",
+      "紙巻き",
+      "職人",
+      "几帳面",
+      "洗練"
+    ],
+    "palette": [
+      "#8fb6b4",
+      "#dda394",
+      "#e7dcc3"
+    ],
+    "relatedIds": [
+      "cig-esse",
+      "cig-eve",
+      "cig-more"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-cap",
+        "title": "Capri",
+        "publisher": "スタンフォード大学（SRITA）",
+        "url": "https://tobacco.stanford.edu/cigarettes/womens-cigarettes/capri/",
+        "checkedAt": "2026-12-30",
+        "scope": "1987年の発売、スーパー・スリムの円周と広告の特徴。"
+      }
+    ]
+  },
+  {
+    "id": "cig-tengu",
+    "name": "天狗煙草（岩谷商会）",
+    "originalName": "Tengu – Iwaya Shōkai",
+    "category": "cigarette",
+    "subcategory": "明治の口付たばこ",
+    "kind": "brand",
+    "brand": "天狗煙草",
+    "introducedYear": null,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "東京の岩谷商会。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-tg3"
+        ]
+      },
+      "origin": {
+        "text": "日本。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-tg3"
+        ]
+      },
+      "history": {
+        "text": "展覧会の解説では1884年頃、辞書では1877年に発売とされる。資料によって年が異なるため登場年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-tg",
+          "cig-era-tg2"
+        ]
+      },
+      "appearance": {
+        "text": "天狗印を付けた紙巻き。岩谷商会の主力は国産葉を使う口付たばこだった。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-tg2",
+          "cig-era-tg3"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "岩谷松平は店舗や馬車、衣服を赤でそろえ、納税額を看板に大書した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-tg3"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "銀座の看板職人が、天狗印の横に並ぶ納税額の数字だけを塗り替える。",
+      "rationale": "岩谷商会が広告に載せる額を年々書き換えたことを、古い塗料の跡で示す。",
+      "counterpoint": "店員は通りを挟んだ向かいから、文字が馬車の陰に隠れないか確かめる。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "era": [
+          "19世紀"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "和装"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "赤い塗料の付いた筆をしごく"
+      ],
+      "props": [
+        "塗料缶",
+        "脚立",
+        "下絵"
+      ]
+    },
+    "tags": [
+      "日本",
+      "明治",
+      "口付",
+      "天狗たばこ",
+      "天狗タバコ",
+      "てんぐたばこ",
+      "岩谷松平",
+      "いわや",
+      "赤天狗",
+      "銀座",
+      "19世紀",
+      "明治の口付たばこ",
+      "紙巻きたばこ",
+      "紙巻き",
+      "職人",
+      "大胆",
+      "伝統"
+    ],
+    "palette": [
+      "#ad3725",
+      "#d9b683",
+      "#302321"
+    ],
+    "relatedIds": [
+      "cig-sun-rice",
+      "cig-murai-hero",
+      "shikishima-1904"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-tg3",
+        "title": "明治のたばこ商たち",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/tobacco/t20/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "岩谷商会の口付たばこ、店舗や馬車を使った広告。"
+      },
+      {
+        "id": "cig-era-tg",
+        "title": "広告の親玉 赤天狗参上！ 明治のたばこ王 岩谷松平",
+        "publisher": "インターネットミュージアム",
+        "url": "https://www.museum.or.jp/event/24860",
+        "checkedAt": "2026-12-30",
+        "scope": "天狗たばこのおおよその発売時期と宣伝手段。"
+      },
+      {
+        "id": "cig-era-tg2",
+        "title": "天狗タバコ",
+        "publisher": "デジタル大辞泉ほか（コトバンク）",
+        "url": "https://kotobank.jp/word/%E5%A4%A9%E7%8B%97%E3%81%9F%E3%81%B0%E3%81%93-3214803",
+        "checkedAt": "2026-12-30",
+        "scope": "天狗印の商標、販売時期についての異なる記録。"
+      }
+    ]
+  },
+  {
+    "id": "cig-sun-rice",
+    "name": "サンライス（村井兄弟商会）",
+    "originalName": "Sun Rise – Murai Brothers",
+    "category": "cigarette",
+    "subcategory": "明治の両切たばこ",
+    "kind": "brand",
+    "brand": "サンライス",
+    "introducedYear": 1891,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-mr",
+      "cig-era-mr2"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "京都の村井兄弟商会。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-mr"
+        ]
+      },
+      "origin": {
+        "text": "日本。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-mr"
+        ]
+      },
+      "history": {
+        "text": "たばこと塩の博物館と京都府の資料に基づき、発売年を1891年とした。京都市の史跡解説には1890年に製造販売とある。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-mr",
+          "cig-era-mr2",
+          "cig-era-mr3"
+        ]
+      },
+      "appearance": {
+        "text": "吸い口のない両切たばこ。当時の日本では珍しい英語の銘柄名を付けた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-mr"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "1895年の内国勧業博覧会に合わせ、京都の如意ヶ岳に「ヒーロー」と並べて巨大な文字看板を立てた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-mr2"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "写真を整理する学芸員が山腹の文字を拡大し、博覧会の会期と照合する。",
+      "rationale": "文字看板の設置時期を調べると、撮影日を絞り込める。",
+      "counterpoint": "同僚は群衆の服装と会場の門を別の写真と見比べる。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "写真の縁に拡大鏡を置く"
+      ],
+      "props": [
+        "古写真",
+        "会場案内図",
+        "ガラス乾板"
+      ]
+    },
+    "tags": [
+      "日本",
+      "1890年代",
+      "明治",
+      "両切",
+      "サンライズ",
+      "Sunrise",
+      "サン・ライス",
+      "村井吉兵衛",
+      "京都",
+      "19世紀",
+      "博覧会",
+      "明治の両切たばこ",
+      "紙巻きたばこ",
+      "紙巻き",
+      "研究者",
+      "几帳面",
+      "実用"
+    ],
+    "palette": [
+      "#c64d2f",
+      "#425d79",
+      "#dab968"
+    ],
+    "relatedIds": [
+      "cig-murai-hero",
+      "cig-tengu",
+      "cig-airship"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-mr",
+        "title": "「明治のたばこ王　村井吉兵衛」展",
+        "publisher": "たばこと塩の博物館（＠Press）",
+        "url": "https://www.atpress.ne.jp/news/232231",
+        "checkedAt": "2026-12-30",
+        "scope": "サンライスとヒーローの発売年、両切の形状と博覧会出品。"
+      },
+      {
+        "id": "cig-era-mr2",
+        "title": "資料ガイドNo.35「ヒーロー」「サンライス」の文字看板",
+        "publisher": "京都府立京都学・歴彩館",
+        "url": "https://www.pref.kyoto.jp/rekisaikan/documents/shiryoguide035re.pdf",
+        "checkedAt": "2026-12-30",
+        "scope": "両銘柄の発売年と1895年の博覧会を写した写真の年代。"
+      },
+      {
+        "id": "cig-era-mr3",
+        "title": "たばこ製造工場発祥地",
+        "publisher": "京都市",
+        "url": "https://www2.city.kyoto.lg.jp/somu/rekishi/fm/ishibumi/html/hi015.html",
+        "checkedAt": "2026-12-30",
+        "scope": "サンライスの製造販売に関する別の年次記録。"
+      }
+    ]
+  },
+  {
+    "id": "cig-airship",
+    "name": "エアーシップ",
+    "originalName": "Airship",
+    "category": "cigarette",
+    "subcategory": "明治の缶入り紙巻き",
+    "kind": "brand",
+    "brand": "エアーシップ",
+    "introducedYear": 1910,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-air"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "大蔵省専売局。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-air"
+        ]
+      },
+      "origin": {
+        "text": "日本。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-air"
+        ]
+      },
+      "history": {
+        "text": "1910年に50本入りの缶で発売。後から登場した10本入りの小箱にも缶の意匠を取り入れた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-air"
+        ]
+      },
+      "appearance": {
+        "text": "青空と山並みを背に、飛行機や飛行船が浮かぶ。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-air"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "1921年のポスターには、箱の表と裏の両方が描かれている。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-air"
+        ]
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "飛行機を見に来た青年が、缶のふたに描かれた飛行船を連れに見せる。",
+      "rationale": "空を見上げる人物の手元にも同じ乗り物を置ける。",
+      "counterpoint": "連れは飛行機を見失い、絵の山並みを目印にして方角を探す。",
+      "matches": {
+        "age": [
+          "20代"
+        ],
+        "occupation": [
+          "旅人"
+        ],
+        "personality": [
+          "社交的"
+        ],
+        "era": [
+          "大正・明治"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "和装"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "前衛"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "缶のふたを空に向けて傾ける"
+      ],
+      "props": [
+        "双眼鏡",
+        "見物用の敷物",
+        "懐中時計"
+      ]
+    },
+    "tags": [
+      "日本",
+      "1910年代",
+      "明治",
+      "缶入り",
+      "飛行船",
+      "エアシップ",
+      "Air",
+      "Ship",
+      "飛行機",
+      "専売局",
+      "50本入り",
+      "ポスター",
+      "明治の缶入り紙巻き",
+      "紙巻きたばこ",
+      "紙巻き",
+      "旅人",
+      "社交的",
+      "前衛"
+    ],
+    "palette": [
+      "#548ba5",
+      "#a16434",
+      "#d3c39d"
+    ],
+    "relatedIds": [
+      "cig-sun-rice",
+      "cig-yachiyo",
+      "cig-the-peace"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-air",
+        "title": "「エアーシップ」",
+        "publisher": "たばこと塩の博物館",
+        "url": "https://www.tabashio.jp/collection/other/poster/p14/index.html",
+        "checkedAt": "2026-12-30",
+        "scope": "発売当初の缶と後発の小箱、1921年のポスター。"
+      }
+    ]
+  },
+  {
+    "id": "cig-shinsei",
+    "name": "しんせい",
+    "originalName": "Shinsei",
+    "category": "cigarette",
+    "subcategory": "戦後の両切たばこ",
+    "kind": "brand",
+    "brand": "しんせい",
+    "introducedYear": 1949,
+    "discontinuedYear": null,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "cig-era-shin"
+    ],
+    "statusSourceIds": [
+      "cig-era-shin2"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "日本たばこ産業（JT）が販売した銘柄。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-shin"
+        ]
+      },
+      "origin": {
+        "text": "日本。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-shin"
+        ]
+      },
+      "history": {
+        "text": "1949年6月に発売。2022年の記事で販売終了を確認できるが、終了年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-shin",
+          "cig-era-shin2"
+        ]
+      },
+      "appearance": {
+        "text": "フィルターのない両切で、20本入り。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-shin"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "『世界大百科事典』は、しんせいが戦後の両切たばこ全盛期に数量で11年間首位に立ったと記す。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-shin"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "戦後の店主が棚の一段を空け、届いた「しんせい」の箱を数える。",
+      "rationale": "入荷した品名を手書きの札に加えれば、店の品ぞろえの変化が分かる。",
+      "counterpoint": "得意先は新しい札に目をやり、いつもの品名を口にする。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "経営者"
+        ],
+        "personality": [
+          "寡黙"
+        ],
+        "era": [
+          "昭和"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "作業着"
+        ],
+        "budget": [
+          "質素"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "棚の手前に箱の角をそろえる"
+      ],
+      "props": [
+        "木の棚",
+        "値札",
+        "そろばん"
+      ]
+    },
+    "tags": [
+      "日本",
+      "1940年代",
+      "昭和",
+      "両切",
+      "戦後",
+      "旧3級品",
+      "旧三級品",
+      "しんせい",
+      "20本入り",
+      "戦後の両切たばこ",
+      "紙巻きたばこ",
+      "紙巻き",
+      "経営者",
+      "寡黙",
+      "実用"
+    ],
+    "palette": [
+      "#9b3e30",
+      "#f4dfbe",
+      "#37384a"
+    ],
+    "relatedIds": [
+      "cig-hikari",
+      "golden-bat",
+      "echo"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-shin",
+        "title": "しんせい",
+        "publisher": "デジタル大辞泉プラス・世界大百科事典（コトバンク）",
+        "url": "https://kotobank.jp/word/%E3%81%97%E3%82%93%E3%81%9B%E3%81%84-2782630",
+        "checkedAt": "2026-12-30",
+        "scope": "販売開始の年月、20本入りの仕様、戦後の両切の普及。"
+      },
+      {
+        "id": "cig-era-shin2",
+        "title": "JTが「ウルマ」の期間限定パッケージにかけた想い",
+        "publisher": "マイナビニュース",
+        "url": "https://news.mynavi.jp/article/20220810-2399401/",
+        "checkedAt": "2026-12-30",
+        "scope": "旧3級品のうち、しんせいとバイオレットの販売が終了したこと。"
+      }
+    ]
+  },
+  {
+    "id": "cig-cherry-1970",
+    "name": "チェリー（1970年・フィルター付き）",
+    "originalName": "Cherry Filter – 1970",
+    "category": "cigarette",
+    "subcategory": "昭和のフィルター付き紙巻き",
+    "kind": "product",
+    "brand": "チェリー",
+    "introducedYear": 1970,
+    "discontinuedYear": 2011,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "cig-era-che"
+    ],
+    "statusSourceIds": [
+      "cig-era-che"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "日本専売公社。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-che"
+        ]
+      },
+      "origin": {
+        "text": "日本。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-che"
+        ]
+      },
+      "history": {
+        "text": "1970年に発売し、2011年に販売終了。1904年発売の両切「チェリー」とは同名の別製品。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-che"
+        ]
+      },
+      "appearance": {
+        "text": "昭和に登場した製品は、吸い口にフィルターが付く。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-che"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "家の片付けで同じ名の空き箱を二つ見つけ、祖父と父のアルバムに分けて挟む。",
+      "rationale": "明治の両切と昭和のフィルター付きで、同じ銘柄名が別の世代に結びつく。",
+      "counterpoint": "きょうだいは持ち主を決めず、箱に残った筆跡を先に比べる。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "研究者"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "二つの箱を横に並べる"
+      ],
+      "props": [
+        "家族写真",
+        "アルバム",
+        "古い領収書"
+      ]
+    },
+    "tags": [
+      "日本",
+      "1970年代",
+      "昭和",
+      "フィルター付き",
+      "チェリー",
+      "日本専売公社",
+      "桜",
+      "同名銘柄",
+      "昭和のフィルター付き紙巻き",
+      "紙巻きたばこ",
+      "紙巻き",
+      "研究者",
+      "几帳面",
+      "伝統"
+    ],
+    "palette": [
+      "#bd4033",
+      "#dfc491",
+      "#723128"
+    ],
+    "relatedIds": [
+      "cherry-1904",
+      "seven-stars",
+      "hope-10"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-che",
+        "title": "チェリー〔タバコ〕",
+        "publisher": "デジタル大辞泉プラスほか（コトバンク）",
+        "url": "https://kotobank.jp/word/%E3%81%A1%E3%81%88%E3%82%8A%E3%83%BC-3158827",
+        "checkedAt": "2026-12-30",
+        "scope": "明治の両切と昭和のフィルター付きの区別、販売終了の年。"
+      }
+    ]
+  },
+  {
+    "id": "cig-lucia",
+    "name": "ピアニッシモ・ルーシア・メンソール",
+    "originalName": "Pianissimo Lucia Menthol",
+    "category": "cigarette",
+    "subcategory": "メンソールの紙巻き",
+    "kind": "product",
+    "brand": "ピアニッシモ",
+    "introducedYear": 2003,
+    "discontinuedYear": null,
+    "status": "discontinued",
+    "dateSourceIds": [
+      "cig-era-luc"
+    ],
+    "statusSourceIds": [
+      "cig-era-luc2"
+    ],
+    "facts": {
+      "manufacturer": {
+        "text": "日本たばこ産業（JT）。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-luc"
+        ]
+      },
+      "origin": {
+        "text": "日本。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-luc"
+        ]
+      },
+      "history": {
+        "text": "2003年2月発売。JTは2023年12月以降、在庫がなくなり次第販売を終えると発表した。実際の終了年は未確認。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-luc",
+          "cig-era-luc2"
+        ]
+      },
+      "appearance": {
+        "text": "2012年の外装はパールホワイトを基調とし、光が七色に見える意匠を加えた。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-luc"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "2015年には「アロマティック」を名称に加え、その文字をピンクで印刷した。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-luc3"
+        ]
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "撮影担当が白い箱を少しずつ傾け、七色の光が見える角度を探す。",
+      "rationale": "2012年の外装の光沢なら、照明を動かす作業に具体的な理由がある。",
+      "counterpoint": "編集者は色味の違いを記録するため、正面からも一枚撮る。",
+      "matches": {
+        "age": [
+          "30代"
+        ],
+        "occupation": [
+          "芸術家"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "洗練"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "手首を小さく返す"
+      ],
+      "props": [
+        "撮影台",
+        "反射板",
+        "カラーチャート"
+      ]
+    },
+    "tags": [
+      "日本",
+      "2000年代",
+      "平成",
+      "メンソール",
+      "パールホワイト",
+      "ルーシア",
+      "ルシア",
+      "メントール",
+      "ピアニッシモ・アロマティック・ルーシア・メンソール",
+      "メンソールの紙巻き",
+      "紙巻きたばこ",
+      "紙巻き",
+      "芸術家",
+      "几帳面",
+      "洗練"
+    ],
+    "palette": [
+      "#dfd8e2",
+      "#b897bf",
+      "#99b3b4"
+    ],
+    "relatedIds": [
+      "pianissimo-aria",
+      "cig-sunny-gold-8",
+      "cig-esse"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-luc",
+        "title": "ピアニッシモ7銘柄のデザインをリニューアル",
+        "publisher": "日本たばこ産業",
+        "url": "https://fs2.magicalir.net/tdnet/2011/2914/20111221057757.pdf#page=3",
+        "checkedAt": "2026-12-30",
+        "scope": "発売時期の一覧と2012年のルーシアの図柄。"
+      },
+      {
+        "id": "cig-era-luc2",
+        "title": "紙巻たばこ1銘柄の廃止について（2023年11月）",
+        "publisher": "日本たばこ産業",
+        "url": "https://www.jti.co.jp/news/20231102_01.html",
+        "checkedAt": "2026-12-30",
+        "scope": "在庫がなくなり次第販売を終えるとの発表。"
+      },
+      {
+        "id": "cig-era-luc3",
+        "title": "JT、「ピアニッシモ」3銘柄の商品名・デザインをリニューアル発売",
+        "publisher": "マイナビニュース",
+        "url": "https://news.mynavi.jp/article/20150206-a342/",
+        "checkedAt": "2026-12-30",
+        "scope": "2015年に加わった名称とパッケージ上の表記。"
+      }
+    ]
+  },
+  {
+    "id": "cig-the-peace",
+    "name": "ザ・ピース",
+    "originalName": "The Peace",
+    "category": "cigarette",
+    "subcategory": "缶入りの紙巻き",
+    "kind": "product",
+    "brand": "ピース",
+    "introducedYear": 2012,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-tp"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "日本たばこ産業（JT）。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-tp"
+        ]
+      },
+      "origin": {
+        "text": "日本。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-tp"
+        ]
+      },
+      "history": {
+        "text": "2012年2月発売。ピースのシリーズで、20本入りの缶を採用した製品。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-tp"
+        ]
+      },
+      "appearance": {
+        "text": "発売時の資料では、濃紺の缶に金色の装飾が見える。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-tp",
+          "cig-era-tp2"
+        ]
+      },
+      "aroma": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "作家が机の奥から濃紺の缶を出し、取材先で集めた小さなメモを取り出す。",
+      "rationale": "メモに古い日付を入れると、長く続いた取材だと分かる。",
+      "counterpoint": "編集者はメモを地名ごとに分け、取材先を地図上でたどる。",
+      "matches": {
+        "age": [
+          "40代以上"
+        ],
+        "occupation": [
+          "作家"
+        ],
+        "personality": [
+          "内向的"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "スーツ"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "伝統"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "clothing": [
+          "カジュアル"
+        ]
+      },
+      "gestures": [
+        "親指で缶のふちをなぞる"
+      ],
+      "props": [
+        "メモ",
+        "地図",
+        "鉛筆"
+      ]
+    },
+    "tags": [
+      "日本",
+      "2010年代",
+      "平成",
+      "缶入り",
+      "濃紺",
+      "ザピース",
+      "ThePeace",
+      "金色",
+      "20本入り",
+      "缶入りの紙巻き",
+      "紙巻きたばこ",
+      "紙巻き",
+      "作家",
+      "内向的",
+      "伝統"
+    ],
+    "palette": [
+      "#202b43",
+      "#c3a254",
+      "#726b5a"
+    ],
+    "relatedIds": [
+      "peace",
+      "cig-airship",
+      "cig-tw-long-life"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-tp",
+        "title": "ザ・ピース〔タバコ〕",
+        "publisher": "デジタル大辞泉プラス（コトバンク）",
+        "url": "https://kotobank.jp/word/%E3%81%96%E3%81%B4%E3%83%BC%E3%81%99-712301",
+        "checkedAt": "2026-12-30",
+        "scope": "20本入りの缶と2012年2月の発売。"
+      },
+      {
+        "id": "cig-era-tp2",
+        "title": "2012年3月期 第3四半期決算説明会資料",
+        "publisher": "日本たばこ産業",
+        "url": "https://www.jti.co.jp/investors/release/result/pdf/B.S.20120206T_J.pdf#page=4",
+        "checkedAt": "2026-12-30",
+        "scope": "ザ・ピースの発売時期と外装の図版。"
+      }
+    ]
+  },
+  {
+    "id": "cig-sunny-gold-8",
+    "name": "メビウス・Eシリーズ・メンソール・サニーゴールド・8",
+    "originalName": "Mevius E Series Menthol Sunny Gold 8",
+    "category": "cigarette",
+    "subcategory": "カプセル入り紙巻き",
+    "kind": "product",
+    "brand": "メビウス",
+    "introducedYear": 2023,
+    "discontinuedYear": null,
+    "status": "unknown",
+    "dateSourceIds": [
+      "cig-era-sun"
+    ],
+    "statusSourceIds": [],
+    "facts": {
+      "manufacturer": {
+        "text": "日本たばこ産業（JT）。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-sun"
+        ]
+      },
+      "origin": {
+        "text": "日本。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-sun"
+        ]
+      },
+      "history": {
+        "text": "2023年10月16日から全国で順次発売。「8」と「5」が同時に発表された。ここでは「8」を扱う。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-sun"
+        ]
+      },
+      "appearance": {
+        "text": "通常サイズ（FK）。プレーンフィルターにカプセルを内蔵する。",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "cig-era-sun"
+        ]
+      },
+      "aroma": {
+        "text": "JTの説明では、バニラとメンソールの香りに、カプセルのバナナの香りが加わる。",
+        "confidence": "attributed",
+        "sourceIds": [
+          "cig-era-sun"
+        ]
+      },
+      "culture": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "advertising": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      },
+      "japanImage": {
+        "text": "未確認",
+        "confidence": "unverified",
+        "sourceIds": []
+      }
+    },
+    "creative": {
+      "summary": "夜勤の店員が棚の札と納品伝票を見比べ、長い商品名の末尾に丸を付ける。",
+      "rationale": "同時に出た二つの品は名前の末尾で区別できる。",
+      "counterpoint": "交代の店員は数字を読むより先に、置き場所が入れ替わっていると気づく。",
+      "matches": {
+        "age": [
+          "20代"
+        ],
+        "occupation": [
+          "会社員"
+        ],
+        "personality": [
+          "几帳面"
+        ],
+        "era": [
+          "現代"
+        ],
+        "country": [
+          "日本"
+        ],
+        "clothing": [
+          "カジュアル"
+        ],
+        "budget": [
+          "中庸"
+        ],
+        "aesthetic": [
+          "実用"
+        ]
+      },
+      "gaps": {
+        "occupation": [
+          "職人"
+        ],
+        "personality": [
+          "大胆"
+        ],
+        "clothing": [
+          "作業着"
+        ]
+      },
+      "gestures": [
+        "伝票の末尾にペン先を合わせる"
+      ],
+      "props": [
+        "納品伝票",
+        "ボールペン",
+        "棚札"
+      ]
+    },
+    "tags": [
+      "日本",
+      "2020年代",
+      "令和",
+      "カプセル",
+      "メンソール",
+      "サニーゴールド",
+      "サニーゴールド8",
+      "Eシリーズ",
+      "バナナ",
+      "バニラ",
+      "メントール",
+      "カプセル入り紙巻き",
+      "紙巻きたばこ",
+      "紙巻き",
+      "会社員",
+      "几帳面",
+      "実用",
+      "サニーゴールド・8"
+    ],
+    "palette": [
+      "#35342f",
+      "#d8b93b",
+      "#91a340"
+    ],
+    "relatedIds": [
+      "mevius",
+      "cig-lucia",
+      "pianissimo-aria"
+    ],
+    "sources": [
+      {
+        "id": "cig-era-sun",
+        "title": "メビウス・Eシリーズのサニーゴールド2銘柄の発売発表",
+        "publisher": "日本たばこ産業",
+        "url": "https://www.jti.co.jp/investors/library/press_releases/20230823_J01.html",
+        "checkedAt": "2026-12-30",
+        "scope": "2023年の発売日、カプセルを含むフィルター、メーカーによる香りの説明。"
+      }
+    ]
+  }
+]

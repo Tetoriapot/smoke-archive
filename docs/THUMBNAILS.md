@@ -1,16 +1,16 @@
 # サムネイルの作成記録
 
-2026年12月29日と30日に、Codex内蔵の画像生成ツール（imagegen）で図版45枚を作成しました。各図版から切り出した355点と、個別に描いた古式銃8点、拳銃20点、小銃12点、ナイフ16点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
+2026年12月29日と30日に、Codex内蔵の画像生成ツール（imagegen）で図版49枚を作成しました。各図版から切り出した387点と、個別に描いた古式銃8点、拳銃20点、小銃12点、ナイフ16点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
 
 ## 出所と利用範囲
 
-全413点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
+全445点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
 
 生成物の権利については、[OpenAIの利用規約](https://openai.com/policies/terms-of-use/)の「Ownership of content」と[サービス契約](https://openai.com/policies/services-agreement/)の第4条を確認しました。OpenAIとの関係では、適用法が認める範囲で利用者または契約者が出力を所有します。この記録は各メーカーからの商標の使用許諾を示すものではありません。
 
 アプリでは同梱の画像を読み込みます。実行時に画像生成サービスへの通信は発生しません。資料JSONや設定帳の保存形式は変わりません。
 
-## 図版1〜9・12〜15・19〜22・24・25・27・28・31・32・35〜37・39〜45の生成プロンプトの共通部分
+## 図版1〜9・12〜15・19〜22・24・25・27・28・31・32・35〜37・39〜49の生成プロンプトの共通部分
 
 各図版のプロンプトは、共通部分の後に図版ごとの本文を続けたものです。資料IDは図版の左上から、各行の左、右の順に並べています。
 
@@ -847,3 +847,69 @@ Row 4 right: 1950s French golden yellow glossy triangular bistro ashtray, three 
 ```
 
 図版42・43は日本と海外の紙巻きたばこ、図版44・45は灰皿です。箱の図柄や色、文字、付録、灰皿の装飾は創作用にアレンジしています。寸法や製作年代、実物の意匠は各資料の解説と出典で確認してください。
+
+## 図版46
+
+`cig-tw-new-paradise`、`cig-tw-shuang-shi`、`cig-tw-long-life`、`cig-dji-sam-soe`、`cig-sampoerna-a-mild`、`cig-esse`、`cig-raison`、`cig-bohem`
+
+```text
+Eight separate historical cigarette packages for an adult East and Southeast Asian design archive. One complete small box or tin per cell, with no extra objects, no people or lettering, no legible words, no trademarks. Packets in 3/4 perspective, placed at slightly different angles. Paper creases, wear and fine metallic printing; avoid white highlights blending into background. Respect the grid strictly.
+Row 1 left: A Taiwanese 1948 broad rectangular paper cigarette box lying on its long side with an intricate tiny green and azure pastoral landscape of a lakeshore and trees on the long front, narrow golden sealing strip.
+Row 1 right: A delicate 1950 mint-green paper packet, two black-white magpies with wings high facing one another around a small vermilion medallion. Blue seal strip over the top.
+Row 2 left: 1950s cylindrical yellow cigarette tin with a closed round gold metal lid and a white crane with long black legs beneath a stylized red sun, red panel at its base.
+Row 2 right: A wide flat antique East Indies ochre yellow hinged paper cigarette packet from the 1910s with a black border made of delicate ornaments and a centered white panel trimmed with red and fine black stars.
+Row 3 left: A flat 1980s white paper box with rich scarlet diagonal angular geometric brush motifs across the front, silver seal on top.
+Row 3 right: A quite narrow tall silver-white super-slim cigarette pack from 1990s Korea, muted jade graphic vertical lines on a pearl frosted paper finish, thin gold band.
+Row 4 left: Korean white and cobalt-blue rectangular cigarette box, very pale flowing waves and a tiny dark abstract silhouette of a seated cat formed from curves on the white face.
+Row 4 right: Upright modern tobacco-brown textured cigarette pack with a wide printed bronze cigar band motif across the middle and dark chocolate pinstripes at the bottom. No real cigars.
+```
+
+## 図版47
+
+`cig-superiores`、`cig-memphis`、`cig-salem-aleikum`、`cig-gitanes`、`cig-ernte-23`、`cig-bisonte`、`cig-smart-export`、`cig-ducados`
+
+```text
+Museum catalogue of eight different European historical cigarette packets. All single complete packages in slight three-quarter view. Empty space on all edges, including the top and bottom. Unlettered, only geometric designs, engraving or decorative motifs. No text, letters, digits, logos, people, outside props or loose cigarettes. Historically worn paper and crisp ink rendering. Keep each package within its cell.
+Row 1 left: small nineteenth-century Spanish bundle, 25 unlit cigarettes fully wrapped in yellowing folded tan paper and encircled with a dark red paper band decorated by fine gold rectangular borders and a single engraved ornamental rosette; very simple.
+Row 1 right: an 1897 Austrian flattened horizontal packet with teal blue and ivory ornament, showing a small desert pyramid with two Egyptian palm trees as an engraving on a label, rolled paper edges.
+Row 2 left: a closed ornate small Dresden antique cigarette box in muted brick red, black and gilt, gold arabesques and an engraved central shield with an Ottoman dome.
+Row 2 right: a wide closed deep navy blue French paper packet, white swirling fan and three dancing abstract white ribbon shapes. No text.
+Row 3 left: an interwar German cigarette box in marigold orange with clean green circular border on front, mustard sides, tiny line drawing of a ship's bow, 1925 graphic design, closed.
+Row 3 right: Spanish 1930s soft cigarette pack, diagonally placed, front depicting a dark maroon bison cave painting on warm pale yellow stock, dark red sides and ochre top.
+Row 4 left: upright 1950s Viennese cream soft pack, rounded corners, striking red solid disk and two thin horizontal vermilion bands, folded foil at top, slight creases.
+Row 4 right: closed tall Spanish 1960s rectangular white box with a rich cobalt navy section at the upper third, a small decorative gold heraldic motif and two pale-blue horizontal stripes.
+```
+
+## 図版48
+
+`cig-mogul`、`cig-hollywood-br`、`cig-viceroy`、`cig-eve`、`cig-more`、`cig-merit`、`cig-fact`、`cig-capri`
+
+```text
+Historical graphic design specimens for an adult museum archive, eight different closed cigarette packs of North and South America at different periods, recognizable by shape and palette. A bit worn. No text, no letters, no digits, no logos. One centered three-quarter-view box per cell with space all around, no loose items. Nothing outside packets. Different lengths and proportions but all viewed from slightly above.
+Row 1 left: a very flat long antique New York 1890s ivory and dark cyan engraved paper box. Gold Egyptian winged disk motif, two small pyramids, ornamental framing and a broken plain dark paper seal.
+Row 1 right: an upright slightly crumpled early Brazilian white soft pack, with angular layered red, tangerine and navy mountain silhouettes across the middle of the broad face, folded top, white seal.
+Row 2 left: 1930s US cigarette pack with a rich burgundy red top half and an off-white bottom half, tiny heraldic motif in gold, silver foil visible along the folded ends. Short and broad.
+Row 2 right: 1970s long slender rectangular pearly white cigarette pack tilted slightly right with a fine illustration of delicate small pink, violet and yellow flowers curling upwards from the base with soft green leaves.
+Row 3 left: a notably elongated and slender US 1970s pack made of deep chestnut brown and burgundy paper, two hairline gold stripes along the rim, reflected warm amber on one face.
+Row 3 right: A wide 1970s white box, golden yellow lower panel and narrowly spaced thin dark navy blue horizontal lines across the top half with a tiny geometric crest, straight angled perspective.
+Row 4 left: 1970s utilitarian cool white and blue grey packet with a row of interlocking brick-red and dark blue angular chevron shapes crossing its front. Closed, worn paper folded over top.
+Row 4 right: a very thin tall late 1980s off-white packet with fragile turquoise, pale blue, and pink diagonal stripes fluttering up one corner. Slightly rotated to show its long side.
+```
+
+## 図版49
+
+`cig-tengu`、`cig-sun-rice`、`cig-airship`、`cig-shinsei`、`cig-cherry-1970`、`cig-lucia`、`cig-the-peace`、`cig-sunny-gold-8`
+
+```text
+A museum plate with eight individual Japanese historic cigarette packages. Observe precise evenly spaced grid with blank margins above and below each package. Lying on the surface tilted slightly to show faces, slight wear. One complete packet per cell. Decoration only, no lettering, no text, no numbers, no real logos. No loose cigarettes. From upper left:
+Row 1 left: 1880s cream narrow paper box with a fine woodcut illustration of an antique vermilion-red traditional Japanese long-nosed tengu theatrical mask in profile with a black cap and a decorative black and red frame.
+Row 1 right: 1890s early paper packet of long horizontal proportions with a delicate sepia and cobalt frame surrounding a Japanese woodblock design of sunrise over water. Strong red sun with thin gold beams on a pale background.
+Row 2 left: 1910 landscape-oriented flat metal rectangular cigarette tin with slight rust at the rim; color lithographed panorama of a small elongated silver antique dirigible and a tiny biplane floating above a mountain range and sky-blue horizon on the lid.
+Row 2 right: a 1949 unfiltered soft short rectangular paper pack, slightly creased, warm brick red and cream interlocking stepped triangular geometric motif with a white eight-pointed star and thin navy stripe.
+Row 3 left: an early 1970s upright cream soft paper packet with folded foil at the top. An elegant self-contained large ruby-red cherry blossom motif centered on the cream panel and a broad scarlet band at the base.
+Row 3 right: 2000s slim tall pearl-white cigarette box with a very fine restrained pale rainbow light refraction effect in a gently arched wave with lilac, pale pink, turquoise and gold, silvery sides.
+Row 4 left: a flat slim midnight navy blue rectangular metal cigarette tin, long side horizontal, rounded gold metal rim, a single delicate engraved gold flying bird motif at the center and small gold hinges on the edge. Lid closed.
+Row 4 right: a closed upright contemporary dark charcoal gray rectangular cigarette pack with abstract geometric circular gold and lemon yellow swirl pattern and a small bright green dot, vertical silver accent.
+```
+
+図版46は台湾・インドネシア・韓国、47は欧州、48は米国・ブラジル、49は日本の紙巻きです。箱や缶を見分けやすいように、図柄と配色は創作用にアレンジしています。

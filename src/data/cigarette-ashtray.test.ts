@@ -16,7 +16,7 @@ function find(category: "cigarette" | "ashtray", query = "", filters: Partial<Fi
 describe("cigarette packs and ashtrays", () => {
   it("keeps the original cigarettes searchable under every spelling", () => {
     const ids = find("cigarette");
-    expect(ids).toHaveLength(55);
+    expect(ids).toHaveLength(87);
     expect(ids).toContain("seven-stars");
     expect(ids).toContain("cig-murai-hero");
     for (const query of ["紙巻きたばこ", "紙巻タバコ", "紙巻煙草", "紙巻き煙草", "ＣＩＧＡＲＥＴＴＥＳ"]) {
@@ -29,7 +29,10 @@ describe("cigarette packs and ashtrays", () => {
     expect(find("cigarette", "", { tags: ["沖縄限定", "金文字"] })).toEqual(["cig-okinawa-hi-tone"]);
     expect(find("cigarette", "", { tags: ["口付", "杉浦非水"] })).toEqual(["cig-minori", "cig-hibiki"]);
     expect(find("cigarette", "ＣＲＡＶＥＮ 黒猫")).toEqual(["cig-craven-a"]);
-    expect(find("cigarette", "くれてっく 丁子")).toEqual(["cig-gudang-international"]);
+    expect(find("cigarette", "くれてっく 丁子")).toEqual([
+      "cig-gudang-international", "cig-dji-sam-soe", "cig-sampoerna-a-mild",
+    ]);
+    expect(find("cigarette", "くれてっく 丁子 ガラム")).toEqual(["cig-gudang-international"]);
   });
 
   it("separates first appearance, sale end and the date of a surviving pack", () => {
