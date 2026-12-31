@@ -19,12 +19,12 @@ describe("illustrated firearms and personal protection", () => {
     const guns = items.filter((item) =>
       ["handgun", "rifle", "antique"].includes(item.category),
     );
-    expect(guns).toHaveLength(188);
+    expect(guns).toHaveLength(288);
     const protection = items.filter((item) =>
       ["japanese", "shield", "armor", "alarm"].includes(item.category),
     );
     expect(protection).toHaveLength(24);
-    expect(items).toHaveLength(244);
+    expect(items).toHaveLength(344);
     expect(search("", ["護身具"])).toEqual(protection.map((item) => item.id));
     expect(items.map((item) => item.id)).toEqual(expect.arrayContaining([
       "colt-saa", "garand-m1", "japanese-matchlock", "jitte", "tessen",
@@ -34,8 +34,8 @@ describe("illustrated firearms and personal protection", () => {
 
   it("groups documented historical firearms without treating them as game models", () => {
     const historical = items.filter((item) => item.tags.includes("歴史的な銃"));
-    expect(historical).toHaveLength(148);
-    for (const [category, count] of [["antique", 32], ["rifle", 64], ["handgun", 52]] as const) {
+    expect(historical).toHaveLength(248);
+    for (const [category, count] of [["antique", 48], ["rifle", 108], ["handgun", 92]] as const) {
       expect(historical.filter((item) => item.category === category)).toHaveLength(count);
     }
     for (const item of historical) {
@@ -55,6 +55,7 @@ describe("illustrated firearms and personal protection", () => {
       "spencer-carbine", "colt-army-1860", "sharps-m1859", "henry-m1860", "remington-new-army",
       "lorenz-1854", "springfield-1861", "whitworth-rifle", "burnside-carbine", "smith-carbine",
       "gallager-carbine", "maynard-carbine", "colt-1855-rifle", "colt-police-1862", "lemat-revolver", "starr-revolver",
+      "joslyn-carbine", "merrill-carbine", "starr-carbine", "lindner-carbine", "warner-carbine",
     ]);
     expect(search("むらたじゅう")).toEqual(["murata-type-13"]);
     expect(search("９９式短小銃")).toEqual(["arisaka-type-99"]);
@@ -98,14 +99,33 @@ describe("illustrated firearms and personal protection", () => {
       ["ポケットハンマーレス", "colt-1903-pocket"],
       ["ＦＮ１９００", "fn-browning-1900"],
       ["エンフィールドＮｏ２", "enfield-no2"],
-      ["ライヒスレボルバー", "reichsrevolver-m1879"],
     ]) {
       expect(search(query), query).toEqual([id]);
     }
     expect(search("", ["歴史的な銃", "輪燧式"])).toEqual([
-      "saxon-wheellock", "teschen-tschinke", "nuremberg-puffer", "crossbow-wheellock",
+      "saxon-wheellock", "teschen-tschinke", "nuremberg-puffer", "crossbow-wheellock", "axe-wheellock",
     ]);
-    expect(search("", ["歴史的な銃", "直動式"])).toEqual(["ross-mk-iii", "mannlicher-m1895", "swiss-k31"]);
+    expect(search("", ["歴史的な銃", "直動式"])).toEqual([
+      "ross-mk-iii", "mannlicher-m1895", "swiss-k31", "swiss-1889", "mannlicher-1886",
+    ]);
+  });
+
+  it("distinguishes additional models, including dates that differ from their designations", () => {
+    expect(search("ライヒスレボルバー")).toEqual(["reichsrevolver-m1879", "reichs-1883"]);
+    expect(search("ぴーしゅちゃら")).toEqual(["bohemian-hussite"]);
+    expect(search("テラ銃", ["日本"])).toEqual(["arisaka-type2"]);
+    expect(search("ベビー南部")).toEqual(["nambu-baby"]);
+    expect(search("ＡＰＳ", ["ソ連", "拳銃"])).toEqual(["stechkin-aps"]);
+    for (const [id, year] of [
+      ["girardoni-air", 1780], ["mauser-1924", 1925], ["arisaka-type2", 1943],
+      ["frommer-stop", 1912], ["stechkin-aps", 1951],
+    ] as const) {
+      const item = items.find((entry) => entry.id === id)!;
+      expect(existsInYear(item, year - 1)).toBe(false);
+      expect(existsInYear(item, year)).toBe(true);
+      expect(item.facts.history.sourceIds).toEqual(expect.arrayContaining(item.dateSourceIds));
+    }
+    expect(items.find((item) => item.id === "collier-revolver")?.introducedYear).toBeNull();
   });
 
   it("distinguishes historical models by aliases, category and documented dates", () => {
@@ -133,6 +153,7 @@ describe("illustrated firearms and personal protection", () => {
       "nambu-type-94", "steyr-m1912", "remington-new-army",
       "springfield-m1873", "krag-m1898", "mannlicher-m1895", "gewehr-43",
       "mas-36", "colt-1903-pocket", "fn-browning-1900",
+      "remington-8", "cetme-c", "remington-1875", "colt-1892", "french-1935a", "nambu-baby",
     ]) {
       const item = items.find((entry) => entry.id === id)!;
       expect(item.status).toBe("discontinued");

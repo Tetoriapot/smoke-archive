@@ -10,6 +10,7 @@ export default defineConfig({
         manualChunks: {
           "arms-data": ["./src/data/arms.json"],
           "historical-firearms-data": ["./src/data/historical-firearms.json"],
+          "historical-firearms-data-2": ["./src/data/historical-firearms-2.json"],
           "rolling-tobacco-data": ["./src/data/rolling-tobacco.json"],
           "smokeless-data": ["./src/data/smokeless.json"],
           "ignition-data": ["./src/data/lighters-matches.json"],
