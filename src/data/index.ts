@@ -4,6 +4,7 @@ import pipes from "./pipes.json";
 import devices from "./devices.json";
 import cigarettes from "./cigarettes.json";
 import cigars from "./cigars.json";
+import cigarProducts from "./cigar-products.json";
 import pipeShapes from "./pipe-shapes.json";
 import shisha from "./shisha.json";
 import vape from "./vape.json";
@@ -29,6 +30,7 @@ const smokingItems = [
   ...devices,
   ...cigarettes,
   ...cigars,
+  ...cigarProducts,
   ...pipeShapes,
   ...shisha,
   ...vape,

@@ -1,16 +1,16 @@
 # サムネイルの作成記録
 
-2026年12月29日から31日までに、Codex内蔵の画像生成ツール（imagegen）で図版53枚を作成しました。各図版から切り出した419点と、個別に描いた古式銃20点、拳銃52点、小銃52点、ナイフ16点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
+2026年12月29日から31日までに、Codex内蔵の画像生成ツール（imagegen）で図版62枚を作成しました。各図版から切り出した491点と、個別に描いた古式銃20点、拳銃52点、小銃52点、ナイフ16点、加熱式タバコの機器2点の余白を調整し、720×405ピクセルのWebP形式で保存しました。保存先は`src/assets/thumbnails/<資料ID>.webp`です。
 
 ## 出所と利用範囲
 
-全561点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
+全633点は創作用のイメージ図です。図鑑で資料を見分けるために使います。メーカーの写真や第三者の画像素材は使用していません。図に描いた意匠や色、寸法を考証の根拠にしないでください。
 
 生成物の権利については、[OpenAIの利用規約](https://openai.com/policies/terms-of-use/)の「Ownership of content」と[サービス契約](https://openai.com/policies/services-agreement/)の第4条を確認しました。OpenAIとの関係では、適用法が認める範囲で利用者または契約者が出力を所有します。この記録は各メーカーからの商標の使用許諾を示すものではありません。
 
 アプリでは同梱の画像を読み込みます。実行時に画像生成サービスへの通信は発生しません。資料JSONや設定帳の保存形式は変わりません。
 
-## 図版1〜9・12〜15・19〜22・24・25・27・28・31・32・35〜37・39〜51の生成プロンプトの共通部分
+## 図版1〜9・12〜15・19〜22・24・25・27・28・31・32・35〜37・39〜51・54〜62の生成プロンプトの共通部分
 
 各図版のプロンプトは、共通部分の後に図版ごとの本文を続けたものです。資料IDは図版の左上から、各行の左、右の順に並べています。
 
@@ -960,3 +960,146 @@ Row 4 right: a notably wide rectangular folded 1988 forty-cigarette carton, land
 | 4 | `moukhala`、`albanian-tancica` | `starr-revolver`、`adams-revolver` |
 
 残る84点（古式銃12点、小銃40点、拳銃32点）は、銃床の輪郭、金具の位置、木部の色、弾倉や握りの形を資料ごとに描き分けたSVGを紙地に重ねました。100点とも個別に余白を調整し、720×405ピクセルのWebPに書き出しました。図は型式や地域による外観の違いを示すためのもので、収蔵品の刻印や装飾をそのまま再現したものではありません。
+
+## 図版54〜62（葉巻72点）
+
+先頭の共通部分に、以下の葉巻用の指示と各図版の本文を順番に続けました。資料IDは各段の左、右の順です。帯の意匠や葉の色は創作です。長さや太さは資料の詳細欄を参照してください。
+
+```text
+Adult museum catalogue plate of eight unlit cigars, centered exactly one object per grid cell. A cigar is a SINGLE realistic long slender cylinder of textured brown tobacco leaf with delicate veins and a very fine spiral leaf seam. Show it lying flat horizontally from left to right, slightly diagonal, the smoothly capped head at LEFT, an unburnt cut flat foot at RIGHT showing finely packed leaves. Preserve the shape and slenderness ratios below. Light falls from upper left. The colored narrow decorative cigar bands wrap near the left end, distinct illustrated motifs on paper, NO text, NO brand logos, NO letters, NO markings resembling letters. No cigarette filters, boxes or other objects. Keep every subject comfortably inside its own cell at about 74% of cell width, leaving ample clear ivory margins. Alternate angles (sloping up to right, sloping down to right) by about 14 degrees. The 8 cells from upper left, in reading order:
+```
+
+### 図版54
+
+`cigar-blind-faith-gordo`、`cigar-liga-privada-9-viva`、`cigar-san-lotano-dominicano`、`cigar-alma-fuego-flama`、`cigar-tavicusa-toro`、`cigar-vegafina-1998-vf52`、`cigar-gurkha-ghost-gold`、`cigar-balmoral-connecticut`
+
+```text
+Row 1 left: Fat 6:1 cinnamon wrapper, wide ivory band with paired ultramarine geometric diamonds and thin gold border.
+Row 1 right: Slender 8:1 oily deep coffee brown leaf, ivory paper band with fine hand drawn black vine ornament.
+Row 2 left: 7:1 dark caramel, blue and gold band with a scalloped oval landscape and thin second band at foot.
+Row 2 right: Very slender long panatela 11:1, rich medium brown, three bright red bands, two by the cap, one around the foot, copper sun.
+Row 3 left: 8:1 near black leaf, elaborate ochre and umber architectural medallion on warm grey band.
+Row 3 right: 6.5:1 reddish walnut, broad ivory band with a black curved inset and two thin gold stripes.
+Row 4 left: 6:1 medium reddish tan, ornate dark band with gold filigree and a ghostly smoke-grey floral rosette.
+Row 4 right: Short 5.6:1 light tan leaf, a tiny leaf tail on the left end, crimson and cream engraved crest band with a narrow pearl strip.
+```
+
+### 図版55
+
+`cigar-alma-fuerte-robustus`、`cigar-rey-mundo-reina`、`cigar-tatuaje-me-ii`、`cigar-dias-gloria-gordo`、`cigar-turrent-san-andres`、`cigar-vegafina-great-wall`、`cigar-viva-la-vida`、`cigar-cuellar-black-forest`
+
+```text
+Row 1 left: Stout 6.4:1 dark espresso, near square pressed body, elaborate gold sunburst on broad black band and thin dark band on foot.
+Row 1 right: Exceptionally slender 12.5:1 chestnut lancero, tiny twisted leaf tip on left and two narrow bands white with pale blue and scarlet with silver edges.
+Row 2 left: Long 8.7:1 coffee-black leaf, black band with a little golden lily and fine silver lines.
+Row 2 right: Thick 6.6:1 caramel leaf, a decorative red and gold oval band with tiny gold rays, second thin red band.
+Row 3 left: 6.5:1 dark chocolate leaf and antique bronze band with dark jade geometric stepped pattern.
+Row 3 right: 7:1 ochre brown, pointed pyramid tapered head on LEFT and flat foot, red and cream band with finely drawn landscape in gold.
+Row 4 left: 5.9:1 short thick mahogany wrapper, wide black band with tiny golden crown and a second red stripe.
+Row 4 right: 6.7:1 dark umber, cool green band with silhouettes of evergreen trees in gold, cream edging.
+```
+
+### 図版56
+
+`cigar-enclave-connecticut`、`cigar-cumpay-maduro`、`cigar-leonel-classic`、`cigar-jacobs-ladder-presidente`、`cigar-kintsugi-robusto`、`cigar-zino-nicaragua`、`cigar-davidoff-dominicana`、`cigar-perdomo-10-epicure`
+
+```text
+Row 1 left: Figurado with a taper to a narrow pointed left cap, tan silky leaf 8:1, large illustrated aqua blue mountain band on ivory.
+Row 1 right: Dark chocolate 6:1, deep brown satin band with a copper disc emblem and fine copper scrollwork.
+Row 2 left: Long slender honey gold Churchill 9:1 with burnished royal purple, cream and gilt narrow heraldic band.
+Row 2 right: Very long and slender deep brown 12:1, matte black and white bands depicting a tiny golden ladder, dark brown foot ribbon.
+Row 3 left: Medium caramel 6.4:1 Honduran robusto, a broad midnight blue band across which irregular gold kintsugi seams trace a pattern like cracked porcelain.
+Row 3 right: Stout 6:1 golden tan, vivid canary yellow band with a small triangular black notch and hairline charcoal borders.
+Row 4 left: Reddish dark natural leaf 6.3:1, simple cigar band with a central white oval medallion, shimmering gold edging and a slim second pale white band.
+Row 4 right: Flat-sided box-pressed dark espresso leaf, thick 7:1, elaborate scarlet, old-gold and black wide ornamental paper band with an empty shield and a red foot band.
+```
+
+### 図版57
+
+`cigar-1502-aniversario`、`cigar-great-wall-mao`、`cigar-american-double`、`cigar-cumpay-lancero`、`cigar-principle-martinique`、`cigar-drew-20-acre`、`cigar-cosecha-149`、`cigar-avo-caribe`
+
+```text
+Row 1 left: Deep caramel 7.6:1 toro with broad midnight blue, silver and grey band showing a small sun dial.
+Row 1 right: Reddish chestnut 8:1 traditional cigar with a scarlet and gilt oval band depicting a mountain fortress and a narrow yellow secondary band.
+Row 2 left: Thick honey brown 6.3:1, a vintage American engraved farm landscape on a large red white and blue scalloped cigar band.
+Row 2 right: Long thin lancero 12:1 chestnut leaves with dark burgundy paper band and copper line drawing of a smoking volcano, tiny twisted leaf cap.
+Row 3 left: Very slim elegant 12:1 golden lancero, green and ivory band featuring tiny palm tree and blue ocean surf, fine gilded border.
+Row 3 right: Tan 7.4:1 Connecticut shade leaf, one broad cream and forest green band with delicate illustration of a barn and rows of crops.
+Row 4 left: Very short stout 5:1, red brown leaf with a golden central circle upon a black band, slim burnt orange lines at either side and a slim orange foot band.
+Row 4 right: 7.4:1 blonde caramel, high contrast geometric turquoise and bold coral band with thin ink arcs and fine white borders.
+```
+
+### 図版58
+
+`cigar-aganorsa-aniversario`、`cigar-artista-midnight`、`cigar-casa-1910-coronela`、`cigar-villiger-1888-coronita`、`cigar-copan-rosas`、`cigar-davidoff-dragon`、`cigar-el-baton-belicoso`、`cigar-allegiance-confidant`
+
+```text
+Row 1 left: Very dark box pressed 6:1 stout cigar with double broad maroon paper band and golden tobacco leaf ornament.
+Row 1 right: 6:1 dark coffee wrapper with an indigo paper band surrounding a moonlit constellation of silver stars.
+Row 2 left: 6:1 substantial red-brown leaf, ornate aged parchment band with raised red rose, antique copper frame, red foot ribbon.
+Row 2 right: Thin 8:1 caramel brown coronita, round scalloped gold band with elegant red enamel and gold edges.
+Row 3 left: Slender 8.4:1 warm umber leaf almost covered by a pale smooth cedar sheath open at both ends, cream and cranberry gold floral band at cap.
+Row 3 right: Very long 10:1 chestnut double corona, elaborately embossed red and gold stylized dragon band, red foot ribbon.
+Row 4 left: Short 5.7:1 reddish brown with the left tip tapered like a bullet to a point, short belicoso, navy and ivory shield band.
+Row 4 right: 7.4:1 honey brown leaf, matching emerald green and gold elaborate laurel bands, green foot ribbon.
+```
+
+### 図版59
+
+`cigar-los-statos-limited`、`cigar-luciano-y-panda`、`cigar-cohiba-riviera`、`cigar-great-wall-gj5`、`cigar-aurora-120`、`cigar-joya-cinco`、`cigar-dias-gloria-brazil`、`cigar-perdomo-30-torpedo`
+
+```text
+Row 1 left: Deep chocolate 7:1 brown, broad old gold band with a red central floral cartouche and a dark ribbon at foot.
+Row 1 right: 7.4:1 red brown, modern black and white paper band with a stylized patch of forest in black ink.
+Row 2 left: Thin long box pressed dark lancero 12:1, black and silver check pattern with narrow crimson accent on the band.
+Row 2 right: Long thin lancero 12.6:1 rich brown, elaborate scarlet and gold band illustrated with a curling cloud, gold band around foot.
+Row 3 left: Medium ochre stout 6.4:1 robusto with an elaborate golden lion medallion and sunrise-colored rays on red, burgundy secondary band.
+Row 3 right: 8.7:1 long dark brown leaf, wide bright teal band with five gold dots and an embossed copper wavy pattern.
+Row 4 left: Dark Brazilian wrapper, figurado with taper to a point on left, 7.7:1, forest green band with yellow golden rays.
+Row 4 right: Pale gold tan torpedo 8.3:1 with a long smooth point on the left, champagne and gold band and a lacy ivory foot ribbon.
+```
+
+### 図版60
+
+`cigar-black-label-eletto`、`cigar-titan-redemption`、`cigar-casdagli-epicurist`、`cigar-villiger-1492-discovery`、`cigar-oliva-mareva`、`cigar-fuente-hemingway`、`cigar-carrillo-endure`、`cigar-pulpo-eel`
+
+```text
+Row 1 left: Very short thick deep espresso 5.5:1, monochrome black label with thin ivory engraved filigree and star, black foot band.
+Row 1 right: Medium chestnut robusto 6.4:1, large circular antique bronze medallion and burgundy ribbon.
+Row 2 left: Extra short very stout 5:1 hazel wrapper with indigo band and pair of fine crossing golden sabres on silver medallion.
+Row 2 right: 6.5:1 honey brown robusto with a powder blue band carrying an old map and a tiny gold compass rose.
+Row 3 left: Slender 7.8:1 caramel mareva with two very narrow bands in red, gold and royal purple.
+Row 3 right: Slender 8.3:1 perfecto shape tapering at both ends, dark leaf wrapper and a black and crimson engraved sunburst band.
+Row 4 left: 7.4:1 dark reddish brown, a broad cream band showing a distant tree on an ochre landscape and a thin blue secondary band.
+Row 4 right: Very long slender lancero 12:1 blackish leaf wrapper, a large gold engraved octopus motif on an orange-red band at the left, thin red foot ribbon.
+```
+
+### 図版61
+
+`cigar-buffalo-ten`、`cigar-cle-25`、`cigar-selva-aniversario`、`cigar-vegafina-vulcano`、`cigar-perdomo-seventy`、`cigar-padron-95`、`cigar-aladino-sumatra`、`cigar-zamorano-danli`
+
+```text
+Row 1 left: 7.6:1 straight medium brown box pressed toro, off-white band with tiny buffalo silhouette printed in brown.
+Row 1 right: 6.4:1 sturdy rich brown with a silver and black notched band over an ivory tissue wrap on lower half.
+Row 2 left: 7.4:1 natural warm brown on a broad silver and sky blue patterned band with a single delicate flower.
+Row 2 right: Short thick 6:1 cinnamon brown cigar, dark grey volcanic mountain paper band with fiery orange trim.
+Row 3 left: Very thick 6.4:1 heavy sun grown leaf, wide scarlet border to a complex ochre and black ribbon, yellow foot band.
+Row 3 right: Short stout 5:1 box pressed chestnut, angular with pale brown and gilt band with two ivory ovals, a thin gold band underneath.
+Row 4 left: 7.4:1 smooth hazelnut brown, a forest green and copper band engraved with a ship and a second dark band at foot.
+Row 4 right: 6.4:1 woody brown, a simple yellow, red and green band with a curving leaf and thin sepia border.
+```
+
+### 図版62
+
+`cigar-saint-luis-rey`、`cigar-rafael-gonzalez`、`cigar-juan-lopez`、`cigar-quintero`、`cigar-flor-de-cano`、`cigar-leon-jimenes`、`cigar-aurora-100`、`cigar-padron-1926`
+
+```text
+Row 1 left: classic chestnut straight cigar 7 times as long as wide, ornate red and cream oval band in a gilt frame.
+Row 1 right: very slender 10:1 Lonsdale, fine russet wrapper, discreet black band with tiny gold lozenge.
+Row 2 left: stout ochre-brown robusto 6:1, elaborate white band with round scarlet seal and gold scallops.
+Row 2 right: small rustic mid-brown cigar 6:1, fine papery veins, simple narrow white and red band.
+Row 3 left: russet Cuban cigar 6:1 with a floral gold and crimson band and a second red band bordered in silver.
+Row 3 right: graceful long 9:1 honey blond Connecticut wrapper, dark purple and gold band with elaborate leaf pattern.
+Row 4 left: deep caramel Dominican cigar 7:1, white and copper anniversary band featuring golden sunburst.
+Row 4 right: dark chocolate brown box-pressed cigar with distinctly flat sides and square end 6:1, brown and gold oval band layered over a wider cream band.
+```

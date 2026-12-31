@@ -23,6 +23,7 @@ export const initialFilters: Filters = {
   status: "all",
 };
 const categoryAliases: Partial<Record<Category, string>> = {
+  cigar: "葉巻 葉巻たばこ 葉巻煙草 はまき シガー cigars",
   cigarette: "紙巻きたばこ 紙巻たばこ 紙巻き煙草 紙巻煙草 紙巻きシガレット cigarettes",
   ashtray: "灰皿 灰ざら はいざら アシュトレイ アッシュトレイ ashtray ash tray",
 };

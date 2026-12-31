@@ -16,6 +16,7 @@ export default defineConfig({
           "cigarette-packs": ["./src/data/cigarette-packs.json"],
           "ashtray-data": ["./src/data/ashtrays.json"],
           "cigarette-history": ["./src/data/cigarette-history.json"],
+          "cigar-products": ["./src/data/cigar-products.json"],
           "archive-data": ["./src/data/index.ts"],
         },
       },
