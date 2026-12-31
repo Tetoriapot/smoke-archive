@@ -19,12 +19,12 @@ describe("illustrated firearms and personal protection", () => {
     const guns = items.filter((item) =>
       ["handgun", "rifle", "antique"].includes(item.category),
     );
-    expect(guns).toHaveLength(88);
+    expect(guns).toHaveLength(188);
     const protection = items.filter((item) =>
       ["japanese", "shield", "armor", "alarm"].includes(item.category),
     );
     expect(protection).toHaveLength(24);
-    expect(items).toHaveLength(144);
+    expect(items).toHaveLength(244);
     expect(search("", ["護身具"])).toEqual(protection.map((item) => item.id));
     expect(items.map((item) => item.id)).toEqual(expect.arrayContaining([
       "colt-saa", "garand-m1", "japanese-matchlock", "jitte", "tessen",
@@ -34,8 +34,8 @@ describe("illustrated firearms and personal protection", () => {
 
   it("groups documented historical firearms without treating them as game models", () => {
     const historical = items.filter((item) => item.tags.includes("歴史的な銃"));
-    expect(historical).toHaveLength(48);
-    for (const [category, count] of [["antique", 12], ["rifle", 24], ["handgun", 12]] as const) {
+    expect(historical).toHaveLength(148);
+    for (const [category, count] of [["antique", 32], ["rifle", 64], ["handgun", 52]] as const) {
       expect(historical.filter((item) => item.category === category)).toHaveLength(count);
     }
     for (const item of historical) {
@@ -53,6 +53,8 @@ describe("illustrated firearms and personal protection", () => {
     ]);
     expect(search("南北戦争", ["歴史的な銃"])).toEqual([
       "spencer-carbine", "colt-army-1860", "sharps-m1859", "henry-m1860", "remington-new-army",
+      "lorenz-1854", "springfield-1861", "whitworth-rifle", "burnside-carbine", "smith-carbine",
+      "gallager-carbine", "maynard-carbine", "colt-1855-rifle", "colt-police-1862", "lemat-revolver", "starr-revolver",
     ]);
     expect(search("むらたじゅう")).toEqual(["murata-type-13"]);
     expect(search("９９式短小銃")).toEqual(["arisaka-type-99"]);
@@ -100,8 +102,29 @@ describe("illustrated firearms and personal protection", () => {
     ]) {
       expect(search(query), query).toEqual([id]);
     }
-    expect(search("", ["歴史的な銃", "輪燧式"])).toEqual(["saxon-wheellock", "teschen-tschinke"]);
-    expect(search("", ["歴史的な銃", "直動式"])).toEqual(["ross-mk-iii", "mannlicher-m1895"]);
+    expect(search("", ["歴史的な銃", "輪燧式"])).toEqual([
+      "saxon-wheellock", "teschen-tschinke", "nuremberg-puffer", "crossbow-wheellock",
+    ]);
+    expect(search("", ["歴史的な銃", "直動式"])).toEqual(["ross-mk-iii", "mannlicher-m1895", "swiss-k31"]);
+  });
+
+  it("distinguishes historical models by aliases, category and documented dates", () => {
+    expect(search("ばじょうづつ")).toEqual(["japanese-bajo"]);
+    expect(search("いえろーぼーい")).toEqual(["winchester-1866"]);
+    expect(search("４４式騎銃")).toEqual(["arisaka-type44"]);
+    expect(search("ＶＺ５２", ["小銃"])).toEqual(["vz-52"]);
+    expect(search("ＶＺ５２", ["拳銃"])).toEqual(["cz-52"]);
+    expect(search("ダーティハリー", ["歴史的な銃"])).toEqual(["sw-model-29"]);
+    for (const [id, year] of [
+      ["swiss-vetterli", 1869], ["arisaka-type44", 1911], ["svt-38", 1939],
+      ["walther-pp", 1929], ["sig-p210", 1949], ["hk-p7", 1978],
+    ] as const) {
+      const item = items.find((entry) => entry.id === id)!;
+      expect(existsInYear(item, year - 1)).toBe(false);
+      expect(existsInYear(item, year)).toBe(true);
+      expect(item.facts.history.sourceIds).toEqual(expect.arrayContaining(item.dateSourceIds));
+    }
+    expect(items.find((item) => item.id === "japanese-ozutsu")?.introducedYear).toBeNull();
   });
 
   it("keeps military production dates separate from sales and service dates", () => {

@@ -16,6 +16,7 @@ import cigarettePacks from "./cigarette-packs.json";
 import ashtrays from "./ashtrays.json";
 import cigaretteHistory from "./cigarette-history.json";
 import arms from "./arms.json";
+import historicalFirearms from "./historical-firearms.json";
 import gestureData from "./gestures.json";
 import gestureSourceData from "./gesture-sources.json";
 import type { Item, Gesture, Source } from "../types";
@@ -55,7 +56,7 @@ export const armsCatalog = {
   description: "銃・護身具・ナイフの外観、素材、歴史を調べられます。人物設定や小道具の案も掲載しています。",
   placeholder: "名称・型番・作品名・キーワードで検索",
   filename: "SMOKE-ARCHIVE_銃・護身具",
-  items: arms as Item[],
+  items: [...arms, ...historicalFirearms] as Item[],
   categories: armsCategories,
 };
 export const catalogs = [smokingCatalog, armsCatalog];
